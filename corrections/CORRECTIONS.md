@@ -919,3 +919,6 @@ sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's histo
 
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344005)
+
+## 2026-12-22 | B7 | ruxolitinib
+sequence 87 -> 89 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344013)

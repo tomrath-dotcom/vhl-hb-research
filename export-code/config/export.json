@@ -142,14 +142,14 @@
     {
       "board": "b7",
       "k": "zinc",
-      "sha256": "b247c3a9af8a78b0c51b9ae8e22d45e45b2e68298891fd24a0bc9a8f14844a7a",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+      "sha256": "75567e17e1fc3349bd0d1cb0eef714438eb7fd9f00a7e8e82752d57bf15ed2ae",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); re-reviewed and re-keyed after the third text pass, ops 321854"
     },
     {
       "board": "b7",
       "k": "dorzolamide",
-      "sha256": "3e2086099265850fc445f7432626ea82b22fb216127064c924ddd237e2e96c9f",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+      "sha256": "9027b30e15b574ea3f0bbdb050503d140823e629cc30035e61d19dbcbde0d2a2",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); re-reviewed and re-keyed after the third text pass, ops 321854"
     }
   ],
   "hold_findings": [

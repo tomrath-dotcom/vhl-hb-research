@@ -220,4 +220,16 @@ b20, w20, u20, fi20, sk20 = ex.classify(dict(cfg, unpinned_tables=["a.tsv"]), sn
 assert any(x["kind"] == "tissue_unsourced" and x["rank"] == 1 for x in w20)
 b20, w20, u20, fi20, sk20 = ex.classify(cfg, snap, ranks, rows20, [], withhold)
 assert not any(x["rank"] == 1 and x["board"] == "b1" for x in w20)
-print("ALL 20 TESTS PASSED")
+# 21 a row caught by the private-term rule is released only for its exact reviewed text
+rt = ex.record_text(rows[1], cfg["row_fields"])
+sha = ex.hashlib.sha256(rt.encode()).hexdigest()
+b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha}]), snap, ranks, rows, [], withhold)
+assert not any(x["board"] == "b1" and x["rank"] == 2 for x in w21)
+rows21 = [rows[0], dict(rows[1], test="Edited later.")]
+b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha}]), snap, ranks, rows21, [], withhold)
+assert any(x["board"] == "b1" and x["rank"] == 2 and x["kind"] == "row_text" for x in w21)
+rows21 = [rows[0], dict(rows[1], why="The owner approved this on his say. Our own nuclei agree.")]
+rt2 = ex.record_text(rows21[1], cfg["row_fields"]); sha2 = ex.hashlib.sha256(rt2.encode()).hexdigest()
+b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha2}]), snap, ranks, rows21, [], withhold)
+assert any(x["board"] == "b1" and x["rank"] == 2 and x["kind"] == "tissue_unsourced" for x in w21)
+print("ALL 21 TESTS PASSED")

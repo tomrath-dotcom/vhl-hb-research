@@ -229,6 +229,9 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     # unrelated table in the same row satisfies the pattern). Counted with the tissue-provenance holds.
     held_rows = {(x["board"], x["k"]) for x in cfg.get("hold_rows", [])}
     unpinned = tuple(cfg.get("unpinned_tables", []))
+    # A row the private-term rule catches is released only by an explicit (board, key, sha256 of its exported
+    # text) entry after a by-eye read; any later edit changes the sha and re-locks it. Tissue holds still apply.
+    released_rows = {(x["board"], x["k"], x["sha256"]) for x in cfg.get("release_rows", [])}
     axis_to_board = {v: k for k, v in cfg["boards"].items()}
     boards, withheld = {}, []
     for rk in ranks:
@@ -242,11 +245,12 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
         elif row is not None and ((row.get("why") or "").strip() or (row.get("test") or "").strip()):
             # Only why/test count as an assessment. A row with neither (e.g. one carrying only approval
             # provenance, which is never exported) is a textless position and gets the NO ASSESSMENT line.
-            if is_personal(record_text(row, cfg["row_fields"]), withhold):
+            rtext = record_text(row, cfg["row_fields"])
+            if is_personal(rtext, withhold) and \
+                    (board, rk["key"], hashlib.sha256(rtext.encode()).hexdigest()) not in released_rows:
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "row_text"})
-            elif (board, rk["key"]) in held_rows or \
-                    unsourced_tissue_claim(record_text(row, cfg["row_fields"]), unpinned):
+            elif (board, rk["key"]) in held_rows or unsourced_tissue_claim(rtext, unpinned):
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "tissue_unsourced"})
             else:

@@ -78,4 +78,14 @@ assert files["llms-full.txt"] == ex.bundle({k: v for k, v in files.items() if k 
 # 10 every board file and llms.txt carries the not-a-rank caveat
 for k in [k for k in files if k.startswith("boards/") and k.endswith(".md")] + ["llms.txt", "README.md"]:
     assert "SEQUENCE NUMBERS ARE NOT RANKS" in files[k], k
-print("ALL 10 TESTS PASSED")
+# 11 content fingerprint ignores run id/time but sees a text change
+b_, w_, u_, fi_, s_ = ex.classify(cfg, snap, ranks, rows, finds, withhold)
+fpa = ex.content_fingerprint(cfg, snap, b_, w_, u_, fi_, s_, None, {})
+fa, _ = ex.render(cfg, {"id": 5, "at": "2026-12-22T01:00:00"}, snap, b_, w_, u_, fi_, s_, None, {})
+fb, _ = ex.render(cfg, {"id": 6, "at": "2026-12-23T03:30:00"}, snap, b_, w_, u_, fi_, s_, None, {})
+assert fa != fb  # the raw files do differ by run id
+assert fpa == ex.content_fingerprint(cfg, snap, b_, w_, u_, fi_, s_, None, {})
+rows2 = [dict(rows[0], test="Run Y."), rows[1]]
+b2, w2, u2, f2, s2 = ex.classify(cfg, snap, ranks, rows2, finds, withhold)
+assert fpa != ex.content_fingerprint(cfg, snap, b2, w2, u2, f2, s2, None, {})
+print("ALL 11 TESTS PASSED")

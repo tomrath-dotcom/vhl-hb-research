@@ -492,6 +492,25 @@ def ops_log(db, kind, detail):
     return psql_json(db, sql)
 
 
+def content_fingerprint(cfg, snap, b, w, u, f, s, prev_corr, state):
+    """Hash of the export rendered with a fixed placeholder run, so run ids, run times and the hashes
+    that follow from them do not count as a change. Equal fingerprints = nothing a reader would see changed."""
+    files, _ = render(cfg, {"id": "RUN", "at": "AT"}, snap, b, w, u, f, s, prev_corr, state)
+    files = {k: v for k, v in files.items() if not k.startswith("export-code/")}
+    files["llms-full.txt"] = bundle(files)
+    h = hashlib.sha256()
+    for k in sorted(files):
+        h.update(k.encode() + b"\0" + files[k].encode() + b"\0")
+    return h.hexdigest()
+
+
+def code_fingerprint(files):
+    h = hashlib.sha256()
+    for k in sorted(x for x in files if x.startswith("export-code/")):
+        h.update(k.encode() + b"\0" + files[k].encode() + b"\0")
+    return h.hexdigest()
+
+
 def backup(cfg, run_id):
     os.makedirs(cfg["backup_dir"], exist_ok=True)
     path = os.path.join(cfg["backup_dir"], f"pre-run-{run_id}.tgz")
@@ -568,8 +587,20 @@ def main():
                 open(p, "w").write(content)
             print(json.dumps({"dry_run": out, "files": len(files), "canary": canary, "counts": manifest["counts"]}))
             return 0
-        bk = backup(cfg, run["id"])
+        fp = content_fingerprint(cfg, snap, b, w, u, f, s, prev_corr, state)
+        cfp = code_fingerprint(files)
+        new_state["content_fingerprint"], new_state["code_fingerprint"] = fp, cfp
         prev_head = git(cfg, "rev-parse", "HEAD", check=False).stdout.strip() or None
+        if prev_head and state.get("content_fingerprint") == fp and state.get("code_fingerprint") == cfp:
+            # only run ids, times and hashes would change: record the run, commit nothing
+            done = ops_log(cfg["db"], "public_export_done", {"run": run["id"], "snapshot": snap["id"], "commit": prev_head,
+                           "previous_commit": prev_head, "changed": False, "pushed": False,
+                           "skipped": "content unchanged (only run id/time/hashes differ)", "content_fingerprint": fp,
+                           "counts": manifest["counts"], "files": len(files)})
+            print(json.dumps({"run": run, "done": done, "commit": prev_head, "changed": False, "pushed": False,
+                              "skipped": "content unchanged"}))
+            return 0
+        bk = backup(cfg, run["id"])
         write_repo(cfg, files)
         os.makedirs(cfg["state_dir"], exist_ok=True)
         json.dump(new_state, open(state_path, "w"), indent=1)

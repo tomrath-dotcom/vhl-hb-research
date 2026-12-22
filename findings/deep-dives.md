@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343757 at 2026-12-22T13:19:46.081049-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: pdo_ops_log kind deep_dive_finding, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343763 at 2026-12-22T13:21:49.09192-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: pdo_ops_log kind deep_dive_finding, reviewed text -->
 
 # Deep-dive findings
 
-318 findings exported, newest first. Every exported finding passed a human-reviewed depersonalisation pass; text that was rewritten in that pass is published in its reviewed form. Not exported: 14 withheld at review, 0 awaiting review, 7 withheld by the privacy rule, 3 whose source record could not be parsed.
+320 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 19 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -1412,6 +1412,22 @@
 - It does not hold the row's rank.
 - Honest limit: the index paper has no ChIP at the PAPPA promoter, so the CREB/CBP/p300 assignment rests on inhibitor pharmacology plus knockout.
 
+## 2026-12-21 - The cheapest real brain permeability endpoint is DCE-MRI Ktrans in the HB nodule, and HB is a gross-leak lesion
+
+- Finding id: cilostazol-dce-ktrans-endpoint | verdict: New probe | line: B5 cilostazol test line: no drug-specific brain permeability endpoint | source: pdo_ops_log 320668 (2026-12-21T12:56:57.831426-05:00)
+
+- Every repeatability caveat in the DCE literature exists because small-vessel-disease leak sits at the detection floor.
+- HB is the opposite: rCBV max 9.37 plus or minus 2.37 versus 1.19 for pilocytic astrocytoma, with the first-pass curve crossing baseline - gross focal permeability with contralateral normal brain as a built-in internal control.
+- Detectability benchmark: bevacizumab moved GBM Ktrans by minus 33 percent, p under 0.001, in n equals 16, 24 hours after one dose.
+- Repeatability: CV at or under 14.4 percent, ICC 0.77 in white matter, and the repeatability coefficient improves about sevenfold going from a 5-minute to a 25-minute acquisition, which costs scanner minutes rather than money.
+- Design already exists in two halves: OxHARP is a published double-blind 3-way crossover of cilostazol 100 mg bd for 3 weeks with an MRI substudy that measured pulsatility and CVR but never leak, and NCT05780905 carries brain Ktrans as a co-primary endpoint, proving fundability. [NCT05780905]
+- Proposed run: single-site within-patient crossover, 12 to 16 VHL patients with a stable non-operative CNS HB with oedema or cyst, two baseline scans to establish each patient's own repeatability coefficient, 200 mg/d for 8 weeks, third scan, washout, fourth.
+- Roughly 5,000 to 6,500 dollars per patient in imaging.
+- Add serum PAPP-A at each timepoint for near zero.
+- Alternatives rejected: Qalb reads the blood-CSF barrier, is confounded by CSF flow and costs a lumbar puncture per timepoint; kw/DP-pCASL has an ambiguous sign; serum NfL's intra-individual limit of normal is a 1.64-fold change.
+- Negative prior art to carry: cilostazol for 1 year in non-proliferative diabetic retinopathy changed neither central macular thickness nor microaneurysm count.
+- No Ktrans has ever been measured in a hemangioblastoma.
+
 ## 2026-12-21 - The cAMP-right-arm rule is now bounded by a mechanism, and it protects PDE inhibitors specifically
 
 - Finding id: camp-rule-refined-pde-pool | verdict: New finding | line: Standing rule: cAMP is the right arm, cGMP contraindicated | source: pdo_ops_log 320666 (2026-12-21T12:56:34.50071-05:00)
@@ -2117,6 +2133,15 @@
 - The vetting file did record the protein caveat; the board-facing text did not, which is the second time a caveat living only in the analysis file nearly reached a board.
 - What survives is a dominance argument, not an absence one.
 - Both holes were recorded and the row was kept for now.
+
+## 2026-12-14 - FSHR in HB: one study, unreplicated, and no transcript in our data
+
+- Finding id: hb-fshr-ghinea-vetting | verdict: Caveat | line: Direction 44 / outside submission (FSHR) | source: pdo_ops_log 320278 (2026-12-14T16:44:10.083029-05:00)
+
+- Ghinea 2025 (41024941) reports FSHR by IHC on HB endothelium 42/42 and stromal cells 41/42; our agenda omitted the endothelial half, which he correctly flagged. [41024941]
+- For HB it is still the only study; the wider tumour-vessel literature (20961245 onward) is almost all his group and antibody lineage, an explicit independent replication failed (30610821), an independent panNET study found FSHR in tumour cells but not vessels (22732316), and orthogonal RNA work finds no extragonadal FSHR (27848975, 30778333). [20961245, 30610821, 22732316, 27848975, 30778333]
+- Our free test: FSHR is 0 reads in bulk RNA-seq of 3 solid HB (GSE148216) while ADRB2 gives 22-74, and is below floor in every snRNA compartment, lowest in endothelium (0.9% of 464); snRNA is instrument-limited for GPCRs, so this does not refute protein IHC.
+- CONFLICT, quoted verbatim from the paper: "NG is an inventor on US Patent 20210130481"; the author founded FSHR Theranostics, which owns the A02 antibody he offers.
 
 ## 2026-12-14 - The pending expression query is free on our own nuclei, and several board targets are absent from the tumour cell
 

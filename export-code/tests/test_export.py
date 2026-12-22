@@ -165,4 +165,11 @@ assert "| data about an individual | 1 |" in pub["WITHHELD.md"] and "single_pers
 fsql = [q for q in seen_sql if "pdo_public_finding_overrides" in q][0]
 assert all(c not in fsql for c in ("reason", "edits", "review_ref")), fsql
 assert "superseded_at is null" in fsql and "sha256" in fsql
-print("ALL 15 TESTS PASSED")
+# 16 an explicit (ops_id, sha256) release lets one caught finding through; a different sha stays withheld
+f16 = [fd(31, "His group replicated it.", "publish_unchanged", sha="aa"), fd(32, "His group again.", "publish_unchanged", sha="bb")]
+cfg16 = dict(cfg, release_findings=[{"ops_id": 31, "sha256": "aa"}, {"ops_id": 32, "sha256": "zz"}])
+b16, w16, u16, fi16, sk16 = ex.classify(cfg16, snap, ranks, rows, f16, withhold)
+assert [x["ops_id"] for x in fi16] == [31] and sk16["withheld"] == 1, (fi16, sk16)
+b16, w16, u16, fi16, sk16 = ex.classify(cfg, snap, ranks, rows, f16, withhold)
+assert fi16 == [] and sk16["withheld"] == 2
+print("ALL 16 TESTS PASSED")

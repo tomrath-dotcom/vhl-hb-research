@@ -117,6 +117,7 @@ WITHHOLD_CLASS_LABELS = {
     "permanent_third_party_confidential": "confidential third-party material",
     "excluded_by_design_b6": "belongs to a board not included in this repository",
     "single_person_data": "data about an individual",
+    "combination_identifies": "general on its own, but could identify an individual when read together with other findings",
 }
 
 
@@ -156,6 +157,7 @@ def fetch(cfg):
     # Only the override columns the public text needs are selected: never reason, edits or review_ref.
     raw_findings = psql_json(db, """
         select coalesce(json_agg(json_build_object('ops_id', f.id, 'at', f.at, 'detail', f.detail,
+               'sha', encode(sha256(convert_to(f.detail, 'UTF8')), 'hex'),
                'review', o.action, 'wclass', o.withhold_class,
                'o_title', o.title, 'o_line', o.line, 'o_text', o.body_text)
                order by f.at, f.id), '[]')
@@ -201,6 +203,9 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
 
     findings, skipped = [], {"unparseable": 0, "withheld": 0, "withheld_by_review": 0, "awaiting_review": 0,
                              "review_classes": {}}
+    # A finding the withhold rule catches can be released only by an explicit (ops_id, sha256) entry: any later
+    # change to its source text changes the sha and re-locks it. The abort gate still scans every output byte.
+    released = {(int(x["ops_id"]), x["sha256"]) for x in cfg.get("release_findings", [])}
     for f in raw_findings:
         review = f.get("review")
         if review == "withhold" and f.get("wclass") == "unparseable_source":
@@ -223,7 +228,8 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
             if f.get(ofld) is not None:
                 rec[fld] = f[ofld]
         rec["ops_id"], rec["at"] = f["ops_id"], f["at"]
-        if is_personal(record_text(rec, cfg["finding_fields"]), withhold):
+        if is_personal(record_text(rec, cfg["finding_fields"]), withhold) and \
+                (f["ops_id"], f.get("sha")) not in released:
             skipped["withheld"] += 1
             continue
         findings.append(rec)
@@ -330,8 +336,8 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     # findings: newest first, full text, one file
     fmd = [provenance(run, snap, " | findings: pdo_ops_log kind deep_dive_finding, reviewed text"),
            "# Deep-dive findings\n",
-           f"{len(findings)} findings exported, newest first. Every exported finding passed a human-reviewed "
-           f"depersonalisation pass; text that was rewritten in that pass is published in its reviewed form. "
+           f"{len(findings)} findings exported, newest first. Every exported finding passed a depersonalisation "
+           f"review; text that was rewritten in that pass is published in its reviewed form. "
            f"Not exported: {skipped['withheld_by_review']} withheld at review, {skipped['awaiting_review']} awaiting "
            f"review, {skipped['withheld']} withheld by the privacy rule, {skipped['unparseable']} whose source record "
            f"could not be parsed.\n"]
@@ -657,7 +663,7 @@ def main():
         manifest = {"export_run": run, "source_snapshot": snap, "canary": canary,
                     "sources": {"boards": "pdo.public.pdo_brief_board_rows (allow-listed columns: "
                                 + ", ".join(cfg["row_fields"]) + ") ordered by pdo_ops_log kind cso_repurposing_2_0; sequence numbers are not ranks",
-                                "findings": "cloud pdo_ops_log kind deep_dive_finding, published only where a current human review row matches the exact text (sha256), in its reviewed form (allow-listed keys: "
+                                "findings": "cloud pdo_ops_log kind deep_dive_finding, published only where a current review row matches the exact text (sha256), in its reviewed form (allow-listed keys: "
                                 + ", ".join(cfg["finding_fields"]) + ")"},
                     "counts": {"withheld": len(w), "findings": len(f), "findings_skipped": s,
                                "unranked_rows_not_exported": len(u)},

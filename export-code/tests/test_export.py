@@ -260,4 +260,27 @@ f23 = fd(71, "The owner approved this on his say.", "publish_unchanged")
 cfgf = dict(cfg, release_findings=[{"ops_id": 71, "sha256": "stale-hash"}])
 _, _, _, fi23c, sk23c = ex.classify(cfgf, snap, ranks, rows, [f23], withhold)
 assert sk23c["clearance_stale_findings"] == 1 and [x["ops_id"] for x in fi23c] == []
-print("ALL 23 TESTS PASSED")
+
+# 24 the tissue rule has a reader-keyed release: one row, one text, withdrawn by any edit, never by a pattern
+rows24 = [dict(rows[0], why="We propose to read the chr3-loss tumour clone in clustered single-nucleus data."), rows[1]]
+b24, w24, u24, fi24, sk24 = ex.classify(cfg, snap, ranks, rows24, [], withhold)
+assert any(x["kind"] == "tissue_unsourced" and x["rank"] == 1 for x in w24)
+rt24 = ex.record_text(rows24[0], cfg["row_fields"])
+sha24 = ex.hashlib.sha256(rt24.encode()).hexdigest()
+cfg24 = dict(cfg, release_tissue=[{"board": "b1", "k": "drug a", "sha256": sha24, "why": "read; proposal, no figure"}])
+b24, w24, u24, fi24, sk24 = ex.classify(cfg24, snap, ranks, rows24, [], withhold)
+assert not any(x["board"] == "b1" and x["rank"] == 1 for x in w24)
+assert sk24["tissue_clearance_stale_rows"] == 0
+# an edit to the cleared text withdraws the reading and names its own reason
+rows24b = [dict(rows24[0], test="Added after the reading. Our own nuclei say so."), rows[1]]
+b24, w24, u24, fi24, sk24 = ex.classify(cfg24, snap, ranks, rows24b, [], withhold)
+assert any(x["kind"] == "tissue_clearance_stale" and x["rank"] == 1 for x in w24)
+assert sk24["tissue_clearance_stale_rows"] == 1
+o24, _ = ex.render(cfg24, {"id": 24, "at": "x"}, snap, b24, w24, u24, fi24, sk24, None, {})
+assert "No release of either kind is ever granted by a pattern" in o24["WITHHELD.md"]
+assert "this run withdrew 1 of them" in o24["WITHHELD.md"]
+# a release never reaches another row, and never the privacy rule
+rows24c = [dict(rows24[0]), dict(rows[1], why="Our own nuclei put MET at 54 per cent.")]
+b24, w24, *_ = ex.classify(cfg24, snap, ranks, rows24c, [], withhold)
+assert any(x["kind"] == "tissue_unsourced" and x["rank"] == 2 for x in w24)
+print("ALL 24 TESTS PASSED")

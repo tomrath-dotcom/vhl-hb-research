@@ -191,5 +191,19 @@
       "ops_id": 320326,
       "why": "cites MEMORY.md as its analysis source (coordinator 12-22)"
     }
+  ],
+  "release_tissue": [
+    {
+      "board": "b4",
+      "k": "everolimus +- hydroxychloroquine",
+      "sha256": "d95e8f39fc915ab217da34c416b760536b2aa30bcb3bbd52f1216836ac3b3cdb",
+      "why": "read in full 2026-12-22 by the export thread: the clone sentence is a PROPOSAL of a future read, the row states it makes no tissue claim of its own, and every figure on it comes from published work cited by PMID - no figure comes from this project's own tissue or nuclei"
+    },
+    {
+      "board": "b4",
+      "k": "ruxolitinib",
+      "sha256": "da70ce81763ce2f04d0311801b5e72fa468c75a2c598b132bc1ac0ab9680997e",
+      "why": "read in full 2026-12-22 by the export thread: the clone sentence is a PROPOSAL of a future read, the row states it makes no tissue claim of its own, and every figure on it comes from published work cited by PMID - no figure comes from this project's own tissue or nuclei"
+    }
   ]
 }

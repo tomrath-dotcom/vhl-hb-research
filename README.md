@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344095 at 2026-12-22T15:51:29.1579-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344101 at 2026-12-22T15:55:38.202254-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -33,7 +33,11 @@ entry in the corrections log; nothing here is silently replaced.
   the one-sentence rule holds nothing: the records that would fail it each contain one clause that passes. We are not
   replacing this with a rule that decides by pattern which sentences state a measurement, because such a rule would
   fail in the direction that looks like success. A person reading the records is the control here, and these notes
-  are written so that nobody mistakes the checks for that person's work.
+  are written so that nobody mistakes the checks for that person's work. The source rule has one release and it is
+  not a pattern: because the rule cannot tell a figure from a sentence saying what someone PROPOSES to read, a person
+  can read one such record and clear it, keyed to the exact text they read and withdrawn by any later edit. Records
+  are never written around these checks: a proposal that must name the clone to say what it proposes to read says
+  so, and the check gives way to a reader rather than the record giving way to the check.
 - This repository is NOT the complete research set. One board is not included, and some records on the boards
   and in the findings are not exported; [WITHHELD.md](WITHHELD.md) gives the counts.
 
@@ -43,4 +47,4 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 344095 at 2026-12-22T15:51:29.1579-05:00.
+Export run record 344101 at 2026-12-22T15:55:38.202254-05:00.

@@ -244,7 +244,14 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     # retracted clearance is counted and labelled as its own reason rather than folded into the personal-reference
     # count. Re-keying one is a privacy decision taken by a reader, never a refresh on a changed hash.
     release_keys = {(x["board"], x["k"]) for x in cfg.get("release_rows", [])}
-    stale_rows = 0
+    # The tissue rule cannot tell a CLAIM from a PROPOSAL: a sentence saying what someone proposes to read in the
+    # clone speaks of the clone, states no figure, and is withheld for it. We do not rewrite the science to fit the
+    # pattern, and we do not exempt records by shape either (a figure written as "46 of 143 nuclei" carries no per
+    # cent sign, so a no-percentage exemption would publish a counted figure while believing there is none). So a
+    # tissue withhold is lifted ONE ROW AT A TIME BY A PERSON WHO HAS READ IT, keyed to the exact text they read.
+    released_tissue = {(x["board"], x["k"], x["sha256"]) for x in cfg.get("release_tissue", [])}
+    tissue_release_keys = {(x["board"], x["k"]) for x in cfg.get("release_tissue", [])}
+    stale_rows = stale_tissue = 0
     axis_to_board = {v: k for k, v in cfg["boards"].items()}
     boards, withheld = {}, []
     for rk in ranks:
@@ -270,9 +277,14 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
             elif (board, rk["key"]) in held_rows:
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "held"})
-            elif unsourced_tissue_claim(rtext, unpinned):
+            elif unsourced_tissue_claim(rtext, unpinned) and \
+                    (board, rk["key"], hashlib.sha256(rtext.encode()).hexdigest()) not in released_tissue:
                 entry["status"] = "withheld"
-                withheld.append({"board": board, "rank": rk["rank"], "kind": "tissue_unsourced"})
+                if (board, rk["key"]) in tissue_release_keys:
+                    stale_tissue += 1
+                    withheld.append({"board": board, "rank": rk["rank"], "kind": "tissue_clearance_stale"})
+                else:
+                    withheld.append({"board": board, "rank": rk["rank"], "kind": "tissue_unsourced"})
             else:
                 entry["row"], entry["status"] = row, "exported"
         boards.setdefault(board, []).append(entry)
@@ -281,7 +293,8 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
 
     findings, skipped = [], {"unparseable": 0, "withheld": 0, "withheld_by_review": 0, "awaiting_review": 0,
                              "superseded": 0, "tissue_unsourced": 0, "held": 0, "review_classes": {},
-                             "clearance_stale_rows": stale_rows, "clearance_stale_findings": 0}
+                             "clearance_stale_rows": stale_rows, "clearance_stale_findings": 0,
+                             "tissue_clearance_stale_rows": stale_tissue}
     # A finding the withhold rule catches can be released only by an explicit (ops_id, sha256) entry: any later
     # change to its source text changes the sha and re-locks it. The abort gate still scans every output byte.
     released = {(int(x["ops_id"]), x["sha256"]) for x in cfg.get("release_findings", [])}
@@ -473,6 +486,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     nt = sum(x["kind"] == "tissue_unsourced" for x in withheld)
     nh = sum(x["kind"] == "held" for x in withheld)
     nc = sum(x["kind"] == "clearance_stale" for x in withheld)
+    ntc = sum(x["kind"] == "tissue_clearance_stale" for x in withheld)
     wl += ["", f"Of these board entries, {nt} {'is' if nt == 1 else 'are'} withheld because the row {TISSUE_REASON}; "
                f"{nh} {'is' if nh == 1 else 'are'} held back for revision; {nc} had been read and cleared for "
                f"publication and {'has' if nc == 1 else 'have'} re-locked because the record's text was edited after "
@@ -484,7 +498,15 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
                f"{skipped['clearance_stale_rows']} board "
                f"{'entry' if skipped['clearance_stale_rows'] == 1 else 'entries'} and "
                f"{skipped['clearance_stale_findings']} "
-               f"{'finding' if skipped['clearance_stale_findings'] == 1 else 'findings'} this way."]
+               f"{'finding' if skipped['clearance_stale_findings'] == 1 else 'findings'} this way.",
+           "", "The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei "
+               "without naming a public accession, the analysis table and the depth, it is withheld; that rule "
+               "cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one "
+               "such record and clear it, again against the exact text they read and withdrawn by any later edit. "
+               f"{ntc} {'entry is' if ntc == 1 else 'entries are'} withheld here because such a reading has been "
+               "withdrawn that way, and this run withdrew "
+               f"{skipped['tissue_clearance_stale_rows']} of them. No release of either kind is ever granted by a "
+               "pattern, and neither rule is relaxed for any record that has not been read."]
     nf = (skipped["withheld_by_review"] + skipped["awaiting_review"] + skipped["withheld"] + skipped["unparseable"]
           + skipped["superseded"] + skipped["tissue_unsourced"] + skipped["held"])
     wl += ["", f"Findings not exported: {nf} (superseded by a later correction {skipped['superseded']}, withheld at review {skipped['withheld_by_review']}, awaiting review "
@@ -587,7 +609,11 @@ entry in the corrections log; nothing here is silently replaced.
   the one-sentence rule holds nothing: the records that would fail it each contain one clause that passes. We are not
   replacing this with a rule that decides by pattern which sentences state a measurement, because such a rule would
   fail in the direction that looks like success. A person reading the records is the control here, and these notes
-  are written so that nobody mistakes the checks for that person's work.
+  are written so that nobody mistakes the checks for that person's work. The source rule has one release and it is
+  not a pattern: because the rule cannot tell a figure from a sentence saying what someone PROPOSES to read, a person
+  can read one such record and clear it, keyed to the exact text they read and withdrawn by any later edit. Records
+  are never written around these checks: a proposal that must name the clone to say what it proposes to read says
+  so, and the check gives way to a reader rather than the record giving way to the check.
 - This repository is NOT the complete research set. One board is not included, and some records on the boards
   and in the findings are not exported; [WITHHELD.md](WITHHELD.md) gives the counts.
 
@@ -825,7 +851,8 @@ def main():
                            "counts": manifest["counts"], "files": len(files)})
             print(json.dumps({"run": run, "done": done, "commit": prev_head, "changed": False, "pushed": False,
                               "clearances_relocked": {"rows": s["clearance_stale_rows"],
-                                                      "findings": s["clearance_stale_findings"]},
+                                                      "findings": s["clearance_stale_findings"],
+                                                      "tissue_rows": s["tissue_clearance_stale_rows"]},
                               "skipped": "content unchanged"}))
             return 0
         bk = backup(cfg, run["id"])
@@ -848,7 +875,8 @@ def main():
                        "counts": manifest["counts"], "files": len(files)})
         print(json.dumps({"run": run, "done": done, "commit": head, "changed": changed, "pushed": pushed,
                           "clearances_relocked": {"rows": s["clearance_stale_rows"],
-                                                  "findings": s["clearance_stale_findings"]}}))
+                                                  "findings": s["clearance_stale_findings"],
+                                                  "tissue_rows": s["tissue_clearance_stale_rows"]}}))
         return 0
     except Exception as e:  # anything unexpected is a refusal too
         msg = str(e) if isinstance(e, ExportRefused) else f"unexpected {type(e).__name__}"

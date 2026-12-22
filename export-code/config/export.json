@@ -54,5 +54,20 @@
    "sha256": "37a7458ca10fc2755c47e3e46497720276eb271f074af6e471a1e425996be0ec",
    "why": "each patient own repeatability coefficient in a trial design; signed clean 12-22"
   }
+ ],
+ "hold_rows": [
+  {
+   "board": "b4",
+   "k": "acetazolamide",
+   "why": "MKI67 figure source unpinned; second table satisfies the pattern (B4/5/7 thread ops 321726)"
+  },
+  {
+   "board": "b4",
+   "k": "tocilizumab",
+   "why": "7.1 pct from j3 table, depth not saved; pending reconcile (ops 321726)"
+  }
+ ],
+ "unpinned_tables": [
+  "two_clone_de_depthmatched.tsv"
  ]
 }

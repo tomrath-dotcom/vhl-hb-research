@@ -209,4 +209,15 @@ assert [x["ops_id"] for x in fi19] == [52]
 o19, _ = ex.render(cfg, {"id": 11, "at": "x"}, snap, b19, w19, u19, fi19, sk19, None, {})
 assert "Of these board entries, 1 is withheld because the row claims tissue" in o19["WITHHELD.md"]
 assert "MET at 54" not in o19["boards/b1.md"]
-print("ALL 19 TESTS PASSED")
+# 20 rows and findings held by name, and an unpinned analysis table never counts as a source
+good = "Our own nuclei (GSE214906, a.tsv, 2,881 UMI) put CA12 at 46 per cent."
+assert not ex.unsourced_tissue_claim(good) and ex.unsourced_tissue_claim(good, ("A.TSV",))
+rows20 = [dict(rows[0], why=good)] + rows[1:]
+cfg20 = dict(cfg, hold_rows=[{"board": "b1", "k": "drug a", "why": "t"}], hold_findings=[{"ops_id": 61}])
+b20, w20, u20, fi20, sk20 = ex.classify(cfg20, snap, ranks, rows20, [fd(61, "Plain.", "publish_unchanged"), fd(62, "Plain.", "publish_unchanged")], withhold)
+assert any(x["kind"] == "tissue_unsourced" and x["rank"] == 1 for x in w20) and [x["ops_id"] for x in fi20] == [62]
+b20, w20, u20, fi20, sk20 = ex.classify(dict(cfg, unpinned_tables=["a.tsv"]), snap, ranks, rows20, [], withhold)
+assert any(x["kind"] == "tissue_unsourced" and x["rank"] == 1 for x in w20)
+b20, w20, u20, fi20, sk20 = ex.classify(cfg, snap, ranks, rows20, [], withhold)
+assert not any(x["rank"] == 1 and x["board"] == "b1" for x in w20)
+print("ALL 20 TESTS PASSED")

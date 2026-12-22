@@ -138,10 +138,14 @@ TISSUE_REASON = ("claims tissue or nuclei data without naming a public source, t
                  "downsample depth")
 
 
-def unsourced_tissue_claim(text):
+def unsourced_tissue_claim(text, unpinned_tables=()):
+    """unpinned_tables: analysis tables whose depth or arms cannot be established (config); citing one never
+    counts as a source, and a record that cites one is held."""
     t = text or ""
     if not TISSUE_CLAIM.search(t):
         return False
+    if any(u.lower() in t.lower() for u in unpinned_tables):
+        return True
     return not (PUBLIC_ACCESSION.search(t) and ANALYSIS_TABLE.search(t) and DOWNSAMPLE_DEPTH.search(t))
 
 
@@ -221,6 +225,10 @@ def is_personal(text, withhold):
 
 def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     by_key = {(r["board"], r["k"]): r for r in rows}
+    # Rows held BY NAME: the mechanical source check passes but the figure that matters is unsourced (a second,
+    # unrelated table in the same row satisfies the pattern). Counted with the tissue-provenance holds.
+    held_rows = {(x["board"], x["k"]) for x in cfg.get("hold_rows", [])}
+    unpinned = tuple(cfg.get("unpinned_tables", []))
     axis_to_board = {v: k for k, v in cfg["boards"].items()}
     boards, withheld = {}, []
     for rk in ranks:
@@ -237,7 +245,8 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
             if is_personal(record_text(row, cfg["row_fields"]), withhold):
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "row_text"})
-            elif unsourced_tissue_claim(record_text(row, cfg["row_fields"])):
+            elif (board, rk["key"]) in held_rows or \
+                    unsourced_tissue_claim(record_text(row, cfg["row_fields"]), unpinned):
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "tissue_unsourced"})
             else:
@@ -252,6 +261,7 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     # change to its source text changes the sha and re-locks it. The abort gate still scans every output byte.
     released = {(int(x["ops_id"]), x["sha256"]) for x in cfg.get("release_findings", [])}
     superseded = superseded_ids(raw_findings)
+    held_findings = {int(x["ops_id"]) for x in cfg.get("hold_findings", [])}
     for f in raw_findings:
         if f["ops_id"] in superseded:
             # A later row corrects this one. Never publish the corrected text, whatever its own review says;
@@ -283,7 +293,7 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
                 (f["ops_id"], f.get("sha")) not in released:
             skipped["withheld"] += 1
             continue
-        if unsourced_tissue_claim(record_text(rec, cfg["finding_fields"])):
+        if f["ops_id"] in held_findings or unsourced_tissue_claim(record_text(rec, cfg["finding_fields"]), unpinned):
             skipped["tissue_unsourced"] += 1
             continue
         findings.append(rec)

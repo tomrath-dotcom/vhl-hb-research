@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -48,12 +48,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 343973 at 2026-12-22T15:19:06.36513-05:00.
+Export run record 343995 at 2026-12-22T15:31:25.798958-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -80,7 +80,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -425,7 +425,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
@@ -554,7 +554,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -653,7 +653,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
@@ -972,7 +972,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -1006,42 +1006,41 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- Entered B5 on 2026-12-13.
 - A PDE3 inhibitor, now carried as a BARRIER-DIRECTED agent ONLY.
 - It was originally carried for two reasons, junction sealing and a meningeal lymphatic drainage boost.
-- The drainage half is withdrawn 12-21, and the reason matters more than the clause: the paper that half rested on makes NO VEGF-C measurement of any kind, so that mechanism was this programme's own inference and never a finding.
+- The drainage half is WITHDRAWN, and the reason matters more than the clause: the paper that half rested on makes NO VEGF-C measurement of any kind, so that mechanism was an inference and never a finding.
 - The junction half is STRONGER than the earlier text allowed - two independent brain-endothelial barrier papers with the PKA step pinned by inhibitor, an in vivo PDE3-class result showing reduced BBB damage with no excess haemorrhage and platelet function unaffected, in vivo brain bleeding safety against a warfarin positive control, and 12 months of human CNS dosing at 200 mg/d.
-- SIGN RISK ADDED 2026-12-21 21:1xZ, AGAINST THE BACKBONE ITSELF, AND IT IS NOT YET SETTLED: raising cAMP through PKA - the arm this drug pulls - is reported to STABILISE HIF-1a, not lower it.
+- SIGN RISK AGAINST THE BACKBONE ITSELF, AND IT IS NOT YET SETTLED: raising cAMP through PKA - the arm this drug pulls - is reported to STABILISE HIF-1a, not lower it.
 - PMID 27245613 (Semenza, Sci Signal 2016) has PKA phosphorylating HIF-1a at Thr63 and Ser692 and inhibiting its proteasomal degradation O2-independently - BUT IT ANSWERS THE ISOFORM QUESTION AGAINST ITSELF IN ITS OWN DISCUSSION: "Thr63 is not conserved in HIF-2a". [27245613]
-- A UniProt alignment of Q16665 and Q99814 run 2026-12-21 puts ALANINE at the aligned position in a gap-free window of 64 per cent identity - EPAS1 is a natural copy of that paper's own T63A dead mutant - and neither HIF-1a site is a real R-R-X-S/T PKA consensus.
+- A UniProt alignment of Q16665 and Q99814 puts ALANINE at the aligned position in a gap-free window of 64 per cent identity - EPAS1 is a natural copy of that paper's own T63A dead mutant - and neither HIF-1a site is a real R-R-X-S/T PKA consensus.
 - So this paper cannot be carried across to HIF-2a.
 - PMID 36359819 makes hypoxic HIF-1a induction cAMP/PKA-type-II-dependent, with forskolin raising it above control. [36359819]
-- PMID 33550096 IS STRUCK from the cAMP case (2026-12-21): its Ser451 is PROLINE-DIRECTED, the paper identifies NO kinase, and its PHD/pVHL mechanism is moot in a VHL-null cell. [33550096]
+- PMID 33550096 IS STRUCK from the cAMP case: its Ser451 is PROLINE-DIRECTED, the paper identifies NO kinase, and its PHD/pVHL mechanism is moot in a VHL-null cell. [33550096]
 - THE ONLY HIF-2a PROTEIN MEASUREMENT AFTER A cAMP AGENT ANYWHERE is PMID 19671538, and it went DOWN: dibutyryl cAMP lowered HIF-1a and EPAS1 protein in PC12 with the HRE reporter down - and the effect was ABSENT in HeLa, so the sign is CELL-TYPE DETERMINED and neither direction generalises. [19671538]
-- PMID 25070503 was briefly cited here on 2026-12-21 as the closest thing to a direct test and is now STRUCK: it is a donepezil paper whose own wording lets donepezil alone carry the effect, it measures VEGF-A not VEGF-C, and the sign question it was raised against has since been resolved the other way. [25070503]
+- PMID 25070503 is STRUCK: it is a donepezil paper whose own wording lets donepezil alone carry the effect, it measures VEGF-A not VEGF-C, and the sign question it was raised against has since been resolved the other way. [25070503]
 - WHAT IS NOT ESTABLISHED, and it is the part that decides this: every strong line above is HIF-1a.
 - For HIF-2a, the belzutifan target and the driver in haemangioblastoma, the only datum is PMID 39585744, where beta2-adrenergic signalling facilitates EPO activation through a beta2-AR/HIF-2a interaction - receptor-level physiology in the adrenal/EPO axis, NOT a cAMP-to-HIF-2a protein stability experiment. [39585744]
-- SIGN RISK RESOLVED 2026-12-21: NOT SUPPORTED.
+- SIGN RISK RESOLVED: NOT SUPPORTED.
 - VEGF-C falls or is flat under every cAMP rise measured, the VEGF-C promoter has no cAMP response element in 4 kb, and the inverse test is decisive - cilostazol raises circulating VEGF-A by 45-72% in humans, a stronger permeability agonist, with nothing worse than three points of mild ankle oedema across the label, 6,230 adverse-event reports and 1,337 patients randomised for 29 months.
 - The PKA route cannot reach HIF-2alpha either: the site is an ALANINE in EPAS1, a natural copy of the dead mutant, and the only HIF-2alpha protein measurement after a cAMP agent found it FELL.
 - PMID 25070503 (donepezil) and 34436399 are STRUCK from this row. [25070503, 34436399]
-- It does not bear on the junction-sealing evidence that this row's rank actually rests on.
+- It does not bear on the junction-sealing evidence that this row actually rests on.
 - GATE, and it is cheap: HIF-2a protein and a HIF-2a target panel in VHL-null cells under belzutifan with and without cilostazol at reachable concentrations.
 - If cilostazol blunts belzutifan's target suppression, this drug comes off the board regardless of what it does to claudin-5.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- SIGN RISK RESOLVED 2026-12-21 AND IT IS NOT SUPPORTED, so do not repeat the version of this row written earlier today.
+- SIGN RISK RESOLVED AND IT IS NOT SUPPORTED.
 - ONE UNFLAGGED PD INTERACTION REPLACES IT, and it is tolerability rather than target suppression: HIF-2alpha drives cAMP phosphodiesterases, so belzutifan plausibly RAISES basal cAMP tone and cilostazol on top may be supra-additive.
 - Under a cAMP rise VEGF-C goes DOWN or stays flat in every measurement that exists: 8-bromo-cAMP lowered VEGF-C mRNA in human primary cells while VEGF-A rose in the same dish, four public human transcriptomes agree, a re-run of the forskolin set puts VEGF-C at 0.52x control, negative in 4 of 4 replicates with its convertase falling alongside, and there is no cAMP response element in 4 kb of the promoter.
 - The inverse test is the strongest part: cilostazol DOES raise circulating VEGF-A by 45-72% in humans, a stronger permeability agonist than VEGF-C, and across the label, 6,230 adverse-event reports and 1,337 patients randomised for 29 months the entire yield is three points of mild ankle oedema, with no lymphatic events and no retinal thickening.
-- THE ELISA WE PROPOSED COULD NOT HAVE ANSWERED IT: no commercial assay distinguishes the mature form that binds VEGFR-2, and an antiplatelet biases the serum measurement downward for a non-biological reason.
+- THE PROPOSED ELISA COULD NOT HAVE ANSWERED IT: no commercial assay distinguishes the mature form that binds VEGFR-2, and an antiplatelet biases the serum measurement downward for a non-biological reason.
 - The PKA route also does not reach HIF-2alpha - the site is an ALANINE in EPAS1, a natural copy of the dead mutant that paper used, and the only HIF-2alpha protein measurement after a cAMP agent found it FELL.
 - KEEP THE GATE, and the readout that actually speaks to it is the belzutifan dose-response on HIF-2alpha TARGET qPCR with and without cilostazol, not a protein blot - belzutifan does not change HIF-2alpha abundance, it breaks the PAS-B/ARNT dimer, so a stability-only effect is a weak threat to it but on its correct justification: it is a PRECAUTION AGAINST AN UNMEASURED EFFECT, not a prediction from the HIF-1 mechanism.
 - WHAT IS STILL OPEN is narrow and cheap: nobody has given a cAMP agent to endothelium and measured VEGF-C at all.
 - Barrier data remain human brain endothelium IN VITRO with no human in vivo endpoint; cheapest real one is DCE-MRI Patlak Ktrans in nodule and peritumoral rim, within-patient crossover, 12-16 patients, about 5,000-6,500 USD per patient.
-- CITATIONS NAMED INLINE 2026-12-21: the HIF-2a isoform answer is PMID 27245613.
-- FIGURES CARRIED IN 2026-12-22: the alignment behind the alanine claim is a GAP-FREE WINDOW OF 64 PER CENT IDENTITY between Q16665 and Q99814, with alanine at the position aligned to HIF-1a Thr63, so EPAS1 is a natural copy of that paper's own T63A dead mutant.
+- The HIF-2a isoform answer is PMID 27245613.
+- The alignment behind the alanine claim is a GAP-FREE WINDOW OF 64 PER CENT IDENTITY between Q16665 and Q99814, with alanine at the position aligned to HIF-1a Thr63, so EPAS1 is a natural copy of that paper's own T63A dead mutant.
 
 ## Propranolol (sequence 2, not a rank)
 
@@ -1052,31 +1051,31 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- NCT05424016 (PRO-HEB) carries peritumoral oedema as a prespecified secondary endpoint WITH A CENTRAL BLINDED NEURORADIOLOGY READ - rechecked live 2026-12-21 and confirmed the ONLY randomised leak-type endpoint registered in CNS hemangioblastoma from ANY agent (62 VHL/HB studies and 42 beta-blocker CNS studies scanned; no belzutifan, vorinostat, pazopanib, dovitinib, bevacizumab or vatalanib study carries any fluid endpoint). [NCT05424016]
+- NCT05424016 (PRO-HEB) carries peritumoral oedema as a prespecified secondary endpoint WITH A CENTRAL BLINDED NEURORADIOLOGY READ - the ONLY randomised leak-type endpoint registered in CNS hemangioblastoma from ANY agent (62 VHL/HB studies and 42 beta-blocker CNS studies scanned; no belzutifan, vorinostat, pazopanib, dovitinib, bevacizumab or vatalanib study carries any fluid endpoint). [NCT05424016]
 - Its PRIMARY endpoint is hemangioblastoma volume, randomised 1:1 open-label, n=85 estimated, 120 mg/d x 24 months.
 - PROBABLY NOT REPORTING: status UNKNOWN since Dec 2023, record untouched since 2023-12-13, NO actual enrollment ever posted, primary completion 2026-11-01 passed, no results and no publication or abstract anywhere.
 - The EU record (EudraCT 2022-001174-54, APHP210075) declares Phase III against CTG's NA and 80 planned against 85, and reads "Trial now transitioned" to CTIS.
 - THE ONE FACT THAT WOULD MOST CHANGE THIS ROW: a CTIS entry for APHP210075 with a current recruitment state and an actual enrolled count.
-- CTIS was unreachable on 12-21.
-- KEPT ON THIS BOARD 2026-12-21 AND THE 12-15 REASON WITHDRAWN: we had scored it as better supported as a GROWTH agent than a leak agent, which is the reverse of the record.
+- CTIS was unreachable.
+- THE EARLIER REASON IS WITHDRAWN: that it is better supported as a GROWTH agent than a leak agent is the reverse of the record.
 - The growth claim has a published null twin (PMC5692407, p=0.4) and no CNS study has ever measured oedema; the leak claim has a DOSE-DEPENDENT reduction in BBB leakage and cerebral oedema by in vivo pial intravital microscopy in murine severe CCI (35045056, p<0.001 both, against a null rat replication 28930945 and loss of effect by 14 days 35994981), plus exudate reabsorption in 2/2 exuding patients on 120 mg/d as a prespecified secondary (28662711) and new exudation in the 2 who stopped at 3 years (PPR280753, preprint). [5692407, 35045056, 28930945, 35994981, 28662711]
 - Both halves weak; the leak half less weak.
 - SAFETY, MANDATORY: untreated phaeochromocytoma is a PRO-HEB exclusion and a recognised hazard of unopposed beta-blockade, and VHL patients carry that risk by definition - a catecholamine screen is required.
 - NOT steroid-sparing and NOT VEGF-independent: plasma VEGF FELL on it.
 - The HIF mechanism needs 50-200 uM against an achievable plasma of 0.012-0.39 uM, so it is not the clinical mechanism.
-- ADDED 2026-12-21 (B5 full vetting), and it decides which argument this row is allowed to make: in GSE214906, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0), ADRB1 and ADRB2 sit at 0.7 percent each of the chr3-loss tumour clone at 2,881 UMI and at 0.0 and 1.4 percent at 4,937, across 143 nuclei at matched depth, with SSTR2 at 2.8 percent at both, a POWERED NEGATIVE (ADRB3 is UNDETECTED IN THE WHOLE LANE - one transcript in one nucleus of 2,176 in the unfiltered deposited matrices, so it fails the three-nucleus minimum honestly, which is a stronger statement than the 0 percent it replaces).
+- This decides which argument this row is allowed to make: in GSE214906 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0), ADRB1 and ADRB2 sit at 0.7 percent each of the chr3-loss tumour clone at 2,881 UMI and at 0.0 and 1.4 percent at 4,937, across 143 nuclei at matched depth, with SSTR2 at 2.8 percent at both, a POWERED NEGATIVE (ADRB3 is UNDETECTED IN THE WHOLE LANE - one transcript in one nucleus of 2,176 in the unfiltered deposited matrices, so it fails the three-nucleus minimum honestly, which is a stronger statement than the 0 percent it replaces).
 - There is no beta receptor on the hemangioblastoma tumour cell, so any propranolol rationale written as a TUMOUR-CELL mechanism is falsified.
 - This row does not make that argument and is unaffected: its case is vascular and perfusion-level permeability (the murine pial intravital microscopy result) plus the HIF arm, which is separately unreachable at clinical exposure.
 - State which argument you are making whenever this agent is cited.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CAUTION 2026-12-21, SAY WHICH ARGUMENT YOU ARE MAKING: ADRB1 and ADRB2 sit at 0.7% each of the chr3-loss tumour clone at 2,881 UMI and at 0.0 and 1.4% at 4,937, across 143 nuclei at matched depth, with SSTR2 at 2.8% at both, a POWERED NEGATIVE (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; ADRB3 is UNDETECTED IN THE WHOLE LANE, one transcript in one nucleus of 2,176 in the unfiltered deposited matrices), so any tumour-cell rationale for this agent is falsified.
+- CAUTION, SAY WHICH ARGUMENT YOU ARE MAKING: ADRB1 and ADRB2 sit at 0.7% each of the chr3-loss tumour clone at 2,881 UMI and at 0.0 and 1.4% at 4,937, across 143 nuclei at matched depth, with SSTR2 at 2.8% at both, a POWERED NEGATIVE (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; ADRB3 is UNDETECTED IN THE WHOLE LANE, one transcript in one nucleus of 2,176 in the unfiltered deposited matrices), so any tumour-cell rationale for this agent is falsified.
 - This row makes a VASCULAR and perfusion argument only.
 - Its growth figure is 3 retrospective patients and has a published p=0.4 twin; the randomised trial's primary endpoint is VOLUME, not leak, and its record has been untouched for three years.
-- That trial's blinded oedema secondary, if it ever reports - otherwise propranolol has no leak readout of any kind in this disease.
+- That trial's blinded oedema secondary would be the readout, if it ever reports; otherwise propranolol has no leak readout of any kind in this disease.
 - Cheapest own measurement would be the same within-patient DCE-MRI Patlak Ktrans design specified for cilostazol.
-- WITHDRAWN ARGUMENT CARRIED IN 2026-12-22, so nobody re-derives it: the 12-15 reason for this row - that it is better supported as a GROWTH agent than a leak agent - IS WITHDRAWN, being the reverse of the record.
+- WITHDRAWN ARGUMENT, so nobody re-derives it: the earlier reason for this row - that it is better supported as a GROWTH agent than a leak agent - IS WITHDRAWN, being the reverse of the record.
 - The growth claim has a published null twin (PMC5692407, p=0.4). [5692407]
 
 ## RZ402 (oral plasma kallikrein inhibitor) - GATED: metabolic route not public (sequence 3, not a rank)
@@ -1088,33 +1087,30 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- RE-SOURCED 2026-12-21 and TWO SENTENCES RETIRED.
-- The effect size on record was wrong and the endpoint was never met.
+- The endpoint was never met.
 - NCT05712720 is now COMPLETED with RESULTS POSTED (2026-09-01): n=94 actual, 50/200/400 mg once daily against placebo for 12 weeks, primary "Change in Central Subfield Thickness in Study Eye" by SD-OCT. [NCT05712720]
 - The largest effect anywhere in the posted record is MINUS 36.5 micrometres against placebo (95 percent CI minus 68.2 to minus 4.9, p=0.0239, 200 mg); 50 mg gave minus 35.8 (p=0.0377) and 400 mg only minus 27.7 (p=0.0863), so there is NO dose-response, and most of the separation comes from placebo WORSENING by 23.4 micrometres rather than from any arm improving.
-- OUR "about 50 micrometres" FIGURE IS IN NO SOURCE and is withdrawn.
+- THE RETINAL-THICKNESS FIGURE THIS ROW ONCE CARRIED IS IN NO SOURCE AND IS WITHDRAWN; it is deliberately not restated here, in digits or in words.
 - The sponsor states in the posted record itself that "the primary efficacy endpoint was not powered for statistical significance", so this is a signal, not a met endpoint, and the row must not say otherwise.
 - The mechanism is sound and is genuinely about leak rather than growth: plasma kallikrein drives retinal permeability independently of VEGF, with PKal and VEGF uncorrelated in human DME vitreous and the effect unblocked by bevacizumab (25979073), and also downstream of VEGF - KLKB1-null mice lose 68 percent of VEGF-induced retinal vascular permeability while oxygen-induced-retinopathy avascular and neovascular areas are SIMILAR to wild-type (27138737). [25979073, 27138737]
 - That is a clean leak-versus-growth dissociation and it is the best reason to keep the row.
 - INVESTIGATIONAL, NOT APPROVED, and obtainability has degraded: Rezolute's 10-Q of 2026-05-12 states it "decided to pause the program to focus its resources on ersodetug".
-- Access now means persuading a sponsor to restart a shelved non-core asset.
-- Position is an ordering decision, not an evidence ranking.
+- Access would mean a sponsor restarting a shelved non-core asset.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- NOTE 2026-12-22, needed to read the rank: this position is an ORDERING DECISION, not an evidence ranking.
-- CAUTION 2026-12-21, THE ENDPOINT WAS NOT MET AS WE WROTE IT: the posted result is -36.5 um versus placebo (p=0.0239, 200 mg) with NO dose-response (400 mg -27.7, p=0.0863), separation driven by placebo WORSENING +23.4 um, and the sponsor's own posted text says the primary efficacy endpoint was not powered for statistical significance.
-- The "~50 um" figure is in no source.
+- CAUTION, THE ENDPOINT WAS NOT MET: the posted result is -36.5 um versus placebo (p=0.0239, 200 mg) with NO dose-response (400 mg -27.7, p=0.0863), separation driven by placebo WORSENING +23.4 um, and the sponsor's own posted text says the primary efficacy endpoint was not powered for statistical significance.
+- The retinal-thickness figure this row once carried is in no source and is deliberately not restated.
 - Rezolute has PAUSED the programme to focus on ersodetug.
 - GATE BEFORE ANY PAIRING: the metabolic route is not public, so a belzutifan interaction cannot be predicted - this is the same hole that forced the Boswellia gate.
 - Ask the sponsor or find the DMPK before pairing.
 - The scientific test is whether the cyst fluid carries a kallikrein-kinin signature at all: assay plasma kallikrein activity, cleaved high-molecular-weight kininogen and bradykinin in HB cyst fluid against paired serum.
 - If that signature is absent, the mechanism is not operating in this compartment and the entry should be retired regardless of the drug's performance elsewhere.
-- FIGURES CARRIED IN 2026-12-22, and they are the evidence for the withdrawal rather than detail: the absence of dose-response is the whole point, 50 mg giving MINUS 35.8 micrometres (p=0.0377) against 200 mg MINUS 36.5 (p=0.0239) and 400 mg only MINUS 27.7 (p=0.0863).
+- The figures behind the withdrawal: the absence of dose-response is the whole point, 50 mg giving MINUS 35.8 micrometres (p=0.0377) against 200 mg MINUS 36.5 (p=0.0239) and 400 mg only MINUS 27.7 (p=0.0863).
 - Without the 50 mg and 400 mg figures the row asserts no dose-response and shows none of it.
-- PROHIBITION CARRIED IN 2026-12-22: OUR "ABOUT 50 MICROMETRES" FIGURE IS IN NO SOURCE AND IS WITHDRAWN - do not quote it again.
+- PROHIBITION: THE RETINAL-THICKNESS FIGURE THIS ROW ONCE CARRIED IS IN NO SOURCE AND IS WITHDRAWN - do not quote it again, and do not restate it in order to ban it, which is how a withdrawn figure returns.
 - The posted record's largest effect is minus 36.5 micrometres, and the sponsor itself states the primary efficacy endpoint "was not powered for statistical significance", so this is a signal, not a met endpoint.
-- FIGURE CARRIED IN 2026-12-22 (morning check), and it is the best reason to keep this row: KLKB1-null mice lose 68 per cent of VEGF-induced retinal vascular permeability while oxygen-induced-retinopathy avascular and neovascular areas are SIMILAR to wild-type (27138737) - a clean leak-versus-growth dissociation, which is exactly what this board is for. [27138737]
+- The best reason to keep this row: KLKB1-null mice lose 68 per cent of VEGF-induced retinal vascular permeability while oxygen-induced-retinopathy avascular and neovascular areas are SIMILAR to wild-type (27138737) - a clean leak-versus-growth dissociation, which is exactly what this board is for. [27138737]
 
 ## Azeliragon (RAGE inhibitor) - watch item, published AD safety data, no CNS efficacy data (sequence 4, not a rank)
 
@@ -1125,25 +1121,22 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- CORRECTED 2026-12-21: "NO PAPER, REGISTRATIONS ONLY" WAS FALSE.
 - Azeliragon (TTP488 / PF-04494700, oral small-molecule RAGE antagonist, Pfizer then vTv then Cantex, max phase 3, approved nowhere) has a published randomised double-blind placebo-controlled phase 2 in mild-to-moderate Alzheimer disease: n=399 randomised, 18 months of oral dosing, with human safety, tolerability and plasma concentration-effect analysis, including DOSE-DEPENDENT REVERSIBLE COGNITIVE WORSENING at 20 mg/day (24423155). [04494700, 24423155]
 - So the 18-month oral safety dataset this row wanted is real and published - it is just in Alzheimer disease.
 - Its phase 3, STEADFAST (NCT02080364, n=880), was TERMINATED, in the registry's own words "not due to safety but due to a lack of efficacy at the 5 mg azeliragon dose", results posted 2021-05-07 and never published in a journal. [NCT02080364]
-- TWO MORE SPONSOR CORRECTIONS, both checked live: NCT07694089 is sponsored by Akshitkumar Mistry at the University of Louisville with CANTEX AS A COLLABORATOR, NOT by Cantex; and it is NOT YET RECRUITING with a start date of 2027-03-01 and completion 2029-08-01, so it cannot read out this decade. [NCT07694089]
+- TWO SPONSOR FACTS: NCT07694089 is sponsored by Akshitkumar Mistry at the University of Louisville with CANTEX AS A COLLABORATOR, NOT by Cantex; and it is NOT YET RECRUITING with a start date of 2027-03-01 and completion 2029-08-01, so it cannot read out this decade. [NCT07694089]
 - What is right about this row, and remains its whole case: that trial's primary outcome is verbatim the ratio of postoperative to preoperative PERITUMORAL OEDEMA VOLUME on MRI volumetry, three arms (dexamethasone, no dexamethasone, azeliragon), n=80 estimated - the nearest thing in any registry to the endpoint this board cares about, in brain, with a steroid comparator.
 - FUNDING RISK IS NOW A PATTERN, not a single event: NCT05773664 is WITHDRAWN with whyStopped "Funding" and 0 enrolled, and NCT05789589 (azeliragon plus stereotactic radiosurgery in brain metastases) is SUSPENDED, also for funding. [NCT05773664, NCT05789589]
-- Position is an ordering decision, not an evidence ranking.
 - Read-across limit unchanged: glioma peritumoral oedema is vasogenic around an infiltrative tumour, HB cyst fluid is plasma ultrafiltrate from a highly permeable nodule.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- NOTE 2026-12-22, needed to read the rank: this position is an ORDERING DECISION, not an evidence ranking.
-- CORRECTION 2026-12-21: "no paper" is FALSE - a randomised double-blind phase 2 in Alzheimer's, n=399, 18 months oral, reports safety, PK and dose-dependent reversible cognitive worsening at 20 mg/d, and STEADFAST (n=880) was TERMINATED for lack of efficacy, not safety.
+- A randomised double-blind phase 2 in Alzheimer's, n=399, 18 months oral, reports safety, PK and dose-dependent reversible cognitive worsening at 20 mg/d, and STEADFAST (n=880) was TERMINATED for lack of efficacy, not safety.
 - The oedema trial is sponsored by the University of Louisville with Cantex only a collaborator, is NOT YET RECRUITING, starts 2027-03-01 and completes 2029-08-01.
 - Funding failure is a pattern across this sponsor's CNS-oedema studies.
 - WATCH, do not pair yet.
 - The trial is NOT YET RECRUITING, so there are no results and no safety read in a brain-tumour population.
-- Concrete step while waiting: ask whether RAGE ligands are present in the compartment at all - assay S100B and HMGB1 in HB cyst fluid against paired serum, the same specimen that answers the tocilizumab and RZ402 questions, so one cyst-fluid collection tests three entries at once.
+- Concrete step while waiting: ask whether RAGE ligands are present in the compartment at all - assay S100B and HMGB1 in HB cyst fluid against paired serum, the same specimen type that answers the tocilizumab and RZ402 questions, so a single cyst-fluid collection protocol tests three entries at once.
 - Note the read-across limit: glioma peritumoral oedema is vasogenic around an infiltrative tumour, while HB cyst fluid is plasma ultrafiltrate from a highly permeable nodule, and those may not share a mechanism.
 
 ## Boswellia serrata (GRAS) (sequence 5, not a rank)
@@ -1155,29 +1148,28 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- TARGET-ABSENT FLAG (12-13): the principal boswellic-acid target is not expressed in HB tissue.
+- TARGET-ABSENT FLAG: the principal boswellic-acid target is not expressed in HB tissue.
 - Held behind the CYP2C19/UGT2B17 interaction test; carries an AKI flag.
 - Randomised oedema-volume evidence DOES exist and is positive, but in the wrong population: Kirste 2011 (PMID 21287538, Cancer 117:3788-95), prospective, randomised, double-blind, placebo-controlled, n=44 irradiated for primary or secondary malignant brain tumours, Boswellia serrata 4200 mg/day during radiotherapy, with T2 cerebral oedema volume as the PRIMARY endpoint: oedema reduced by more than 75% from baseline in 60% on Boswellia vs 26% on placebo, p=0.023, measured immediately after the end of radiotherapy. [21287538]
 - Four limits travel with the row and must not be dropped.
-- (a) The separation is gone by 4 weeks (73.9 vs 83.3 mL mean, our 2026-12-13 read of the paper's tables).
+- (a) The separation is gone by 4 weeks (73.9 vs 83.3 mL mean, read from the paper's tables).
 - (b) The paper's own tumour-volume result is STRONGER than its oedema result (p=0.008) and the authors write the oedema finding "may be based on an additional antitumour effect", so it may be downstream of tumour shrinkage.
 - (c) Never registered, never replicated, one randomisation in 29 years, all irradiated malignant disease.
 - (d) It does NOT support the mechanism: 5-LOX inhibition is falsified in human pharmacology and the pharmacology review on this row calls the assumed mode of action "questionable" (PMID 21553931). [21553931]
 - This row is NOT a non-VEGF entry and is NOT steroid-sparing - dexamethasone dose did not differ between arms in this trial.
 - No hemangioblastoma or VHL data of any kind exist.
-- Citations corrected 2026-12-21; rank unchanged.
-- LIGHT RE-CONFIRMATION 2026-12-21 (B5 full vetting): the trial record, the n=44, the 4200 mg/day, the T2 oedema-volume primary, the 60 against 26 percent at p=0.023 and the non-difference in dexamethasone dose are all confirmed verbatim from the record, as is the pharmacology review's verdict that the assumed 5-LOX mode of action is "questionable".
 - The paper's own title calls it a PILOT trial - say pilot.
 - ONE NUMBER IS NOT SOURCE-VERIFIED: the tumour-volume p=0.008 could not be read from the paper itself (publisher blocked, not in PMC) and was confirmed only against a third-party trial register; the authors' hedge that the oedema finding "may be based on an additional antitumour effect" is confirmed from the record and stands on its own.
 - Also worth knowing, and it arguably strengthens the critique: the author who ran the serum boswellic-acid assays for the trial is also an author of the pharmacology review that questions the mechanism.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- NOTE 2026-12-21: TARGET-ABSENT FLAG stands - the principal boswellic-acid target is not expressed in HB tissue, 5-LOX is falsified at reachable doses, and this is NOT a non-VEGF or steroid-sparing agent - its own randomised trial found the dexamethasone dose no different between arms and its authors attribute the oedema reduction to a possible antitumour effect, i.e. growth rather than leak.
+- TARGET-ABSENT FLAG stands - the principal boswellic-acid target is not expressed in HB tissue, 5-LOX is falsified at reachable doses, and this is NOT a non-VEGF or steroid-sparing agent - its own randomised trial found the dexamethasone dose no different between arms and its authors attribute the oedema reduction to a possible antitumour effect, i.e. growth rather than leak.
 - THE TRIAL'S OWN NUMBERS: 21287538, randomised double-blind placebo-controlled, n=44 irradiated for malignant brain tumours, 4200 mg/day, T2 oedema volume PRIMARY - more than 75 per cent reduction in 60 per cent on Boswellia against 26 per cent on placebo, p=0.023, measured immediately at the end of radiotherapy. [21287538]
 - AND THE LIMIT THAT REVERSES THE HEADLINE: the separation is GONE BY 4 WEEKS (73.9 vs 83.3 mL), so the effect is on the timing of oedema resolution, not on whether it resolves.
-- The randomised oedema-volume trial we once said did not exist DOES (n=44, positive) but is in irradiated malignant brain tumours, the wrong population - AND ITS AUTHORS AND ITS DATA DISAGREE, checked 2026-12-21: they conclude Boswellia "could potentially be steroid-sparing", while their own secondary endpoint found the dexamethasone dose NOT statistically different between arms, and they themselves write that the effect "may be based on an additional antitumor effect", i.e. possibly growth, not leak.
-- Held behind the CYP2C19/UGT2B17 test; AKI flag. randomised oedema volume against placebo, the design used in irradiated brain.
+- A randomised oedema-volume trial DOES exist (n=44, positive) but is in irradiated malignant brain tumours, the wrong population - AND ITS AUTHORS AND ITS DATA DISAGREE: they conclude Boswellia "could potentially be steroid-sparing", while their own secondary endpoint found the dexamethasone dose NOT statistically different between arms, and they themselves write that the effect "may be based on an additional antitumor effect", i.e. possibly growth, not leak.
+- Held behind the CYP2C19/UGT2B17 test; AKI flag.
+- Test randomised oedema volume against placebo, the design used in irradiated brain.
 - One further figure, with its provenance: the same trial's tumour-volume p=0.008 is CONFIRMED BY PROXY ONLY, never read off the paper directly here, and it is the number behind the authors' own antitumour-effect reading.
 
 ## Celecoxib (COX-2 selective) (sequence 6, not a rank)
@@ -1190,30 +1182,31 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
 - The in-scope approved representative of the COX-2 route to angiopoietin-2, the limb that survives belzutifan if the HIF-independent route dominates.
-- 14702352 re-verified live 2026-12-21 and it does show it: in HUVEC and in HIF-1-deficient hepatoma cells the pharmacological HIF inducers cobalt chloride and desferrioxamine did NOT affect Ang2, while COX-2 inhibition and COX-2 antisense cut its hypoxic induction dose-dependently and exogenous PGE2 rescued it. [14702352]
-- SECOND CITATION RE-ATTACHED 2026-12-21: 12576462 was sitting under the Ang2 sentence, which it says nothing about - it is in fact the only DIRECT LEAK endpoint on this row. [12576462]
+- 14702352 does show it: in HUVEC and in HIF-1-deficient hepatoma cells the pharmacological HIF inducers cobalt chloride and desferrioxamine did NOT affect Ang2, while COX-2 inhibition and COX-2 antisense cut its hypoxic induction dose-dependently and exogenous PGE2 rescued it. [14702352]
+- 12576462 was sitting under the Ang2 sentence, which it says nothing about - it is in fact the only DIRECT LEAK endpoint on this row. [12576462]
 - In rat C6 intracranial glioma, microglial COX-2 is the main PGE2 source and the COX-2 inhibitor rofecoxib was AS EFFECTIVE AS DEXAMETHASONE at reducing contrast diffusion into brain parenchyma (p=0.01 against control) - i.e. reduced blood-tumour-barrier permeability.
-- DIRECTION, never stated here before and now checked: lowering Ang2 is correct for a leak board, because Ang2 is a Tie2 antagonist that itself induces oedema, its blockade reduces oedema and barrier permeability, and Ang2 rises during blood-brain-barrier breakdown in brain.
+- DIRECTION: lowering Ang2 is correct for a leak board, because Ang2 is a Tie2 antagonist that itself induces oedema, its blockade reduces oedema and barrier permeability, and Ang2 rises during blood-brain-barrier breakdown in brain.
 - TWO CAVEATS THAT MUST TRAVEL.
 - (a) Class-level for the ANIMAL endpoint only: the cited preclinical work used unnamed COX-2 inhibitors and rofecoxib, which is WITHDRAWN from the market, never celecoxib itself.
-- THE CLAUSE THAT USED TO END HERE - "and celecoxib has no brain-oedema evidence of its own" - IS WITHDRAWN 2026-12-22 and was the THIRD place in this row still arguing it after the head of the row withdrew it: 23551657 is a randomised human trial of celecoxib itself with perihaematomal oedema as the primary endpoint. [23551657]
+- The claim that celecoxib has no brain-oedema evidence of its own is WITHDRAWN: 23551657 is a randomised human trial of celecoxib itself with perihaematomal oedema as the primary endpoint. [23551657]
 - What survives: the only other celecoxib-specific human report is a Japanese-language case report with no oedema endpoint, so the randomised trial stands alone.
 - (b) ANGPT2 is ALSO reported as a direct HIF-2 target in endothelial cells, where HIF-2 INDUCES it (21382346), predicting ANGPT2 HIGH in VHL-null HB. [21382346]
 - That CONTRADICTS the HIF-independent finding rather than duplicating it, and resolving which route dominates is exactly this row's test.
-- Anything on our record saying ANGPT2 is "already suppressed in HB" is not from 21382346 and must be relabelled as our own expression read. [21382346]
+- Any claim that ANGPT2 is "already suppressed in HB" is not from 21382346 and must be labelled as an unpublished expression read. [21382346]
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CORRECTED 2026-12-21 LATE, THE ROW UNDERSTATED ITSELF: celecoxib DOES have its own randomised CNS oedema endpoint, PMID 23551657, perihaematomal oedema change as the PRIMARY endpoint, MET at p=0.005, so the claim that the class signal rests on withdrawn rofecoxib is WRONG - but it is open-label with a blinded endpoint, the primary is a DICHOTOMISED cut-off whose continuous version was NOT significant (p=0.058), and baseline scan timing differed by two hours in the direction that produces the result. [23551657]
+- Celecoxib DOES have its own randomised CNS oedema endpoint, PMID 23551657, perihaematomal oedema change as the PRIMARY endpoint, MET at p=0.005, so the claim that the class signal rests on withdrawn rofecoxib is WRONG - but it is open-label with a blinded endpoint, the primary is a DICHOTOMISED cut-off whose continuous version was NOT significant (p=0.058), and baseline scan timing differed by two hours in the direction that produces the result. [23551657]
 - PMID 23551657 (Eur J Neurol 2013, doi 10.1111/ene.12140), 44 Korean patients with intracerebral haemorrhage within 24 hours, celecoxib 400 mg twice daily for 14 days against standard care, PRIMARY ENDPOINT perihaematomal oedema change from day 1 to day 7, MET at p=0.005, with reduced haematoma expansion as a secondary at p=0.046. [23551657, 10.1111/ene.12140]
 - THREE LIMITS THAT MUST TRAVEL WITH IT, and the third is the one that could overturn it: the design is OPEN with blinded endpoint, not double-blind, though PubMed indexes it under Double-Blind Method - go by the authors' own words; the primary is a DICHOTOMISED count of patients crossing a 20 per cent cut-off, and the CONTINUOUS expansion rate was NOT significant (90.6 vs 44.4 per cent, p=0.058); and time from onset to baseline CT differed by two hours between arms (177 vs 297 minutes, p=0.10), which biases the result IN THE DIRECTION OBSERVED because perihaematomal oedema grows with time, so a later baseline scan shows more oedema already present and less expansion afterwards.
 - The authors call it a small pilot.
 - It is also a HAEMORRHAGIC population given a high-dose COX-2 inhibitor, which is the opposite safety direction from this board.
-- NOTE 2026-12-21, AND THE AUTHORS CONCLUDE IN THIS ROW'S FAVOUR, which no version of it said: they "support the use of COX-2 inhibitors as possible alternatives to glucocorticoids in the treatment of peritumoral edema", and their mechanism is MICROGLIAL COX-2/PGE2, not tumour-cell - relevant here because the myeloid compartment is present in HB.
+- THE AUTHORS CONCLUDE IN THIS ROW'S FAVOUR: they "support the use of COX-2 inhibitors as possible alternatives to glucocorticoids in the treatment of peritumoral edema", and their mechanism is MICROGLIAL COX-2/PGE2, not tumour-cell - relevant here because the myeloid compartment is present in HB.
 - The row's second leak endpoint, and the one that was mis-filed, is the rat intracranial glioma study where ROFECOXIB matched dexamethasone at reducing contrast diffusion into brain (p=0.01), which had been sitting under a sentence it says nothing about.
-- WITHDRAWN 2026-12-22, and it was still standing in this field's closing lines hours after the head of the field contradicted it: the sentences "this row's only direct leak endpoint" and "celecoxib itself has no brain-oedema evidence, the class signal rests on a withdrawn drug" are both FALSE, because 23551657 is a randomised human oedema endpoint for celecoxib itself. [23551657]
+- WITHDRAWN: the sentences "this row's only direct leak endpoint" and "celecoxib itself has no brain-oedema evidence, the class signal rests on a withdrawn drug" are both FALSE, because 23551657 is a randomised human oedema endpoint for celecoxib itself. [23551657]
 - What survives of that argument is narrower: the ANIMAL leak endpoint was obtained with rofecoxib, not with celecoxib.
-- HOLD the contradiction: 21382346 shows HIF-2 INDUCING ANGPT2, so any claim that ANGPT2 is already suppressed in HB is our own read. angiopoietin-2 in patient-derived cultures under HIF-2 and under COX-2 blockade separately. [21382346]
+- HOLD the contradiction: 21382346 shows HIF-2 INDUCING ANGPT2, so any claim that ANGPT2 is already suppressed in HB is an unpublished read. [21382346]
+- Measure angiopoietin-2 in patient-derived cultures under HIF-2 and under COX-2 blockade separately.
 
 ## Vorinostat (sequence 7, not a rank)
 
@@ -1224,9 +1217,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- CORRECTED 2026-12-21, AND THE 12-16 CORRECTION ON THIS ROW WAS ITSELF WRONG.
-- We had written that 37018064 "contains no cyst, oedema, fluid or imaging-compartment measurement of any kind". [37018064]
-- It does.
+- 37018064 DOES contain an imaging-compartment measurement of the cyst and oedema. [37018064]
 - The paper's Results say, verbatim, that they "did not detect a change in the volume of the symptomatic HB or the associated brain edema/cyst within 4 days of drug administration".
 - So this is a NULL, not an absence of data, and it is the only VOLUMETRIC cyst reading in any citation on this board.
 - Three things bound it, and together they make it uninformative rather than negative: on-treatment imaging was available for only 2 of the 7 patients (Pt 3 and Pt 5, Figure 1B legend); the window is 4 days against an oedema-to-cyst interval of 36 plus or minus 23 months in the natural history (16130092); and the study is a 7-day pre-resection window-of-opportunity design (400 mg daily, NCT02108002) whose endpoints are molecular - pVHL rescue, HIF target output, single-nucleus RNA-seq - with the paper itself conceding that further trials are needed to demonstrate tumour growth arrest. [16130092, NCT02108002]
@@ -1234,13 +1225,12 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CORRECTION 2026-12-21: our own 12-16 claim that no fluid was measured is FALSE - the cited trial reports, verbatim, no change in the volume of the symptomatic HB or the associated brain oedema/cyst within 4 days.
+- The cited trial reports, verbatim, no change in the volume of the symptomatic HB or the associated brain oedema/cyst within 4 days.
 - That is a NULL, not an absence, and the only volumetric cyst reading in any B5 citation.
 - It stays uninformative for another reason: imaging in 2 of 7 patients over 4 days against a 36-month oedema-to-cyst interval.
-- Not executable as previously written.
 - On-treatment imaging exists for only 2 of 7 patients, so re-reading the fluid compartment in all seven needs the NINDS imaging archive, not the published record (per-patient follow-up 17-64 months is published in Table 1).
 - No other clinical vorinostat-in-VHL report exists - 37018064 is the only one in the literature. [37018064]
-- PROHIBITION CARRIED IN 2026-12-22: DO NOT CITE THIS ROW AS FLUID SUPPORT IN EITHER DIRECTION.
+- PROHIBITION: DO NOT CITE THIS ROW AS FLUID SUPPORT IN EITHER DIRECTION.
 - Its trial's endpoints are molecular (pVHL rescue, HIF target output, single-nucleus RNA-seq) and the paper itself concedes that further trials are needed to show tumour growth arrest.
 
 ## Melatonin (dietary) (sequence 8, not a rank)
@@ -1252,7 +1242,6 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- RE-SOURCED 2026-12-21, closing the 2026-12-16 unsourced flag.
 - Real animal evidence exists and it is all ACUTE INJURY.
 - Melatonin reduces brain water content and blood-brain-barrier tracer leak in rat cortical cold injury (86.2 to 80.8 percent brain water, p<0.001, with Evans blue extravasation 45.3 to 38.3 percent, p<0.001; 11846944), reduces brain water, Evans blue AND intracranial pressure after diffuse traumatic brain injury (p<0.001; 23608674), and preserves barrier integrity in rat brain microvascular endothelium and mouse controlled cortical impact by inhibiting MMP-9 and preserving ZO-1 (27152411). [11846944, 23608674, 27152411]
 - THE MECHANISM DOES NOT MAP ONTO HAEMANGIOBLASTOMA, and that is the honest verdict: every positive model is acute and inflammatory or oxidative - MMP-9, IL-1beta, TNF-alpha, reactive oxygen species - whereas HB peritumoral oedema and cyst are driven by constitutive HIF-2 and VEGF from a VHL-null stromal cell with no acute cascade.
@@ -1264,8 +1253,8 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- NOTE 2026-12-21, re-sourced and the honest verdict is negative: every positive is ACUTE INJURY (cold injury, diffuse TBI, controlled cortical impact) and the mechanism does not map onto a HIF-2-driven, non-inflammatory fluid compartment, which has never been looked for.
-- Would need a melatonin effect on a HIF-2-driven, non-inflammatory fluid compartment, which has never been looked for.
+- The honest verdict is negative: every positive is ACUTE INJURY (cold injury, diffuse TBI, controlled cortical impact) and the mechanism does not map onto a HIF-2-driven, non-inflammatory fluid compartment, which has never been looked for.
+- A positive result would need a melatonin effect on such a compartment.
 - Nothing in the acute-injury literature tests that.
 
 ## Tocilizumab (sequence 9, not a rank)
@@ -1277,34 +1266,32 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- RE-SOURCED 2026-12-21, AND THE PREVIOUS CITATION WAS THE WRONG DRUG.
+- A PREVIOUS CITATION WAS THE WRONG DRUG.
 - The row carried PMID 43166656, which is SILTUXIMAB in idiopathic multicentric Castleman disease (n=61) - a different molecule, a different target class (anti-IL-6 LIGAND, not the receptor), no CNS, no hemangioblastoma and no leak endpoint. [43166656]
 - It has been removed.
-- The real case, verified live: systemically dosed tocilizumab reached tumour tissue and/or cyst fluid in 3 of 3 children with adamantinomatous craniopharyngioma in a phase 0 study whose authors note the drug does NOT cross an intact blood-brain barrier (35854837), and IL-6 is enriched more than 50,000-fold in craniopharyngioma cyst fluid against CSF while IL-1alpha and TNF-alpha are under 10-fold (n=15, 15375575). [35854837, 15375575]
+- The real case: systemically dosed tocilizumab reached tumour tissue and/or cyst fluid in 3 of 3 children with adamantinomatous craniopharyngioma in a phase 0 study whose authors note the drug does NOT cross an intact blood-brain barrier (35854837), and IL-6 is enriched more than 50,000-fold in craniopharyngioma cyst fluid against CSF while IL-1alpha and TNF-alpha are under 10-fold (n=15, 15375575). [35854837, 15375575]
 - AGAINST IT, and this is real fluid evidence running the wrong way: intracystic tocilizumab controlled only 3 of 9 cysts in 7 children at two years, with 6 of 7 progressing after the first dose (41212418). [41212418]
-- Two notes that are not rationale: tocilizumab RAISES haemoglobin by suppressing hepcidin (24295403), which is unusual on this backbone; and IL-6 blockade de-represses CYP3A4, CYP2C9 and CYP2C19 (22451032), so belzutifan exposure may FALL - that step is our inference, the paper never mentions belzutifan. [24295403, 22451032]
-- GSE214906, not from any cited paper, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): IL6 3.5 percent and SOCS3 0.7 percent in the chr3-loss clone at matched depth, so the ligand may be absent in the tumour compartment.
+- Two notes that are not rationale: tocilizumab RAISES haemoglobin by suppressing hepcidin (24295403), which is unusual on this backbone; and IL-6 blockade de-represses CYP3A4, CYP2C9 and CYP2C19 (22451032), so belzutifan exposure may FALL - that step is an inference, the paper never mentions belzutifan. [24295403, 22451032]
+- GSE214906, not from any cited paper (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): IL6 3.5 percent and SOCS3 0.7 percent in the chr3-loss clone at matched depth, so the ligand may be absent in the tumour compartment.
 - All human evidence here is craniopharyngioma; whether an HB cyst behaves like an ACP cyst is unverified and is the premise the whole row rests on.
-- BARRIER EVIDENCE ADDED 2026-12-21 (second pass).
-- PROVENANCE, corrected: 36624478 is a NEW citation found by this thread, never previously on any board row (checked against all 24 snapshots, 76 sent briefs and 22 archived prose bodies by the audit thread) - it was NOT displaced by the automated path. [36624478]
-- The id that path actually displaced on 12-20 was 43157602, restored here. [43157602]
+- BARRIER EVIDENCE.
 - 36624478 (Fluids Barriers CNS 2023) gave tocilizumab intrathecally in mouse spinal cord crush injury and raised claudin-5 and ZO-1 between vascular endothelial cells while reducing blood-SPINAL-cord barrier leakage - the only direct barrier-integrity endpoint this agent has anywhere, and in the cord, where spinal haemangioblastomas sit. [36624478]
-- TWO LIMITS THAT MUST TRAVEL WITH IT: dosing was INTRATHECAL, not systemic, which is consistent with rather than contrary to our own note that tocilizumab does not cross an intact blood-brain barrier; and the model is traumatic injury with M1-macrophage-derived IL-6, not a HIF-2-driven tumour.
+- TWO LIMITS THAT MUST TRAVEL WITH IT: dosing was INTRATHECAL, not systemic, which is consistent with rather than contrary to the note above that tocilizumab does not cross an intact blood-brain barrier; and the model is traumatic injury with M1-macrophage-derived IL-6, not a HIF-2-driven tumour.
 - 43157602 (Brain Commun 2026) adds IL-6R blockade preserving the blood-brain barrier in ischaemic stroke - Evans blue, brain water, claudin-5, occludin, ZO-1 - with a 108-patient tocilizumab arm, but the ANIMAL agent is 15A7, an anti-mouse surrogate antibody and NOT tocilizumab, and the human endpoint is serum occludin, not imaging or oedema volume. [43157602]
 - Direction is favourable in both; neither is a cyst endpoint.
-- AUTHORS-CONCLUSION CHECK 2026-12-21: 41212418's own conclusion is that intratumoral tocilizumab was safe but "not effective at the frequency and dosage used", with six of seven patients progressing after the initial dose and a tripled second dose given at a median of 9 months, and the authors explicitly recommend exploring higher doses and frequency. [41212418]
-- So it is a dose-level negative, not a target-level one, and our "fluid evidence against" must be stated that way.
+- THE AUTHORS' OWN CONCLUSION: 41212418's conclusion is that intratumoral tocilizumab was safe but "not effective at the frequency and dosage used", with six of seven patients progressing after the initial dose and a tripled second dose given at a median of 9 months, and the authors explicitly recommend exploring higher doses and frequency. [41212418]
+- So it is a dose-level negative, not a target-level one, and the "fluid evidence against" must be stated that way.
 - Also from the paper: tumour fluid colour correlated with IL-6 level (p = 0.05) but not with outcome.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CAUTION 2026-12-21, WRONG DRUG REMOVED: this row's only citation until today was 43166656, SILTUXIMAB in Castleman disease - a different molecule against the IL-6 LIGAND, not the receptor named here, with no CNS, no HB and no leak endpoint. [43166656]
-- Its one direct barrier endpoint is 36624478 (tocilizumab INTRATHECAL in mouse spinal cord injury: claudin-5 and ZO-1 up, blood-spinal-cord barrier leak down), a NEW citation found 2026-12-21 and never previously on this row; the id the 12-20 automated write actually displaced was 43157602, also restored. [36624478, 43157602]
+- CAUTION, WRONG DRUG REMOVED: this row's only citation until today was 43166656, SILTUXIMAB in Castleman disease - a different molecule against the IL-6 LIGAND, not the receptor named here, with no CNS, no HB and no leak endpoint. [43166656]
+- Its one direct barrier endpoint is 36624478 (tocilizumab INTRATHECAL in mouse spinal cord injury: claudin-5 and ZO-1 up, blood-spinal-cord barrier leak down), and 43157602 is also cited on this row. [36624478, 43157602]
 - That barrier paper is INTRATHECAL not systemic, and traumatic injury, not a HIF-2-driven tumour.
-- Among the restored citations, intracystic tocilizumab controlled only 3 of 9 cysts - fluid evidence against this row, BUT STATE THE AUTHORS' OWN CONCLUSION WITH IT (checked 2026-12-21): they call it SAFE but "not effective at the frequency and dosage used" and recommend higher doses and frequency, so it argues against that DOSE, not against the target - and one set of authors states it does NOT cross an intact blood-brain barrier.
+- Among the restored citations, intracystic tocilizumab controlled only 3 of 9 cysts - fluid evidence against this row, BUT STATE THE AUTHORS' OWN CONCLUSION WITH IT: they call it SAFE but "not effective at the frequency and dosage used" and recommend higher doses and frequency, so it argues against that DOSE, not against the target - and one set of authors states it does NOT cross an intact blood-brain barrier.
 - Two-antibody stain for IL6R and phospho-STAT3 on archived blocks, stromal cells scored separately.
-- SUPPORTING FIGURES CARRIED IN 2026-12-22: tocilizumab reached ACP tumour tissue and/or cyst fluid in 3 of 3 patients (35854837, phase 0); in the intracystic series 6 of 7 patients progressed after the initial dose and needed a tripled second dose at a median of 9 months, and tumour fluid colour tracked IL-6 level at p = 0.05 but not outcome (41212418). [35854837, 41212418]
-- FIGURE CARRIED IN 2026-12-22 (morning check), and it runs AGAINST this row: in GSE214906, read in the chr3-loss clone at matched depth, IL6 is 3.5 per cent and SOCS3 0.7 per cent, so the ligand may be absent from the tumour compartment.
+- SUPPORTING FIGURES: tocilizumab reached ACP tumour tissue and/or cyst fluid in 3 of 3 patients (35854837, phase 0); in the intracystic series 6 of 7 patients progressed after the initial dose and needed a tripled second dose at a median of 9 months, and tumour fluid colour tracked IL-6 level at p = 0.05 but not outcome (41212418). [35854837, 41212418]
+- A FIGURE THAT RUNS AGAINST THIS ROW: in GSE214906, read in the chr3-loss clone at matched depth, IL6 is 3.5 per cent and SOCS3 0.7 per cent, so the ligand may be absent from the tumour compartment.
 - Unpublished, from no cited paper, and clone-dependent - the rebuilt symmetric read puts IL6 at 23.8 per cent of chr3-INTACT nuclei against 3.5 per cent in chr3-loss at 2,881 UMI, p 2.1e-05, and 27.0 against 4.9 at 4,937 (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0), so quote the clone with the number.
 
 ## Dexamethasone (bridging only) (sequence 10, not a rank)
@@ -1316,30 +1303,28 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- RE-SOURCED 2026-12-21, closing the 2026-12-16 unsourced flag.
 - This row is the human leak-versus-growth experiment and it has never been done in hemangioblastoma.
 - Dexamethasone's benefit in brain-tumour oedema is established FUNCTIONALLY - two consecutive double-blind randomised trials in brain metastases, 96 randomised and 89 evaluated, Karnofsky gain of roughly 7 to 9 points at day 7 and FLAT from 4 to 16 mg/day, with significantly more toxicity at 16 mg (p<0.03) for no added benefit (8164824). [8164824]
 - THE QUANTITATIVE FLUID EVIDENCE IS THIN AND PARTLY NEGATIVE, which is the part this board needs and the part nobody states: mean diffusivity fell only 6.0 percent in peritumoral brain at 48 to 72 hours on 16 mg/day in 10 high-grade gliomas (p<0.001; 16484419), and a 28-patient DWI study found NO significant change in peritumoral oedema VOLUME, which actually rose in the metastasis subgroup, concluding that dexamethasone has no significant effect on oedema volume (29588064). [16484419, 29588064]
 - No randomised trial in ANY brain tumour uses imaging-measured oedema volume as its primary endpoint - note that the Boswellia row on this same board does.
-- IN CNS HEMANGIOBLASTOMA THERE IS NO AUDITABLE STEROID RESPONSE RATE OF ANY KIND: exhaustive PubMed and ClinicalTrials.gov searches on 2026-12-21 return no series, no trial, and no response definition; all hemangioblastoma-steroid literature is intravitreal for retinal lesions; the one published CNS-HB steroid exposure with a documented outcome is a NON-RESPONSE, a 7 mm cerebellar vermis HB whose symptoms persisted on corticosteroids and resolved only after resection (37407260). [37407260]
+- IN CNS HEMANGIOBLASTOMA THERE IS NO AUDITABLE STEROID RESPONSE RATE OF ANY KIND: exhaustive PubMed and ClinicalTrials.gov searches return no series, no trial, and no response definition; all hemangioblastoma-steroid literature is intravitreal for retinal lesions; the one published CNS-HB steroid exposure with a documented outcome is a NON-RESPONSE, a 7 mm cerebellar vermis HB whose symptoms persisted on corticosteroids and resolved only after resection (37407260). [37407260]
 - NOT ANTAGONISTIC TO BELZUTIFAN AND POSSIBLY POTENTIATING: dexamethasone potentiated belzutifan's antitumour efficacy in orthotopic cell-line and patient-derived xenografts of VHL-null ccRCC through glucocorticoid-receptor suppression of H4K12 lactylation (41922306) - but that is ccRCC, it is an antitumour rather than an antioedema effect, and there are no human data. [41922306]
-- UNSTATED RISK, now stated: chronic steroid toxicity in a LIFELONG BENIGN disease.
+- A FURTHER RISK: chronic steroid toxicity in a LIFELONG BENIGN disease.
 - Myopathy is the commonest serious steroid toxicity in neuro-oncology (7756680), the toxicity is dose-dependent at equal benefit (8164824), and guidance is explicitly shortest-duration-possible (32734428). [7756680, 8164824, 32734428]
-- The whole neuro-oncology evidence base comes from patients with months to a few years of survival; a VHL patient may be 25.
+- The whole neuro-oncology evidence base comes from patients with months to a few years of survival; VHL patients may be in their twenties.
 - BRIDGING ONLY means a stated maximum duration, not a chronic add-on.
-- ADRENAL CAUTION ADDED 2026-12-21, to match the two dexamethasone positions on B4: glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and dose-dependent, phaeochromocytoma is a core VHL manifestation, and a clean biochemical screen beforehand is necessary but not sufficient.
+- ADRENAL CAUTION: glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and dose-dependent, phaeochromocytoma is a core VHL manifestation, and a clean biochemical screen beforehand is necessary but not sufficient.
 - Dose-finding is a clinical decision.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CAUTION 2026-12-21, ADRENAL, AND IT TRAVELS WITH EVERY DOSE OF THIS AGENT ON EVERY BOARD: glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and DOSE-DEPENDENT, and phaeochromocytoma is a core VHL manifestation, so this board's own population is the exposed one, and a clean biochemical screen beforehand is necessary and demonstrably NOT sufficient.
-- A clean biochemical screen beforehand is necessary and demonstrably NOT sufficient.
+- CAUTION, ADRENAL, AND IT TRAVELS WITH EVERY DOSE OF THIS AGENT: glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and DOSE-DEPENDENT, and phaeochromocytoma is a core VHL manifestation, so this board's own population is the exposed one, and a clean biochemical screen beforehand is necessary and demonstrably NOT sufficient.
 - This is stated as a caution, not as a recommendation for or against the agent, and the short diagnostic probe is the MOST exposed position rather than the safest.
 - DOSE-FINDING IS A CLINICAL DECISION, not this board's.
-- NOTE 2026-12-21, re-sourced: the benefit is established FUNCTIONALLY, not as fluid volume - the quantitative fluid evidence is thin and partly negative, and published CNS-hemangioblastoma steroid response rates are NOT auditable.
+- The benefit is established FUNCTIONALLY, not as fluid volume - the quantitative fluid evidence is thin and partly negative, and published CNS-hemangioblastoma steroid response rates are NOT auditable.
 - The experiment that has never been run: dexamethasone in CNS hemangioblastoma with segmented cyst and oedema volume as the primary endpoint, which would separate leak from growth for the whole board.
-- CITATIONS NAMED INLINE 2026-12-21: PMIDs 7756680 and 32734428. [7756680]
-- FIGURES CARRIED IN 2026-12-22 (morning check), because "thin and partly negative" without them is an assertion: mean diffusivity fell only 6.0 per cent in peritumoral brain at 48 to 72 hours on 16 mg/day in 10 high-grade gliomas (p<0.001; 16484419), and a 28-patient DWI study found NO significant change. [16484419]
+- Further citations: PMIDs 7756680 and 32734428. [7756680]
+- The figures behind "thin and partly negative": mean diffusivity fell only 6.0 per cent in peritumoral brain at 48 to 72 hours on 16 mg/day in 10 high-grade gliomas (p<0.001; 16484419), and a 28-patient DWI study found NO significant change. [16484419]
 - Benefit above 4 mg/day is unproven and 16 mg cost more toxicity for no added benefit (8164824). [8164824]
 
 ## Acetazolamide (sequence 11, not a rank)
@@ -1351,22 +1336,22 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- RE-SOURCED 2026-12-21 and ONE CITATION DROPPED AS THE WRONG DRUG.
+- One citation has been dropped as the wrong drug.
 - 32251122 is SLC-0111, a ureido-substituted benzenesulfonamide CA IX inhibitor in a phase 1 of advanced solid tumours with NO objective responses, no CNS, no hemangioblastoma and no fluid endpoint. [32251122]
 - It is not acetazolamide and it has been removed.
-- What survives, narrowed to what the paper says: CA IX protein is positive in 100 percent of cases in the largest hemangioblastoma immunohistochemistry series, 112 TUMOURS FROM 104 PATIENTS (41762700) - note the denominator, which our record had as 112 patients, and note the paper reports a positivity RATE only, with no staining extent, so the word "diffusely" is not supported. [41762700]
+- What survives, narrowed to what the paper says: CA IX protein is positive in 100 percent of cases in the largest hemangioblastoma immunohistochemistry series, 112 TUMOURS FROM 104 PATIENTS (41762700) - note the denominator, and note the paper reports a positivity RATE only, with no staining extent, so the word "diffusely" is not supported. [41762700]
 - An earlier independent series found CA IX AND CA XII high in VHL hemangioblastomas among 120 brain-tumour specimens (16212811). [16212811]
 - Both are PRESENCE ONLY.
-- Neither reports CA1, CA2 or any functional dependency, and a live PubMed search for acetazolamide and hemangioblastoma returns ZERO records - there is no acetazolamide-in-HB literature of any kind and no carbonic-anhydrase-inhibitor study in this tumour with a leak or oedema endpoint.
+- Neither reports CA1, CA2 or any functional dependency, and a PubMed search for acetazolamide and hemangioblastoma returns ZERO records - there is no acetazolamide-in-HB literature of any kind and no carbonic-anhydrase-inhibitor study in this tumour with a leak or oedema endpoint.
 - Level is HYPOTHESIS.
-- Separately, our own record already holds that the tumour cell's CA transcript is CA12 rather than CA9, which the CAIX protein result above does not contradict, and that whether blocking CA does anything at all in HB is open.
+- Separately, the tumour cell's CA transcript is CA12 rather than CA9, which the CAIX protein result above does not contradict, and whether blocking CA does anything at all in HB is open.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CAUTION 2026-12-21: 32251122 was removed from this row - it is SLC-0111, a different molecule, phase 1, no responses, no HB. [32251122]
+- CAUTION: 32251122 was removed from this row - it is SLC-0111, a different molecule, phase 1, no responses, no HB. [32251122]
 - The query acetazolamide AND hemangioblastoma returns ZERO records, and the CAIX figure cited is a positivity RATE in 112 tumours from 104 patients, which is presence, never dependency.
-- Constitutive CA1 and CA2 staining in archived hemangioblastoma, which has never been examined; and, before that, any demonstration of CA dependency rather than CA presence.
-- FIGURE CARRIED IN 2026-12-22 (morning check), with the denominator our record previously got wrong: CA IX protein is positive in 100 per cent of cases in the largest hemangioblastoma immunohistochemistry series, 112 TUMOURS FROM 104 PATIENTS (41762700) - a positivity RATE only, so "diffusely" remains unsupported. [41762700]
+- Test constitutive CA1 and CA2 staining in archived hemangioblastoma, which has never been examined; and, before that, seek any demonstration of CA dependency rather than CA presence.
+- Note the denominator: CA IX protein is positive in 100 per cent of cases in the largest hemangioblastoma immunohistochemistry series, 112 TUMOURS FROM 104 PATIENTS (41762700) - a positivity RATE only, so "diffusely" remains unsupported. [41762700]
 
 ## Bevacizumab - RETIRED 2026-12-13 as a leak add-on (acute rescue only) (sequence 12, not a rank)
 
@@ -1381,17 +1366,17 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - MECHANISM ONLY, NO DRUG EVIDENCE.
 - 16130092 is drug-free: it establishes, in an untreated VHL surveillance cohort of 16 patients and 22 CNS hemangioblastomas followed a mean of 130 plus or minus 38 months, the sequence increased tumour vascular permeability, then increased interstitial pressure, then plasma extravasation with convective distribution - oedema preceding cyst by 36 plus or minus 23 months, with gadolinium leaking convectively into the cysts and cyst-fluid protein resembling serum. [16130092]
 - It supplies NO bevacizumab data at all.
-- Checked live 2026-12-21: the entire CNS bevacizumab literature in this disease is single case reports with tumour-SIZE endpoints; the only genuine fluid endpoints (exudation, retinal thickness) are retinal and INTRAVITREAL (25284102, 4 patients / 5 eyes, with a tractional retinal detachment after the first injection), which is a different compartment and a route this board cannot use. [25284102]
+- The entire CNS bevacizumab literature in this disease is single case reports with tumour-SIZE endpoints; the only genuine fluid endpoints (exudation, retinal thickness) are retinal and INTRAVITREAL (25284102, 4 patients / 5 eyes, with a tractional retinal detachment after the first injection), which is a different compartment and a route this board cannot use. [25284102]
 - LITESPARK-004 also records that no patient received bevacizumab on study, so there is not even incidental data.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- RECORD 2026-12-22: this position records a decision (retired 2026-12-13 when VEGF blockade was retired as a class for leak-directed add-ons).
+- RECORD: this position records a decision (retired 2026-12-13 when VEGF blockade was retired as a class for leak-directed add-ons).
 - It is a RECORD, not a live recommendation, and must not be tidied away in a removal sweep.
-- RETIRED 2026-12-13 AND RE-VERIFIED 2026-12-21, ACUTE RESCUE ONLY: VEGF blockade is retired as a leak-directed add-on for this board, and the only genuine fluid endpoints for this agent are retinal and intravitreal, a route this board cannot use.
+- RETIRED 2026-12-13, ACUTE RESCUE ONLY: VEGF blockade is retired as a leak-directed add-on for this board, and the only genuine fluid endpoints for this agent are retinal and intravitreal, a route this board cannot use.
 - Do not read this row as a live recommendation.
-- VERIFIED 2026-12-21: the only genuine fluid endpoints for this agent (exudation, retinal thickness) are RETINAL and INTRAVITREAL - 25284102, 4 patients and 5 eyes, with a tractional retinal detachment after the first injection - a different compartment and a route this board cannot use; everything else is single case reports with tumour-SIZE endpoints, and LITESPARK-004 records that no patient received bevacizumab on study, so there is not even incidental data. [25284102]
-- Contrast leakage into the cyst on delayed imaging; funding entry 11.
+- The only genuine fluid endpoints for this agent (exudation, retinal thickness) are RETINAL and INTRAVITREAL - 25284102, 4 patients and 5 eyes, with a tractional retinal detachment after the first injection - a different compartment and a route this board cannot use; everything else is single case reports with tumour-SIZE endpoints, and LITESPARK-004 records that no patient received bevacizumab on study, so there is not even incidental data. [25284102]
+- Test contrast leakage into the cyst on delayed imaging, the same readout as funding entry 11.
 
 ## Famotidine - RETIRED 2026-12-21: mechanism runs the wrong way (sequence 13, not a rank)
 
@@ -1402,25 +1387,25 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- RE-SOURCED AND RETIRED 2026-12-21, closing the 2026-12-19 unsourced flag.
+- RETIRED.
 - The question was whether H2 blockade tightens the endothelial barrier.
 - The mechanism paper says the opposite: histamine DECREASES endothelial monolayer permeability through the H2 receptor and cAMP, and that barrier-tightening effect is abolished by famotidine, while the H1 blocker diphenhydramine blocks only the calcium rise.
 - On this evidence an H2 antagonist should loosen the barrier in hemangioblastoma, not tighten it, which is the opposite of what a leak-directed add-on is for.
-- Retired on direction, not on absence of evidence - the stain rule withdrawn on 2026-12-19 is not what moves this row.
-- POLARITY ADDED 2026-12-21 from the row's own orphan citation, which no version of this row had ever discussed: PMID 1326566 (Takeda, J Cell Sci 1992) reports that histamine at 10^-6 to 10^-4 M DECREASES permeability of cultured human endothelial monolayers and raises cAMP, that an H2 blocker - famotidine by name - PREVENTS both, and that the H1 arm (diphenhydramine) blocks only the calcium rise. [1326566]
+- Retired on direction, not on absence of evidence.
+- POLARITY, from the row's own citation: PMID 1326566 (Takeda, J Cell Sci 1992) reports that histamine at 10^-6 to 10^-4 M DECREASES permeability of cultured human endothelial monolayers and raises cAMP, that an H2 blocker - famotidine by name - PREVENTS both, and that the H1 arm (diphenhydramine) blocks only the calcium rise. [1326566]
 - The cAMP direction is the same arm cilostazol pulls, and it runs the right way for a leak board, so blocking H2 runs the WRONG way.
 - Bovine and human cells, 1992, monolayer permeability only, no CNS and no in vivo endpoint.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- RE-SOURCED AND RETIRED 2026-12-21, closing the 2026-12-19 unsourced flag - AND THE POLARITY IS BACKWARDS, which the row never said: its own citation 1326566 (J Cell Sci 1992, doi 10.1242/jcs.101.4.745) shows histamine DECREASES human endothelial monolayer permeability through the H2 receptor via cAMP, and FAMOTIDINE, an H2 BLOCKER, PREVENTED that decrease. [1326566, 10.1242/jcs.101.4.745]
+- RETIRED, AND THE POLARITY IS BACKWARDS: its own citation 1326566 (J Cell Sci 1992, doi 10.1242/jcs.101.4.745) shows histamine DECREASES human endothelial monolayer permeability through the H2 receptor via cAMP, and FAMOTIDINE, an H2 BLOCKER, PREVENTED that decrease. [1326566, 10.1242/jcs.101.4.745]
 - So on the only mechanistic paper this row holds, famotidine is predicted to make barrier function WORSE, not better.
 - Retire it on direction, not merely on thin evidence.
 - Kept as the dated record, not as a candidate.
 - Nothing cheap would reinstate it.
 - A direct H2-agonist arm, not an antagonist, would be the mechanistically coherent test, and no approved oral H2 agonist exists.
 - Treat H2 as a barrier-tightening target if anything, and do not re-add famotidine without evidence that overturns the direction.
-- AND THE TWO HISTAMINE PAPERS ON THIS BOARD DISAGREE, reconciled 2026-12-21: in human BRAIN microvascular endothelium histamine transiently RAISES permeability and cilostazol mitigates it (22819056, the cilostazol row's own source), while 1326566 shows the H2/cAMP arm specifically LOWERS it. [22819056, 1326566]
+- AND THE TWO HISTAMINE PAPERS ON THIS BOARD DISAGREE: in human BRAIN microvascular endothelium histamine transiently RAISES permeability and cilostazol mitigates it (22819056, the cilostazol row's own source), while 1326566 shows the H2/cAMP arm specifically LOWERS it. [22819056, 1326566]
 - Those are opposing receptor arms of one ligand, so the net acute effect of histamine can be permeabilising while H2 blockade is still the wrong direction - an H2-selective blocker removes the protective arm and leaves the permeabilising one.
 - This strengthens the retirement rather than weakening it, and the two papers must be read together, never cited apart.
 
@@ -1433,34 +1418,32 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- RE-SOURCED 2026-12-21 AND THE SIGN IS NOT ESTABLISHED FOR BRAIN - treat this row as unproven in direction, not merely unproven in effect.
+- THE SIGN IS NOT ESTABLISHED FOR BRAIN - treat this row as unproven in direction, not merely unproven in effect.
 - THE CITATION WAS WRONG: PMID 35030174 is a rat metabolic-syndrome study of left ventricular hypertrophy and diastolic function and contains NO permeability, junction-protein or extravasation measurement of any kind. [35030174]
 - It cannot carry "stabilises endothelial junctions" and has been removed.
-- The real barrier evidence, verified live: endothelial protection in pig coronary endothelium and rat renal ischaemia-reperfusion without lymphocyte loss (32487716); an activation-to-desensitisation ratio of 114 against ponesimod 7.66, ozanimod 6.35 and siponimod 0.170 in a HUVEC impedance barrier assay (32810927); and protection of endothelial barrier integrity in mouse and organoid models of inflammatory bowel disease without affecting immune-cell egress, with a cryo-EM S1PR1-Gi structure (39979282). [32487716, 32810927, 39979282]
+- The real barrier evidence: endothelial protection in pig coronary endothelium and rat renal ischaemia-reperfusion without lymphocyte loss (32487716); an activation-to-desensitisation ratio of 114 against ponesimod 7.66, ozanimod 6.35 and siponimod 0.170 in a HUVEC impedance barrier assay (32810927); and protection of endothelial barrier integrity in mouse and organoid models of inflammatory bowel disease without affecting immune-cell egress, with a cryo-EM S1PR1-Gi structure (39979282). [32487716, 32810927, 39979282]
 - THE HUMAN ENDPOINT IS FLOW, NOT LEAK: the only patient data are 54 type-2-diabetes patients dosed 28 days with brachial flow-mediated dilation as the readout, 5 mg giving plus 1.07 percent against placebo, p=0.026 - a vasodilator endpoint, not a permeability one.
 - IN BRAIN THE LITERATURE RUNS BOTH WAYS and there is nothing at all in tumour: the S1P1 agonist SEW2871 INCREASED blood-brain-barrier leakage and worsened seizures in epileptic mice while the antagonist W146 tightened it (36751803), yet SEW2871 REDUCED BBB leakage in rat cerebral small-vessel disease. [36751803]
-- Under this programme's standing rule that a barrier agent's sign must be established per agent and per organ, that rule is NOT satisfied here.
+- Under the standing rule that a barrier agent's sign must be established per agent and per organ, that rule is NOT satisfied here.
 - CLINICALLY DORMANT: one registered trial ever (NCT03462017, completed 2018, record last verified 2022), nothing since, so "access would need Sanofi" means reviving or out-licensing a shelved programme. [NCT03462017]
-- Position is an ordering decision, not an evidence ranking.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- NOTE 2026-12-22, and a reader needs it to interpret the rank: this position is an ORDERING DECISION, not an evidence ranking.
-- CAUTION 2026-12-21, SIGN NOT ESTABLISHED IN BRAIN, DEMOTION RECOMMENDED: 35030174 was removed from this row - a rat left-ventricular-hypertrophy study with no permeability endpoint of any kind, so it could never carry "stabilises endothelial junctions". [35030174]
+- CAUTION, SIGN NOT ESTABLISHED IN BRAIN, DEMOTION RECOMMENDED: 35030174 was removed from this row - a rat left-ventricular-hypertrophy study with no permeability endpoint of any kind, so it could never carry "stabilises endothelial junctions". [35030174]
 - The human endpoint is flow-mediated dilation, not leak, and the only trial of this agent completed in 2018.
 - Assay S1P1 (S1PR1) and its ligand axis in HB endothelium before pairing - the barrier-protective arm has to be present in THIS endothelium for the agonist to have a target.
 - Direction check: HB endothelium is the proliferating compartment, and an agonist that stabilises junctions is being asked to quiet a vessel that HIF-2 is actively driving, so test whether junction stabilisation survives an HIF-2-high background rather than assuming it.
-- FIGURE CARRIED IN 2026-12-22, and it is the demotion reason itself: the ONLY patient data are 54 type-2-diabetes patients dosed 28 days with brachial FLOW-MEDIATED DILATION as the readout, 5 mg giving plus 1.07 per cent against placebo at p=0.026 - a vasodilator endpoint, not a permeability one.
+- The demotion reason itself: the ONLY patient data are 54 type-2-diabetes patients dosed 28 days with brachial FLOW-MEDIATED DILATION as the readout, 5 mg giving plus 1.07 per cent against placebo at p=0.026 - a vasodilator endpoint, not a permeability one.
 
 
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 16 entries carry row text here; 76 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 14 entries carry row text here; 76 are listed by name only.
 
 ## Sequence
 
@@ -1519,45 +1502,43 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 51 | nobiletin / tangeretin (polymethoxyflavones) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
 | 52 | sulforaphane / broccoli sprout extract |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
 | 53 | vitamin K2 (menaquinone / menatetrenone) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 54 | zinc |  | yes |
-| 55 | berberine |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 56 | bromelain |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 57 | calcitriol and 1a-hydroxylated vitamin D analogues |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 58 | testosterone replacement (any route); also aromatase inhibitors, anti-androgens |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 59 | high-dose intravenous pharmacological ascorbate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 60 | graviola / soursop / Annona muricata |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 61 | apigenin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 62 | Essiac / Flor-Essence and similar proprietary blends |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 63 | grape seed extract / Pycnogenol (proanthocyanidins) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 64 | selenium (L-selenomethionine) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 65 | green tea extract / EGCG |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 66 | ashwagandha (Withania somnifera) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 67 | garlic supplements (concentrated extract, allicin) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 68 | Ginkgo biloba extract |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 69 | Hypericum perforatum extract |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 70 | iodine (supplemental, at supraphysiological doses) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 71 | ivermectin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 72 | pterostilbene |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 73 | chaga (Inonotus obliquus) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 74 | daprodustat (class representative for roxadustat, vadadustat, molidustat) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 75 | N-acetylcysteine |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 76 | resveratrol |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 77 | artemisinin and artesunate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 78 | curcumin, plain (unformulated turmeric extract) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 79 | fenbendazole (and the veterinary-antiparasitic protocols) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 80 | vitamin A, retinoids and beta-carotene |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 81 | ibuprofen; diclofenac |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 82 | quercetin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 83 | NAD precursors (NR, NMN) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 84 | methylene blue |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 85 | imatinib mesylate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 86 | dorzolamide (brinzolamide same claim) |  | yes |
-| 87 | cabozantinib |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 88 | vorinostat |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 89 | ruxolitinib |  | yes |
-| 90 | structured exercise (aerobic and resistance) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 91 | UGT2B17 and CYP2C19 genotyping |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 92 | iron panel and MCV on belzutifan, plus a data request to Merck |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 54 | berberine |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 55 | bromelain |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 56 | calcitriol and 1a-hydroxylated vitamin D analogues |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 57 | testosterone replacement (any route); also aromatase inhibitors, anti-androgens |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 58 | high-dose intravenous pharmacological ascorbate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 59 | graviola / soursop / Annona muricata |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 60 | apigenin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 61 | Essiac / Flor-Essence and similar proprietary blends |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 62 | grape seed extract / Pycnogenol (proanthocyanidins) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 63 | selenium (L-selenomethionine) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 64 | green tea extract / EGCG |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 65 | ashwagandha (Withania somnifera) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 66 | garlic supplements (concentrated extract, allicin) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 67 | Ginkgo biloba extract |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 68 | Hypericum perforatum extract |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 69 | iodine (supplemental, at supraphysiological doses) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 70 | ivermectin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 71 | pterostilbene |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 72 | chaga (Inonotus obliquus) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 73 | daprodustat (class representative for roxadustat, vadadustat, molidustat) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 74 | N-acetylcysteine |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 75 | resveratrol |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 76 | artemisinin and artesunate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 77 | curcumin, plain (unformulated turmeric extract) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 78 | fenbendazole (and the veterinary-antiparasitic protocols) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 79 | vitamin A, retinoids and beta-carotene |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 80 | ibuprofen; diclofenac |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 81 | quercetin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 82 | NAD precursors (NR, NMN) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 83 | methylene blue |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 84 | imatinib mesylate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 85 | cabozantinib |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 86 | vorinostat |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 87 | ruxolitinib |  | yes |
+| 88 | structured exercise (aerobic and resistance) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 89 | UGT2B17 and CYP2C19 genotyping |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 90 | iron panel and MCV on belzutifan, plus a data request to Merck |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
 
 ## ferric derisomaltose (iron isomaltoside), IV (sequence 1, not a rank)
 
@@ -1585,7 +1566,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- Ranked above ferric carboxymaltose on the one toxicity this backbone cannot absorb, not on efficacy, which is equivalent: FIRM, n=1997, change in haemoglobin +1.4 against +1.6 g/dL (29417614). [29417614]
+- Preferred over ferric carboxymaltose on the one toxicity this backbone cannot absorb, not on efficacy, which is equivalent: FIRM, n=1997, change in haemoglobin +1.4 against +1.6 g/dL (29417614). [29417614]
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
@@ -1639,7 +1620,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
 - Swedish nationwide cohort, n=429,198 across sixteen tumour types diagnosed 2006-2017: desloratadine use was associated with improved survival in all ten IMMUNOGENIC tumours, KIDNEY INCLUDED, and in none of the six non-immunogenic ones (33550204). [33550204]
-- THE QUALIFIER THAT MATTERS FOR VHL AND THE SPRINT DID NOT FLAG IT: brain and CNS tumours sit in the NON-immunogenic group where no association was found, so this evidence supports VHL renal lesions and points the other way for CNS hemangioblastoma.
+- THE QUALIFIER THAT MATTERS FOR VHL: brain and CNS tumours sit in the NON-immunogenic group where no association was found, so this evidence supports VHL renal lesions and points the other way for CNS hemangioblastoma.
 - Rank it for the kidney arm alone, and never cite it for a CNS endpoint.
 
 ## ferric carboxymaltose, IV (sequence 6, not a rank)
@@ -1650,7 +1631,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- Ranked below the other two parenteral irons on toxicity rather than efficacy.
+- Separated from the other two parenteral irons on toxicity rather than efficacy.
 - Largest single-dose haemoglobin data in the class: REPAIR-IDA, n=2,584, +1.13 against +0.92 g/dL (23963731). [23963731]
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
@@ -1683,17 +1664,17 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- The only supplement on the board pulling the RIGHT way on iron, and the one whose backbone rationale we had backwards until tonight.
+- The only supplement on the board pulling the RIGHT way on iron.
 - It enhances non-haem iron absorption, which on a backbone whose dose-limiting toxicity is anaemia is the useful direction.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- OUR OWN REASONING WAS WRONG AND IS CORRECTED HERE: we had held that vitamin C is not exempt from backbone concerns because it is a cofactor for FIH, which acts on the transactivation domain and needs no pVHL.
+- One argument against exemption from backbone concerns rests on vitamin C being a cofactor for FIH, which acts on the transactivation domain and needs no pVHL.
 - FIH turns out NOT to be an established HIF-2a regulator - the one published result says it has no effect on HIF-2a-mediated transcription (12832481), and that negative is itself confounded because HIF-2a was cytoplasmically trapped in those cells. [12832481]
 - With FIH out, ascorbate's remaining direct target is PHD, which acts on degradation, and degradation needs pVHL, so the direct route is CLOSED in a VHL-null cell.
 - ASCORBATE IS THEREFORE MORE EXEMPT BY THE DIRECT ROUTE, NOT LESS.
 - Its real route is indirect: it raises iron absorption, and iron de-represses EPAS1 translation through IRP1, which is unquantified against an occupied PAS-B pocket.
-- Ordinary oral doses only - high-dose intravenous pharmacological ascorbate is a separate row at NET -3 with H -3 - that row is itself the merge of two independently scored duplicates, so its tier follows from this board's duplicate rule, under which E takes the max of the merged rows and every other axis the min, rather than from a fresh scoring read - and the two must never be conflated.
+- Ordinary oral doses only - high-dose intravenous pharmacological ascorbate is a separate row, and the two must never be conflated.
 
 ## omega-3 fatty acids (EPA and DHA; fish oil, icosapent ethyl) (sequence 9, not a rank)
 
@@ -1703,14 +1684,14 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- CORRECTED 2026-12-22: the bleeding caution this row carried is WITHDRAWN, atrial fibrillation is the real signal, and the row name pools fish oil with a prescription product that does carry a bleeding risk.
+- The bleeding caution is WITHDRAWN, atrial fibrillation is the real signal, and the row name pools fish oil with a prescription product that does carry a bleeding risk.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CORRECTED 2026-12-22, AND THE WITHDRAWN CLAIM WAS THIS ROW'S OWN CLOSING SENTENCE: bleeding is NOT the reason for this row's O score.
+- Bleeding is NOT the reason for this row's O score.
 - Omega-3 as a class shows NO bleeding signal across 86 randomised trials and 162,796 participants, with haemorrhage and pulmonary embolism both indexed (32114706), and no significant difference in bleeding-related disorders across 15 further trials (36103100) - while that same analysis finds PRESCRIPTION EPA ETHYL ESTER does carry a high bleeding risk, so this row's name pools a supplement with no signal and a prescription product with one and the two may not share a score. [32114706, 36103100]
-- WHAT SETS O AT -2 IS ATRIAL FIBRILLATION, RR 1.25, 95 per cent CI 1.10 to 1.41 (36103100), which this board did not previously hold. [36103100]
-- THE NEXT STEP IS OURS AND NOT THE PAPER'S: the cost of atrial fibrillation in this disease is not the arrhythmia but that its standard management is anticoagulation, in patients carrying intracranial and intraspinal vascular tumours, which is why O is -2 rather than -1 and not -3.
+- WHAT SETS O AT -2 IS ATRIAL FIBRILLATION, RR 1.25, 95 per cent CI 1.10 to 1.41 (36103100). [36103100]
+- THE FOLLOWING INFERENCE IS NOT THE PAPER'S: the cost of atrial fibrillation in this disease is not the arrhythmia but that its standard management is anticoagulation, in patients carrying intracranial and intraspinal vascular tumours, which is why O is -2 rather than -1 and not -3.
 - SEPARATELY, and unaffected: icosapent ethyl 4 g/day LOWERED omeprazole exposure, AUC ratio 0.84, 90 per cent CI 0.760 to 0.919, excluding unity, Cmax unchanged at 1.01 (24973042, 28 of 30 completed, sponsor-authored). [24973042]
 - Belzutifan is not a CYP2C19 substrate to the same degree, so the magnitude does not transfer, but the direction is exposure-lowering and nobody has measured it on this backbone.
 
@@ -1722,13 +1703,13 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- Evidence tier SOURCED and it HOLDS at E4, but sourcing it cut the endpoint-relevance axis to 0: the endpoint is survival in gastrointestinal cancer, which is not what this board buys.
+- The evidence tier HOLDS at E4, but the endpoint-relevance axis is 0: the endpoint is survival in gastrointestinal cancer, which is not what this board buys.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- SOURCED 2026-12-22, HAVING CARRIED ITS TIER WITH NO CITATION: polysaccharide K is supported by a network meta-analysis of 23 randomised trials, 10,684 patients and 13 intervention arms, reporting significantly increased 1-5 year overall survival, increased 1-7 year disease-free survival, and NO increase in side effects, strongest in colorectal and gastric cancer and in combination with chemotherapy, PROSPERO CRD42017065193 (29179503). [29179503]
+- Polysaccharide K is supported by a network meta-analysis of 23 randomised trials, 10,684 patients and 13 intervention arms, reporting significantly increased 1-5 year overall survival, increased 1-7 year disease-free survival, and NO increase in side effects, strongest in colorectal and gastric cancer and in combination with chemotherapy, PROSPERO CRD42017065193 (29179503). [29179503]
 - That is why the evidence TIER stands.
-- BUT THE ENDPOINT IS OVERALL SURVIVAL IN GASTROINTESTINAL CANCER, which is tumour control in another disease, and this board explicitly buys DOSE-TIME AND QUALITY OF LIFE, NOT TUMOUR CONTROL - so endpoint relevance is 0, not 1, and that correction is what moves this row rather than any safety finding.
+- BUT THE ENDPOINT IS OVERALL SURVIVAL IN GASTROINTESTINAL CANCER, which is tumour control in another disease, and this board explicitly buys DOSE-TIME AND QUALITY OF LIFE, NOT TUMOUR CONTROL - so endpoint relevance is 0, not 1, and it is the endpoint rather than any safety finding that places this row.
 - CAUTION ON THE SOURCE: it is in Oncotarget, and PubMed types it only as a Journal Article despite the authors describing a systematic review and network meta-analysis, so the design claim is the authors' and not the index's.
 - CAUTION: the PSK trial literature is almost entirely Japanese adjuvant immunochemotherapy, where the agent is approved, and NOTHING measures it against belzutifan, in von Hippel-Lindau disease, or on anaemia or fatigue.
 
@@ -1746,7 +1727,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
 - LENS, n=1151, randomised, HR 0.73 for diabetic retinopathy progression, and the leak claim stands on its own evidence.
-- CAUTION: our recorded kill on fibrates concerns the ANTI-TUMOUR direction, where PPAR-alpha agonism runs toward antagonism (23951092), and it does not touch the leak claim, so the blanket rejection was too broad and is corrected here rather than quietly reused. [23951092]
+- CAUTION: the recorded rejection of fibrates concerns the ANTI-TUMOUR direction, where PPAR-alpha agonism runs toward antagonism (23951092), and it does not touch the leak claim, so that blanket rejection was too broad. [23951092]
 - CAUTION: the mechanism by which this may feed VHL renal lesions is INFERRED, NOT MEASURED, and no one has tested a fibrate in VHL in either direction.
 - CAUTION: the retinopathy population is diabetic, not VHL, so the endpoint transfers by mechanism and not by population.
 - Scored O -3 with the mechanism named, and the row stands as the only place on the board where an add-on's own mechanism may promote the disease.
@@ -1759,7 +1740,6 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- DOWNGRADED ON VERIFICATION, from E4 to E2.
 - The fatigue meta-analysis is GRADE VERY LOW CERTAINTY with I-squared 78 per cent, and the sleep meta-analysis is OUTRIGHT NULL.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
@@ -1767,46 +1747,26 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Fatigue: SMD -0.45 (95 per cent CI -0.69 to -0.20), 12 trials, 18 effect sizes, n=1,977, but certainty is very low and benefit appears only at 5 to 15 mg/day and only SHORT TERM at 4 weeks or less, with longer durations showing no consistent effect (42192324). [42192324]
 - Sleep: the overall effect is NOT significant, SMD -0.85 (95 per cent CI -2.46 to 0.76), I-squared 94.5 per cent, with significance only in a US subgroup and no improvement in any of the seven PSQI components (42708337). [42708337]
 - The durability problem is the one that matters here: belzutifan is taken for years and the evidence covers four weeks.
-- Cheap and well tolerated, with no measured interaction with belzutifan's clearance routes; the case against ranking it higher is the evidence, not the safety.
+- It is cheap and well tolerated, with no measured interaction with belzutifan's clearance routes; the case against ranking it higher is the evidence, not the safety.
 
 ## protein and amino-acid supplements, including leucine/HMB and glutamine (sequence 20, not a rank)
 
-- Evidence label: E2 after correction, I-squared 90 per cent
+- Evidence label: E2, I-squared 90 per cent
 - Cited ids for this row: 39986175
 - Row last changed: 2026-12-22T09:46:39.711962-05:00
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- CORRECTED 2026-12-22: this row carried the top evidence tier with NO citation anywhere.
-- Sourced, it does not hold.
+- The top evidence tier does not hold on the available sourcing.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CORRECTED 2026-12-22, TIER CUT FROM THE TOP TO NEAR-BOTTOM, AND IT HAD NO CITATION AT ALL BEFORE TODAY: the supporting evidence is a dose-response meta-analysis of randomised trials of ORAL NUTRITIONAL SUPPLEMENTS in cancer patients on chemotherapy or radiotherapy, giving fatigue SMD -1.45 (95 per cent CI -2.48 to -0.42) but I-SQUARED 90.1 PER CENT, quality of life I-squared 94.4 per cent, and NO significant effect on BMI, serum albumin, CRP or PG-SGA, with the authors themselves calling for better research (39986175). [39986175]
+- The supporting evidence is a dose-response meta-analysis of randomised trials of ORAL NUTRITIONAL SUPPLEMENTS in cancer patients on chemotherapy or radiotherapy, giving fatigue SMD -1.45 (95 per cent CI -2.48 to -0.42) but I-SQUARED 90.1 PER CENT, quality of life I-squared 94.4 per cent, and NO significant effect on BMI, serum albumin, CRP or PG-SGA, with the authors themselves calling for better research (39986175). [39986175]
 - CAUTION, AND EITHER HALF ALONE IS SUFFICIENT: 90.1 per cent heterogeneity is WORSE than the 78 per cent for which this board already cut melatonin two tiers, so a softer standard here would contradict the melatonin row; and the trials study complete liquid nutrition formulas dosed in millilitres per day, NOT the leucine, HMB or glutamine this row is named for, so the row name pools agents with different evidence.
 - CAUTION: the population is other cancers on cytotoxic treatment, and no measurement exists on a belzutifan backbone.
-- Constraint-axis credit remains 0 for the same reason melatonin's does.
+- Constraint-axis credit remains 0.
 
-## zinc (sequence 54, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: 42357854, 42048073, 41539972, 40786321, 40161151
-- Row last changed: 2026-12-21T18:07:00.162713-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Zinc is the board's worked case of harm that imitates the backbone's signature toxicity, where the cost is not the toxicity but the therapy.
-- Its own harm is mild and reversible; what it takes is belzutifan.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Zinc excess causes copper-deficiency anaemia with neutropenia and it is repeatedly MISDIAGNOSED AS MDS in the published record (42357854, 42048073, 41539972, 40786321, 40161151). [42357854, 42048073, 41539972, 40786321, 40161151]
-- CAUTION: on belzutifan this READS AS THE DRUG, so grade 3 anaemia triggers interruption and patients lose the regimen to a reversible cause that was never the drug's.
-- CAUTION: the discriminating tests are serum copper and ceruloplasmin, both cheap, which is the whole point, because the misattribution is preventable.
-- CAUTION: zinc also cuts fractional iron absorption 28 to 40 per cent, so it presses the constraint axis twice by two independent routes.
-- This is the inverse of the inobrodib ruling, mild on the axis the backbone presses rather than severe on one it does not, and severity does not decide the axis.
-
-## dorzolamide (brinzolamide same claim) (sequence 86, not a rank)
+## ruxolitinib (sequence 87, not a rank)
 
 - Evidence label: (none)
 - Cited ids for this row: (none)
@@ -1814,29 +1774,12 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- Ranks within its own scope band, not against systemic agents.
-- It reaches +7 largely by being topical and retinal-only, sweeping the haemoglobin, exposure and systemic-toxicity axes on burden it never had the chance to incur.
-- That is a real advantage for a chronic regimen rather than a scoring artefact, which is why it does not fail the route test.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- CAUTION: scope is a field on this board and rows rank WITHIN scope, so a topical agent's score is not comparable with a systemic one's.
-- Carbonic-anhydrase ventilatory liability is acetazolamide-specific and does not transfer to the topical route.
-
-## ruxolitinib (sequence 89, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: (none)
-- Row last changed: 2026-12-21T18:07:00.162713-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Carries the best hemangioblastoma-tissue mechanistic evidence of any candidate on this board, and the pathway argument now runs FOR it rather than against: this project had SOCS3 backwards, citing its absence in the chr3-loss clone of GSE214906 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22): SOCS3 0.7 per cent of 143 chr3-loss nuclei at both 2,881 and 4,937 UMI against 12.7 and 19.0 per cent of the 63 chr3-intact nuclei, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0) as evidence the JAK-STAT circuit was quiet, when losing SOCS3 is what switches that circuit on.
+- Carries the best hemangioblastoma-tissue mechanistic evidence of any candidate on this board, and the pathway argument runs FOR it rather than against: the absence of SOCS3 in the chr3-loss clone of GSE214906 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22): SOCS3 0.7 per cent of 143 chr3-loss nuclei at both 2,881 and 4,937 UMI against 12.7 and 19.0 per cent of the 63 chr3-intact nuclei, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0) has been read as evidence the JAK-STAT circuit was quiet, when losing SOCS3 is what switches that circuit on.
 - COLLIDES WITH THE ANAEMIA CONSTRAINT: belzutifan suppresses erythropoietin production and ruxolitinib blocks erythropoietin signal transduction, because JAK2 is the kinase of the EPO receptor, so this is one axis hit at two consecutive points in the same pathway.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CAUTION: it is scored negative solely on the anaemia collision and not on its mechanism, which is a stronger and more honest entry than one resting on a mechanism we had reversed.
+- CAUTION: it is scored negative solely on the anaemia collision and not on its mechanism.
 - CAUTION: scored at 120 mg, and the headroom an add-on has on the anaemia axis is set by a backbone dose nobody has optimised.
 - CAUTION: scored as a successor for a failed or G323E backbone, against a failure state, not as an add-on to a working one.
 
@@ -1844,7 +1787,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
@@ -5539,10 +5482,82 @@ sequence 10 -> 8 (sequence, not rank). Earlier text is in this repository's hist
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 12 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343973)
 
+## 2026-12-22 | B5 | Cilostazol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Propranolol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | RZ402 (oral plasma kallikrein inhibitor) - GATED: metabolic route not public
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Azeliragon (RAGE inhibitor) - watch item, published AD safety data, no CNS efficacy data
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Boswellia serrata (GRAS)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Celecoxib (COX-2 selective)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Vorinostat
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Melatonin (dietary)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Tocilizumab
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Dexamethasone (bridging only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Acetazolamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Bevacizumab - RETIRED 2026-12-13 as a leak add-on (acute rescue only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Famotidine - RETIRED 2026-12-21: mechanism runs the wrong way
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | ferumoxytol (IV)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | desloratadine (loratadine same claim)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | ferric carboxymaltose, IV
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | ascorbic acid (vitamin C), ordinary oral doses
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | omega-3 fatty acids (EPA and DHA; fish oil, icosapent ethyl)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | turkey tail / Coriolus versicolor / PSK
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | fenofibrate
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | melatonin
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | protein and amino-acid supplements, including leucine/HMB and glutamine
+row text changed; evidence label was: E2 after correction, I-squared 90 per cent; now: E2, I-squared 90 per cent. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | ruxolitinib
+row text changed; sequence 89 -> 87 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343995 at 2026-12-22T15:31:25.798958-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # Not in this export
 
@@ -5555,9 +5570,9 @@ Some records exist in the source but are not exported: they reference a person, 
 | B3 | 13 |
 | B4 | 7 |
 | B5 | 3 |
-| B7 | 0 |
+| B7 | 2 |
 
-Of these board entries, 20 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 8 are held back for revision; the rest reference a person.
+Of these board entries, 22 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 6 are held back for revision; the rest reference a person.
 
 Findings not exported: 86 (superseded by a later correction 10, withheld at review 19, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 37, held back for revision 10, unparseable 3).
 

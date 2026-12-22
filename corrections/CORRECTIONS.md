@@ -835,3 +835,75 @@ sequence 10 -> 8 (sequence, not rank). Earlier text is in this repository's hist
 
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 12 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343973)
+
+## 2026-12-22 | B5 | Cilostazol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Propranolol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | RZ402 (oral plasma kallikrein inhibitor) - GATED: metabolic route not public
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Azeliragon (RAGE inhibitor) - watch item, published AD safety data, no CNS efficacy data
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Boswellia serrata (GRAS)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Celecoxib (COX-2 selective)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Vorinostat
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Melatonin (dietary)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Tocilizumab
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Dexamethasone (bridging only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Acetazolamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Bevacizumab - RETIRED 2026-12-13 as a leak add-on (acute rescue only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | Famotidine - RETIRED 2026-12-21: mechanism runs the wrong way
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | ferumoxytol (IV)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | desloratadine (loratadine same claim)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | ferric carboxymaltose, IV
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | ascorbic acid (vitamin C), ordinary oral doses
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | omega-3 fatty acids (EPA and DHA; fish oil, icosapent ethyl)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | turkey tail / Coriolus versicolor / PSK
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | fenofibrate
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | melatonin
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | protein and amino-acid supplements, including leucine/HMB and glutamine
+row text changed; evidence label was: E2 after correction, I-squared 90 per cent; now: E2, I-squared 90 per cent. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)
+
+## 2026-12-22 | B7 | ruxolitinib
+row text changed; sequence 89 -> 87 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343995)

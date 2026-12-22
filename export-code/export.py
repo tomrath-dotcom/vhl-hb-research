@@ -131,8 +131,9 @@ TISSUE_CLAIM = re.compile(
 PUBLIC_ACCESSION = re.compile(r"\b(GSE\d{4,}|E-MTAB-\d+|PXD\d{5,}|SRP\d{5,}|PRJNA\d+|EGAS\d+|phs\d{6})\b", re.I)
 # An accession pins the data, not the analysis: two depth-matched runs of one dataset can disagree. So a sourced
 # tissue figure must also name the analysis table it came from and the downsample depth (coordinator, 12-22).
-ANALYSIS_TABLE = re.compile(r"\b[\w.-]+\.(tsv|csv|h5ad|parquet)\b|\bTable S?\d+\b", re.I)
-DOWNSAMPLE_DEPTH = re.compile(r"\b\d[\d,]*[ -]?UMIs?\b|\bdownsampl\w*\s+(to\s+)?\d", re.I)
+ANALYSIS_TABLE = re.compile(r"\b[\w.-]+\.(tsv|csv|h5ad|parquet|md)\b|\bTable S?\d+\b", re.I)
+# "no downsampling" is a valid depth statement: a raw per-nucleus detection rate honestly has no depth.
+DOWNSAMPLE_DEPTH = re.compile(r"\b\d[\d,]*[ -]?UMIs?\b|\bdownsampl\w*\s+(to\s+)?\d|\bno downsampling\b", re.I)
 TISSUE_REASON = ("claims tissue or nuclei data without naming a public source, the analysis table and the "
                  "downsample depth")
 

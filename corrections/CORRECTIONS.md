@@ -493,3 +493,36 @@ sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's histo
 
 ## 2026-12-22 | B7 | ascorbic acid (vitamin C), ordinary oral doses
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343805)
+
+## 2026-12-22 | B1 | Faricimab (intravitreal anti-VEGF-A / anti-Ang-2)
+row text changed; sequence 2 -> 1 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B1 | Pazopanib
+row text changed; sequence 3 -> 2 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B1 | Belzutifan + pembrolizumab
+row text changed; sequence 4 -> 3 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B1 | Vandetanib
+row text changed; sequence 5 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+row text changed; sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B1 | Metformin
+sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B2 | Vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B2 | Belzutifan + vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B3 | Propranolol, with or without belzutifan
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)
+
+## 2026-12-22 | B3 | Belzutifan + vorinostat
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343817)

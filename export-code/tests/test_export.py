@@ -198,6 +198,7 @@ for txt, out in (("Our own nuclei put CA12 at 46 per cent.", False), ("MET is 54
                  ("Our own nuclei (GSE214906, two_clone_de_depthmatched.tsv, 2,881 UMI) put CA12 at 46 per cent.", True),
                  ("Our own nuclei (GSE214906, downsampled to 2881, two_clone_de_depthmatched.tsv) put CA12 at 46.", True),
                  ("Our own nuclei (GSE214906, two_clone_de_depthmatched.tsv) put CA12 at 46 per cent.", False),
+                 ("Our own nuclei (GSE214906, x-reads.tsv; raw detection rates, no downsampling) put CA12 at 46.", True),
                  ("Stain IL6R on archived blocks, compartments scored separately.", True)):
     assert ex.unsourced_tissue_claim(txt) != out, txt
 rows19 = [dict(rows[0], why="Our own nuclei put MET at 54 per cent.")] + rows[1:]

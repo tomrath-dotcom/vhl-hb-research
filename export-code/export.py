@@ -373,10 +373,12 @@ def corrections_entries(run, snap, boards, findings, state):
 
 def not_a_recommendation(boards):
     n = sum(e["row"] is None for es in boards.values() for e in public_order(es))
-    return ("NOTHING IN THIS REPOSITORY IS A RECOMMENDATION. Each board lists candidate ideas for research, ordered "
-            "relative to one another; a place in a sequence is not advice, not an endorsement and not a statement "
-            f"of benefit or safety. {n} board positions carry no written assessment at all; each is marked on its "
-            "own row with the line \"" + NO_TEXT_LINE + "\" Treat those as names under consideration only.")
+    return ("RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with "
+            "this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, "
+            "KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use "
+            "in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. "
+            f"{n} board positions carry no written assessment at all; each is marked on its own row with the line "
+            "\"" + NO_TEXT_LINE + "\"")
 
 
 def front_matter(cfg, run, snap, boards, findings):

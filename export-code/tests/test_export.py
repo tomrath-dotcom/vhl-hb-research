@@ -139,6 +139,6 @@ assert f" {no_text} board positions carry no written assessment" in nar
 for name in ("README.md", "INDEX.md", "llms.txt"):
     assert nar in fm13[name], name
 bundle13 = ex.bundle({**out13, **{k: v for k, v in fm13.items() if not k.startswith("export-code/")}})
-assert "NOTHING IN THIS REPOSITORY IS A RECOMMENDATION" in bundle13
+assert "RESEARCH CANDIDATES, NOT CLINICAL ADVICE" in bundle13
 assert bundle13.count(ex.NO_TEXT_LINE) >= no_text
 print("ALL 14 TESTS PASSED")

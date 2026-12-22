@@ -121,6 +121,21 @@ WITHHOLD_CLASS_LABELS = {
 }
 
 
+# Claims about tissue or nuclei this project analysed must name a public accession in the same record. Without
+# one, a reader cannot tell whose tissue it is, so the record is withheld (fail closed), counted by its own reason.
+# A PROPOSED test on archived tissue in general is not a claim of holding tissue and is not caught here.
+TISSUE_CLAIM = re.compile(
+    r"\bour (own )?(genotyped )?(tumou?r )?(nuclei|dataset|tissue|samples?|specimens?|resections?|cohort)\b"
+    r"|\bchr3-(loss|intact)\b[^.]{0,40}\b(clone|nuclei)\b|\bthe (banked|archived) (hb )?(block|tissue|specimen)\b"
+    r"|\bour (archived|banked) ", re.I)
+PUBLIC_ACCESSION = re.compile(r"\b(GSE\d{4,}|E-MTAB-\d+|PXD\d{5,}|SRP\d{5,}|PRJNA\d+|EGAS\d+|phs\d{6})\b", re.I)
+TISSUE_REASON = "claims tissue or nuclei data without naming a public source"
+
+
+def unsourced_tissue_claim(text):
+    return bool(TISSUE_CLAIM.search(text or "")) and not PUBLIC_ACCESSION.search(text or "")
+
+
 def superseded_ids(raw_findings):
     """ops ids named by any finding's "supersedes" key (int, numeric string, or a list of them). Read from every
     row, reviewed or not: an unreviewed correction still withdraws the text it corrects."""
@@ -213,6 +228,9 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
             if is_personal(record_text(row, cfg["row_fields"]), withhold):
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "row_text"})
+            elif unsourced_tissue_claim(record_text(row, cfg["row_fields"])):
+                entry["status"] = "withheld"
+                withheld.append({"board": board, "rank": rk["rank"], "kind": "tissue_unsourced"})
             else:
                 entry["row"], entry["status"] = row, "exported"
         boards.setdefault(board, []).append(entry)
@@ -220,7 +238,7 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     unranked = sorted(f"{r['board']}" for r in rows if (r["board"], r["k"]) not in ranked)
 
     findings, skipped = [], {"unparseable": 0, "withheld": 0, "withheld_by_review": 0, "awaiting_review": 0,
-                             "superseded": 0, "review_classes": {}}
+                             "superseded": 0, "tissue_unsourced": 0, "review_classes": {}}
     # A finding the withhold rule catches can be released only by an explicit (ops_id, sha256) entry: any later
     # change to its source text changes the sha and re-locks it. The abort gate still scans every output byte.
     released = {(int(x["ops_id"]), x["sha256"]) for x in cfg.get("release_findings", [])}
@@ -255,6 +273,9 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
         if is_personal(record_text(rec, cfg["finding_fields"]), withhold) and \
                 (f["ops_id"], f.get("sha")) not in released:
             skipped["withheld"] += 1
+            continue
+        if unsourced_tissue_claim(record_text(rec, cfg["finding_fields"])):
+            skipped["tissue_unsourced"] += 1
             continue
         findings.append(rec)
     return boards, withheld, unranked, findings, skipped
@@ -364,7 +385,8 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
            f"review; text that was rewritten in that pass is published in its reviewed form. "
            f"Not exported: {skipped['superseded']} superseded by a later correction, "
            f"{skipped['withheld_by_review']} withheld at review, {skipped['awaiting_review']} awaiting "
-           f"review, {skipped['withheld']} withheld by the privacy rule, {skipped['unparseable']} whose source record "
+           f"review, {skipped['withheld']} withheld by the privacy rule, {skipped['tissue_unsourced']} that "
+           f"{TISSUE_REASON}, {skipped['unparseable']} whose source record "
            f"could not be parsed.\n"]
     fcsv = io.StringIO()
     fw = csv.writer(fcsv, lineterminator="\n")
@@ -391,16 +413,21 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
 
     # withheld manifest: AGGREGATE COUNTS PER BOARD ONLY - never a rank, position, key or name
     wl = [provenance(run, snap), "# Not in this export\n",
-          "Some records exist in the source but are not exported because they reference a person. This file "
-          "gives counts only; it never says which records.\n", "| Board | Entries not exported |", "|---|---|"]
+          "Some records exist in the source but are not exported: they reference a person, or they rest on tissue "
+          "or nuclei data whose public source the record does not name. This file gives counts only; it never says "
+          "which records.\n", "| Board | Entries not exported |", "|---|---|"]
     per = {}
     for x in withheld:
         per[x["board"]] = per.get(x["board"], 0) + 1
     wl += [f"| {b.upper()} | {per.get(b, 0)} |" for b in cfg["boards"]]
+    nt = sum(x["kind"] == "tissue_unsourced" for x in withheld)
+    wl += ["", f"Of these board entries, {nt} {'is' if nt == 1 else 'are'} withheld because the row {TISSUE_REASON}; "
+               f"the rest reference a person."]
     nf = (skipped["withheld_by_review"] + skipped["awaiting_review"] + skipped["withheld"] + skipped["unparseable"]
-          + skipped["superseded"])
+          + skipped["superseded"] + skipped["tissue_unsourced"])
     wl += ["", f"Findings not exported: {nf} (superseded by a later correction {skipped['superseded']}, withheld at review {skipped['withheld_by_review']}, awaiting review "
-               f"{skipped['awaiting_review']}, privacy rule {skipped['withheld']}, unparseable "
+               f"{skipped['awaiting_review']}, privacy rule {skipped['withheld']}, {TISSUE_REASON} "
+               f"{skipped['tissue_unsourced']}, unparseable "
                f"{skipped['unparseable']})."]
     if skipped["review_classes"]:
         wl += ["", "| Withheld at review, by reason | Findings |", "|---|---|"]

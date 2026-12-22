@@ -271,3 +271,45 @@ WITHDRAWN: omega-3 carries no bleeding signal. Atrial fibrillation is the real c
 
 ## 2026-12-22 | finding b7-protein-supplements-evidence-tier | Corrected
 Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch (ids: 39986175; source pdo_ops_log 321580; logged by export run 343699)
+
+## 2026-12-13 | finding hb-senescence-premise-split | Corrected
+No baseline senescence signal in HB tumour cells, and the one apparent exception was a depth artefact (ids: none; source pdo_ops_log 320028; logged by export run 343757)
+
+## 2026-12-14 | finding hb-cyst-wall-hif-quiet-qualified | Caveat
+Peritumoral HB brain vs normal cerebellum: inconclusive, not refuted (ids: none; source pdo_ops_log 320040; logged by export run 343757)
+
+## 2026-12-15 | finding zonisamide-b3-wrong-isoform | Corrected
+Zonisamide stays on B3: the isoform read is sound, but blind-to-our-carbonic-anhydrase was not, and the row was kept (ids: 16039848, 41762700; source pdo_ops_log 320322; logged by export run 343757)
+
+## 2026-12-16 | finding hb-sra-endothelium-16403-cells | Corrected
+The hidden SRA hemangioblastoma gives about 15,800 endothelial cells, and the first pass of it had to be redone (ids: none; source pdo_ops_log 320378; logged by export run 343757)
+
+## 2026-12-16 | finding hb-sleeve-survives-falsification | Corrected
+Nidogen-1 withdrawn and reversed; the remnant lane cannot rest on a broad matrix signature (ids: none; source pdo_ops_log 320380; logged by export run 343757)
+
+## 2026-12-16 | finding hb-b3-zonisamide-animal-label | Corrected
+B3 zonisamide relabelled from 'animal' to 'mechanistic-only' - APPLIED (ids: 36052737, 26252502; source pdo_ops_log 320446; logged by export run 343757)
+
+## 2026-12-17 | finding sweep-age-not-the-driver | Corrected
+Publication age is NOT why the back-catalogue sweep stopped yielding - I told the programme lead it was, and that was wrong (ids: none; source pdo_ops_log 336257; logged by export run 343757)
+
+## 2026-12-21 | finding b4-tocilizumab-wrong-drug | Corrected
+The tocilizumab kill is withdrawn, and the load-bearing error was ours rather than the sourcing path's (ids: 43157602, 36624478; source pdo_ops_log 320702; logged by export run 343757)
+
+## 2026-12-21 | finding b3-orphaned-detail-key-atorvastatin | Corrected
+Renaming an agent silently orphaned its approved gate text, and the board rendered on as if nothing happened (ids: none; source pdo_ops_log 320788; logged by export run 343757)
+
+## 2026-12-21 | finding board-renderer-truncates-why-2630 | Corrected
+RETRACTED: the renderer does NOT truncate row text. It LAGS, and a render read too soon looks exactly like a cut (ids: none; source pdo_ops_log 320806; logged by export run 343757)
+
+## 2026-12-21 | finding b5-vet-gb2064-dead-and-mismatched | Corrected
+GB2064 is unobtainable and unadvanced, not discontinued - and it is the wrong enzyme either way (ids: none; source pdo_ops_log 320808; logged by export run 343757)
+
+## 2026-12-21 | finding board-row-text-truncation-per-field | Corrected
+The per-field truncation limit does not exist - retracted and re-measured (ids: none; source pdo_ops_log 320818; logged by export run 343757)
+
+## 2026-12-21 | finding vet-demotions-decided-never-executed | Corrected
+Eight demotions were decided today, written into the note field, and never applied to a rank (ids: none; source pdo_ops_log 342051; logged by export run 343757)
+
+## 2026-12-22 | finding b5-vet-stranded-prohibitions-and-a-private-detail | Corrected
+Five prohibitions and eight programme-lead approvals were stranded in the field that goes dark, and one row carried a private detail (ids: 21382346; source pdo_ops_log 321038; logged by export run 343757)

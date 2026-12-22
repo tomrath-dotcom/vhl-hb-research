@@ -17,8 +17,8 @@ rows = [{"board": "b1", "k": "drug a", "name": "Drug A", "level_label": "human-V
         {"board": "b1", "k": "drug b", "name": "Drug B", "level_label": "animal", "form": "oral",
          "why": "The owner approved this on his say.", "test": "", "ids": [], "updated_at": "2026-12-22"}]
 finds = [{"ops_id": 9, "at": "2026-12-21T00:00:00", "detail": json.dumps({"id": "f1", "date": "2026-12-21",
-          "verdict": "Corrected", "line": "L", "title": "WITHDRAWN: x", "text": "A corrected claim (12345678).", "secret": "XQZUNLISTED"}) + " [trailing]"},
-         {"ops_id": 10, "at": "2026-12-21T01:00:00", "detail": "not json"}]
+          "verdict": "Corrected", "line": "L", "title": "WITHDRAWN: x", "text": "A corrected claim (12345678).", "secret": "XQZUNLISTED"}) + " [trailing]", "review": "publish_unchanged"},
+         {"ops_id": 10, "at": "2026-12-21T01:00:00", "detail": "not json", "review": "publish_unchanged"}]
 
 with tempfile.NamedTemporaryFile("w", delete=False) as f:
     f.write(TERMS)
@@ -141,4 +141,28 @@ for name in ("README.md", "INDEX.md", "llms.txt"):
 bundle13 = ex.bundle({**out13, **{k: v for k, v in fm13.items() if not k.startswith("export-code/")}})
 assert "RESEARCH CANDIDATES, NOT CLINICAL ADVICE" in bundle13
 assert bundle13.count(ex.NO_TEXT_LINE) >= no_text
-print("ALL 14 TESTS PASSED")
+# 15 findings: reviewed text replaces source text; withheld-at-review and unreviewed findings never export (fail closed)
+def fd(i, txt, review, **o):
+    return dict({"ops_id": i, "at": f"2026-12-20T0{i % 10}:00:00", "review": review,
+                 "detail": json.dumps({"id": f"g{i}", "date": "2026-12-20", "verdict": "V", "line": "L",
+                                       "title": f"T{i}", "text": txt})}, **o)
+finds15 = [fd(21, "ORIGTOKENAAA stays out.", "publish_with_overrides", o_text="Reviewed claim REVTOKENBBB.", o_title="New title"),
+           fd(22, "WITHHELDTOKENCCC.", "withhold", wclass="single_person_data"),
+           fd(25, "UNPARSETOKENFFF.", "withhold", wclass="unparseable_source"),
+           fd(23, "UNREVIEWEDTOKENDDD.", None),
+           fd(24, "Plain claim KEEPTOKENEEE.", "publish_unchanged")]
+b15, w15, u15, fi15, sk15 = ex.classify(cfg, snap, ranks, rows, finds15, withhold)
+assert sk15["withheld_by_review"] == 1 and sk15["awaiting_review"] == 1 and sk15["unparseable"] == 1 and len(fi15) == 2, sk15
+out15, _ = ex.render(cfg, {"id": 9, "at": "x"}, snap, b15, w15, u15, fi15, sk15, None, {})
+out15["llms-full.txt"] = ex.bundle(out15)
+pub = {k: v for k, v in out15.items() if not k.startswith("export-code/")}
+for tok in ("ORIGTOKENAAA", "WITHHELDTOKENCCC", "UNREVIEWEDTOKENDDD", "UNPARSETOKENFFF", "g22", "g25"):
+    assert not any(tok in v for v in pub.values()), tok
+assert "REVTOKENBBB" in pub["findings/deep-dives.md"] and "KEEPTOKENEEE" in pub["findings/deep-dives.md"]
+assert "New title" in pub["findings/deep-dives.md"]
+assert "withheld at review 1, awaiting review 1, privacy rule 0, unparseable 1" in pub["WITHHELD.md"], pub["WITHHELD.md"]
+assert "| data about an individual | 1 |" in pub["WITHHELD.md"] and "single_person_data" not in pub["WITHHELD.md"]
+fsql = [q for q in seen_sql if "pdo_public_finding_overrides" in q][0]
+assert all(c not in fsql for c in ("reason", "edits", "review_ref")), fsql
+assert "superseded_at is null" in fsql and "sha256" in fsql
+print("ALL 15 TESTS PASSED")

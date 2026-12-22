@@ -111,6 +111,15 @@ def psql_json(db, sql):
     return json.loads(txt) if txt else None
 
 
+REVIEW_PUBLISH = ("publish_unchanged", "publish_with_overrides")
+# Public wording for the review layer's withhold classes. Counts only, never ids.
+WITHHOLD_CLASS_LABELS = {
+    "permanent_third_party_confidential": "confidential third-party material",
+    "excluded_by_design_b6": "belongs to a board not included in this repository",
+    "single_person_data": "data about an individual",
+}
+
+
 def lenient_json(text):
     """Some pdo_ops_log.detail values carry appended text after the JSON object."""
     try:
@@ -142,9 +151,20 @@ def fetch(cfg):
         select coalesce(json_agg(r), '[]') from (select {cols} from pdo_brief_board_rows
         where board = any(array{boards!r}::text[])) r""")
     rows = [{k: r.get(k) for k in cfg["row_fields"]} for r in rows]   # belt and braces: nothing else survives
+    # Findings come from the CLOUD copy (refresh_public_sources.sh), joined to the reviewed override layer on
+    # ops_id + sha256(detail). No current review row for that exact text = not exported (fail closed).
+    # Only the override columns the public text needs are selected: never reason, edits or review_ref.
     raw_findings = psql_json(db, """
-        select coalesce(json_agg(json_build_object('ops_id', id, 'at', at, 'detail', detail)
-               order by at, id), '[]') from pdo_ops_log where kind = 'deep_dive_finding'""")
+        select coalesce(json_agg(json_build_object('ops_id', f.id, 'at', f.at, 'detail', f.detail,
+               'review', o.action, 'wclass', o.withhold_class,
+               'o_title', o.title, 'o_line', o.line, 'o_text', o.body_text)
+               order by f.at, f.id), '[]')
+        from pdo_public_findings_source f
+        left join lateral (select action, withhold_class, title, line, body_text from pdo_public_finding_overrides o
+                           where o.ops_id = f.id and o.superseded_at is null
+                             and o.source_sha256 = encode(sha256(convert_to(f.detail, 'UTF8')), 'hex')
+                           order by o.reviewed_at desc limit 1) o on true
+        where f.kind = 'deep_dive_finding'""")
     return snap, ranks, rows, raw_findings
 
 
@@ -179,13 +199,29 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     ranked = {(b, e["key"]) for b, es in boards.items() for e in es}
     unranked = sorted(f"{r['board']}" for r in rows if (r["board"], r["k"]) not in ranked)
 
-    findings, skipped = [], {"unparseable": 0, "withheld": 0}
+    findings, skipped = [], {"unparseable": 0, "withheld": 0, "withheld_by_review": 0, "awaiting_review": 0,
+                             "review_classes": {}}
     for f in raw_findings:
+        review = f.get("review")
+        if review == "withhold" and f.get("wclass") == "unparseable_source":
+            skipped["unparseable"] += 1          # counted as unparseable, never folded into a withheld count
+            continue
+        if review not in REVIEW_PUBLISH:
+            if review == "withhold":
+                skipped["withheld_by_review"] += 1
+                lab = WITHHOLD_CLASS_LABELS.get(f.get("wclass"), "other reason")
+                skipped["review_classes"][lab] = skipped["review_classes"].get(lab, 0) + 1
+            else:
+                skipped["awaiting_review"] += 1
+            continue
         d = lenient_json(f["detail"] or "")
         if d is None:
             skipped["unparseable"] += 1
             continue
         rec = {k: d.get(k) for k in cfg["finding_fields"]}
+        for fld, ofld in (("title", "o_title"), ("line", "o_line"), ("text", "o_text")):
+            if f.get(ofld) is not None:
+                rec[fld] = f[ofld]
         rec["ops_id"], rec["at"] = f["ops_id"], f["at"]
         if is_personal(record_text(rec, cfg["finding_fields"]), withhold):
             skipped["withheld"] += 1
@@ -292,10 +328,13 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     files["boards/claims.csv"] = claims.getvalue()
 
     # findings: newest first, full text, one file
-    fmd = [provenance(run, snap, " | findings: pdo_ops_log kind deep_dive_finding"),
+    fmd = [provenance(run, snap, " | findings: pdo_ops_log kind deep_dive_finding, reviewed text"),
            "# Deep-dive findings\n",
-           f"{len(findings)} findings exported, newest first; {skipped['withheld']} withheld by the privacy rule, "
-           f"{skipped['unparseable']} not exported because their source record could not be parsed.\n"]
+           f"{len(findings)} findings exported, newest first. Every exported finding passed a human-reviewed "
+           f"depersonalisation pass; text that was rewritten in that pass is published in its reviewed form. "
+           f"Not exported: {skipped['withheld_by_review']} withheld at review, {skipped['awaiting_review']} awaiting "
+           f"review, {skipped['withheld']} withheld by the privacy rule, {skipped['unparseable']} whose source record "
+           f"could not be parsed.\n"]
     fcsv = io.StringIO()
     fw = csv.writer(fcsv, lineterminator="\n")
     fw.writerow(["date", "finding_id", "verdict", "line", "title", "ids", "source_ops_id", "export_run"])
@@ -327,7 +366,14 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     for x in withheld:
         per[x["board"]] = per.get(x["board"], 0) + 1
     wl += [f"| {b.upper()} | {per.get(b, 0)} |" for b in cfg["boards"]]
-    wl += ["", f"Findings not exported: {skipped['withheld'] + skipped['unparseable']}.", "",
+    nf = skipped["withheld_by_review"] + skipped["awaiting_review"] + skipped["withheld"] + skipped["unparseable"]
+    wl += ["", f"Findings not exported: {nf} (withheld at review {skipped['withheld_by_review']}, awaiting review "
+               f"{skipped['awaiting_review']}, privacy rule {skipped['withheld']}, unparseable "
+               f"{skipped['unparseable']})."]
+    if skipped["review_classes"]:
+        wl += ["", "| Withheld at review, by reason | Findings |", "|---|---|"]
+        wl += [f"| {lab} | {n} |" for lab, n in sorted(skipped["review_classes"].items())]
+    wl += ["",
            "One board in the source is not included in this repository at all."]
     files["WITHHELD.md"] = "\n".join(wl) + "\n"
 
@@ -611,7 +657,7 @@ def main():
         manifest = {"export_run": run, "source_snapshot": snap, "canary": canary,
                     "sources": {"boards": "pdo.public.pdo_brief_board_rows (allow-listed columns: "
                                 + ", ".join(cfg["row_fields"]) + ") ordered by pdo_ops_log kind cso_repurposing_2_0; sequence numbers are not ranks",
-                                "findings": "pdo.public.pdo_ops_log kind deep_dive_finding (allow-listed keys: "
+                                "findings": "cloud pdo_ops_log kind deep_dive_finding, published only where a current human review row matches the exact text (sha256), in its reviewed form (allow-listed keys: "
                                 + ", ".join(cfg["finding_fields"]) + ")"},
                     "counts": {"withheld": len(w), "findings": len(f), "findings_skipped": s,
                                "unranked_rows_not_exported": len(u)},

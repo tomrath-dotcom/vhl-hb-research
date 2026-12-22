@@ -121,6 +121,22 @@ WITHHOLD_CLASS_LABELS = {
 }
 
 
+def superseded_ids(raw_findings):
+    """ops ids named by any finding's "supersedes" key (int, numeric string, or a list of them). Read from every
+    row, reviewed or not: an unreviewed correction still withdraws the text it corrects."""
+    out = set()
+    for f in raw_findings:
+        d = lenient_json(f.get("detail") or "") or {}
+        v = d.get("supersedes")
+        for x in (v if isinstance(v, list) else [v]):
+            try:
+                if x is not None and str(x).strip() != "":
+                    out.add(int(str(x).strip()))
+            except ValueError:
+                pass
+    return out
+
+
 def lenient_json(text):
     """Some pdo_ops_log.detail values carry appended text after the JSON object."""
     try:
@@ -191,7 +207,9 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
         if is_personal(record_text(rk, ("agent", "level")), withhold):
             entry.update(agent=None, level="", status="withheld")
             withheld.append({"board": board, "rank": rk["rank"], "kind": "rank_entry"})
-        elif row is not None:
+        elif row is not None and ((row.get("why") or "").strip() or (row.get("test") or "").strip()):
+            # Only why/test count as an assessment. A row with neither (e.g. one carrying only approval
+            # provenance, which is never exported) is a textless position and gets the NO ASSESSMENT line.
             if is_personal(record_text(row, cfg["row_fields"]), withhold):
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "row_text"})
@@ -202,11 +220,17 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     unranked = sorted(f"{r['board']}" for r in rows if (r["board"], r["k"]) not in ranked)
 
     findings, skipped = [], {"unparseable": 0, "withheld": 0, "withheld_by_review": 0, "awaiting_review": 0,
-                             "review_classes": {}}
+                             "superseded": 0, "review_classes": {}}
     # A finding the withhold rule catches can be released only by an explicit (ops_id, sha256) entry: any later
     # change to its source text changes the sha and re-locks it. The abort gate still scans every output byte.
     released = {(int(x["ops_id"]), x["sha256"]) for x in cfg.get("release_findings", [])}
+    superseded = superseded_ids(raw_findings)
     for f in raw_findings:
+        if f["ops_id"] in superseded:
+            # A later row corrects this one. Never publish the corrected text, whatever its own review says;
+            # the newer row publishes only once it has its own review row (fail closed).
+            skipped["superseded"] += 1
+            continue
         review = f.get("review")
         if review == "withhold" and f.get("wclass") == "unparseable_source":
             skipped["unparseable"] += 1          # counted as unparseable, never folded into a withheld count
@@ -338,7 +362,8 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
            "# Deep-dive findings\n",
            f"{len(findings)} findings exported, newest first. Every exported finding passed a depersonalisation "
            f"review; text that was rewritten in that pass is published in its reviewed form. "
-           f"Not exported: {skipped['withheld_by_review']} withheld at review, {skipped['awaiting_review']} awaiting "
+           f"Not exported: {skipped['superseded']} superseded by a later correction, "
+           f"{skipped['withheld_by_review']} withheld at review, {skipped['awaiting_review']} awaiting "
            f"review, {skipped['withheld']} withheld by the privacy rule, {skipped['unparseable']} whose source record "
            f"could not be parsed.\n"]
     fcsv = io.StringIO()
@@ -372,8 +397,9 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     for x in withheld:
         per[x["board"]] = per.get(x["board"], 0) + 1
     wl += [f"| {b.upper()} | {per.get(b, 0)} |" for b in cfg["boards"]]
-    nf = skipped["withheld_by_review"] + skipped["awaiting_review"] + skipped["withheld"] + skipped["unparseable"]
-    wl += ["", f"Findings not exported: {nf} (withheld at review {skipped['withheld_by_review']}, awaiting review "
+    nf = (skipped["withheld_by_review"] + skipped["awaiting_review"] + skipped["withheld"] + skipped["unparseable"]
+          + skipped["superseded"])
+    wl += ["", f"Findings not exported: {nf} (superseded by a later correction {skipped['superseded']}, withheld at review {skipped['withheld_by_review']}, awaiting review "
                f"{skipped['awaiting_review']}, privacy rule {skipped['withheld']}, unparseable "
                f"{skipped['unparseable']})."]
     if skipped["review_classes"]:

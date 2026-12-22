@@ -313,3 +313,78 @@ Eight demotions were decided today, written into the note field, and never appli
 
 ## 2026-12-22 | finding b5-vet-stranded-prohibitions-and-a-private-detail | Corrected
 Five prohibitions and eight programme-lead approvals were stranded in the field that goes dark, and one row carried a private detail (ids: 21382346; source pdo_ops_log 321038; logged by export run 343757)
+
+## 2026-12-22 | B4 | Belzutifan + vorinostat (missense only)
+row text changed; sequence 1 -> 3 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B4 | Boswellia serrata (GRAS), gated on the probe
+row text changed; sequence 2 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B4 | Tocilizumab (CRP-high stratum only)
+row text changed; sequence 3 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B4 | Acetazolamide
+row text changed; sequence 4 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B4 | LOX / LOXL2 inhibition (GB2064, or LXG6403) as an indirect HIF-2 destabiliser - GATED
+row text changed; sequence 5 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B4 | Ruxolitinib
+row text changed; sequence 6 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+row text changed; sequence 7 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B4 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use
+row text changed; sequence 8 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 9 -> 13 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B4 | Dasatinib + quercetin
+row text changed; sequence 10 -> 14 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B5 | Propranolol
+sequence 1 -> 2 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B5 | Boswellia serrata (GRAS)
+row text changed; sequence 2 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B5 | Celecoxib (COX-2 selective)
+sequence 3 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B5 | Vorinostat
+sequence 4 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B5 | Melatonin (dietary)
+row text changed; sequence 5 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B5 | Tocilizumab
+row text changed; sequence 6 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B5 | Acetazolamide
+sequence 7 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B7 | ferric derisomaltose (iron isomaltoside), IV
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B7 | cholecalciferol (vitamin D3)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B7 | desloratadine (loratadine same claim)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B7 | ascorbic acid (vitamin C), ordinary oral doses
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B7 | omega-3 fatty acids (EPA and DHA; fish oil, icosapent ethyl)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B7 | fenofibrate
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B7 | melatonin
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)
+
+## 2026-12-22 | B7 | protein and amino-acid supplements, including leucine/HMB and glutamine
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343789)

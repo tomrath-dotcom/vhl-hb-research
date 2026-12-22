@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343763 at 2026-12-22T13:21:49.09192-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343789 at 2026-12-22T13:32:47.177573-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # Not in this export
 
@@ -9,11 +9,11 @@ Some records exist in the source but are not exported because they reference a p
 | B1 | 7 |
 | B2 | 2 |
 | B3 | 6 |
-| B4 | 6 |
-| B5 | 10 |
+| B4 | 2 |
+| B5 | 3 |
 | B7 | 2 |
 
-Findings not exported: 22 (withheld at review 19, awaiting review 0, privacy rule 0, unparseable 3).
+Findings not exported: 22 (superseded by a later correction 0, withheld at review 19, awaiting review 0, privacy rule 0, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|

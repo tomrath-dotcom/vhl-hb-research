@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343763 at 2026-12-22T13:21:49.09192-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: pdo_ops_log kind deep_dive_finding, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343789 at 2026-12-22T13:32:47.177573-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: pdo_ops_log kind deep_dive_finding, reviewed text -->
 
 # Deep-dive findings
 
-320 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 19 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 3 whose source record could not be parsed.
+320 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 0 superseded by a later correction, 19 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 

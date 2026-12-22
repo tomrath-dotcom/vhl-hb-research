@@ -160,7 +160,7 @@ for tok in ("ORIGTOKENAAA", "WITHHELDTOKENCCC", "UNREVIEWEDTOKENDDD", "UNPARSETO
     assert not any(tok in v for v in pub.values()), tok
 assert "REVTOKENBBB" in pub["findings/deep-dives.md"] and "KEEPTOKENEEE" in pub["findings/deep-dives.md"]
 assert "New title" in pub["findings/deep-dives.md"]
-assert "withheld at review 1, awaiting review 1, privacy rule 0, unparseable 1" in pub["WITHHELD.md"], pub["WITHHELD.md"]
+assert "superseded by a later correction 0, withheld at review 1, awaiting review 1, privacy rule 0, unparseable 1" in pub["WITHHELD.md"], pub["WITHHELD.md"]
 assert "| data about an individual | 1 |" in pub["WITHHELD.md"] and "single_person_data" not in pub["WITHHELD.md"]
 fsql = [q for q in seen_sql if "pdo_public_finding_overrides" in q][0]
 assert all(c not in fsql for c in ("reason", "edits", "review_ref")), fsql
@@ -172,4 +172,23 @@ b16, w16, u16, fi16, sk16 = ex.classify(cfg16, snap, ranks, rows, f16, withhold)
 assert [x["ops_id"] for x in fi16] == [31] and sk16["withheld"] == 1, (fi16, sk16)
 b16, w16, u16, fi16, sk16 = ex.classify(cfg, snap, ranks, rows, f16, withhold)
 assert fi16 == [] and sk16["withheld"] == 2
-print("ALL 16 TESTS PASSED")
+# 17 a row with no why and no test is a textless position, whatever else it carries
+rows17 = [dict(rows[0], why="", test="  ")] + rows[1:]
+b17, w17, u17, fi17, sk17 = ex.classify(cfg, snap, ranks, rows17, finds, withhold)
+e17 = [e for e in b17["b1"] if e["rank"] == 1][0]
+assert e17["row"] is None and e17["status"] == "no_text", e17
+out17, _ = ex.render(cfg, {"id": 10, "at": "x"}, snap, b17, w17, u17, fi17, sk17, None, {})
+assert ex.NO_TEXT_LINE in out17["boards/b1.md"]
+# 18 a finding superseded by a newer row never publishes; the newer row publishes only once reviewed
+def fds(i, txt, review, sup=None):
+    d = {"id": "slug-x", "date": "2026-12-22", "verdict": "Corrected", "line": "L", "title": f"T{i}", "text": txt}
+    if sup is not None: d = {"id": "slug-x", "supersedes": sup, **{k: v for k, v in d.items() if k != "id"}}
+    return {"ops_id": i, "at": f"2026-12-22T0{i % 10}:00:00", "review": review, "detail": json.dumps(d)}
+old18, new18 = fds(41, "OLDWRONGTOKEN.", "publish_unchanged"), fds(42, "NEWRIGHTTOKEN.", None, sup=41)
+_, _, _, fi18, sk18 = ex.classify(cfg, snap, ranks, rows, [old18, new18], withhold)
+assert fi18 == [] and sk18["superseded"] == 1 and sk18["awaiting_review"] == 1, sk18
+_, _, _, fi18, sk18 = ex.classify(cfg, snap, ranks, rows, [old18, dict(new18, review="publish_unchanged")], withhold)
+assert [x["ops_id"] for x in fi18] == [42] and sk18["superseded"] == 1, sk18
+_, _, _, fi18, sk18 = ex.classify(cfg, snap, ranks, rows, [old18, fds(43, "X.", None, sup=["41"])], withhold)
+assert sk18["superseded"] == 1 and fi18 == []
+print("ALL 18 TESTS PASSED")

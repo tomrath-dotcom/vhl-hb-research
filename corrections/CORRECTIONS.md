@@ -1000,3 +1000,24 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B7 | fenofibrate
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B4 | Belzutifan + vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344095)
+
+## 2026-12-22 | B4 | Acetazolamide
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344095)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344095)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344095)
+
+## 2026-12-22 | B4 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use
+row text changed; sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344095)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 9 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344095)
+
+## 2026-12-22 | B5 | Dexamethasone (bridging only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344095)

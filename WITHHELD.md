@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344095 at 2026-12-22T15:51:29.1579-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # Not in this export
 
@@ -9,7 +9,7 @@ Some records exist in the source but are not exported: they reference a person, 
 | B1 | 7 |
 | B2 | 8 |
 | B3 | 13 |
-| B4 | 7 |
+| B4 | 6 |
 | B5 | 2 |
 | B7 | 0 |
 

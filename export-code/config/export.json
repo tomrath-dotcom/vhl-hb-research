@@ -1,144 +1,182 @@
 {
- "db": "pdo",
- "boards": {
-  "b1": "B1",
-  "b2": "B2",
-  "b3": "B3",
-  "b4": "B4",
-  "b5": "B5",
-  "b7": "B7"
- },
- "excluded_boards_note": "b6 is excluded by design: it is scoped to a single lesion type and is not public material.",
- "board_titles": {
-  "b1": "Overall VHL treatment and prevention",
-  "b2": "Hemangioblastoma of the brain and spine",
-  "b3": "Solid hemangioblastoma that persists or grows on belzutifan",
-  "b4": "The remodelled hemangioblastoma after belzutifan",
-  "b5": "Cyst and oedema in belzutifan-naive lesions",
-  "b7": "Add-ons to belzutifan, risk against reward"
- },
- "row_fields": [
-  "board",
-  "k",
-  "name",
-  "level_label",
-  "form",
-  "why",
-  "test",
-  "ids",
-  "updated_at"
- ],
- "finding_fields": [
-  "id",
-  "date",
-  "verdict",
-  "line",
-  "title",
-  "text"
- ],
- "private_terms_path": "~/DrVon/private/public_export_terms.txt",
- "repo_dir": "~/DrVon/public-export/repo",
- "state_dir": "~/DrVon/public-export/state",
- "backup_dir": "~/DrVon/backups/public-export",
- "site_title": "VHL and Hemangioblastoma Research Commons",
- "summary": "Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.",
- "push": true,
- "release_findings": [
-  {
-   "ops_id": 320278,
-   "sha256": "b7e3cc622c6bf82236a0cdff37638e9542e3e74fca8f2d3534180700c8cced4a",
-   "why": "pronoun refers to a published research group; signed clean by review and coordinator 12-22"
+  "db": "pdo",
+  "boards": {
+    "b1": "B1",
+    "b2": "B2",
+    "b3": "B3",
+    "b4": "B4",
+    "b5": "B5",
+    "b7": "B7"
   },
-  {
-   "ops_id": 320668,
-   "sha256": "37a7458ca10fc2755c47e3e46497720276eb271f074af6e471a1e425996be0ec",
-   "why": "each patient own repeatability coefficient in a trial design; signed clean 12-22"
-  }
- ],
- "hold_rows": [
-  {
-   "board": "b4",
-   "k": "acetazolamide",
-   "why": "MKI67 figure source unpinned; second table satisfies the pattern (B4/5/7 thread ops 321726)"
+  "excluded_boards_note": "b6 is excluded by design: it is scoped to a single lesion type and is not public material.",
+  "board_titles": {
+    "b1": "Overall VHL treatment and prevention",
+    "b2": "Hemangioblastoma of the brain and spine",
+    "b3": "Solid hemangioblastoma that persists or grows on belzutifan",
+    "b4": "The remodelled hemangioblastoma after belzutifan",
+    "b5": "Cyst and oedema in belzutifan-naive lesions",
+    "b7": "Add-ons to belzutifan, risk against reward"
   },
-  {
-   "board": "b4",
-   "k": "tocilizumab",
-   "why": "7.1 pct from j3 table, depth not saved; pending reconcile (ops 321726)"
-  },
-  {
-   "board": "b3",
-   "k": "belzutifan + tocilizumab",
-   "why": "an archived HB cyst-fluid sample - specific sample, provenance unestablished"
-  },
-  {
-   "board": "b2",
-   "k": "cabozantinib",
-   "why": "why states authors do not rest it on temporal correlation; 42111285 contradicts (B1-B3 thread)"
-  },
-  {
-   "board": "b3",
-   "k": "belzutifan + pembrolizumab",
-   "why": "the archived HB panel - a specific holding, provenance unestablished"
-  }
- ],
- "unpinned_tables": [
-  "two_clone_de_depthmatched.tsv"
- ],
- "release_rows": [
-  {
-   "board": "b1",
-   "k": "vorinostat",
-   "sha256": "d7965d7139579ccf5c4d3c831b195872d50c71109e49b617dab5010758c328eb",
-   "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
-  },
-  {
-   "board": "b2",
-   "k": "177lu-dotatate",
-   "sha256": "2ff1bf67376f7cf441e67eef03e6eff1c9c65c25060e28cd0ba1dfded9953681",
-   "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
-  },
-  {
-   "board": "b1",
-   "k": "belzutifan + lenvatinib",
-   "sha256": "4f30d90fc750844200945e9fa75d6a4b72a7b4134f1c3199d25c4488777aacd5",
-   "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
-  },
-  {
-   "board": "b1",
-   "k": "everolimus",
-   "sha256": "3572df05c7eafc2a4e85ec813722ad2e3c5fb4ffea05711f87476809e80c83d8",
-   "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
-  },
-  {
-   "board": "b3",
-   "k": "belzutifan + lenvatinib",
-   "sha256": "54d231cb12360c93e19e315a82363607ab16c322ae2b19c9b2a9a8f3202085c7",
-   "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
-  },
-  {
-   "board": "b5",
-   "k": "belzutifan",
-   "sha256": "c5b859b16f3191c98f599668283f55a67344f4da88e387cc6499102417c19dfe",
-   "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
-  },
-  {
-   "board": "b7",
-   "k": "zinc",
-   "sha256": "b247c3a9af8a78b0c51b9ae8e22d45e45b2e68298891fd24a0bc9a8f14844a7a",
-   "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
-  },
-  {
-   "board": "b7",
-   "k": "dorzolamide",
-   "sha256": "3e2086099265850fc445f7432626ea82b22fb216127064c924ddd237e2e96c9f",
-   "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
-  },
-  {
-   "board": "b3",
-   "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated",
-   "sha256": "49df1fb4c513ffee83270c8449f98a9a58768da42e332aeba11e74c71ac2b2d4",
-   "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
-  }
- ]
+  "row_fields": [
+    "board",
+    "k",
+    "name",
+    "level_label",
+    "form",
+    "why",
+    "test",
+    "ids",
+    "updated_at"
+  ],
+  "finding_fields": [
+    "id",
+    "date",
+    "verdict",
+    "line",
+    "title",
+    "text"
+  ],
+  "private_terms_path": "~/DrVon/private/public_export_terms.txt",
+  "repo_dir": "~/DrVon/public-export/repo",
+  "state_dir": "~/DrVon/public-export/state",
+  "backup_dir": "~/DrVon/backups/public-export",
+  "site_title": "VHL and Hemangioblastoma Research Commons",
+  "summary": "Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.",
+  "push": true,
+  "release_findings": [
+    {
+      "ops_id": 320278,
+      "sha256": "b7e3cc622c6bf82236a0cdff37638e9542e3e74fca8f2d3534180700c8cced4a",
+      "why": "pronoun refers to a published research group; signed clean by review and coordinator 12-22"
+    },
+    {
+      "ops_id": 320668,
+      "sha256": "37a7458ca10fc2755c47e3e46497720276eb271f074af6e471a1e425996be0ec",
+      "why": "each patient own repeatability coefficient in a trial design; signed clean 12-22"
+    }
+  ],
+  "hold_rows": [
+    {
+      "board": "b3",
+      "k": "belzutifan + tocilizumab",
+      "why": "an archived HB cyst-fluid sample - specific sample, provenance unestablished"
+    },
+    {
+      "board": "b2",
+      "k": "cabozantinib",
+      "why": "why states authors do not rest it on temporal correlation; 42111285 contradicts (B1-B3 thread)"
+    },
+    {
+      "board": "b3",
+      "k": "belzutifan + pembrolizumab",
+      "why": "the archived HB panel - a specific holding, provenance unestablished"
+    },
+    {
+      "board": "b3",
+      "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
+    },
+    {
+      "board": "b4",
+      "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
+    },
+    {
+      "board": "b5",
+      "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
+    }
+  ],
+  "unpinned_tables": [
+    "two_clone_de_depthmatched.tsv"
+  ],
+  "release_rows": [
+    {
+      "board": "b1",
+      "k": "vorinostat",
+      "sha256": "d7965d7139579ccf5c4d3c831b195872d50c71109e49b617dab5010758c328eb",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+    },
+    {
+      "board": "b2",
+      "k": "177lu-dotatate",
+      "sha256": "2ff1bf67376f7cf441e67eef03e6eff1c9c65c25060e28cd0ba1dfded9953681",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+    },
+    {
+      "board": "b1",
+      "k": "belzutifan + lenvatinib",
+      "sha256": "4f30d90fc750844200945e9fa75d6a4b72a7b4134f1c3199d25c4488777aacd5",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+    },
+    {
+      "board": "b1",
+      "k": "everolimus",
+      "sha256": "3572df05c7eafc2a4e85ec813722ad2e3c5fb4ffea05711f87476809e80c83d8",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+    },
+    {
+      "board": "b3",
+      "k": "belzutifan + lenvatinib",
+      "sha256": "54d231cb12360c93e19e315a82363607ab16c322ae2b19c9b2a9a8f3202085c7",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+    },
+    {
+      "board": "b5",
+      "k": "belzutifan",
+      "sha256": "c5b859b16f3191c98f599668283f55a67344f4da88e387cc6499102417c19dfe",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+    },
+    {
+      "board": "b7",
+      "k": "zinc",
+      "sha256": "b247c3a9af8a78b0c51b9ae8e22d45e45b2e68298891fd24a0bc9a8f14844a7a",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+    },
+    {
+      "board": "b7",
+      "k": "dorzolamide",
+      "sha256": "3e2086099265850fc445f7432626ea82b22fb216127064c924ddd237e2e96c9f",
+      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+    }
+  ],
+  "hold_findings": [
+    {
+      "ops_id": 321556,
+      "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 321038,
+      "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 342051,
+      "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 320880,
+      "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 320806,
+      "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 320704,
+      "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 336257,
+      "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 320446,
+      "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 319960,
+      "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 319908,
+      "why": "failed by-eye read 12-22"
+    }
+  ]
 }

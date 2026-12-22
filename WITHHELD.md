@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343857 at 2026-12-22T14:01:45.543856-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343887 at 2026-12-22T14:22:39.097048-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # Not in this export
 
@@ -6,16 +6,16 @@ Some records exist in the source but are not exported: they reference a person, 
 
 | Board | Entries not exported |
 |---|---|
-| B1 | 7 |
+| B1 | 8 |
 | B2 | 8 |
-| B3 | 12 |
-| B4 | 8 |
-| B5 | 4 |
-| B7 | 1 |
+| B3 | 13 |
+| B4 | 5 |
+| B5 | 3 |
+| B7 | 0 |
 
-Of these board entries, 32 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; the rest reference a person.
+Of these board entries, 26 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; the rest reference a person.
 
-Findings not exported: 59 (superseded by a later correction 0, withheld at review 19, awaiting review 0, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 37, unparseable 3).
+Findings not exported: 71 (superseded by a later correction 2, withheld at review 19, awaiting review 2, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 45, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|

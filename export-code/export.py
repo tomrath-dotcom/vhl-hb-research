@@ -338,8 +338,8 @@ def md_escape_cell(s):
 
 
 def provenance(run, snap, extra=""):
-    return (f"<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log {run['id']} at {run['at']}"
-            f" | source snapshot: pdo_ops_log {snap['id']} at {snap['at']}{extra} -->\n")
+    return (f"<!-- GENERATED FILE - do not edit by hand. export run: record {run['id']} at {run['at']}"
+            f" | source snapshot: record {snap['id']} at {snap['at']}{extra} -->\n")
 
 
 # ---------------------------------------------------------------- render
@@ -364,9 +364,9 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
         # status or rank number can point at which entries were held back.
         es = public_order(boards.get(board, []))
         title = titles.get(board, f"Board {board.upper()}")
-        md = [provenance(run, snap, " | rows: pdo_brief_board_rows"),
+        md = [provenance(run, snap, ""),
               f"# {board.upper()}: {title}\n",
-              f"SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot pdo_ops_log {snap['id']} ({snap['at']}). {sum(e['row'] is not None for e in es)} entries carry row "
+              f"SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record {snap['id']} ({snap['at']}). {sum(e['row'] is not None for e in es)} entries carry row "
               f"text here; {sum(e['row'] is None for e in es)} are listed by name only.\n",
               "## Sequence\n", "| Sequence | Agent | Evidence level | Row text in this export |", "|---|---|---|---|"]
         for e in es:
@@ -402,7 +402,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     files["boards/claims.csv"] = claims.getvalue()
 
     # findings: newest first, full text, one file
-    fmd = [provenance(run, snap, " | findings: pdo_ops_log kind deep_dive_finding, reviewed text"),
+    fmd = [provenance(run, snap, " | findings: deep-dive findings, reviewed text"),
            "# Deep-dive findings\n",
            f"{len(findings)} findings exported, newest first. Every exported finding passed a depersonalisation "
            f"review; text that was rewritten in that pass is published in its reviewed form. "
@@ -417,7 +417,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     for f in sorted(findings, key=lambda x: (x["at"], x["ops_id"]), reverse=True):
         fmd.append(f"## {f.get('date') or f['at'][:10]} - {f.get('title') or f.get('id')}\n")
         fmd.append(f"- Finding id: {f.get('id')} | verdict: {f.get('verdict')} | line: {f.get('line')} "
-                   f"| source: pdo_ops_log {f['ops_id']} ({f['at']})\n")
+                   f"| record: {f['ops_id']} ({f['at']})\n")
         for s in split_sentences(f.get("text")):
             found = ids_in(s)
             fmd.append(f"- {s}" + (f" [{', '.join(found)}]" if found else ""))
@@ -472,7 +472,7 @@ def corrections_entries(run, snap, boards, findings, state):
             continue
         ids = ids_in(f.get("text"))
         entries.append(f"\n## {f.get('date') or f['at'][:10]} | finding {f.get('id')} | {f.get('verdict')}\n"
-                       f"{f.get('title')} (ids: {', '.join(ids) or 'none'}; source pdo_ops_log {f['ops_id']}; "
+                       f"{f.get('title')} (ids: {', '.join(ids) or 'none'}; record {f['ops_id']}; "
                        f"logged by export run {run['id']})\n")
         logged.add(f.get("id"))
     for board, es0 in boards.items():
@@ -539,7 +539,7 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run pdo_ops_log {run['id']} at {run['at']}.
+Export run record {run['id']} at {run['at']}.
 """
     index = f"""{provenance(run, snap)}# Index
 
@@ -738,8 +738,8 @@ def main():
         gate(files, abort)
         manifest = {"export_run": run, "source_snapshot": snap, "canary": canary,
                     "sources": {"boards": "pdo.public.pdo_brief_board_rows (allow-listed columns: "
-                                + ", ".join(cfg["row_fields"]) + ") ordered by pdo_ops_log kind cso_repurposing_2_0; sequence numbers are not ranks",
-                                "findings": "cloud pdo_ops_log kind deep_dive_finding, published only where a current review row matches the exact text (sha256), in its reviewed form (allow-listed keys: "
+                                + ", ".join(cfg["row_fields"]) + ") ordered by the latest board ranking snapshot; sequence numbers are not ranks",
+                                "findings": "deep-dive findings, published only where a current review row matches the exact text (sha256), in its reviewed form (allow-listed keys: "
                                 + ", ".join(cfg["finding_fields"]) + ")"},
                     "counts": {"withheld": len(w), "findings": len(f), "findings_skipped": s,
                                "unranked_rows_not_exported": len(u)},

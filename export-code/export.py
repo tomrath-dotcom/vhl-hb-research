@@ -371,13 +371,24 @@ def corrections_entries(run, snap, boards, findings, state):
     return entries, {"logged_findings": sorted(x for x in logged if x), "rows": rows_now}
 
 
+def not_a_recommendation(boards):
+    n = sum(e["row"] is None for es in boards.values() for e in public_order(es))
+    return ("NOTHING IN THIS REPOSITORY IS A RECOMMENDATION. Each board lists candidate ideas for research, ordered "
+            "relative to one another; a place in a sequence is not advice, not an endorsement and not a statement "
+            f"of benefit or safety. {n} board positions carry no written assessment at all; each is marked on its "
+            "own row with the line \"" + NO_TEXT_LINE + "\" Treat those as names under consideration only.")
+
+
 def front_matter(cfg, run, snap, boards, findings):
     t = cfg["site_title"]
+    nar = not_a_recommendation(boards)
     blist = "\n".join(f"- [{b.upper()}: {cfg.get('board_titles', {}).get(b, 'Board ' + b.upper())}](boards/{b}.md)"
                       for b in cfg["boards"])
     readme = f"""{provenance(run, snap)}# {t}
 
 {cfg.get('summary', '')}
+
+{nar}
 
 This repository is GENERATED nightly from a research database and is never edited by hand. Each file names the
 database record it came from. If you find an error, the fix goes into the source and shows up here as an
@@ -402,6 +413,8 @@ Export run pdo_ops_log {run['id']} at {run['at']}.
 """
     index = f"""{provenance(run, snap)}# Index
 
+{nar}
+
 ## Boards
 {blist}
 - [Board sequences (CSV; sequence numbers are not ranks)](boards/sequence.csv)
@@ -419,6 +432,8 @@ Export run pdo_ops_log {run['id']} at {run['at']}.
     llms = f"""# {t}
 
 > {cfg.get('summary', '')} SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Generated nightly from a research database; every file names its source record. Claims are one per line with their ids on the same line.
+
+{nar}
 
 ## Boards
 {blist}

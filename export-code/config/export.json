@@ -41,6 +41,6 @@
   "state_dir": "~/DrVon/public-export/state",
   "backup_dir": "~/DrVon/backups/public-export",
   "site_title": "VHL and Hemangioblastoma Research Commons",
-  "summary": "Ranked treatment ideas, dated findings and an append-only corrections log for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.",
+  "summary": "Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.",
   "push": true
 }

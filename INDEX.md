@@ -1,5 +1,7 @@
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343729 at 2026-12-22T13:06:30.060634-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343735 at 2026-12-22T13:08:17.291728-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # Index
+
+NOTHING IN THIS REPOSITORY IS A RECOMMENDATION. Each board lists candidate ideas for research, ordered relative to one another; a place in a sequence is not advice, not an endorsement and not a statement of benefit or safety. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety." Treat those as names under consideration only.
 
 ## Boards
 - [B1: Overall VHL treatment and prevention](boards/b1.md)

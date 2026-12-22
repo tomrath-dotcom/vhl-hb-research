@@ -132,4 +132,13 @@ import csv as _csv, io as _io
 seq = list(_csv.DictReader(_io.StringIO(out13["boards/sequence.csv"])))
 assert sum(r["assessment_note"] == ex.NO_TEXT_LINE for r in seq) == no_text
 assert all((r["assessment_note"] == ex.NO_TEXT_LINE) == (r["row_text_in_export"] == "no") for r in seq)
-print("ALL 13 TESTS PASSED")
+# 14 the not-a-recommendation statement, with the true no-assessment count, reaches README, INDEX, llms.txt and the bundle
+fm13 = ex.front_matter(cfg, {"id": 8, "at": "x"}, snap, b13, fi13)
+nar = ex.not_a_recommendation(b13)
+assert f" {no_text} board positions carry no written assessment" in nar
+for name in ("README.md", "INDEX.md", "llms.txt"):
+    assert nar in fm13[name], name
+bundle13 = ex.bundle({**out13, **{k: v for k, v in fm13.items() if not k.startswith("export-code/")}})
+assert "NOTHING IN THIS REPOSITORY IS A RECOMMENDATION" in bundle13
+assert bundle13.count(ex.NO_TEXT_LINE) >= no_text
+print("ALL 14 TESTS PASSED")

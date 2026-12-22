@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -32,6 +32,13 @@ entry in the corrections log; nothing here is silently replaced.
   COUNTS AS AN ANALYSIS SOURCE: a record may not rest a figure on a memory document, a board row or a report, which
   are pointers and summaries that are rewritten as the work moves and cannot support a number. The one-clause rule
   above holds no record in the current export, so its presence is not evidence that any figure has been covered.
+  AND THE LIMIT THAT MATTERS MOST, STATED PLAINLY BECAUSE A READER CANNOT SEE IT FROM THE OUTPUT: THE CHECK IS MADE
+  ON THE RECORD AND NOT ON THE SENTENCE. One sentence that names a source satisfies it for the whole record, so every
+  other figure in that record is published on the strength of a sentence it has nothing to do with. That is also why
+  the one-sentence rule holds nothing: the records that would fail it each contain one clause that passes. We are not
+  replacing this with a rule that decides by pattern which sentences state a measurement, because such a rule would
+  fail in the direction that looks like success. A person reading the records is the control here, and these notes
+  are written so that nobody mistakes the checks for that person's work.
 - This repository is NOT the complete research set. One board is not included, and some records on the boards
   and in the findings are not exported; [WITHHELD.md](WITHHELD.md) gives the counts.
 
@@ -41,12 +48,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 343951 at 2026-12-22T15:10:27.187228-05:00.
+Export run record 343963 at 2026-12-22T15:17:01.477664-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -73,7 +80,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -418,11 +425,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 5 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 4 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -431,8 +438,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 1 | Belzutifan (backbone) | human-VHL | yes |
 | 2 | Vorinostat (missense only) | human-VHL | yes |
 | 3 | Belzutifan + vorinostat (missense only) | mechanistic-only | yes |
-| 4 | Belzutifan + bevacizumab | mechanistic-only | yes |
-| 5 | Belzutifan + lenvatinib | human-other-disease | yes |
+| 4 | Belzutifan + lenvatinib | human-other-disease | yes |
 
 ## Belzutifan (backbone) (sequence 1, not a rank)
 
@@ -513,36 +519,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - FATIGUE RESOLVES FOR THE PAIR, NOT AGAINST IT: 52.3 per cent all grades with only 3.5 per cent grade 3-4, against the backbone's own 64 and 5.
 - THE GOVERNING LIMIT ON EVERY FIGURE HERE: all of them are CONTINUOUS 400 mg DAILY IN LYMPHOMA, while the only human exposure in THIS disease was 400 mg for SEVEN DAYS (37018064) and a documented intracranial haemorrhage signal in a CNS-tumour population. [37018064]
 
-## Belzutifan + bevacizumab (sequence 4, not a rank)
-
-- Evidence label: mechanistic
-- Form: oral plus IV
-- Cited ids for this row: 22105611
-- Row last changed: 2026-12-22T15:07:53.342786-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Supported only by a negative pilot of a different agent and class: sunitinib in VHL, 6 of 18 RCC lesions responded partially against 0 of 21 hemangioblastomas, p=0.014 (22105611, numbers verified exact 2026-12-21). [22105611]
-- Corrected 2026-12-16: its citation measures tissue receptors by laser-scanning cytometry on archival blocks, not plasma VEGF-A or PlGF.
-- THIS IS THE MOST DECISION-RELEVANT SENTENCE IN THE ROW'S OWN CITATION: 22105611 concludes AGAINST the VEGF axis in hemangioblastoma and FOR the FGF axis - phosphorylated VEGFR-2 was LOWER in HB than RCC endothelium, p=0.003, while phosphorylated FRS2 was HIGHER in HB, p=0.003, and the authors raise FGF-pathway blockade as the hypothesis this generates. [22105611]
-- Also established live: NO belzutifan plus bevacizumab or belzutifan plus any anti-VEGF antibody combination has ever been published or registered.
-- Every registered belzutifan anti-angiogenic partner is a VEGFR tyrosine-kinase inhibitor - lenvatinib, cabozantinib, zanzalintinib - and never a VEGF antibody.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- ITS OWN CITATION POINTS THE OTHER WAY, ESTABLISHED 2026-12-21: 22105611 found phospho-VEGFR-2 LOWER in HB than RCC endothelium (p=0.003) and phospho-FRS2 HIGHER in HB (p=0.003), and its authors raise FGF-pathway blockade as the hypothesis. [22105611]
-- No belzutifan plus bevacizumab, or belzutifan plus any anti-VEGF ANTIBODY, has ever been published or registered - every registered belzutifan anti-angiogenic partner is a VEGFR TKI.
-- Plasma VEGF-A and PlGF, under $5k, and our own nuclei endorse the PlGF half: PGF sits at 81.8 percent of the chr3-loss tumour clone against 0.0 percent of the chr3-intact clone, p=2.8e-32, and 86.0 against 1.6 percent at the deeper match, p=1.1e-33, with endothelium at 2.6 percent - CORRECTED 2026-12-22 (GSE214906, re-derived 2026-12-22, 2,881 and 4,937 UMI): the 57 percent and padj 6e-6 carried here were raw and UNDERSTATED the most clone-specific DETECTION in this lane - which is a smaller claim than the strongest result in the lane, and must not be upgraded into one.
-- AND THE SCOPE, WHICH BELONGS HERE AND NOT IN A LATER LINE BECAUSE A READER WHO MEETS PGF FIRST SUPPLIES THE GLOBAL READING UNPROMPTED: this is a clone-specific detection INSIDE A SELECTIVE TRANSCRIPTIONAL OUTPUT, not evidence that the clone is running the hypoxic programme.
-- In the same 143 nuclei SLC2A1 (GLUT1), as canonical a HIF-2 target as PGF, is BELOW the 20 per cent detection floor at both depths, 9.8 per cent and 16.1 per cent (GSE214906, abcb1_abcg2_efflux_clone_resolved.csv, 2,881 and 4,937 UMI, seed 0; raw 30.8, endothelium 9.0 and 12.7, myeloid 1.4 and 1.0).
-- Two HIF targets detected and a third under the floor in the same cells is OUR READING of three detection rates, labelled as ours and not a conclusion: detection is not transcription and not protein, and a gene can sit under this floor for reasons unconnected to the programme driving it.
-- It narrows what the PGF result may be used for, and the narrower claim is the more interesting one.
-- IT ALSO REPRODUCES INDEPENDENTLY IN BOTH LOSS SAMPLES - 85.9 percent of S1285's 64 nuclei and 70.9 percent of S1423's 79 - so unlike most figures in this lane it is NOT CONFOUNDED WITH SAMPLE, and the axis is clean: the LIGAND is the tumour clone's and the RECEPTOR is the vessel's (FLT1 18.9 and 22.4 percent in the clone against 86.9 and 91.8 on endothelium, KDR 4.9 and 9.1 against 50.4 and 60.1, NRP1 30.1 and 44.8 against 73.6 and 81.1, while VEGFA at 94.4 percent in both clones separates nothing).
-- FOUR LIMITS TRAVEL WITH THIS AND MUST NOT BE DROPPED: DETECTION IS NOT SECRETION; secreted-protein transcripts are snRNA-seq's worst-measured class; nothing here shows the endothelial receptor is actually ENGAGED; and anti-PlGF antibodies have failed in other tumours showing this exact pattern of ligand on tumour and receptor on vessel.
-- So this is a reason to measure plasma PlGF, not a reason to believe the drug works.
-- Benefit unproven and probably small: 0 of 21 on sunitinib.
-
-## Belzutifan + lenvatinib (sequence 5, not a rank)
+## Belzutifan + lenvatinib (sequence 4, not a rank)
 
 - Evidence label: human-other
 - Form: oral
@@ -577,7 +554,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -676,7 +653,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
@@ -925,7 +902,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -1409,7 +1386,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
@@ -1797,7 +1774,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
@@ -5474,10 +5451,13 @@ row text changed. Earlier text is in this repository's history at the previous e
 ## 2026-12-22 | B7 | ruxolitinib
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
 
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 5 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343963)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # Not in this export
 
@@ -5486,13 +5466,13 @@ Some records exist in the source but are not exported: they reference a person, 
 | Board | Entries not exported |
 |---|---|
 | B1 | 8 |
-| B2 | 7 |
+| B2 | 8 |
 | B3 | 13 |
 | B4 | 9 |
 | B5 | 3 |
 | B7 | 0 |
 
-Of these board entries, 20 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 9 are held back for revision; the rest reference a person.
+Of these board entries, 20 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 10 are held back for revision; the rest reference a person.
 
 Findings not exported: 83 (superseded by a later correction 8, withheld at review 19, awaiting review 6, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 37, held back for revision 10, unparseable 3).
 

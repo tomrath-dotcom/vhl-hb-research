@@ -817,3 +817,6 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B7 | ruxolitinib
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 5 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343963)

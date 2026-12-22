@@ -556,6 +556,13 @@ entry in the corrections log; nothing here is silently replaced.
   COUNTS AS AN ANALYSIS SOURCE: a record may not rest a figure on a memory document, a board row or a report, which
   are pointers and summaries that are rewritten as the work moves and cannot support a number. The one-clause rule
   above holds no record in the current export, so its presence is not evidence that any figure has been covered.
+  AND THE LIMIT THAT MATTERS MOST, STATED PLAINLY BECAUSE A READER CANNOT SEE IT FROM THE OUTPUT: THE CHECK IS MADE
+  ON THE RECORD AND NOT ON THE SENTENCE. One sentence that names a source satisfies it for the whole record, so every
+  other figure in that record is published on the strength of a sentence it has nothing to do with. That is also why
+  the one-sentence rule holds nothing: the records that would fail it each contain one clause that passes. We are not
+  replacing this with a rule that decides by pattern which sentences state a measurement, because such a rule would
+  fail in the direction that looks like success. A person reading the records is the control here, and these notes
+  are written so that nobody mistakes the checks for that person's work.
 - This repository is NOT the complete research set. One board is not included, and some records on the boards
   and in the findings are not exported; [WITHHELD.md](WITHHELD.md) gives the counts.
 

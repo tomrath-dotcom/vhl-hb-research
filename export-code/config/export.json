@@ -107,6 +107,11 @@
       "board": "b4",
       "k": "tocilizumab",
       "why": "cites an analysis table we do not hold, or passes on an unrelated table; held pending filenames at source (coordinator 12-22)"
+    },
+    {
+      "board": "b2",
+      "k": "belzutifan + bevacizumab",
+      "why": "six figures in the row name no analysis table; one of them we could not place in any table we hold - held, not called wrong (coordinator 12-22)"
     }
   ],
   "unpinned_tables": [

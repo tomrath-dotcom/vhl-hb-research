@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -41,12 +41,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 343933 at 2026-12-22T14:51:21.920211-05:00.
+Export run record 343951 at 2026-12-22T15:10:27.187228-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -73,7 +73,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -107,7 +107,9 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - RESTORED 2026-12-21: PMID 42610708, dropped from this row on 12-19, is back. [42610708]
 - It is the Mayo multicentre real-world cohort (n=59, median follow-up 29 months) and the only source of the exact CNS-HB figure, ORR 39.6%.
 - READ IT WITH THE DENOMINATOR RULE: that 39.6% uses an all-CNS-patients denominator for HB alone; re-scored on a common rule the figure is 17/30 = 57%, so HB is mid-gradient, not the laggard.
-- Its anaemia rate is 86.4% ANY-GRADE, and 42610708 reports that figure with NO GRADE QUALIFIER ON THE SENTENCE while reporting grade separately and concluding that most events were grade 1-2; read it capped by 16.9% all-cause grade 3 or higher of any type in the same cohort (both 42610708, n=59). [42610708]
+- Its anaemia rate is 86.4% ANY-GRADE, and 42610708 reports that figure with NO GRADE QUALIFIER ON THE SENTENCE while reporting grade separately and concluding that most events were grade 1-2; read it capped by 16.9% all-cause grade 3 or higher of any type in the same cohort, 10 of 59 in its Table 2 (both 42610708, n=59). [42610708]
+- THE ANAEMIA-SPECIFIC SEVERE FIGURE IS NOW MEASURED RATHER THAN ONLY BOUNDED: the 86.4% is 51 of 59, and GRADE 3 ANAEMIA IS FIVE OF 59, stated in that paper's Discussion; the 8.5% that follows from five of 59 IS OUR OWN ARITHMETIC and the paper prints no percentage for it.
+- OPEN LIMIT, CARRIED NOT HIDDEN: the anaemia grade breakdown sits in Table S2, which we have NOT read, and a supplementary table OUTRANKS Discussion prose where the two disagree.
 - AN EARLIER ANAEMIA FIGURE THIS ROW CARRIED IS RETIRED AND BANNED, in its digits and in any rounded or approximate restatement of it, and this row will not reproduce it in either form.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
@@ -416,11 +418,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 4 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 5 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -429,7 +431,8 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 1 | Belzutifan (backbone) | human-VHL | yes |
 | 2 | Vorinostat (missense only) | human-VHL | yes |
 | 3 | Belzutifan + vorinostat (missense only) | mechanistic-only | yes |
-| 4 | Belzutifan + lenvatinib | human-other-disease | yes |
+| 4 | Belzutifan + bevacizumab | mechanistic-only | yes |
+| 5 | Belzutifan + lenvatinib | human-other-disease | yes |
 
 ## Belzutifan (backbone) (sequence 1, not a rank)
 
@@ -510,7 +513,36 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - FATIGUE RESOLVES FOR THE PAIR, NOT AGAINST IT: 52.3 per cent all grades with only 3.5 per cent grade 3-4, against the backbone's own 64 and 5.
 - THE GOVERNING LIMIT ON EVERY FIGURE HERE: all of them are CONTINUOUS 400 mg DAILY IN LYMPHOMA, while the only human exposure in THIS disease was 400 mg for SEVEN DAYS (37018064) and a documented intracranial haemorrhage signal in a CNS-tumour population. [37018064]
 
-## Belzutifan + lenvatinib (sequence 4, not a rank)
+## Belzutifan + bevacizumab (sequence 4, not a rank)
+
+- Evidence label: mechanistic
+- Form: oral plus IV
+- Cited ids for this row: 22105611
+- Row last changed: 2026-12-22T15:07:53.342786-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- Supported only by a negative pilot of a different agent and class: sunitinib in VHL, 6 of 18 RCC lesions responded partially against 0 of 21 hemangioblastomas, p=0.014 (22105611, numbers verified exact 2026-12-21). [22105611]
+- Corrected 2026-12-16: its citation measures tissue receptors by laser-scanning cytometry on archival blocks, not plasma VEGF-A or PlGF.
+- THIS IS THE MOST DECISION-RELEVANT SENTENCE IN THE ROW'S OWN CITATION: 22105611 concludes AGAINST the VEGF axis in hemangioblastoma and FOR the FGF axis - phosphorylated VEGFR-2 was LOWER in HB than RCC endothelium, p=0.003, while phosphorylated FRS2 was HIGHER in HB, p=0.003, and the authors raise FGF-pathway blockade as the hypothesis this generates. [22105611]
+- Also established live: NO belzutifan plus bevacizumab or belzutifan plus any anti-VEGF antibody combination has ever been published or registered.
+- Every registered belzutifan anti-angiogenic partner is a VEGFR tyrosine-kinase inhibitor - lenvatinib, cabozantinib, zanzalintinib - and never a VEGF antibody.
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- ITS OWN CITATION POINTS THE OTHER WAY, ESTABLISHED 2026-12-21: 22105611 found phospho-VEGFR-2 LOWER in HB than RCC endothelium (p=0.003) and phospho-FRS2 HIGHER in HB (p=0.003), and its authors raise FGF-pathway blockade as the hypothesis. [22105611]
+- No belzutifan plus bevacizumab, or belzutifan plus any anti-VEGF ANTIBODY, has ever been published or registered - every registered belzutifan anti-angiogenic partner is a VEGFR TKI.
+- Plasma VEGF-A and PlGF, under $5k, and our own nuclei endorse the PlGF half: PGF sits at 81.8 percent of the chr3-loss tumour clone against 0.0 percent of the chr3-intact clone, p=2.8e-32, and 86.0 against 1.6 percent at the deeper match, p=1.1e-33, with endothelium at 2.6 percent - CORRECTED 2026-12-22 (GSE214906, re-derived 2026-12-22, 2,881 and 4,937 UMI): the 57 percent and padj 6e-6 carried here were raw and UNDERSTATED the most clone-specific DETECTION in this lane - which is a smaller claim than the strongest result in the lane, and must not be upgraded into one.
+- AND THE SCOPE, WHICH BELONGS HERE AND NOT IN A LATER LINE BECAUSE A READER WHO MEETS PGF FIRST SUPPLIES THE GLOBAL READING UNPROMPTED: this is a clone-specific detection INSIDE A SELECTIVE TRANSCRIPTIONAL OUTPUT, not evidence that the clone is running the hypoxic programme.
+- In the same 143 nuclei SLC2A1 (GLUT1), as canonical a HIF-2 target as PGF, is BELOW the 20 per cent detection floor at both depths, 9.8 per cent and 16.1 per cent (GSE214906, abcb1_abcg2_efflux_clone_resolved.csv, 2,881 and 4,937 UMI, seed 0; raw 30.8, endothelium 9.0 and 12.7, myeloid 1.4 and 1.0).
+- Two HIF targets detected and a third under the floor in the same cells is OUR READING of three detection rates, labelled as ours and not a conclusion: detection is not transcription and not protein, and a gene can sit under this floor for reasons unconnected to the programme driving it.
+- It narrows what the PGF result may be used for, and the narrower claim is the more interesting one.
+- IT ALSO REPRODUCES INDEPENDENTLY IN BOTH LOSS SAMPLES - 85.9 percent of S1285's 64 nuclei and 70.9 percent of S1423's 79 - so unlike most figures in this lane it is NOT CONFOUNDED WITH SAMPLE, and the axis is clean: the LIGAND is the tumour clone's and the RECEPTOR is the vessel's (FLT1 18.9 and 22.4 percent in the clone against 86.9 and 91.8 on endothelium, KDR 4.9 and 9.1 against 50.4 and 60.1, NRP1 30.1 and 44.8 against 73.6 and 81.1, while VEGFA at 94.4 percent in both clones separates nothing).
+- FOUR LIMITS TRAVEL WITH THIS AND MUST NOT BE DROPPED: DETECTION IS NOT SECRETION; secreted-protein transcripts are snRNA-seq's worst-measured class; nothing here shows the endothelial receptor is actually ENGAGED; and anti-PlGF antibodies have failed in other tumours showing this exact pattern of ligand on tumour and receptor on vessel.
+- So this is a reason to measure plasma PlGF, not a reason to believe the drug works.
+- Benefit unproven and probably small: 0 of 21 on sunitinib.
+
+## Belzutifan + lenvatinib (sequence 5, not a rank)
 
 - Evidence label: human-other
 - Form: oral
@@ -545,7 +577,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -644,7 +676,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
@@ -671,13 +703,12 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP, AND THE TRIAL DID HAVE RENAL EVENTS - CORRECTED 2026-12-21 23:5x: this row said only that vorinostat was "tolerated with no serious adverse events in all 7" and omitted that TWO OF THE SEVEN DEVELOPED TRANSIENT ACUTE KIDNEY INJURY treated with intravenous fluids (37018064, Results and Table 1, verified in the PMC full text: subject 1 creatinine 1.3 to 1.9 to 1.4, subject 4 1.12 to 1.24 to 1.12), which in a population with repeatedly resected kidneys is the kind of omission that matters - BOUND: GENOTYPE GATE, ABSOLUTE - germline MISSENSE only; a deletion, frameshift or nonsense allele has no misfolded protein to rescue. [37018064]
+- VERDICT: KEEP, AND THE TRIAL DID HAVE RENAL EVENTS - the tolerability headline "tolerated with no serious adverse events in all 7" is incomplete: TWO OF THE SEVEN DEVELOPED TRANSIENT ACUTE KIDNEY INJURY treated with intravenous fluids (37018064, Results and Table 1, verified in the PMC full text: subject 1 creatinine 1.3 to 1.9 to 1.4, subject 4 1.12 to 1.24 to 1.12), which in a population with repeatedly resected kidneys is the kind of omission that matters - BOUND: GENOTYPE GATE, ABSOLUTE - germline MISSENSE only; a deletion, frameshift or nonsense allele has no misfolded protein to rescue. [37018064]
 - The human evidence is TARGET ENGAGEMENT, not tumour control. || BOUND FIRST: GENOTYPE GATE, ABSOLUTE: the mechanism rescues a MISFOLDED protein, so it has no substrate in a deletion, frameshift or nonsense allele - germline missense only.
 - And the human result is TARGET ENGAGEMENT in resected tissue, not tumour control: the authors write that further trials are needed to demonstrate tumour growth arrest, and the study carries no volumetric or composition endpoint. || Objectives (a) and (d).
-- SOURCED PROPERLY 2026-12-21; until today this field read "Objectives (a) and (d)." and nothing else.
-- What it rests on, verified live: oral vorinostat was given to 7 patients with GERMLINE MISSENSE VHL and their symptomatic hemangioblastomas then resected (37018064, Clin Cancer Res 2023). pVHL expression was raised in the neoplastic stromal cells against untreated hemangioblastomas from the same patients, downstream HIF effectors were transcriptionally suppressed, the effect was confirmed to be stromal-cell-specific by single-nucleus profiling, and the mechanism is prevention of Hsp90 recruitment to the mutated protein, independent of where the missense sits in the locus. [37018064]
+- What it rests on: oral vorinostat was given to 7 patients with GERMLINE MISSENSE VHL and their symptomatic hemangioblastomas then resected (37018064, Clin Cancer Res 2023). pVHL expression was raised in the neoplastic stromal cells against untreated hemangioblastomas from the same patients, downstream HIF effectors were transcriptionally suppressed, the effect was confirmed to be stromal-cell-specific by single-nucleus profiling, and the mechanism is prevention of Hsp90 recruitment to the mutated protein, independent of where the missense sits in the locus. [37018064]
 - It was tolerated with NO SERIOUS adverse events in all 7, and that headline is TRUE BUT INCOMPLETE: two of the seven developed TRANSIENT ACUTE KIDNEY INJURY, named in Table 1 with creatinine (subject 1, 1.3 to 1.9 to 1.4; subject 4, 1.12 to 1.24 to 1.12) and treated with intravenous fluids, with no dose-limiting toxicity in any patient and no further events over 42.0 plus or minus 17.5 months of follow-up.
-- OUR CAVEAT, NOT THE AUTHORS': "2 of 7" is the paper's own label and only SUBJECT 1 meets the standard KDIGO threshold, on the absolute criterion of a rise of at least 0.3 mg/dL (subject 1's was 0.6) and NOT on the ratio, since 1.46 times baseline falls short of the 1.5 times criterion; subject 4's rise of 0.12 mg/dL at 1.11 times baseline meets NEITHER.
+- A CAVEAT, NOT THE AUTHORS': "2 of 7" is the paper's own label and only SUBJECT 1 meets the standard KDIGO threshold, on the absolute criterion of a rise of at least 0.3 mg/dL (subject 1's was 0.6) and NOT on the ratio, since 1.46 times baseline falls short of the 1.5 times criterion; subject 4's rise of 0.12 mg/dL at 1.11 times baseline meets NEITHER.
 - So do not carry "2 of 7" bare in either direction.
 - THE LIMITS, which the authors state themselves: this is target engagement in resected tissue, not tumour control - "further clinical trials are needed to demonstrate tumour growth arrest" - and the design gives no volumetric or composition endpoint at all.
 - GENOTYPE GATE, absolute: the mechanism rescues a MISFOLDED protein, so it has no substrate in a deletion, frameshift or nonsense allele.
@@ -685,40 +716,39 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP, AND THE TRIAL DID HAVE RENAL EVENTS - CORRECTED 2026-12-21 23:5x: the tolerability headline "no serious adverse events in all 7" is true but INCOMPLETE; TWO OF THE SEVEN DEVELOPED TRANSIENT ACUTE KIDNEY INJURY treated with intravenous fluids (37018064 Results and Table 1: subject 1 creatinine 1.3 to 1.9 to 1.4, subject 4 1.12 to 1.24 to 1.12), of which only subject 1 meets KDIGO, on the 0.3 mg/dL absolute criterion and not the 1.5x ratio - and in a population with repeatedly resected kidneys that omission matters - BOUND: GENOTYPE GATE, ABSOLUTE - germline MISSENSE only; a deletion, frameshift or nonsense allele has no misfolded protein to rescue. [37018064]
+- VERDICT: KEEP, AND THE TRIAL DID HAVE RENAL EVENTS - the tolerability headline "no serious adverse events in all 7" is true but INCOMPLETE; TWO OF THE SEVEN DEVELOPED TRANSIENT ACUTE KIDNEY INJURY treated with intravenous fluids (37018064 Results and Table 1: subject 1 creatinine 1.3 to 1.9 to 1.4, subject 4 1.12 to 1.24 to 1.12), of which only subject 1 meets KDIGO, on the 0.3 mg/dL absolute criterion and not the 1.5x ratio - and in a population with repeatedly resected kidneys that omission matters - BOUND: GENOTYPE GATE, ABSOLUTE - germline MISSENSE only; a deletion, frameshift or nonsense allele has no misfolded protein to rescue. [37018064]
 - The human evidence is TARGET ENGAGEMENT, not tumour control. || GENOTYPE GATE, ABSOLUTE: the mechanism rescues a MISFOLDED protein, so it has no substrate in a deletion, frameshift or nonsense allele - germline missense only.
 - And the human result is TARGET ENGAGEMENT in resected tissue, not tumour control: the authors write that further trials are needed to demonstrate tumour growth arrest, and the study carries no volumetric or composition endpoint. || HDAC2 lactylation immunoblot, est. $5k to $25k, unapproved.
-- FLAGGED 2026-12-21: that assay appears in NEITHER citation on this row - it was written for the axis, not from the paper.
-- The assay the evidence actually supports is the one already performed, pVHL and HIF-effector readout in resected stromal cells; the cheap open question is whether the engagement seen at 7 patients translates into any composition-resolved change on matched sequences, which no study has measured. || KDIGO PRECISION, CARRIED 2026-12-22: subject 1's rise was 0.6 mg/dL at 1.46 times baseline, so he qualifies on the absolute criterion and NOT the ratio, 1.46 falling short of 1.5; subject 4's was 0.12 mg/dL at 1.11 times, meeting neither.
-- Follow-up was 42.0 plus or minus 17.5 months with no further events. || THROMBOSIS IS WHERE THESE TWO COMPOUND (added 2026-12-22, settled across B1/B2/B4; MONITORING CLAUSE, NOT A DEMOTION - no rank moved on it).
+- That assay appears in NEITHER citation on this row - it was written for the axis, not from the paper.
+- The assay the evidence actually supports is the one already performed, pVHL and HIF-effector readout in resected stromal cells; the cheap open question is whether the engagement seen at 7 patients translates into any composition-resolved change on matched sequences, which no study has measured. || KDIGO PRECISION: subject 1's rise was 0.6 mg/dL at 1.46 times baseline, so he qualifies on the absolute criterion and NOT the ratio, 1.46 falling short of 1.5; subject 4's was 0.12 mg/dL at 1.11 times, meeting neither.
+- Follow-up was 42.0 plus or minus 17.5 months with no further events. || THROMBOSIS IS WHERE THESE TWO COMPOUND (MONITORING CLAUSE, NOT A DEMOTION).
 - ZOLINZA label Table 1, n=86: grade 3-4 PULMONARY EMBOLISM 4 of 86, 4.7 per cent; fatigue 45 of 86, 52.3 per cent all grades with 3.5 per cent grade 3-4; thrombocytopenia 22 of 86, 25.6 per cent with 5.8 per cent grade 3-4; anaemia 12 of 86, 14.0 per cent with 2.3 per cent grade 3-4; discontinuation 9.3 per cent.
 - Every one of those reproduces exactly from n/86, and the approval summary's 26 and 14 are 25.6 and 14.0 ROUNDED, not a second set of figures - where two sources disagree on a rate, divide before calling either wrong.
-- The backbone has already produced a SERIOUS TREATMENT-RELATED INTRACRANIAL HAEMORRHAGE and two grade 4 events, a RETINAL VEIN OCCLUSION and an EMBOLISM, so a prothrombotic add-on meets a bleeding lesion from the other side: monitor, and do not read the absence of a reported interaction as absence of risk.
+- The backbone has already produced a SERIOUS TREATMENT-RELATED INTRACRANIAL HAEMORRHAGE and two grade 4 events, a RETINAL VEIN OCCLUSION and an EMBOLISM, so a prothrombotic add-on meets bleeding-prone vascular CNS lesions from the other side: monitor, and do not read the absence of a reported interaction as absence of risk.
 - GOVERNING LIMIT, which must travel with every figure above: the label's exposure is CONTINUOUS 400 mg DAILY in cutaneous T-cell lymphoma, whereas the only time this drug has been given in THIS disease is 400 mg for SEVEN DAYS (37018064), so the label's rates are an upper bound on a schedule nobody has used here. [37018064]
 
 ## Dexamethasone challenge (short diagnostic probe) (sequence 2, not a rank)
 
-- Evidence label: human-other-disease (diagnostic); SAFETY FLAG 2026-12-21 - a probe dose is a HIGH dose and high-dose dexamethasone has triggered FATAL catecholamine crisis with an adrenal mass; exclude phaeochromocytoma first
+- Evidence label: human-other-disease (diagnostic); SAFETY FLAG - a probe dose is a HIGH dose and high-dose dexamethasone has triggered FATAL catecholamine crisis with an adrenal mass; exclude phaeochromocytoma first
 - Form: diagnostic probe
 - Cited ids for this row: 10861215, 18299478, 20963573, 25940577, 9842429
 - Row last changed: 2026-12-13T13:57:02.715288-05:00
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP AS A DIAGNOSTIC PROBE - BOUND: A POSITIVE RESULT IS AMBIGUOUS - glucocorticoids suppress hyaluronan synthesis as well as permeability, and meningioma did not respond (Ki fell 4 per cent against 52). || BOUND FIRST: A POSITIVE RESULT IS AMBIGUOUS: glucocorticoids suppress hyaluronan synthesis as well as vessel leak, so a response does not separate the two.
+- VERDICT: KEEP AS A DIAGNOSTIC PROBE - BOUND: A POSITIVE RESULT IS AMBIGUOUS - glucocorticoids suppress hyaluronan synthesis as well as permeability, and meningioma did not respond (Ki fell 4 per cent against 52). || BOUND FIRST: A POSITIVE RESULT IS AMBIGUOUS: glucocorticoids suppress hyaluronan synthesis as well as vessel leak, so a response does not separate the two.
 - Note also that in the only human CNS leak-response series, meningioma did not respond on any parameter while glioblastoma and metastasis fell 52 percent - and no hemangioblastoma has ever been included in one. || Objective (b), a probe not therapy.
-- A positive result is ambiguous: glucocorticoids also suppress hyaluronan synthesis.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP AS A DIAGNOSTIC PROBE, BUT DO NOT DOSE IT WITHOUT EXCLUDING PHAEOCHROMOCYTOMA - glucocorticoids can trigger a fatal catecholamine crisis in a patient with an adrenal mass, the risk is DOSE-DEPENDENT, a probe sized to move an imaging endpoint is a HIGH dose, a normal catecholamine screen is NECESSARY BUT NOT SUFFICIENT, and dosing is a clinical decision, not this board's.
-- SAFETY CAUTION ADDED 2026-12-21, ADRENAL MASS - AND THIS PROBE IS THE MOST EXPOSED OF THE THREE DEXAMETHASONE POSITIONS, NOT THE SAFEST, because a dose sized to move an imaging endpoint is a HIGH dose.
+- VERDICT: KEEP AS A DIAGNOSTIC PROBE, BUT DO NOT DOSE IT WITHOUT EXCLUDING PHAEOCHROMOCYTOMA - glucocorticoids can trigger a fatal catecholamine crisis in a patient with an adrenal mass, the risk is DOSE-DEPENDENT, a probe sized to move an imaging endpoint is a HIGH dose, a normal catecholamine screen is NECESSARY BUT NOT SUFFICIENT, and dosing is a clinical decision, not this board's.
+- SAFETY CAUTION, ADRENAL MASS - AND THIS PROBE IS THE MOST EXPOSED OF THE DEXAMETHASONE USES CONSIDERED HERE, NOT THE SAFEST, because a dose sized to move an imaging endpoint is a HIGH dose.
 - Glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and DOSE-DEPENDENT, which matters here because adrenal phaeochromocytoma is a core VHL manifestation: 18299478 reports four cases, one fatal, two of them during HIGH-DOSE dexamethasone suppression testing; 25940577 reviews 25 cases and finds NO crisis reported after a low-dose 1 mg test, against three crises after high-dose testing with one death, 3 of 16 deaths on THERAPEUTIC glucocorticoids and 4 of 6 after cosyntropin, with no biochemical phenotype predicting who crashes; and 20963573 describes a crisis two hours after a 2 mg dose in a woman whose serum catecholamines and urinary VMA were ALL NORMAL beforehand - so a clean screen is NECESSARY BUT NOT SUFFICIENT. [18299478, 25940577, 20963573]
 - State this as a caution, not as a recommendation either way.
 - ANY DOSE-FINDING FOR THIS PROBE IS CLINICAL DIRECTION AND THEREFORE NOT THIS BOARD'S DECISION.
 - BOUND: A POSITIVE RESULT IS AMBIGUOUS - glucocorticoids suppress hyaluronan synthesis as well as permeability, and meningioma did not respond (Ki fell 4 per cent against 52; 9842429). [9842429]
 - Dexamethasone's own oedema effect: 10861215. || A POSITIVE RESULT IS AMBIGUOUS: glucocorticoids suppress hyaluronan synthesis as well as vessel leak, so a response does not separate the two.
-- Note also that in the only human CNS leak-response series, meningioma did not respond on any parameter while glioblastoma and metastasis fell 52 percent - and no hemangioblastoma has ever been included in one. || itself, paired on protocol-matched sequences, after the noise floor from the composition-resolved MRI re-read row.
+- Note also that in the only human CNS leak-response series, meningioma did not respond on any parameter while glioblastoma and metastasis fell 52 percent - and no hemangioblastoma has ever been included in one. || Test the probe itself, on sequences matched to the same protocol at every timepoint, after the noise floor from the composition-resolved MRI re-read row has been set.
 
 ## Belzutifan + vorinostat (missense only) (sequence 3, not a rank)
 
@@ -729,110 +759,105 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: RE-SOURCED AND GATED - BOUND: genotype gate absolute, AND the shared UGT2B17 route means competition RAISES belzutifan exposure - that is an ANAEMIA SAFETY FLAG, not a rationale for the pair.
+- VERDICT: GATED - BOUND: genotype gate absolute, AND the shared UGT2B17 route means competition RAISES belzutifan exposure - that is an ANAEMIA SAFETY FLAG, not a rationale for the pair.
 - Never given together in any disease. || BOUND FIRST: TWO HARD BOUNDS.
 - Genotype gate, absolute: no misfolded protein, no mechanism, so a deletion, frameshift or nonsense allele has no substrate.
 - And the shared clearance enzyme cuts AGAINST the pair, not for it - vorinostat and belzutifan are both UGT2B17-dependent, so competition RAISES expected belzutifan exposure and lands on this board's hard anaemia filter.
-- No study has ever given these two together, in any disease. || RE-SOURCED 2026-12-21 and the direction of its one real claim reversed.
-- This row carried NO citation of any kind from 2026-11-25 until today, while the evidence for both halves of it sat on the vorinostat row.
-- Objectives (a) and (c): on the published evidence this is the only route that both acts on the remnant stromal cell and could hold the quiet state, because vorinostat rescues the misfolded protein itself (37018064, 7 patients, germline missense, pVHL raised and HIF effectors suppressed in resected neoplastic stromal cells) rather than blocking one node downstream of it. [37018064]
+- No study has ever given these two together, in any disease. || Objectives (a) and (c): on the published evidence this is the only route that both acts on remnant stromal cells and could hold lesions in the quiet state, because vorinostat rescues the misfolded protein itself (37018064, 7 patients, germline missense, pVHL raised and HIF effectors suppressed in resected neoplastic stromal cells) rather than blocking one node downstream of it. [37018064]
 - THE GENOTYPE GATE IS ABSOLUTE: no misfolded protein, no mechanism, so a deletion, frameshift or nonsense allele has no substrate here.
-- THE SHARED CLEARANCE ENZYME CUTS THE OTHER WAY FROM HOW THIS ROW READ IT.
+- THE SHARED CLEARANCE ENZYME CUTS THE OTHER WAY.
 - Vorinostat is glucuronidated chiefly by UGT2B17 (20729791), and belzutifan is cleared by UGT2B17 and CYP2C19 - dual poor metabolisers carry a 4.4-fold exposure spread. [20729791]
 - Competition at a shared enzyme therefore RAISES the expected belzutifan exposure rather than lowering it, which lands on the one tolerability filter this board treats as hard: do not stack on anaemia.
-- THE YARDSTICK WAS OVERSTATED AND IS CORRECTED 2026-12-21; BOTH FIGURES TRAVEL TOGETHER, EACH WITH ITS ATTRIBUTION, DENOMINATOR AND CUTOFF.
+- BOTH FIGURES TRAVEL TOGETHER, EACH WITH ITS ATTRIBUTION, DENOMINATOR AND CUTOFF.
 - Full VHL cohort at 49.9 months: 18 per cent grade 3 TREATMENT-RELATED, with no grade 4 or 5 TREATMENT-RELATED events - that qualifier is about attribution and must never be loosened to "of any kind".
 - CNS HEMANGIOBLASTOMA subgroup at 38 months: 46 per cent grade 3 to 5 ALL-CAUSE, 38 per cent grade 3, anaemia commonest at 12 per cent, 4 per cent grade 4 in the CNS subgroup, those two events being a RETINAL VEIN OCCLUSION and an EMBOLISM, and two deaths NOT attributed to treatment; and one of the four serious treatment-related events in the trial was an INTRACRANIAL HAEMORRHAGE, which matters more in this population than anywhere else, given vascular CNS lesions and the repeat neurosurgery these patients undergo.
 - THE SCORING POINT MATTERS MORE THAN EITHER HEADLINE: 11 of the 13 treatment-related grade 3 events in that cohort are anaemia, fatigue or hypoxia, so an add-on pressing on haemoglobin or fatigue is adding to the toxicity that already limits the backbone rather than sitting beside it.
 - AND EVERY LITESPARK-004 FIGURE ON THIS BOARD IS PROVISIONAL: the trial carries three published corrections, none of which can be retrieved, so their contents are unknown rather than immaterial.
-- That is an argument for measuring troughs before the pair is given, not an argument for the pair.
+- That is an argument for measuring troughs before this combination is given to any patient, not an argument for the pair.
 - NO STUDY HAS EVER GIVEN THESE TWO TOGETHER, in any disease.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: RE-SOURCED AND GATED - BOUND: genotype gate absolute, AND the shared UGT2B17 route means competition RAISES belzutifan exposure - that is an ANAEMIA SAFETY FLAG, not a rationale for the pair.
+- VERDICT: GATED - BOUND: genotype gate absolute, AND the shared UGT2B17 route means competition RAISES belzutifan exposure - that is an ANAEMIA SAFETY FLAG, not a rationale for the pair.
 - Never given together in any disease. || TOXICITY YARDSTICK (carry both figures, never one): full VHL cohort at 49.9 months 18 per cent grade 3 TREATMENT-RELATED, no grade 4 or 5 treatment-related - an ATTRIBUTION qualifier, never loosen it to "of any kind"; CNS hemangioblastoma subgroup at 38 months 46 per cent grade 3-5 ALL-CAUSE, 38 per cent grade 3, anaemia commonest at 12 per cent, 4 per cent grade 4 in the CNS subgroup, those two events being a RETINAL VEIN OCCLUSION and an EMBOLISM, and two deaths not attributed to treatment; and one of the four serious treatment-related events in the trial was an INTRACRANIAL HAEMORRHAGE, which matters more here than anywhere else, given vascular CNS lesions and the repeat neurosurgery these patients undergo.
 - 11 of the 13 treatment-related grade 3 events are anaemia, fatigue or hypoxia, so an add-on pressing on haemoglobin or fatigue ADDS to the toxicity that already limits the backbone.
 - ALL LITESPARK-004 FIGURES PROVISIONAL: three published corrections, none retrievable. || TWO HARD BOUNDS.
 - Genotype gate, absolute: no misfolded protein, no mechanism, so a deletion, frameshift or nonsense allele has no substrate.
 - And the shared clearance enzyme cuts AGAINST the pair, not for it - vorinostat and belzutifan are both UGT2B17-dependent, so competition RAISES expected belzutifan exposure and lands on this board's hard anaemia filter - and the MAGNITUDE is not small: dual UGT2B17 and CYP2C19 poor metabolisers carry a 4.4-FOLD belzutifan exposure spread before any second drug is added at all, which is the size of the effect this flag is about.
-- No study has ever given these two together, in any disease. || the pVHL and HIF-effector readout in resected tissue, then a belzutifan trough-level interaction study powered for a RISE in exposure, not a fall.
-- The immunoblot named on this row before 2026-12-21 appears in neither citation. || THROMBOSIS IS WHERE THESE TWO COMPOUND (added 2026-12-22, settled across B1/B2/B4; MONITORING CLAUSE, NOT A DEMOTION - no rank moved on it).
+- No study has ever given these two together, in any disease. || the pVHL and HIF-effector readout in resected tissue, then a belzutifan trough-level interaction study powered for a RISE in exposure, not a fall. || THROMBOSIS IS WHERE THESE TWO COMPOUND (MONITORING CLAUSE, NOT A DEMOTION).
 - ZOLINZA label Table 1, n=86: grade 3-4 PULMONARY EMBOLISM 4 of 86, 4.7 per cent; fatigue 45 of 86, 52.3 per cent all grades with 3.5 per cent grade 3-4; thrombocytopenia 22 of 86, 25.6 per cent with 5.8 per cent grade 3-4; anaemia 12 of 86, 14.0 per cent with 2.3 per cent grade 3-4; discontinuation 9.3 per cent.
 - Every one of those reproduces exactly from n/86, and the approval summary's 26 and 14 are 25.6 and 14.0 ROUNDED, not a second set of figures - where two sources disagree on a rate, divide before calling either wrong.
-- The backbone has already produced a SERIOUS TREATMENT-RELATED INTRACRANIAL HAEMORRHAGE and two grade 4 events, a RETINAL VEIN OCCLUSION and an EMBOLISM, so a prothrombotic add-on meets a bleeding lesion from the other side: monitor, and do not read the absence of a reported interaction as absence of risk.
+- The backbone has already produced a SERIOUS TREATMENT-RELATED INTRACRANIAL HAEMORRHAGE and two grade 4 events, a RETINAL VEIN OCCLUSION and an EMBOLISM, so a prothrombotic add-on meets bleeding-prone vascular CNS lesions from the other side: monitor, and do not read the absence of a reported interaction as absence of risk.
 - GOVERNING LIMIT, which must travel with every figure above: the label's exposure is CONTINUOUS 400 mg DAILY in cutaneous T-cell lymphoma, whereas the only time this drug has been given in THIS disease is 400 mg for SEVEN DAYS (37018064), so the label's rates are an upper bound on a schedule nobody has used here. [37018064]
 
 ## Boswellia serrata (GRAS), gated on the probe (sequence 4, not a rank)
 
-- Evidence label: human-other-disease, RANDOMISED placebo-controlled double-blind, n=44 (corrected 2026-12-21: label said only "human-other"); imaging primary endpoint POSITIVE, steroid secondary endpoint NULL
+- Evidence label: human-other-disease, RANDOMISED placebo-controlled double-blind, n=44; imaging primary endpoint POSITIVE, steroid secondary endpoint NULL
 - Form: oral supplement
 - Cited ids for this row: 21287538, 21553931
 - Row last changed: 2026-12-21T14:48:34.916293-05:00
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP, GATED - BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (GSE214906, clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; the earlier 2.6 per cent was a raw rate), and 5-LOX is falsified at reachable doses.
-- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || BOUND FIRST: TARGET-ABSENT FLAG (12-13): PTGES, the principal boswellic-acid target, is not expressed in HB tissue.
+- VERDICT: KEEP, GATED - BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; the earlier 2.6 per cent was a raw rate), and 5-LOX is falsified at reachable doses.
+- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || BOUND FIRST: TARGET-ABSENT FLAG: PTGES, the principal boswellic-acid target, is not expressed in HB tissue.
 - Randomised oedema evidence exists but is positive in irradiated malignant brain tumours only, is 29 years unreplicated, and does NOT support the mechanism.
-- Full reasoning in this row's why-text. || TARGET-ABSENT FLAG (12-13): the principal boswellic-acid target is not expressed in HB tissue.
+- Full reasoning in this row's why-text. || TARGET-ABSENT FLAG: the principal boswellic-acid target is not expressed in HB tissue.
 - Held behind the CYP2C19/UGT2B17 interaction test; carries an AKI flag.
 - Randomised oedema-volume evidence DOES exist and is positive, but in the wrong population: Kirste 2011 (PMID 21287538, Cancer 117:3788-95), prospective, randomised, double-blind, placebo-controlled, n=44 irradiated for primary or secondary malignant brain tumours, Boswellia serrata 4200 mg/day during radiotherapy, with T2 cerebral oedema volume as the PRIMARY endpoint: oedema reduced by more than 75% from baseline in 60% on Boswellia vs 26% on placebo, p=0.023, measured immediately after the end of radiotherapy. [21287538]
 - Four limits travel with the row and must not be dropped.
-- (a) The separation is gone by 4 weeks (73.9 vs 83.3 mL mean, our 2026-12-13 read of the paper's tables).
+- (a) The separation is gone by 4 weeks (73.9 vs 83.3 mL mean, from the paper's own tables).
 - (b) The paper's own tumour-volume result is STRONGER than its oedema result (p=0.008) and the authors write the oedema finding "may be based on an additional antitumour effect", so it may be downstream of tumour shrinkage.
 - (c) Never registered, never replicated, one randomisation in 29 years, all irradiated malignant disease.
 - (d) It does NOT support the mechanism: 5-LOX inhibition is falsified in human pharmacology and the pharmacology review on this row calls the assumed mode of action "questionable" (PMID 21553931). [21553931]
-- WE DEPART FROM THE AUTHORS' OWN CONCLUSION HERE AND MUST SAY SO: Kirste 2011 concludes "BS could potentially be steroid-sparing for patients receiving brain irradiation", while the same abstract reports that "the dexamethasone dose during radiotherapy in both groups was not statistically different".
+- THIS ROW DEPARTS FROM THE AUTHORS' OWN CONCLUSION: Kirste 2011 concludes "BS could potentially be steroid-sparing for patients receiving brain irradiation", while the same abstract reports that "the dexamethasone dose during radiotherapy in both groups was not statistically different".
 - The steroid-sparing claim is the authors' inference from the imaging primary endpoint, NOT a finding of their steroid secondary endpoint, which was null.
 - So this row is NOT a non-VEGF entry and is NOT steroid-sparing on the trial's own data.
-- THAT MATTERS FOR THIS BOARD SPECIFICALLY, because B4 also ranks dexamethasone and a steroid-sparing agent would be scored against it - on this evidence boswellia does not displace a steroid.
+- On this evidence boswellia does not displace a steroid.
 - No hemangioblastoma or VHL data of any kind exist.
-- Citations corrected 2026-12-21; rank unchanged.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP, GATED, AND NOT STEROID-SPARING ON ITS OWN TRIAL'S DATA - the authors infer steroid-sparing from their imaging endpoint while the same abstract reports the dexamethasone dose did not differ between arms, which matters because B4 also ranks dexamethasone.
-- AUTHOR-CONCLUSION CHECK 2026-12-21: we DEPART from this trial's own conclusion and the row says so.
+- VERDICT: KEEP, GATED, AND NOT STEROID-SPARING ON ITS OWN TRIAL'S DATA - the authors infer steroid-sparing from their imaging endpoint while the same abstract reports the dexamethasone dose did not differ between arms, which matters because dexamethasone is also under consideration here.
+- AUTHOR-CONCLUSION CHECK: this row DEPARTS from this trial's own conclusion and says so.
 - Kirste 2011 concludes boswellia "could potentially be steroid-sparing", while the same abstract states the dexamethasone dose "was not statistically different" between arms - that is the authors' inference from the imaging endpoint, not a result of their steroid secondary endpoint, which was null.
-- NOT steroid-sparing on the trial's own data, which matters because B4 also ranks dexamethasone and a steroid-sparing agent would be scored against it.
+- NOT steroid-sparing on the trial's own data, which matters because dexamethasone is also under consideration here.
 - The imaging primary endpoint IS positive: edema reduction above 75 per cent in 60 per cent on boswellia against 26 per cent on placebo, n=44, no severe adverse events, and no significant effect on quality of life or cognitive function.
-- BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (GSE214906, clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; the earlier 2.6 per cent was a raw rate), and 5-LOX is falsified at reachable doses.
-- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || TARGET-ABSENT FLAG (12-13): PTGES, the principal boswellic-acid target, is not expressed in HB tissue.
+- BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; the earlier 2.6 per cent was a raw rate), and 5-LOX is falsified at reachable doses.
+- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || TARGET-ABSENT FLAG: PTGES, the principal boswellic-acid target, is not expressed in HB tissue.
 - Randomised oedema evidence exists but is positive in irradiated malignant brain tumours only, is 29 years unreplicated, and does NOT support the mechanism.
-- Full reasoning in this row's why-text. || the dexamethasone probe first. || THE FOUR LIMITS, CARRIED INTO THIS FIELD 2026-12-22: the row's own text says they MUST NOT BE DROPPED.
-- (a) THE SEPARATION IS GONE BY 4 WEEKS, 73.9 against 83.3 mL mean, from our 2026-12-13 read of the paper's own tables, while the positive primary endpoint (oedema reduction of more than 75 per cent from baseline in 60 per cent against 26 per cent on placebo, p=0.023) was measured IMMEDIATELY after radiotherapy ended.
+- Full reasoning in this row's why-text. || Run the dexamethasone probe first. || THE FOUR LIMITS, WHICH MUST NOT BE DROPPED: (a) THE SEPARATION IS GONE BY 4 WEEKS, 73.9 against 83.3 mL mean, from the paper's own tables, while the positive primary endpoint (oedema reduction of more than 75 per cent from baseline in 60 per cent against 26 per cent on placebo, p=0.023) was measured IMMEDIATELY after radiotherapy ended.
 - (b) THE PAPER'S OWN TUMOUR-VOLUME RESULT IS STRONGER THAN ITS OEDEMA RESULT, p=0.008, and the authors themselves write that the oedema finding "may be based on an additional antitumour effect" - so this may not be an oedema drug at all.
 - Together (a) and (b) are the two facts most likely to decide whether this row belongs on an oedema board.
 
 ## Dexamethasone (chronic) (sequence 5, not a rank)
 
-- Evidence label: human-other-disease; SAFETY FLAG 2026-12-21 - fatal catecholamine crisis reported with THERAPEUTIC glucocorticoids in patients with an unexcluded adrenal mass, 3 of 16 deaths
+- Evidence label: human-other-disease; SAFETY FLAG - fatal catecholamine crisis reported with THERAPEUTIC glucocorticoids in patients with an unexcluded adrenal mass, 3 of 16 deaths
 - Form: oral
 - Cited ids for this row: 10861215, 18299478, 19609316, 20963573, 25940577, 9842429
 - Row last changed: 2026-12-16T07:31:53.381754-05:00
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP, STRICTLY BOUNDED - BOUND: HARD FILTER - against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails harder than anything else on this board.
+- VERDICT: KEEP, STRICTLY BOUNDED - BOUND: HARD FILTER - against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails harder than anything else on this board.
 - Short courses only. || BOUND FIRST: HARD FILTER: against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails this board's tolerability test harder than any other agent on it.
 - Gated fallback behind the dexamethasone-challenge probe, never maintenance. || Glucocorticoids suppress hyaluronan synthesis as well as leak, so a sustained response cannot separate the two; meningioma barely responded.
-- BOTH CLAIMS VERIFIED LIVE 2026-12-21 and both are exact: glucocorticoids produce a near-total suppression of hyaluronan synthase mRNA in dermal fibroblasts and osteoblasts (10861215) and reduce dermal hyaluronan rapidly in humans (19609316); and in 17 intracranial tumour patients studied before and after about 6 days of glucocorticoid, the capillary transport constant fell 52 percent in glioblastoma and metastasis but only 4 percent in meningioma, with no response in meningioma on any of the three parameters (9842429). [10861215, 19609316, 9842429]
-- THE FILTER THIS BOARD APPLIES TO CHRONIC STEROIDS WAS MISSING FROM THIS ROW AND IS ADDED 2026-12-21: against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails this board's tolerability test harder than any other agent considered on it.
+- BOTH CLAIMS ARE EXACT: glucocorticoids produce a near-total suppression of hyaluronan synthase mRNA in dermal fibroblasts and osteoblasts (10861215) and reduce dermal hyaluronan rapidly in humans (19609316); and in 17 intracranial tumour patients studied before and after about 6 days of glucocorticoid, the capillary transport constant fell 52 percent in glioblastoma and metastasis but only 4 percent in meningioma, with no response in meningioma on any of the three parameters (9842429). [10861215, 19609316, 9842429]
+- THE FILTER THIS BOARD APPLIES TO CHRONIC STEROIDS: against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails this board's tolerability test harder than any other agent considered on it.
 - Read this row as a gated fallback behind the dexamethasone-challenge diagnostic probe, never as a maintenance option.
 - Note also that 9842429 is the closest thing to a human leak-response experiment in a CNS tumour and no hemangioblastoma has ever been included in one. [9842429]
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP, STRICTLY BOUNDED, AND NOT IN A PATIENT WITH AN UNEXCLUDED ADRENAL MASS - therapeutic glucocorticoids killed 3 of 16 such patients in the published review, no biochemical phenotype predicted who crashed, and chronic exposure fails this board's decades-long horizon harder than anything else on it.
-- SAFETY CAUTION ADDED 2026-12-21, ADRENAL MASS: glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and DOSE-DEPENDENT, and adrenal phaeochromocytoma is a core VHL manifestation.
+- VERDICT: KEEP, STRICTLY BOUNDED, AND NOT IN A PATIENT WITH AN UNEXCLUDED ADRENAL MASS - therapeutic glucocorticoids killed 3 of 16 such patients in the published review, no biochemical phenotype predicted who crashed, and chronic exposure fails this board's decades-long horizon harder than anything else on it.
+- SAFETY CAUTION, ADRENAL MASS: glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and DOSE-DEPENDENT, and adrenal phaeochromocytoma is a core VHL manifestation.
 - 25940577 reviews 25 cases: NO crisis reported after a low-dose 1 mg test, but 3 of 16 patients given THERAPEUTIC glucocorticoids died, and no biochemical phenotype predicted who crashed. [25940577]
 - 18299478 reports four cases with one fatal. [18299478]
 - 20963573 describes a crisis two hours after a 2 mg dose in a woman whose catecholamines and urinary VMA were all NORMAL beforehand, so a clean screen is necessary but NOT sufficient. [20963573]
 - This is a caution, not a recommendation either way; dosing is clinical direction, not this board's decision.
 - BOUND: HARD FILTER - against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails harder than anything else on this board.
 - Short courses only. || HARD FILTER: against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails this board's tolerability test harder than any other agent on it.
-- Gated fallback behind the dexamethasone-challenge probe, never maintenance. || The short diagnostic probe (dexamethasone challenge) first; chronic dosing only if the probe is positive and composition-resolved
+- Gated fallback behind the dexamethasone-challenge probe, never maintenance. || A short diagnostic probe (dexamethasone challenge) first; chronic dosing only where the probe is positive and composition-resolved
 
 ## JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) (sequence 6, not a rank)
 
@@ -843,59 +868,56 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP, CORRECTED - BOUND: half the argument did not survive the clone-level recheck - the BRAKE-OFF half strengthens (SOCS3 0.7, JAK1 50.3, STAT3 36.4) but the LIGAND half is NOT SUPPORTED (IL6 3.5), and the only significant gene runs the WRONG WAY. || BOUND FIRST: GENE FIGURES CORRECTED 2026-12-21 AND HALF THE ARGUMENT DID NOT SURVIVE.
-- Read clone by clone at matched depth in the chr3-loss tumour clone of GSE214906, re-derived 2026-12-22 (clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the brake-off half STRENGTHENS, SOCS3 0.7 percent against 12.7 in the chr3-intact clone, but the ligand half IS NOT SUPPORTED, IL6 3.5 percent rather than the 23.6 percent this row claimed, so "the stromal cell is the ligand source" falls.
+- VERDICT: KEEP - BOUND: half the argument did not survive the clone-level recheck - the BRAKE-OFF half strengthens (SOCS3 0.7, JAK1 50.3, STAT3 36.4) but the LIGAND half is NOT SUPPORTED (IL6 3.5), and the only significant gene runs the WRONG WAY. || BOUND FIRST: HALF THE ARGUMENT DOES NOT SURVIVE AT CLONE LEVEL.
+- Read clone by clone at matched depth in the chr3-loss tumour clone of GSE214906, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the brake-off half STRENGTHENS, SOCS3 0.7 percent against 12.7 in the chr3-intact clone, but the ligand half IS NOT SUPPORTED, IL6 3.5 percent rather than the 23.6 percent this row claimed, so "the stromal cell is the ligand source" falls.
 - The only statistically significant gene runs the WRONG WAY, STAT3 higher in the chr3-intact clone at adjusted p 1.1e-9.
-- Brake off, machinery present, ligand source unproven. || ITS GENE FIGURES WERE CORRECTED ON 2026-12-21 AND ONE HALF OF THE ARGUMENT DID NOT SURVIVE.
-- One of the few lines with an approved oral asset already available.
+- Brake off, machinery present, ligand source unproven. || One of the few lines with an approved oral asset already available.
 - The CRISPR-screen paper proposes in its own words that combined JAK1/STAT3 and HIF-2 inhibition may overcome resistance: SOCS3 loss activates JAK1-STAT3, STAT3 occupies distal EPAS1 enhancers that loop to the promoter, and CRISPR interference or pharmacologic JAK1/STAT3 inhibition suppressed HIF-2alpha and tumour growth (41874563, ccRCC). [41874563]
 - WHAT THE PUBLIC HB SINGLE-NUCLEUS DATASET GSE214906 SAYS WHEN READ THE WAY THE STANDING RULE REQUIRES - clone by clone, in the chr3-loss tumour clone, at matched sequencing depth.
 - The BRAKE-OFF half strengthens: SOCS3 is 0.7 percent of the tumour clone at matched depth, not the 11.5 percent this row claimed, against 12.7 percent in the chr3-intact clone, p 3.7e-04, and SOCS1 is 0.7 percent against 0.0, so the negative-feedback arm is absent from the very clone that carries the kinase.
-- The LIGAND half does not survive: IL6 is 3.5 percent of the tumour clone at matched depth, not the 23.6 percent this row claimed, so "the stromal cell is the ligand source" IS NOT SUPPORTED at clone level and matched depth, and IL6 is in fact higher in the chr3-intact clone, which sits below our 60-nucleus floor and therefore cannot refute anything either.
-- Receptor and kinase stand, re-derived 2026-12-22 at matched depth (GSE214906, uncovered figures 2026-12-22, 2,881 UMI): JAK1 50.3 percent of the chr3-loss clone against 15.9 percent of the chr3-intact clone, p 2.5e-06, JAK2 25.2 against 15.9, IL6R 7.7 against 31.7 and IL6ST 21.0 against 49.2, p 1.1e-04, while STAT3 runs the OTHER way, 36.4 against 73.0, p 1.9e-06 - so the kinase is enriched in the chr3-loss clone and the receptor subunits are not.
+- The LIGAND half does not survive: IL6 is 3.5 percent of the tumour clone at matched depth, not the 23.6 percent this row claimed, so "the stromal cell is the ligand source" IS NOT SUPPORTED at clone level and matched depth, and IL6 is in fact higher in the chr3-intact clone, which sits below the 60-nucleus floor and therefore cannot refute anything either.
+- Receptor and kinase stand at matched depth (GSE214906, uncovered-figures table uncovered_figures_2026-12-22.csv, 2,881 UMI): JAK1 50.3 percent of the chr3-loss clone against 15.9 percent of the chr3-intact clone, p 2.5e-06, JAK2 25.2 against 15.9, IL6R 7.7 against 31.7 and IL6ST 21.0 against 49.2, p 1.1e-04, while STAT3 runs the OTHER way, 36.4 against 73.0, p 1.9e-06 - so the kinase is enriched in the chr3-loss clone and the receptor subunits are not.
 - The one statistically significant result in this gene set runs the wrong way - STAT3 is higher in the chr3-intact clone, 73.0 against 36.4 percent, p 1.9e-06 - and must not be dropped.
 - So read this row as: brake off, machinery present, ligand source unproven and probably not the tumour cell itself.
 - The superseded figures came from a whole-stromal-compartment read that was neither depth-matched nor clone-resolved; where the two disagree the clone-level matched-depth figure governs.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: KEEP, CORRECTED - BOUND: half the argument did not survive the clone-level recheck - the BRAKE-OFF half strengthens (SOCS3 0.7, JAK1 50.3, STAT3 36.4) but the LIGAND half is NOT SUPPORTED (IL6 3.5), and the only significant gene runs the WRONG WAY. || GENE FIGURES CORRECTED 2026-12-21 AND HALF THE ARGUMENT DID NOT SURVIVE.
-- Read clone by clone at matched depth in the chr3-loss tumour clone of GSE214906, re-derived 2026-12-22 (clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the brake-off half STRENGTHENS, SOCS3 0.7 percent against 12.7 in the chr3-intact clone, but the ligand half IS NOT SUPPORTED, IL6 3.5 percent rather than the 23.6 percent this row claimed, so "the stromal cell is the ligand source" falls.
+- VERDICT: KEEP - BOUND: half the argument did not survive the clone-level recheck - the BRAKE-OFF half strengthens (SOCS3 0.7, JAK1 50.3, STAT3 36.4) but the LIGAND half is NOT SUPPORTED (IL6 3.5), and the only significant gene runs the WRONG WAY. || HALF THE ARGUMENT DOES NOT SURVIVE AT CLONE LEVEL.
+- Read clone by clone at matched depth in the chr3-loss tumour clone of GSE214906, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the brake-off half STRENGTHENS, SOCS3 0.7 percent against 12.7 in the chr3-intact clone, but the ligand half IS NOT SUPPORTED, IL6 3.5 percent rather than the 23.6 percent this row claimed, so "the stromal cell is the ligand source" falls.
 - The only statistically significant gene runs the WRONG WAY, STAT3 higher in the chr3-intact clone at adjusted p 1.1e-9.
 - Brake off, machinery present, ligand source unproven. || whether JAK1/STAT3 inhibition lowers HIF-2alpha target output in HB tissue or model, read alongside belzutifan rather than against it.
-- CORRIGENDUM, checked live 2026-12-13 and resolved: the source paper (PMID 41874563, J Clin Invest 2026;136(10):e201639) carries a published corrigendum (PMID 42741946, PMC13574139). [41874563, 42741946, 13574139]
+- CORRIGENDUM: the source paper (PMID 41874563, J Clin Invest 2026;136(10):e201639) carries a published corrigendum (PMID 42741946, PMC13574139). [41874563, 42741946, 13574139]
 - Read in full from PMC, it corrects exactly two things - a portion of qPCR data incorrectly duplicated in Supplementary Figure 2G, isolated to the A498 dataset, and a typographical error in the Figure 1 legend regarding panels I and J.
 - The corrected Figure 1 legend concerns the CRISPR screen and TREX components.
 - It does NOT touch the SOCS3, JAK1-STAT3 or EPAS1-enhancer findings this line rests on, so the basis stands.
-- SAFETY: the JAK inhibitor class carries boxed warnings resting on a randomised safety trial rather than case reports, which is not the kind the toxicity rule dismisses in a benign lifelong disease - this one is real and must be weighed for patients with decades of treatment ahead. || CARRIED INTO THIS FIELD 2026-12-22 - the row's own text says this result MUST NOT BE DROPPED: THE ONE STATISTICALLY SIGNIFICANT RESULT IN THIS GENE SET RUNS THE WRONG WAY.
+- SAFETY: the JAK inhibitor class carries boxed warnings resting on a randomised safety trial rather than case reports, which is not the kind the toxicity rule dismisses in a benign lifelong disease - this one is real and must be weighed for patients with decades of treatment ahead. || THE RESULT THAT MUST NOT BE DROPPED: THE ONE STATISTICALLY SIGNIFICANT RESULT IN THIS GENE SET RUNS THE WRONG WAY.
 - STAT3 is HIGHER IN THE CHR3-INTACT CLONE, 73.0 against 36.4 per cent, p 1.9e-06.
-- Receptor and kinase do stand, re-derived 2026-12-22 at matched depth (GSE214906, uncovered figures 2026-12-22, 2,881 UMI) - JAK1 50.3 per cent of the chr3-loss clone against 15.9 of the chr3-intact clone, p 2.5e-06, JAK2 25.2 against 15.9, IL6R 7.7 against 31.7, IL6ST 21.0 against 49.2, p 1.1e-04, and STAT3 the OTHER way at 36.4 against 73.0, p 1.9e-06; the brake is off on BOTH arms, SOCS3 0.7 per cent against 12.7 and SOCS1 0.7 against 0.0 - so read this row as brake off, kinase enriched in the clone, ligand source unproven and probably NOT the tumour cell itself.
+- Receptor and kinase do stand at matched depth (GSE214906, uncovered-figures table uncovered_figures_2026-12-22.csv, 2,881 UMI) - JAK1 50.3 per cent of the chr3-loss clone against 15.9 of the chr3-intact clone, p 2.5e-06, JAK2 25.2 against 15.9, IL6R 7.7 against 31.7, IL6ST 21.0 against 49.2, p 1.1e-04, and STAT3 the OTHER way at 36.4 against 73.0, p 1.9e-06; the brake is off on BOTH arms, SOCS3 0.7 per cent against 12.7 and SOCS1 0.7 against 0.0 - so read this row as brake off, kinase enriched in the clone, ligand source unproven and probably NOT the tumour cell itself.
 
 ## Pirfenidone (sequence 7, not a rank)
 
-- Evidence label: cells (human glioma lines) + our own HB nuclei. CORRECTED 2026-12-21: the old label said "ZERO records in HB or any brain tumour", which was FALSE - 17234158 is pirfenidone in human malignant glioma cells and it runs IN FAVOUR of the mechanism. The demotion now rests on a MEASUREMENT (wrong matrix class), not on an absence of evidence.
+- Evidence label: cells (human glioma lines) + our own HB nuclei. 17234158 is pirfenidone in human malignant glioma cells and it runs IN FAVOUR of the mechanism. The demotion rests on a MEASUREMENT (wrong matrix class), not on an absence of evidence.
 - Form: oral
 - Cited ids for this row: 17234158, 28977822
 - Row last changed: 2026-12-21T17:42:41.911159-05:00
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: DEMOTE, AND THE DEMOTION NOW RESTS ON A MEASUREMENT RATHER THAN ON AN ABSENCE - CORRECTED 2026-12-21 23:5x: this row previously claimed ZERO PubMed records for pirfenidone in hemangioblastoma or any brain tumour, and that was FALSE and load-bearing; 17234158 reports pirfenidone reducing TGF-beta2 and inhibiting growth in human malignant glioma cell lines, so the brain-tumour record EXISTS and runs IN FAVOUR of the mechanism - BOUND: that paper acts on the TGF-beta2 / furin / MMP-11 axis, whereas the matrix a remodelled hemangioblastoma accumulates is BASEMENT MEMBRANE (COL4A2 29.4, FN1 83.2 per cent at matched depth) while the fibrillar collagen pirfenidone was built to act on is near-absent (COL1A1 2.1), and that MISMATCH is now the whole reason for the demotion. || WHAT THE CORRECTION CHANGED, and it is a change of reasoning and not of wording: an absence of evidence was doing the work on this row, and the absence was not real. [17234158]
-- Searched live 2026-12-21: five PubMed records return for pirfenidone and glioma.
+- VERDICT: DEMOTE, AND THE DEMOTION RESTS ON A MEASUREMENT RATHER THAN ON AN ABSENCE - 17234158 reports pirfenidone reducing TGF-beta2 and inhibiting growth in human malignant glioma cell lines, so the brain-tumour record EXISTS and runs IN FAVOUR of the mechanism - BOUND: that paper acts on the TGF-beta2 / furin / MMP-11 axis, whereas the matrix a remodelled hemangioblastoma accumulates is BASEMENT MEMBRANE (COL4A2 29.4, FN1 83.2 per cent at matched depth) while the fibrillar collagen pirfenidone was built to act on is near-absent (COL1A1 2.1), and that MISMATCH is now the whole reason for the demotion. || Five PubMed records return for pirfenidone and glioma. [17234158]
 - Triaged, because the search over-reports - three (30166321, 29316328, 28148565) are pulmonary-fibrosis, scleroderma and hedgehog/GLI papers that match incidentally. [30166321, 29316328, 28148565]
 - TWO ARE SUBSTANTIVE.
 - 17234158 (Biochem Biophys Res Commun 2007, Burghardt, Weller and Wick) shows pirfenidone reducing TGF-beta2 mRNA and mature protein in human glioma lines through decreased expression and DIRECT INHIBITION OF THE PRO-PROTEIN CONVERTASE FURIN, cutting MMP-11 as well, with the reduction shown to be biologically relevant in a conditioned-media assay. [17234158]
 - 28977822 puts pirfenidone in a six-drug repurposing proposal for blocking EMT in glioblastoma - a PROPOSAL, not evidence, and should never be cited as data. || SO THE ROW IS SOURCED NOW, AND STILL DEMOTED, FOR A BETTER REASON. [28977822]
 - The 2007 result is a CELL-LINE result, with no in vivo brain-tumour work and no clinical follow-up in nineteen years, and it is about a DIFFERENT MATRIX AXIS than the one this board ranks pirfenidone for.
-- Read clone by clone in the chr3-loss tumour clone of the public HB single-nucleus dataset GSE214906 at matched sequencing depth, which is exactly the test this row asked for, RE-DERIVED 2026-12-22 (GSE214906, clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the fibrillar collagen output pirfenidone targets is absent - COL1A1 2.1 per cent, COL1A2 5.6, COL3A1 3.5 - while the basement-membrane and fibronectin programme the lesion actually makes is retained, COL4A2 29.4 and FN1 83.2, and TGFB1 itself is BELOW the detection floor at matched depth, 17.5 per cent at 2,881 UMI and 18.9 at 4,937, so the driver is not demonstrably present either; the earlier 25.8 and its companions were raw rates.
+- Read clone by clone in the chr3-loss tumour clone of the public HB single-nucleus dataset GSE214906 at matched sequencing depth, which is exactly the test this row asked for, RE-DERIVED 2026-12-22 (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the fibrillar collagen output pirfenidone targets is absent - COL1A1 2.1 per cent, COL1A2 5.6, COL3A1 3.5 - while the basement-membrane and fibronectin programme the lesion actually makes is retained, COL4A2 29.4 and FN1 83.2, and TGFB1 itself is BELOW the detection floor at matched depth, 17.5 per cent at 2,881 UMI and 18.9 at 4,937, so the driver is not demonstrably present either; the earlier 25.8 and its companions were raw rates.
 - This is the shape that retired losartan from this board.
 - Objective (b), resolving the water and matrix that now account for the volume, remains the right objective and one of the few mechanisms here aimed at it; the open question, which no pirfenidone study anywhere has tested, is whether blocking the TGF-beta arm changes a basement-membrane and fibronectin matrix at all.
 - Carry it as a sourced but weak lead against the TGF-beta arm, not as a ranked matrix therapy.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT AS AT 2026-12-21: DEMOTE, AND THE DEMOTION NOW RESTS ON A MEASUREMENT RATHER THAN ON AN ABSENCE - CORRECTED 2026-12-21 23:5x: this row previously claimed ZERO PubMed records for pirfenidone in hemangioblastoma or any brain tumour, and that was FALSE and load-bearing; 17234158 reports pirfenidone reducing TGF-beta2 and inhibiting growth in human malignant glioma cell lines, so the brain-tumour record EXISTS and runs IN FAVOUR of the mechanism - BOUND: that paper acts on the TGF-beta2 / furin / MMP-11 axis, whereas the matrix a remodelled hemangioblastoma accumulates is BASEMENT MEMBRANE (COL4A2 29.4, FN1 83.2 per cent at matched depth) while the fibrillar collagen pirfenidone was built to act on is near-absent (COL1A1 2.1), and that MISMATCH is now the whole reason for the demotion. || THE EARLIER CLAIM ON THIS ROW THAT "the only central-nervous-system pirfenidone work is a rodent seizure model" IS ALSO WITHDRAWN as false. [17234158]
-- Five glioma records return; two are substantive (17234158 cell-line mechanism, 28977822 a repurposing proposal that is not evidence) and three match incidentally. || ANSWERED 2026-12-21 AND RE-DERIVED 2026-12-22 (GSE214906, clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): TGFB1 is BELOW the detection floor at matched depth, 17.5 per cent at 2,881 UMI and 18.9 at 4,937, so the driver is not demonstrably present; COL1A1 near-absent at 2.1 per cent. [17234158, 28977822]
+- VERDICT: DEMOTE, AND THE DEMOTION RESTS ON A MEASUREMENT RATHER THAN ON AN ABSENCE - 17234158 reports pirfenidone reducing TGF-beta2 and inhibiting growth in human malignant glioma cell lines, so the brain-tumour record EXISTS and runs IN FAVOUR of the mechanism - BOUND: that paper acts on the TGF-beta2 / furin / MMP-11 axis, whereas the matrix a remodelled hemangioblastoma accumulates is BASEMENT MEMBRANE (COL4A2 29.4, FN1 83.2 per cent at matched depth) while the fibrillar collagen pirfenidone was built to act on is near-absent (COL1A1 2.1), and that MISMATCH is now the whole reason for the demotion. || Five glioma records return; two are substantive (17234158 cell-line mechanism, 28977822 a repurposing proposal that is not evidence) and three match incidentally. || AT MATCHED DEPTH (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): TGFB1 is BELOW the detection floor at matched depth, 17.5 per cent at 2,881 UMI and 18.9 at 4,937, so the driver is not demonstrably present; COL1A1 near-absent at 2.1 per cent. [17234158, 28977822]
 - THE REMAINING TEST, unchanged by the correction and untested by anyone: whether blocking the TGF-beta arm changes a BASEMENT-MEMBRANE and fibronectin matrix at all.
 - 17234158 does not answer it - furin and MMP-11 are not the collagen-IV programme. [17234158]
 
@@ -903,7 +925,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -995,14 +1017,14 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - SAFETY, MANDATORY: untreated phaeochromocytoma is a PRO-HEB exclusion and a recognised hazard of unopposed beta-blockade, and VHL patients carry that risk by definition - a catecholamine screen is required.
 - NOT steroid-sparing and NOT VEGF-independent: plasma VEGF FELL on it.
 - The HIF mechanism needs 50-200 uM against an achievable plasma of 0.012-0.39 uM, so it is not the clinical mechanism.
-- ADDED 2026-12-21 (B5 full vetting), and it decides which argument this row is allowed to make: in GSE214906, re-derived 2026-12-22 (clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0), ADRB1 and ADRB2 sit at 0.7 percent each of the chr3-loss tumour clone at 2,881 UMI and at 0.0 and 1.4 percent at 4,937, across 143 nuclei at matched depth, with SSTR2 at 2.8 percent at both, a POWERED NEGATIVE (ADRB3 is UNDETECTED IN THE WHOLE LANE - one transcript in one nucleus of 2,176 in the unfiltered deposited matrices, so it fails the three-nucleus minimum honestly, which is a stronger statement than the 0 percent it replaces).
+- ADDED 2026-12-21 (B5 full vetting), and it decides which argument this row is allowed to make: in GSE214906, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0), ADRB1 and ADRB2 sit at 0.7 percent each of the chr3-loss tumour clone at 2,881 UMI and at 0.0 and 1.4 percent at 4,937, across 143 nuclei at matched depth, with SSTR2 at 2.8 percent at both, a POWERED NEGATIVE (ADRB3 is UNDETECTED IN THE WHOLE LANE - one transcript in one nucleus of 2,176 in the unfiltered deposited matrices, so it fails the three-nucleus minimum honestly, which is a stronger statement than the 0 percent it replaces).
 - There is no beta receptor on the hemangioblastoma tumour cell, so any propranolol rationale written as a TUMOUR-CELL mechanism is falsified.
 - This row does not make that argument and is unaffected: its case is vascular and perfusion-level permeability (the murine pial intravital microscopy result) plus the HIF arm, which is separately unreachable at clinical exposure.
 - State which argument you are making whenever this agent is cited.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- CAUTION 2026-12-21, SAY WHICH ARGUMENT YOU ARE MAKING: ADRB1 and ADRB2 sit at 0.7% each of the chr3-loss tumour clone at 2,881 UMI and at 0.0 and 1.4% at 4,937, across 143 nuclei at matched depth, with SSTR2 at 2.8% at both, a POWERED NEGATIVE (GSE214906, clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; ADRB3 is UNDETECTED IN THE WHOLE LANE, one transcript in one nucleus of 2,176 in the unfiltered deposited matrices), so any tumour-cell rationale for this agent is falsified.
+- CAUTION 2026-12-21, SAY WHICH ARGUMENT YOU ARE MAKING: ADRB1 and ADRB2 sit at 0.7% each of the chr3-loss tumour clone at 2,881 UMI and at 0.0 and 1.4% at 4,937, across 143 nuclei at matched depth, with SSTR2 at 2.8% at both, a POWERED NEGATIVE (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; ADRB3 is UNDETECTED IN THE WHOLE LANE, one transcript in one nucleus of 2,176 in the unfiltered deposited matrices), so any tumour-cell rationale for this agent is falsified.
 - This row makes a VASCULAR and perfusion argument only.
 - Its growth figure is 3 retrospective patients and has a published p=0.4 twin; the randomised trial's primary endpoint is VOLUME, not leak, and its record has been untouched for three years.
 - That trial's blinded oedema secondary, if it ever reports - otherwise propranolol has no leak readout of any kind in this disease.
@@ -1214,7 +1236,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The real case, verified live: systemically dosed tocilizumab reached tumour tissue and/or cyst fluid in 3 of 3 children with adamantinomatous craniopharyngioma in a phase 0 study whose authors note the drug does NOT cross an intact blood-brain barrier (35854837), and IL-6 is enriched more than 50,000-fold in craniopharyngioma cyst fluid against CSF while IL-1alpha and TNF-alpha are under 10-fold (n=15, 15375575). [35854837, 15375575]
 - AGAINST IT, and this is real fluid evidence running the wrong way: intracystic tocilizumab controlled only 3 of 9 cysts in 7 children at two years, with 6 of 7 progressing after the first dose (41212418). [41212418]
 - Two notes that are not rationale: tocilizumab RAISES haemoglobin by suppressing hepcidin (24295403), which is unusual on this backbone; and IL-6 blockade de-represses CYP3A4, CYP2C9 and CYP2C19 (22451032), so belzutifan exposure may FALL - that step is our inference, the paper never mentions belzutifan. [24295403, 22451032]
-- GSE214906, not from any cited paper, re-derived 2026-12-22 (clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): IL6 3.5 percent and SOCS3 0.7 percent in the chr3-loss clone at matched depth, so the ligand may be absent in the tumour compartment.
+- GSE214906, not from any cited paper, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): IL6 3.5 percent and SOCS3 0.7 percent in the chr3-loss clone at matched depth, so the ligand may be absent in the tumour compartment.
 - All human evidence here is craniopharyngioma; whether an HB cyst behaves like an ACP cyst is unverified and is the premise the whole row rests on.
 - BARRIER EVIDENCE ADDED 2026-12-21 (second pass).
 - PROVENANCE, corrected: 36624478 is a NEW citation found by this thread, never previously on any board row (checked against all 24 snapshots, 76 sent briefs and 22 archived prose bodies by the audit thread) - it was NOT displaced by the automated path. [36624478]
@@ -1236,7 +1258,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Two-antibody stain for IL6R and phospho-STAT3 on archived blocks, stromal cells scored separately.
 - SUPPORTING FIGURES CARRIED IN 2026-12-22: tocilizumab reached ACP tumour tissue and/or cyst fluid in 3 of 3 patients (35854837, phase 0); in the intracystic series 6 of 7 patients progressed after the initial dose and needed a tripled second dose at a median of 9 months, and tumour fluid colour tracked IL-6 level at p = 0.05 but not outcome (41212418). [35854837, 41212418]
 - FIGURE CARRIED IN 2026-12-22 (morning check), and it runs AGAINST this row: in GSE214906, read in the chr3-loss clone at matched depth, IL6 is 3.5 per cent and SOCS3 0.7 per cent, so the ligand may be absent from the tumour compartment.
-- Unpublished, from no cited paper, and clone-dependent - the rebuilt symmetric read puts IL6 at 23.8 per cent of chr3-INTACT nuclei against 3.5 per cent in chr3-loss at 2,881 UMI, p 2.1e-05, and 27.0 against 4.9 at 4,937 (GSE214906, clone table 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0), so quote the clone with the number.
+- Unpublished, from no cited paper, and clone-dependent - the rebuilt symmetric read puts IL6 at 23.8 per cent of chr3-INTACT nuclei against 3.5 per cent in chr3-loss at 2,881 UMI, p 2.1e-05, and 27.0 against 4.9 at 4,937 (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0), so quote the clone with the number.
 
 ## Dexamethasone (bridging only) (sequence 10, not a rank)
 
@@ -1387,7 +1409,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
@@ -1762,7 +1784,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- Carries the best hemangioblastoma-tissue mechanistic evidence of any candidate on this board, and the pathway argument now runs FOR it rather than against: this project had SOCS3 backwards, citing its absence in the chr3-loss clone of GSE214906 (clone table 2026-12-22: SOCS3 0.7 per cent of 143 chr3-loss nuclei at both 2,881 and 4,937 UMI against 12.7 and 19.0 per cent of the 63 chr3-intact nuclei, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0) as evidence the JAK-STAT circuit was quiet, when losing SOCS3 is what switches that circuit on.
+- Carries the best hemangioblastoma-tissue mechanistic evidence of any candidate on this board, and the pathway argument now runs FOR it rather than against: this project had SOCS3 backwards, citing its absence in the chr3-loss clone of GSE214906 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22): SOCS3 0.7 per cent of 143 chr3-loss nuclei at both 2,881 and 4,937 UMI against 12.7 and 19.0 per cent of the 63 chr3-intact nuclei, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0) as evidence the JAK-STAT circuit was quiet, when losing SOCS3 is what switches that circuit on.
 - COLLIDES WITH THE ANAEMIA CONSTRAINT: belzutifan suppresses erythropoietin production and ruxolitinib blocks erythropoietin signal transduction, because JAK2 is the kinase of the EPO receptor, so this is one axis hit at two consecutive points in the same pathway.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
@@ -1775,11 +1797,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-270 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 6 superseded by a later correction, 19 withheld at review, 6 awaiting review, 0 withheld by the privacy rule, 37 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 10 held back for revision, 3 whose source record could not be parsed.
+270 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 8 superseded by a later correction, 19 withheld at review, 6 awaiting review, 0 withheld by the privacy rule, 37 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 10 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -5416,10 +5438,46 @@ sequence 10 -> 6 (sequence, not rank). Earlier text is in this repository's hist
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 12 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343929)
 
+## 2026-12-22 | B1 | Belzutifan
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 4 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Vorinostat (germline missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Dexamethasone challenge (short diagnostic probe)
+row text changed; evidence label was: human-other-disease (diagnostic); SAFETY FLAG 2026-12-21 - a probe dose is a HIGH dose and high-dose dexamethasone has triggered FATAL catecholamine crisis with an adrenal mass; exclude phaeochromocytoma first; now: human-other-disease (diagnostic); SAFETY FLAG - a probe dose is a HIGH dose and high-dose dexamethasone has triggered FATAL catecholamine crisis with an adrenal mass; exclude phaeochromocytoma first. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Belzutifan + vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Boswellia serrata (GRAS), gated on the probe
+row text changed; evidence label was: human-other-disease, RANDOMISED placebo-controlled double-blind, n=44 (corrected 2026-12-21: label said only "human-other"); imaging primary endpoint POSITIVE, steroid secondary endpoint NULL; now: human-other-disease, RANDOMISED placebo-controlled double-blind, n=44; imaging primary endpoint POSITIVE, steroid secondary endpoint NULL. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+row text changed; evidence label was: human-other-disease; SAFETY FLAG 2026-12-21 - fatal catecholamine crisis reported with THERAPEUTIC glucocorticoids in patients with an unexcluded adrenal mass, 3 of 16 deaths; now: human-other-disease; SAFETY FLAG - fatal catecholamine crisis reported with THERAPEUTIC glucocorticoids in patients with an unexcluded adrenal mass, 3 of 16 deaths. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Pirfenidone
+row text changed; evidence label was: cells (human glioma lines) + our own HB nuclei. CORRECTED 2026-12-21: the old label said "ZERO records in HB or any brain tumour", which was FALSE - 17234158 is pirfenidone in human malignant glioma cells and it runs IN FAVOUR of the mechanism. The demotion now rests on a MEASUREMENT (wrong matrix class), not on an absence of evidence.; now: cells (human glioma lines) + our own HB nuclei. 17234158 is pirfenidone in human malignant glioma cells and it runs IN FAVOUR of the mechanism. The demotion rests on a MEASUREMENT (wrong matrix class), not on an absence of evidence.. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B5 | Propranolol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B5 | Tocilizumab
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B7 | ruxolitinib
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343951 at 2026-12-22T15:10:27.187228-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # Not in this export
 
@@ -5428,15 +5486,15 @@ Some records exist in the source but are not exported: they reference a person, 
 | Board | Entries not exported |
 |---|---|
 | B1 | 8 |
-| B2 | 8 |
+| B2 | 7 |
 | B3 | 13 |
 | B4 | 9 |
 | B5 | 3 |
 | B7 | 0 |
 
-Of these board entries, 21 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 9 are held back for revision; the rest reference a person.
+Of these board entries, 20 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 9 are held back for revision; the rest reference a person.
 
-Findings not exported: 81 (superseded by a later correction 6, withheld at review 19, awaiting review 6, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 37, held back for revision 10, unparseable 3).
+Findings not exported: 83 (superseded by a later correction 8, withheld at review 19, awaiting review 6, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 37, held back for revision 10, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|

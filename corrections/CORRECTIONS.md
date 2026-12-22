@@ -781,3 +781,39 @@ sequence 10 -> 6 (sequence, not rank). Earlier text is in this repository's hist
 
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 12 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343929)
+
+## 2026-12-22 | B1 | Belzutifan
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 4 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Vorinostat (germline missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Dexamethasone challenge (short diagnostic probe)
+row text changed; evidence label was: human-other-disease (diagnostic); SAFETY FLAG 2026-12-21 - a probe dose is a HIGH dose and high-dose dexamethasone has triggered FATAL catecholamine crisis with an adrenal mass; exclude phaeochromocytoma first; now: human-other-disease (diagnostic); SAFETY FLAG - a probe dose is a HIGH dose and high-dose dexamethasone has triggered FATAL catecholamine crisis with an adrenal mass; exclude phaeochromocytoma first. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Belzutifan + vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Boswellia serrata (GRAS), gated on the probe
+row text changed; evidence label was: human-other-disease, RANDOMISED placebo-controlled double-blind, n=44 (corrected 2026-12-21: label said only "human-other"); imaging primary endpoint POSITIVE, steroid secondary endpoint NULL; now: human-other-disease, RANDOMISED placebo-controlled double-blind, n=44; imaging primary endpoint POSITIVE, steroid secondary endpoint NULL. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+row text changed; evidence label was: human-other-disease; SAFETY FLAG 2026-12-21 - fatal catecholamine crisis reported with THERAPEUTIC glucocorticoids in patients with an unexcluded adrenal mass, 3 of 16 deaths; now: human-other-disease; SAFETY FLAG - fatal catecholamine crisis reported with THERAPEUTIC glucocorticoids in patients with an unexcluded adrenal mass, 3 of 16 deaths. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B4 | Pirfenidone
+row text changed; evidence label was: cells (human glioma lines) + our own HB nuclei. CORRECTED 2026-12-21: the old label said "ZERO records in HB or any brain tumour", which was FALSE - 17234158 is pirfenidone in human malignant glioma cells and it runs IN FAVOUR of the mechanism. The demotion now rests on a MEASUREMENT (wrong matrix class), not on an absence of evidence.; now: cells (human glioma lines) + our own HB nuclei. 17234158 is pirfenidone in human malignant glioma cells and it runs IN FAVOUR of the mechanism. The demotion rests on a MEASUREMENT (wrong matrix class), not on an absence of evidence.. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B5 | Propranolol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B5 | Tocilizumab
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)
+
+## 2026-12-22 | B7 | ruxolitinib
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343951)

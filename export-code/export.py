@@ -1,0 +1,604 @@
+#!/usr/bin/env python3
+"""Public research export: HealthB `pdo` database -> plain Markdown and CSV.
+
+The repository this writes is an EXPORT, never a second source of truth.
+Every run:
+  1. runs the private-tier canary test, and refuses to continue if the gate does not fire;
+  2. reads only allow-listed columns from the source tables;
+  3. withholds any record that matches a personal-reference pattern (listed by key only);
+  4. renders the files, then scans every output byte against the private-term list
+     and aborts (writing nothing) on any hit;
+  5. appends to the corrections log, never rewriting it;
+  6. records itself in pdo_ops_log (kind public_export / public_export_done / public_export_refused).
+
+The private-term list lives OUTSIDE the repository (config key private_terms_path) and is
+never copied into it. A missing or empty list is a refusal, not a warning.
+Standard library only; talks to Postgres through `psql`.
+"""
+import argparse
+import csv
+import datetime as dt
+import hashlib
+import io
+import json
+import os
+import re
+import secrets
+import subprocess
+import sys
+import tarfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+GENERATED_DIRS = ("boards", "findings", "export-code")          # wholly regenerated each run
+APPEND_ONLY = ("corrections/CORRECTIONS.md",)     # never rewritten
+CORRECTION_VERDICT = re.compile(r"correct|withdraw|revers|retract|refut|supersed|overturn", re.I)
+ID_RE = re.compile(r"(?<![\d.])(\d{7,8})(?![\d.])|\b(NCT\d{8})\b|\b(10\.\d{4,9}/[^\s,;)\]]+)")
+SENT_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9(\[\"'])")
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+PHONE_RE = re.compile(r"(?<!\d)(?:\+?1[ .-]?)?\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}(?!\d)")
+
+
+class ExportRefused(Exception):
+    """Raised whenever the export cannot prove an output is public-safe."""
+
+
+# ---------------------------------------------------------------- config / private list
+def load_config(path):
+    with open(path) as f:
+        cfg = json.load(f)
+    for k in ("db", "boards", "row_fields", "finding_fields", "private_terms_path",
+              "repo_dir", "state_dir", "backup_dir", "site_title"):
+        if k not in cfg:
+            raise ExportRefused(f"config missing key {k}")
+    for k in ("private_terms_path", "repo_dir", "state_dir", "backup_dir"):
+        cfg[k] = os.path.expanduser(cfg[k])
+    return cfg
+
+
+def _term_regex(term):
+    return re.compile(r"(?<![A-Za-z0-9])" + re.escape(term) + r"(?![A-Za-z0-9])", re.I)
+
+
+def load_private(path):
+    """File format, one per line: `abort: <literal term>` or `withhold: <regex>`; # comments."""
+    if not os.path.isfile(path):
+        raise ExportRefused("private-term list not found; refusing to export")
+    abort, withhold = [], []
+    with open(path) as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            kind, _, val = line.partition(":")
+            val = val.strip()
+            if not val:
+                continue
+            if kind.strip() == "abort":
+                abort.append(val)
+            elif kind.strip() == "withhold":
+                withhold.append(re.compile(val, re.I))
+            else:
+                raise ExportRefused("private-term list has an unclassifiable line")
+    if not abort or not withhold:
+        raise ExportRefused("private-term list has no abort terms or no withhold patterns")
+    return abort, withhold
+
+
+# ---------------------------------------------------------------- database
+def psql_json(db, sql):
+    out = subprocess.run(["psql", "-d", db, "-At", "-v", "ON_ERROR_STOP=1", "-c", sql],
+                         capture_output=True, text=True, check=False)
+    if out.returncode != 0:
+        raise ExportRefused("database read failed: " + out.stderr.strip()[:300])
+    txt = out.stdout.strip()
+    return json.loads(txt) if txt else None
+
+
+def lenient_json(text):
+    """Some pdo_ops_log.detail values carry appended text after the JSON object."""
+    try:
+        obj, _ = json.JSONDecoder().raw_decode(text.lstrip())
+        return obj if isinstance(obj, dict) else None
+    except Exception:
+        return None
+
+
+def fetch(cfg):
+    db = cfg["db"]
+    boards = list(cfg["boards"].keys())
+    axes = [cfg["boards"][b] for b in boards]
+    snap = psql_json(db, """
+        select json_build_object('id', id, 'at', at) from pdo_ops_log
+        where kind = 'cso_repurposing_2_0' order by at desc, id desc limit 1""")
+    if not snap:
+        raise ExportRefused("no rank snapshot found")
+    ranks = psql_json(db, f"""
+        with s as (select detail::jsonb d from pdo_ops_log where id = {int(snap['id'])}),
+        a as (select x.key axis, (e->>'rank')::int rank, e->>'agent' agent, e->>'level' level
+              from s, jsonb_each(s.d->'axes') x, jsonb_array_elements(x.value) e
+              where jsonb_typeof(x.value) = 'array' and x.key = any(array{axes!r}::text[]))
+        select coalesce(json_agg(json_build_object('axis', axis, 'rank', rank, 'agent', agent,
+               'level', level, 'key', pdo_repurposing_agent_key(agent)) order by axis, rank), '[]')
+        from a""")
+    cols = ", ".join(cfg["row_fields"])        # the allow-list IS the select list
+    rows = psql_json(db, f"""
+        select coalesce(json_agg(r), '[]') from (select {cols} from pdo_brief_board_rows
+        where board = any(array{boards!r}::text[])) r""")
+    raw_findings = psql_json(db, """
+        select coalesce(json_agg(json_build_object('ops_id', id, 'at', at, 'detail', detail)
+               order by at, id), '[]') from pdo_ops_log where kind = 'deep_dive_finding'""")
+    return snap, ranks, rows, raw_findings
+
+
+# ---------------------------------------------------------------- classification
+def record_text(rec, fields):
+    return "\n".join(str(rec.get(f) or "") for f in fields)
+
+
+def is_personal(text, withhold):
+    return any(p.search(text) for p in withhold)
+
+
+def classify(cfg, snap, ranks, rows, raw_findings, withhold):
+    by_key = {(r["board"], r["k"]): r for r in rows}
+    axis_to_board = {v: k for k, v in cfg["boards"].items()}
+    boards, withheld = {}, []
+    for rk in ranks:
+        board = axis_to_board[rk["axis"]]
+        row = by_key.get((board, rk["key"]))
+        entry = {"rank": rk["rank"], "agent": rk["agent"], "level": rk["level"] or "",
+                 "key": rk["key"], "row": None, "status": "no_text"}
+        if is_personal(record_text(rk, ("agent", "level")), withhold):
+            entry.update(agent=None, level="", status="withheld")
+            withheld.append({"board": board, "rank": rk["rank"], "kind": "rank_entry"})
+        elif row is not None:
+            if is_personal(record_text(row, cfg["row_fields"]), withhold):
+                entry["status"] = "withheld"
+                withheld.append({"board": board, "rank": rk["rank"], "kind": "row_text"})
+            else:
+                entry["row"], entry["status"] = row, "exported"
+        boards.setdefault(board, []).append(entry)
+    ranked = {(b, e["key"]) for b, es in boards.items() for e in es}
+    unranked = sorted(f"{r['board']}" for r in rows if (r["board"], r["k"]) not in ranked)
+
+    findings, skipped = [], {"unparseable": 0, "withheld": 0}
+    for f in raw_findings:
+        d = lenient_json(f["detail"] or "")
+        if d is None:
+            skipped["unparseable"] += 1
+            continue
+        rec = {k: d.get(k) for k in cfg["finding_fields"]}
+        rec["ops_id"], rec["at"] = f["ops_id"], f["at"]
+        if is_personal(record_text(rec, cfg["finding_fields"]), withhold):
+            skipped["withheld"] += 1
+            continue
+        findings.append(rec)
+    return boards, withheld, unranked, findings, skipped
+
+
+# ---------------------------------------------------------------- rendering helpers
+def split_sentences(text):
+    text = " ".join((text or "").split())
+    if not text:
+        return []
+    parts = SENT_SPLIT.split(text)
+    if " ".join(parts) != text:            # the splitter may never lose a byte
+        raise ExportRefused("sentence splitter lost text")
+    return parts
+
+
+def ids_in(text):
+    out = []
+    for m in ID_RE.finditer(text or ""):
+        v = next(g for g in m.groups() if g)
+        if v not in out:
+            out.append(v)
+    return out
+
+
+def public_order(entries):
+    out = []
+    for e in entries:
+        if e["status"] == "withheld":
+            continue
+        out.append(dict(e, pos=len(out) + 1))
+    return out
+
+
+def md_escape_cell(s):
+    return (s or "").replace("|", "\\|").replace("\n", " ")
+
+
+def provenance(run, snap, extra=""):
+    return (f"<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log {run['id']} at {run['at']}"
+            f" | source snapshot: pdo_ops_log {snap['id']} at {snap['at']}{extra} -->\n")
+
+
+# ---------------------------------------------------------------- render
+def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_corrections, state):
+    files = {}
+    titles = cfg.get("board_titles", {})
+    claims = io.StringIO()
+    cw = csv.writer(claims, lineterminator="\n")
+    cw.writerow(["board", "sequence_not_rank", "agent", "field", "sentence_no", "sentence", "ids_in_sentence",
+                 "row_ids", "row_updated_at", "source_snapshot", "export_run"])
+    ranks_csv = io.StringIO()
+    rw = csv.writer(ranks_csv, lineterminator="\n")
+    rw.writerow(["board", "sequence_not_rank", "agent", "evidence_level", "row_text_in_export", "source_snapshot", "export_run"])
+
+    for board in cfg["boards"]:
+        # Withheld entries are dropped from the public order entirely and the rest renumbered, so no gap,
+        # status or rank number can point at which entries were held back.
+        es = public_order(boards.get(board, []))
+        title = titles.get(board, f"Board {board.upper()}")
+        md = [provenance(run, snap, " | rows: pdo_brief_board_rows"),
+              f"# {board.upper()}: {title}\n",
+              f"SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot pdo_ops_log {snap['id']} ({snap['at']}). {sum(e['row'] is not None for e in es)} entries carry row "
+              f"text here; {sum(e['row'] is None for e in es)} are listed by name only.\n",
+              "## Sequence\n", "| Sequence | Agent | Evidence level | Row text in this export |", "|---|---|---|---|"]
+        for e in es:
+            md.append(f"| {e['pos']} | {md_escape_cell(e['agent'])} | {md_escape_cell(e['level'])} | "
+                      f"{'yes' if e['row'] is not None else 'no'} |")
+            rw.writerow([board, e["pos"], e["agent"], e["level"], "yes" if e["row"] is not None else "no",
+                         snap["id"], run["id"]])
+        md.append("")
+        for e in es:
+            if e["row"] is None:
+                continue
+            r = e["row"]
+            md.append(f"## {r.get('name') or e['agent']} (sequence {e['pos']}, not a rank)\n")
+            md.append(f"- Evidence label: {r.get('level_label') or '(none)'}")
+            if r.get("form"):
+                md.append(f"- Form: {r['form']}")
+            md.append(f"- Cited ids for this row: {', '.join(r.get('ids') or []) or '(none)'}")
+            md.append(f"- Row last changed: {r.get('updated_at')}\n")
+            for field, label in (("why", "Why it is on this board"), ("test", "Test or verdict")):
+                sents = split_sentences(r.get(field))
+                if not sents:
+                    continue
+                md.append(f"**{label}** (one claim per line; ids found on that line are repeated in brackets)\n")
+                for i, s in enumerate(sents, 1):
+                    found = ids_in(s)
+                    md.append(f"- {s}" + (f" [{', '.join(found)}]" if found else ""))
+                    cw.writerow([board, e["pos"], r.get("name") or e["agent"], field, i, s,
+                                 ";".join(found), ";".join(r.get("ids") or []), r.get("updated_at"),
+                                 snap["id"], run["id"]])
+                md.append("")
+        files[f"boards/{board}.md"] = "\n".join(md) + "\n"
+    files["boards/sequence.csv"] = ranks_csv.getvalue()
+    files["boards/claims.csv"] = claims.getvalue()
+
+    # findings: newest first, full text, one file
+    fmd = [provenance(run, snap, " | findings: pdo_ops_log kind deep_dive_finding"),
+           "# Deep-dive findings\n",
+           f"{len(findings)} findings exported, newest first; {skipped['withheld']} withheld by the privacy rule, "
+           f"{skipped['unparseable']} not exported because their source record could not be parsed.\n"]
+    fcsv = io.StringIO()
+    fw = csv.writer(fcsv, lineterminator="\n")
+    fw.writerow(["date", "finding_id", "verdict", "line", "title", "ids", "source_ops_id", "export_run"])
+    for f in sorted(findings, key=lambda x: (x["at"], x["ops_id"]), reverse=True):
+        fmd.append(f"## {f.get('date') or f['at'][:10]} - {f.get('title') or f.get('id')}\n")
+        fmd.append(f"- Finding id: {f.get('id')} | verdict: {f.get('verdict')} | line: {f.get('line')} "
+                   f"| source: pdo_ops_log {f['ops_id']} ({f['at']})\n")
+        for s in split_sentences(f.get("text")):
+            found = ids_in(s)
+            fmd.append(f"- {s}" + (f" [{', '.join(found)}]" if found else ""))
+        fmd.append("")
+        fw.writerow([f.get("date"), f.get("id"), f.get("verdict"), f.get("line"), f.get("title"),
+                     ";".join(ids_in(f.get("text"))), f["ops_id"], run["id"]])
+    files["findings/deep-dives.md"] = "\n".join(fmd) + "\n"
+    files["findings/deep-dives.csv"] = fcsv.getvalue()
+
+    # corrections: append-only
+    new_entries, new_state = corrections_entries(run, snap, boards, findings, state)
+    head = prev_corrections or (
+        "# Corrections log\n\nAPPEND-ONLY. Entries are added by the export job and never rewritten or removed. "
+        "A correction here can itself be wrong; a later entry corrects it, the earlier one stays.\n")
+    files["corrections/CORRECTIONS.md"] = head + "".join(new_entries)
+
+    # withheld manifest: AGGREGATE COUNTS PER BOARD ONLY - never a rank, position, key or name
+    wl = [provenance(run, snap), "# Not in this export\n",
+          "Some records exist in the source but are not exported because they reference a person. This file "
+          "gives counts only; it never says which records.\n", "| Board | Entries not exported |", "|---|---|"]
+    per = {}
+    for x in withheld:
+        per[x["board"]] = per.get(x["board"], 0) + 1
+    wl += [f"| {b.upper()} | {per.get(b, 0)} |" for b in cfg["boards"]]
+    wl += ["", f"Findings not exported: {skipped['withheld'] + skipped['unparseable']}.", "",
+           "One board in the source is not included in this repository at all."]
+    files["WITHHELD.md"] = "\n".join(wl) + "\n"
+
+    files.update(front_matter(cfg, run, snap, boards, findings))
+    return files, new_state
+
+
+def corrections_entries(run, snap, boards, findings, state):
+    logged = set(state.get("logged_findings", []))
+    rows_prev = state.get("rows", {})
+    entries, rows_now = [], {}
+    for f in sorted(findings, key=lambda x: (x["at"], x["ops_id"])):
+        if f.get("id") in logged or not CORRECTION_VERDICT.search(str(f.get("verdict") or "") + " " + str(f.get("title") or "")):
+            continue
+        ids = ids_in(f.get("text"))
+        entries.append(f"\n## {f.get('date') or f['at'][:10]} | finding {f.get('id')} | {f.get('verdict')}\n"
+                       f"{f.get('title')} (ids: {', '.join(ids) or 'none'}; source pdo_ops_log {f['ops_id']}; "
+                       f"logged by export run {run['id']})\n")
+        logged.add(f.get("id"))
+    for board, es0 in boards.items():
+        for e in public_order(es0):
+            if e["row"] is None:
+                continue
+            r = e["row"]
+            key = f"{board}/{e['key']}"
+            h = hashlib.sha256(json.dumps([r.get("level_label"), r.get("why"), r.get("test")]).encode()).hexdigest()
+            rows_now[key] = {"hash": h, "pos": e["pos"], "label": r.get("level_label")}
+            p = rows_prev.get(key)
+            if p is None:
+                continue
+            notes = []
+            if p["hash"] != h:
+                notes.append("row text changed" + (f"; evidence label was: {p['label']}; now: {r.get('level_label')}"
+                                                   if p["label"] != r.get("level_label") else ""))
+            if p.get("pos") is not None and p["pos"] != e["pos"]:
+                notes.append(f"sequence {p['pos']} -> {e['pos']} (sequence, not rank)")
+            if notes:
+                entries.append(f"\n## {run['at'][:10]} | {board.upper()} | {r.get('name') or e['agent']}\n"
+                               f"{'; '.join(notes)}. Earlier text is in this repository's history at the previous "
+                               f"export commit. (source snapshot {snap['id']}, export run {run['id']})\n")
+    return entries, {"logged_findings": sorted(x for x in logged if x), "rows": rows_now}
+
+
+def front_matter(cfg, run, snap, boards, findings):
+    t = cfg["site_title"]
+    blist = "\n".join(f"- [{b.upper()}: {cfg.get('board_titles', {}).get(b, 'Board ' + b.upper())}](boards/{b}.md)"
+                      for b in cfg["boards"])
+    readme = f"""{provenance(run, snap)}# {t}
+
+{cfg.get('summary', '')}
+
+This repository is GENERATED nightly from a research database and is never edited by hand. Each file names the
+database record it came from. If you find an error, the fix goes into the source and shows up here as an
+entry in the corrections log; nothing here is silently replaced.
+
+## How to read it
+- Start at [INDEX.md](INDEX.md), or give a model [llms.txt](llms.txt) or the single bundle [llms-full.txt](llms-full.txt).
+- Boards order candidate treatments for one question each. SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Each row's evidence label states the tier and its sign.
+- Claims are one per line. Ids (PubMed ids, NCT numbers, DOIs) found on a line are repeated in brackets on that line.
+  Ids are extracted mechanically by the export; they are not re-verified by it.
+- [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace.
+- This repository is NOT the complete research set. One board is not included, and some records on the boards
+  and in the findings are not exported; [WITHHELD.md](WITHHELD.md) gives the counts.
+
+## Not medical advice
+This is research material, not advice for any patient.
+
+## License
+Content: CC BY 4.0. Export code: MIT.
+
+Export run pdo_ops_log {run['id']} at {run['at']}.
+"""
+    index = f"""{provenance(run, snap)}# Index
+
+## Boards
+{blist}
+- [Board sequences (CSV; sequence numbers are not ranks)](boards/sequence.csv)
+- [All claims, one per line (CSV)](boards/claims.csv)
+
+## Findings
+- [Deep-dive findings, newest first](findings/deep-dives.md) ({len(findings)} entries)
+- [Findings table (CSV)](findings/deep-dives.csv)
+
+## Integrity
+- [Corrections log (append-only)](corrections/CORRECTIONS.md)
+- [What is not in this export (counts)](WITHHELD.md)
+- [Manifest with file hashes and sources](MANIFEST.json)
+"""
+    llms = f"""# {t}
+
+> {cfg.get('summary', '')} SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Generated nightly from a research database; every file names its source record. Claims are one per line with their ids on the same line.
+
+## Boards
+{blist}
+
+## Findings and corrections
+- [Deep-dive findings](findings/deep-dives.md): dated research findings, newest first
+- [Corrections log](corrections/CORRECTIONS.md): append-only record of claims corrected or withdrawn
+
+## Data
+- [Claims CSV](boards/claims.csv): every board claim, one per row, with ids
+- [Sequence CSV](boards/sequence.csv): every entry on every board in relative order; sequence numbers are not ranks
+
+## Optional
+- [llms-full.txt](llms-full.txt): everything above in one file, for upload
+"""
+    lic = ("Content in this repository (everything except export-code/) is licensed under the Creative Commons "
+           "Attribution 4.0 International license, https://creativecommons.org/licenses/by/4.0/\n\n"
+           "The code in export-code/ is licensed under the MIT License:\n\n"
+           "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated "
+           "documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation "
+           "the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to "
+           "permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright "
+           "notice and this permission notice shall be included in all copies or substantial portions of the Software. "
+           "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.\n")
+    code = {}
+    for rel in ("export.py", "tests/test_export.py", "config/export.json"):
+        p = os.path.join(HERE, rel)
+        if os.path.isfile(p):
+            code["export-code/" + rel] = open(p).read()
+    return {"README.md": readme, "INDEX.md": index, "llms.txt": llms, "LICENSE.md": lic, **code}
+
+
+def bundle(files):
+    order = ["README.md", "INDEX.md"] + sorted(k for k in files if k.startswith("boards/") and k.endswith(".md")) \
+            + ["findings/deep-dives.md", "corrections/CORRECTIONS.md", "WITHHELD.md"]
+    parts = [f"\n\n===== FILE: {k} =====\n\n{files[k]}" for k in order if k in files]
+    return "# Bundle of every Markdown file in this repository\n" + "".join(parts)
+
+
+# ---------------------------------------------------------------- the gate
+def gate(files, abort):
+    """Final fail-closed scan over every output byte and every path. `abort` is a list of literal terms."""
+    pats = [_term_regex(t) for t in abort]
+    for path, content in files.items():
+        for text in (path, content):
+            for p in pats:
+                if p.search(text):
+                    raise ExportRefused(f"private term found in output file {path}")
+            if EMAIL_RE.search(text):
+                raise ExportRefused(f"email address found in output file {path}")
+            if PHONE_RE.search(text):
+                raise ExportRefused(f"phone-number pattern found in output file {path}")
+
+
+def canary_test(cfg, snap, ranks, rows, raw_findings, abort, withhold):
+    """Plant a fresh secret in a real source row, render the whole export, and require the gate to refuse.
+    Then require the gate to catch every abort term from the private list. Raises if either check fails."""
+    token = "canary" + secrets.token_hex(8)
+    abort_plus = abort + [token]
+    planted = [dict(r) for r in rows]
+    boards0, *_ = classify(cfg, snap, ranks, planted, raw_findings, withhold)
+    target = next(((b, e) for b, es in boards0.items() for e in es if e["status"] == "exported"), None)
+    if target is None:
+        raise ExportRefused("canary: no exportable row to plant into")
+    for r in planted:
+        if r["board"] == target[0] and r["k"] == target[1]["key"]:
+            r["why"] = (r.get("why") or "") + f" Planted test string {token}."
+    run = {"id": "canary", "at": "canary"}
+    b, w, u, f, s = classify(cfg, snap, ranks, planted, raw_findings, withhold)
+    files, _ = render(cfg, run, snap, b, w, u, f, s, None, {})
+    files["llms-full.txt"] = bundle(files)
+    if not any(token in c for c in files.values()):
+        raise ExportRefused("canary: planted string never reached the output, so the test proves nothing")
+    try:
+        gate(files, abort_plus)
+    except ExportRefused:
+        pass
+    else:
+        raise ExportRefused("canary: gate did NOT fire on a planted private string")
+    for i, term in enumerate(abort):
+        probe = {"probe.md": "x " + term.upper() + " y"}
+        try:
+            gate(probe, abort)
+        except ExportRefused:
+            continue
+        raise ExportRefused(f"canary: abort term #{i} not caught by the gate")
+    return {"token_sha256": hashlib.sha256(token.encode()).hexdigest()[:16], "abort_terms_checked": len(abort)}
+
+
+# ---------------------------------------------------------------- write / log
+def ops_log(db, kind, detail):
+    sql = ("with i as (insert into pdo_ops_log(kind, detail) values ('" + kind + "', $exp$" + json.dumps(detail)
+           + "$exp$) returning id, at) select json_build_object('id', id, 'at', at) from i")
+    return psql_json(db, sql)
+
+
+def backup(cfg, run_id):
+    os.makedirs(cfg["backup_dir"], exist_ok=True)
+    path = os.path.join(cfg["backup_dir"], f"pre-run-{run_id}.tgz")
+    with tarfile.open(path, "w:gz") as t:
+        for d in (cfg["repo_dir"], cfg["state_dir"]):
+            if os.path.isdir(d):
+                t.add(d, arcname=os.path.basename(d.rstrip("/")))
+    return path
+
+
+def git(cfg, *args, check=True):
+    return subprocess.run(["git", "-C", cfg["repo_dir"], *args], capture_output=True, text=True, check=check)
+
+
+def write_repo(cfg, files):
+    repo = cfg["repo_dir"]
+    for d in GENERATED_DIRS:
+        full = os.path.join(repo, d)
+        if os.path.isdir(full):
+            for root, _, names in os.walk(full):
+                for n in names:
+                    rel = os.path.relpath(os.path.join(root, n), repo)
+                    if rel not in files:
+                        os.remove(os.path.join(root, n))
+    for rel, content in files.items():
+        full = os.path.join(repo, rel)
+        os.makedirs(os.path.dirname(full) or repo, exist_ok=True)
+        with open(full, "w") as f:
+            f.write(content)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--config", default=os.path.join(HERE, "config", "export.json"))
+    ap.add_argument("--dry-run", action="store_true", help="read and render, run the canary and gate, write to --out only")
+    ap.add_argument("--out", help="dry-run output directory")
+    a = ap.parse_args()
+    cfg = load_config(a.config)
+    run = None
+    try:
+        abort, withhold = load_private(cfg["private_terms_path"])
+        snap, ranks, rows, raw_findings = fetch(cfg)
+        canary = canary_test(cfg, snap, ranks, rows, raw_findings, abort, withhold)
+        if a.dry_run:
+            run = {"id": "dry-run", "at": dt.datetime.now(dt.timezone.utc).isoformat()}
+        else:
+            run = ops_log(cfg["db"], "public_export", {"status": "started", "snapshot": snap["id"], "canary": canary})
+        state_path = os.path.join(cfg["state_dir"], "state.json")
+        state = json.load(open(state_path)) if os.path.isfile(state_path) else {}
+        prev_corr_path = os.path.join(cfg["repo_dir"], APPEND_ONLY[0])
+        prev_corr = open(prev_corr_path).read() if os.path.isfile(prev_corr_path) else None
+        b, w, u, f, s = classify(cfg, snap, ranks, rows, raw_findings, withhold)
+        files, new_state = render(cfg, run, snap, b, w, u, f, s, prev_corr, state)
+        files["llms-full.txt"] = bundle(files)
+        if prev_corr is not None and not files[APPEND_ONLY[0]].startswith(prev_corr):
+            raise ExportRefused("corrections log would be rewritten, not appended")
+        gate(files, abort)
+        manifest = {"export_run": run, "source_snapshot": snap, "canary": canary,
+                    "sources": {"boards": "pdo.public.pdo_brief_board_rows (allow-listed columns: "
+                                + ", ".join(cfg["row_fields"]) + ") ordered by pdo_ops_log kind cso_repurposing_2_0; sequence numbers are not ranks",
+                                "findings": "pdo.public.pdo_ops_log kind deep_dive_finding (allow-listed keys: "
+                                + ", ".join(cfg["finding_fields"]) + ")"},
+                    "counts": {"withheld": len(w), "findings": len(f), "findings_skipped": s,
+                               "unranked_rows_not_exported": len(u)},
+                    "files": {k: {"sha256": hashlib.sha256(v.encode()).hexdigest(), "bytes": len(v.encode())}
+                              for k, v in sorted(files.items())}}
+        files["MANIFEST.json"] = json.dumps(manifest, indent=1, default=str) + "\n"
+        gate({"MANIFEST.json": files["MANIFEST.json"]}, abort)
+        if a.dry_run:
+            out = a.out or os.path.join(HERE, "dry-run-out")
+            for rel, content in files.items():
+                p = os.path.join(out, rel)
+                os.makedirs(os.path.dirname(p), exist_ok=True)
+                open(p, "w").write(content)
+            print(json.dumps({"dry_run": out, "files": len(files), "canary": canary, "counts": manifest["counts"]}))
+            return 0
+        bk = backup(cfg, run["id"])
+        prev_head = git(cfg, "rev-parse", "HEAD", check=False).stdout.strip() or None
+        write_repo(cfg, files)
+        os.makedirs(cfg["state_dir"], exist_ok=True)
+        json.dump(new_state, open(state_path, "w"), indent=1)
+        git(cfg, "add", "-A")
+        changed = git(cfg, "status", "--porcelain").stdout.strip() != ""
+        if changed:
+            git(cfg, "commit", "-q", "-m", f"Export run {run['id']} (source snapshot {snap['id']})")
+        head = git(cfg, "rev-parse", "HEAD", check=False).stdout.strip()
+        pushed = False
+        if cfg.get("push") and changed:
+            p = git(cfg, "push", "-q", "origin", "HEAD", check=False)
+            if p.returncode != 0:
+                raise ExportRefused("push failed: " + p.stderr.strip()[:200])
+            pushed = True
+        done = ops_log(cfg["db"], "public_export_done", {"run": run["id"], "snapshot": snap["id"], "commit": head,
+                       "previous_commit": prev_head, "changed": changed, "pushed": pushed, "backup": bk,
+                       "counts": manifest["counts"], "files": len(files)})
+        print(json.dumps({"run": run, "done": done, "commit": head, "changed": changed, "pushed": pushed}))
+        return 0
+    except Exception as e:  # anything unexpected is a refusal too
+        msg = str(e) if isinstance(e, ExportRefused) else f"unexpected {type(e).__name__}"
+        print("EXPORT REFUSED: " + msg, file=sys.stderr)
+        if not a.dry_run:
+            try:
+                ops_log(cfg["db"], "public_export_refused", {"run": run and run["id"], "reason": msg[:300]})
+            except Exception:
+                pass
+        return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

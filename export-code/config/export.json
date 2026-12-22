@@ -1,0 +1,22 @@
+{
+ "db": "pdo",
+ "boards": {"b1": "B1", "b2": "B2", "b3": "B3", "b4": "B4", "b5": "B5", "b7": "B7"},
+ "excluded_boards_note": "b6 is excluded by design: it is scoped to a single lesion type and is not public material.",
+ "board_titles": {
+  "b1": "Overall VHL treatment and prevention",
+  "b2": "Hemangioblastoma of the brain and spine",
+  "b3": "Solid hemangioblastoma that persists or grows on belzutifan",
+  "b4": "The remodelled hemangioblastoma after belzutifan",
+  "b5": "Cyst and oedema in belzutifan-naive lesions",
+  "b7": "Add-ons to belzutifan, risk against reward"
+ },
+ "row_fields": ["board", "k", "name", "level_label", "form", "why", "test", "ids", "updated_at"],
+ "finding_fields": ["id", "date", "verdict", "line", "title", "text"],
+ "private_terms_path": "~/DrVon/private/public_export_terms.txt",
+ "repo_dir": "~/DrVon/public-export/repo",
+ "state_dir": "~/DrVon/public-export/state",
+ "backup_dir": "~/DrVon/backups/public-export",
+ "site_title": "VHL and Hemangioblastoma Research Commons",
+ "summary": "Ranked treatment ideas, dated findings and an append-only corrections log for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.",
+ "push": false
+}

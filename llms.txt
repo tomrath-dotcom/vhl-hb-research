@@ -1,0 +1,22 @@
+# VHL and Hemangioblastoma Research Commons
+
+> Ranked treatment ideas, dated findings and an append-only corrections log for von Hippel-Lindau disease and hemangioblastoma of the brain and spine. SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Generated nightly from a research database; every file names its source record. Claims are one per line with their ids on the same line.
+
+## Boards
+- [B1: Overall VHL treatment and prevention](boards/b1.md)
+- [B2: Hemangioblastoma of the brain and spine](boards/b2.md)
+- [B3: Solid hemangioblastoma that persists or grows on belzutifan](boards/b3.md)
+- [B4: The remodelled hemangioblastoma after belzutifan](boards/b4.md)
+- [B5: Cyst and oedema in belzutifan-naive lesions](boards/b5.md)
+- [B7: Add-ons to belzutifan, risk against reward](boards/b7.md)
+
+## Findings and corrections
+- [Deep-dive findings](findings/deep-dives.md): dated research findings, newest first
+- [Corrections log](corrections/CORRECTIONS.md): append-only record of claims corrected or withdrawn
+
+## Data
+- [Claims CSV](boards/claims.csv): every board claim, one per row, with ids
+- [Sequence CSV](boards/sequence.csv): every entry on every board in relative order; sequence numbers are not ranks
+
+## Optional
+- [llms-full.txt](llms-full.txt): everything above in one file, for upload

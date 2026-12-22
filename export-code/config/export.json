@@ -124,8 +124,8 @@
     {
       "board": "b1",
       "k": "everolimus",
-      "sha256": "3572df05c7eafc2a4e85ec813722ad2e3c5fb4ffea05711f87476809e80c83d8",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+      "sha256": "fe64c16ebd2a0f0f97621d9f54533bec60ac3856a6578b05a0e58c985f997949",
+      "why": "private-term hit is generic (the word regimen in a pharmacology or published-cohort sentence); re-read sentence by sentence and re-keyed 2026-12-22 after the text passes"
     },
     {
       "board": "b3",
@@ -136,8 +136,8 @@
     {
       "board": "b5",
       "k": "belzutifan",
-      "sha256": "c5b859b16f3191c98f599668283f55a67344f4da88e387cc6499102417c19dfe",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+      "sha256": "37c73d5053e9e3530860ef5aa04921e68a0db83ba8516e8057ecdb55219c41d4",
+      "why": "private-term hit is generic (the word regimen in a pharmacology or published-cohort sentence); re-read sentence by sentence and re-keyed 2026-12-22 after the text passes"
     },
     {
       "board": "b7",

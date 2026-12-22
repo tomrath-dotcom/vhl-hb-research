@@ -177,6 +177,10 @@
     {
       "ops_id": 319908,
       "why": "failed by-eye read 12-22"
+    },
+    {
+      "ops_id": 321558,
+      "why": "names internal tables; held until rewritten (coordinator 12-22)"
     }
   ]
 }

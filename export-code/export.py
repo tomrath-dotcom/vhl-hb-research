@@ -250,7 +250,10 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
                     (board, rk["key"], hashlib.sha256(rtext.encode()).hexdigest()) not in released_rows:
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "row_text"})
-            elif (board, rk["key"]) in held_rows or unsourced_tissue_claim(rtext, unpinned):
+            elif (board, rk["key"]) in held_rows:
+                entry["status"] = "withheld"
+                withheld.append({"board": board, "rank": rk["rank"], "kind": "held"})
+            elif unsourced_tissue_claim(rtext, unpinned):
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "tissue_unsourced"})
             else:
@@ -260,7 +263,7 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     unranked = sorted(f"{r['board']}" for r in rows if (r["board"], r["k"]) not in ranked)
 
     findings, skipped = [], {"unparseable": 0, "withheld": 0, "withheld_by_review": 0, "awaiting_review": 0,
-                             "superseded": 0, "tissue_unsourced": 0, "review_classes": {}}
+                             "superseded": 0, "tissue_unsourced": 0, "held": 0, "review_classes": {}}
     # A finding the withhold rule catches can be released only by an explicit (ops_id, sha256) entry: any later
     # change to its source text changes the sha and re-locks it. The abort gate still scans every output byte.
     released = {(int(x["ops_id"]), x["sha256"]) for x in cfg.get("release_findings", [])}
@@ -297,7 +300,10 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
                 (f["ops_id"], f.get("sha")) not in released:
             skipped["withheld"] += 1
             continue
-        if f["ops_id"] in held_findings or unsourced_tissue_claim(record_text(rec, cfg["finding_fields"]), unpinned):
+        if f["ops_id"] in held_findings:
+            skipped["held"] += 1
+            continue
+        if unsourced_tissue_claim(record_text(rec, cfg["finding_fields"]), unpinned):
             skipped["tissue_unsourced"] += 1
             continue
         findings.append(rec)
@@ -409,7 +415,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
            f"Not exported: {skipped['superseded']} superseded by a later correction, "
            f"{skipped['withheld_by_review']} withheld at review, {skipped['awaiting_review']} awaiting "
            f"review, {skipped['withheld']} withheld by the privacy rule, {skipped['tissue_unsourced']} that "
-           f"{TISSUE_REASON}, {skipped['unparseable']} whose source record "
+           f"{TISSUE_REASON}, {skipped['held']} held back for revision, {skipped['unparseable']} whose source record "
            f"could not be parsed.\n"]
     fcsv = io.StringIO()
     fw = csv.writer(fcsv, lineterminator="\n")
@@ -436,21 +442,22 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
 
     # withheld manifest: AGGREGATE COUNTS PER BOARD ONLY - never a rank, position, key or name
     wl = [provenance(run, snap), "# Not in this export\n",
-          "Some records exist in the source but are not exported: they reference a person, or they rest on tissue "
-          "or nuclei data whose public source the record does not name. This file gives counts only; it never says "
+          "Some records exist in the source but are not exported: they reference a person, they rest on tissue "
+          "or nuclei data whose public source the record does not name, or they are held back for revision. This file gives counts only; it never says "
           "which records.\n", "| Board | Entries not exported |", "|---|---|"]
     per = {}
     for x in withheld:
         per[x["board"]] = per.get(x["board"], 0) + 1
     wl += [f"| {b.upper()} | {per.get(b, 0)} |" for b in cfg["boards"]]
     nt = sum(x["kind"] == "tissue_unsourced" for x in withheld)
+    nh = sum(x["kind"] == "held" for x in withheld)
     wl += ["", f"Of these board entries, {nt} {'is' if nt == 1 else 'are'} withheld because the row {TISSUE_REASON}; "
-               f"the rest reference a person."]
+               f"{nh} {'is' if nh == 1 else 'are'} held back for revision; the rest reference a person."]
     nf = (skipped["withheld_by_review"] + skipped["awaiting_review"] + skipped["withheld"] + skipped["unparseable"]
-          + skipped["superseded"] + skipped["tissue_unsourced"])
+          + skipped["superseded"] + skipped["tissue_unsourced"] + skipped["held"])
     wl += ["", f"Findings not exported: {nf} (superseded by a later correction {skipped['superseded']}, withheld at review {skipped['withheld_by_review']}, awaiting review "
                f"{skipped['awaiting_review']}, privacy rule {skipped['withheld']}, {TISSUE_REASON} "
-               f"{skipped['tissue_unsourced']}, unparseable "
+               f"{skipped['tissue_unsourced']}, held back for revision {skipped['held']}, unparseable "
                f"{skipped['unparseable']})."]
     if skipped["review_classes"]:
         wl += ["", "| Withheld at review, by reason | Findings |", "|---|---|"]
@@ -529,7 +536,7 @@ entry in the corrections log; nothing here is silently replaced.
 - Boards order candidate treatments for one question each. SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Each row's evidence label states the tier and its sign.
 - Claims are one per line. Ids (PubMed ids, NCT numbers, DOIs) found on a line are repeated in brackets on that line.
   Ids are extracted mechanically by the export; they are not re-verified by it.
-- [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace.
+- [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace. Entries cite internal record numbers (written "record N", or "pdo_ops_log N" in older entries); these point into the project's own operations log, which is not public, and are published so that a reader can ask about a specific correction.
 - This repository is NOT the complete research set. One board is not included, and some records on the boards
   and in the findings are not exported; [WITHHELD.md](WITHHELD.md) gives the counts.
 

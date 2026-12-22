@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 343887 at 2026-12-22T14:22:39.097048-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343917 at 2026-12-22T14:45:06.796704-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-273 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 2 superseded by a later correction, 19 withheld at review, 2 awaiting review, 0 withheld by the privacy rule, 45 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 3 whose source record could not be parsed.
+272 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 5 superseded by a later correction, 19 withheld at review, 2 awaiting review, 0 withheld by the privacy rule, 37 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 9 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -28,18 +28,6 @@
 - The step from arrhythmia to anticoagulation to patients carrying intracranial and intraspinal vascular tumours is OURS, not the paper's, and is labelled so on the row.
 - B7 rank 8 to 10.
 - The unrelated icosapent ethyl PK finding on the row is unaffected and kept.
-
-## 2026-12-22 - An absence reported by a verifier means absent from its half of the system
-
-- Finding id: verifier-searched-the-wrong-half-of-the-system | verdict: METHOD | line: A device session reported a rank-target withdrawal absent because it searched HealthB's ops log; the withdrawal was in cloud-owned row text the whole time. | record: 321558 (2026-12-22T09:21:31.623211-05:00)
-
-- Board row TEXT lives in cloud public.pdo_brief_board_rows; membership and RANK live only in HealthB pdo_ops_log snapshots.
-- On 2026-12-22 a device session was asked to confirm that B1's propranolol rank-7 target had been withdrawn before applying a reorder.
-- It searched HealthB's ops log, found only routine cron entries, and reported that nothing had withdrawn anything.
-- The withdrawal was real and readable throughout, in cloud pdo_brief_board_rows board b1 k propranolol, test field, updated 2026-12-22 00:11:57Z, stating that the row holds at rank 3 and that both earlier targets, 7 and then 4, are withdrawn.
-- The refusal was correct in conduct and wrong in fact.
-- Four rank writes were refused across the day, the first three on grounds that were sound.
-- A separate mistake in the same family is already on record: a brief pointed a device session at a /mnt/project-files/ path, which is the cloud container's mount and does not exist on the Mac.
 
 ## 2026-12-22 - The reasoning-field cap is not a character count, and one probe method manufactured both a false pass and a false defect
 

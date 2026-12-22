@@ -160,7 +160,7 @@ for tok in ("ORIGTOKENAAA", "WITHHELDTOKENCCC", "UNREVIEWEDTOKENDDD", "UNPARSETO
     assert not any(tok in v for v in pub.values()), tok
 assert "REVTOKENBBB" in pub["findings/deep-dives.md"] and "KEEPTOKENEEE" in pub["findings/deep-dives.md"]
 assert "New title" in pub["findings/deep-dives.md"]
-assert "superseded by a later correction 0, withheld at review 1, awaiting review 1, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 0, unparseable 1" in pub["WITHHELD.md"], pub["WITHHELD.md"]
+assert "superseded by a later correction 0, withheld at review 1, awaiting review 1, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 0, held back for revision 0, unparseable 1" in pub["WITHHELD.md"], pub["WITHHELD.md"]
 assert "| data about an individual | 1 |" in pub["WITHHELD.md"] and "single_person_data" not in pub["WITHHELD.md"]
 fsql = [q for q in seen_sql if "pdo_public_finding_overrides" in q][0]
 assert all(c not in fsql for c in ("reason", "edits", "review_ref")), fsql
@@ -215,7 +215,7 @@ assert not ex.unsourced_tissue_claim(good) and ex.unsourced_tissue_claim(good, (
 rows20 = [dict(rows[0], why=good)] + rows[1:]
 cfg20 = dict(cfg, hold_rows=[{"board": "b1", "k": "drug a", "why": "t"}], hold_findings=[{"ops_id": 61}])
 b20, w20, u20, fi20, sk20 = ex.classify(cfg20, snap, ranks, rows20, [fd(61, "Plain.", "publish_unchanged"), fd(62, "Plain.", "publish_unchanged")], withhold)
-assert any(x["kind"] == "tissue_unsourced" and x["rank"] == 1 for x in w20) and [x["ops_id"] for x in fi20] == [62]
+assert any(x["kind"] == "held" and x["rank"] == 1 for x in w20) and [x["ops_id"] for x in fi20] == [62] and sk20["held"] == 1 and sk20["tissue_unsourced"] == 0
 b20, w20, u20, fi20, sk20 = ex.classify(dict(cfg, unpinned_tables=["a.tsv"]), snap, ranks, rows20, [], withhold)
 assert any(x["kind"] == "tissue_unsourced" and x["rank"] == 1 for x in w20)
 b20, w20, u20, fi20, sk20 = ex.classify(cfg, snap, ranks, rows20, [], withhold)

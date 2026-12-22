@@ -748,3 +748,27 @@ sequence 12 -> 13 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-22 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
 sequence 13 -> 14 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343887)
+
+## 2026-12-22 | B4 | Boswellia serrata (GRAS), gated on the probe
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343917)
+
+## 2026-12-22 | B4 | Tocilizumab (CRP-high stratum only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343917)
+
+## 2026-12-22 | B4 | Acetazolamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343917)
+
+## 2026-12-22 | B4 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use
+sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343917)
+
+## 2026-12-22 | B4 | Pirfenidone
+row text changed; sequence 11 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343917)
+
+## 2026-12-22 | B5 | Propranolol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343917)
+
+## 2026-12-22 | B5 | Tocilizumab
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343917)
+
+## 2026-12-22 | B7 | ruxolitinib
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343917)

@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Ranked treatment ideas, dated findings and an append-only corrections log for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -27,12 +27,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00.
+Export run pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # Index
 
 ## Boards
@@ -57,7 +57,7 @@ Export run pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00.
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -459,7 +459,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
 
 # B2: Hemangioblastoma of the brain and spine
 
@@ -746,7 +746,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -1061,7 +1061,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
@@ -1483,7 +1483,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -1728,7 +1728,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | rows: pdo_brief_board_rows -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
@@ -2078,7 +2078,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: pdo_ops_log kind deep_dive_finding -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: pdo_ops_log kind deep_dive_finding -->
 
 # Deep-dive findings
 
@@ -5692,7 +5692,7 @@ Protein and amino-acid supplements carried E4 with no citation anywhere; cut to 
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343699 at 2026-12-22T12:49:29.414403-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343705 at 2026-12-22T12:53:04.25448-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # Not in this export
 

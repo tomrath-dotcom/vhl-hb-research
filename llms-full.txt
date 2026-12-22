@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -48,12 +48,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 344023 at 2026-12-22T15:40:41.931598-05:00.
+Export run record 344089 at 2026-12-22T15:47:14.484162-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -80,7 +80,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -464,7 +464,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
@@ -593,7 +593,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -692,11 +692,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 8 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 9 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -709,7 +709,8 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 5 | Acetazolamide | mechanistic-only | yes |
 | 6 | Dexamethasone (chronic) | human-other-disease | yes |
 | 7 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) | cells/animal (ccRCC CRISPR screen), our own HB nuclei (circuit present) | yes |
-| 8 | Pirfenidone | animal (mechanism) | yes |
+| 8 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use | our own HB nuclei and bulk tissue (expression only) - never studied in HB | yes |
+| 9 | Pirfenidone | animal (mechanism) | yes |
 
 ## Vorinostat (germline missense only) (sequence 1, not a rank)
 
@@ -895,8 +896,8 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 - VERDICT: KEEP, STRICTLY BOUNDED - BOUND: HARD FILTER - against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails harder than anything else on this board.
 - Short courses only. || BOUND FIRST: HARD FILTER: against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails this board's tolerability test harder than any other agent on it.
-- Gated fallback behind the dexamethasone-challenge probe, never maintenance. || Glucocorticoids suppress hyaluronan synthesis as well as leak, so a sustained response cannot separate the two; meningioma barely responded.
-- BOTH CLAIMS ARE EXACT: glucocorticoids produce a near-total suppression of hyaluronan synthase mRNA in dermal fibroblasts and osteoblasts (10861215) and reduce dermal hyaluronan rapidly in humans (19609316); and in 17 intracranial tumour patients studied before and after about 6 days of glucocorticoid, the capillary transport constant fell 52 percent in glioblastoma and metastasis but only 4 percent in meningioma, with no response in meningioma on any of the three parameters (9842429). [10861215, 19609316, 9842429]
+- Gated fallback behind the dexamethasone-challenge probe, never maintenance. || Glucocorticoids suppress hyaluronan synthesis as well as leak, so a sustained response cannot separate the two; meningioma did not respond.
+- BOTH CLAIMS ARE EXACT: glucocorticoids produce a near-total suppression of hyaluronan synthase mRNA in dermal fibroblasts and osteoblasts (10861215) and reduce dermal hyaluronan rapidly in humans (19609316); and in 17 intracranial tumour patients studied before and after about 6 days of glucocorticoid, the capillary transport constant fell 52 percent in glioblastoma and metastasis against 4 percent in meningioma, which the source reports as no response in meningioma on any of the three parameters (9842429). [10861215, 19609316, 9842429]
 - THE FILTER THIS BOARD APPLIES TO CHRONIC STEROIDS: against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails this board's tolerability test harder than any other agent considered on it.
 - Read this row as a gated fallback behind the dexamethasone-challenge diagnostic probe, never as a maintenance option.
 - Note also that 9842429 is the closest thing to a human leak-response experiment in a CNS tumour and no hemangioblastoma has ever been included in one. [9842429]
@@ -923,13 +924,16 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
 - VERDICT: KEEP - BOUND: half the argument did not survive the clone-level recheck - the BRAKE-OFF half strengthens (SOCS3 0.7, JAK1 50.3, STAT3 36.4) but the LIGAND half is NOT SUPPORTED (IL6 3.5), and the only significant gene runs the WRONG WAY. || BOUND FIRST: HALF THE ARGUMENT DOES NOT SURVIVE AT CLONE LEVEL.
-- Read clone by clone at matched depth in the chr3-loss tumour clone of GSE214906, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the brake-off half STRENGTHENS, SOCS3 0.7 percent against 12.7 in the chr3-intact clone, but the ligand half IS NOT SUPPORTED, IL6 3.5 percent rather than the 23.6 percent this row claimed, so "the stromal cell is the ligand source" falls.
-- The only statistically significant gene runs the WRONG WAY, STAT3 higher in the chr3-intact clone at adjusted p 1.1e-9.
+- Read clone by clone at matched depth in the chr3-loss tumour clone of GSE214906, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the brake-off half STRENGTHENS, SOCS3 0.7 percent against 12.7 in the chr3-intact clone, but the ligand half IS NOT SUPPORTED: IL6 is 3.5 percent of the chr3-loss clone, and the much higher figure this row used to claim is WITHDRAWN AND DELIBERATELY NOT RESTATED, in digits or rounded in words, because it came from a marker-selected stromal population carrying no genotype filter - a group and not a clone.
+- So "the stromal cell is the ligand source" falls, and it falls for want of support rather than being disproved: single-nucleus data cannot settle where a secreted ligand comes from in either direction.
+- STAT3 RUNS THE WRONG WAY, 36.4 percent of the chr3-loss clone against 73.0 of the chr3-intact, p 1.86e-06 (circuit table jak_stat_circuit_clone_resolved.csv, same accession and depths); the earlier p for that comparison was superseded by the rebuild and is not restated.
 - Brake off, machinery present, ligand source unproven. || One of the few lines with an approved oral asset already available.
 - The CRISPR-screen paper proposes in its own words that combined JAK1/STAT3 and HIF-2 inhibition may overcome resistance: SOCS3 loss activates JAK1-STAT3, STAT3 occupies distal EPAS1 enhancers that loop to the promoter, and CRISPR interference or pharmacologic JAK1/STAT3 inhibition suppressed HIF-2alpha and tumour growth (41874563, ccRCC). [41874563]
 - WHAT THE PUBLIC HB SINGLE-NUCLEUS DATASET GSE214906 SAYS WHEN READ THE WAY THE STANDING RULE REQUIRES - clone by clone, in the chr3-loss tumour clone, at matched sequencing depth.
-- The BRAKE-OFF half strengthens: SOCS3 is 0.7 percent of the tumour clone at matched depth, not the 11.5 percent this row claimed, against 12.7 percent in the chr3-intact clone, p 3.7e-04, and SOCS1 is 0.7 percent against 0.0, so the negative-feedback arm is absent from the very clone that carries the kinase.
-- The LIGAND half does not survive: IL6 is 3.5 percent of the tumour clone at matched depth, not the 23.6 percent this row claimed, so "the stromal cell is the ligand source" IS NOT SUPPORTED at clone level and matched depth, and IL6 is in fact higher in the chr3-intact clone, which sits below the 60-nucleus floor and therefore cannot refute anything either.
+- The BRAKE-OFF half strengthens: SOCS3 is 0.7 percent of the tumour clone at matched depth, the higher figure this row used to claim being withdrawn and deliberately not restated, against 12.7 percent in the chr3-intact clone, p 3.7e-04, and SOCS1 is 0.7 percent against 0.0, so the negative-feedback arm is absent from the very clone that carries the kinase.
+- The LIGAND half does not survive: IL6 is 3.5 percent of the tumour clone at matched depth, and the much higher figure this row used to claim is WITHDRAWN AND DELIBERATELY NOT RESTATED, in digits or rounded in words, because it came from a marker-selected stromal population with no genotype filter.
+- So "the stromal cell is the ligand source" IS NOT SUPPORTED at clone level and matched depth.
+- IL6 reads higher on the chr3-intact side, which is a single sample and names a group rather than a clone, so it cannot carry a production claim either way.
 - Receptor and kinase stand at matched depth (GSE214906, uncovered-figures table uncovered_figures_2026-12-22.csv, 2,881 UMI): JAK1 50.3 percent of the chr3-loss clone against 15.9 percent of the chr3-intact clone, p 2.5e-06, JAK2 25.2 against 15.9, IL6R 7.7 against 31.7 and IL6ST 21.0 against 49.2, p 1.1e-04, while STAT3 runs the OTHER way, 36.4 against 73.0, p 1.9e-06 - so the kinase is enriched in the chr3-loss clone and the receptor subunits are not.
 - The one statistically significant result in this gene set runs the wrong way - STAT3 is higher in the chr3-intact clone, 73.0 against 36.4 percent, p 1.9e-06 - and must not be dropped.
 - So read this row as: brake off, machinery present, ligand source unproven and probably not the tumour cell itself.
@@ -938,8 +942,9 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
 - VERDICT: KEEP - BOUND: half the argument did not survive the clone-level recheck - the BRAKE-OFF half strengthens (SOCS3 0.7, JAK1 50.3, STAT3 36.4) but the LIGAND half is NOT SUPPORTED (IL6 3.5), and the only significant gene runs the WRONG WAY. || HALF THE ARGUMENT DOES NOT SURVIVE AT CLONE LEVEL.
-- Read clone by clone at matched depth in the chr3-loss tumour clone of GSE214906, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the brake-off half STRENGTHENS, SOCS3 0.7 percent against 12.7 in the chr3-intact clone, but the ligand half IS NOT SUPPORTED, IL6 3.5 percent rather than the 23.6 percent this row claimed, so "the stromal cell is the ligand source" falls.
-- The only statistically significant gene runs the WRONG WAY, STAT3 higher in the chr3-intact clone at adjusted p 1.1e-9.
+- Read clone by clone at matched depth in the chr3-loss tumour clone of GSE214906, re-derived 2026-12-22 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0): the brake-off half STRENGTHENS, SOCS3 0.7 percent against 12.7 in the chr3-intact clone, but the ligand half IS NOT SUPPORTED: IL6 is 3.5 percent of the chr3-loss clone, and the much higher figure this row used to claim is WITHDRAWN AND DELIBERATELY NOT RESTATED, in digits or rounded in words, because it came from a marker-selected stromal population carrying no genotype filter - a group and not a clone.
+- So "the stromal cell is the ligand source" falls, and it falls for want of support rather than being disproved: single-nucleus data cannot settle where a secreted ligand comes from in either direction.
+- STAT3 RUNS THE WRONG WAY, 36.4 percent of the chr3-loss clone against 73.0 of the chr3-intact, p 1.86e-06 (circuit table jak_stat_circuit_clone_resolved.csv, same accession and depths); the earlier p for that comparison was superseded by the rebuild and is not restated.
 - Brake off, machinery present, ligand source unproven. || whether JAK1/STAT3 inhibition lowers HIF-2alpha target output in HB tissue or model, read alongside belzutifan rather than against it.
 - CORRIGENDUM: the source paper (PMID 41874563, J Clin Invest 2026;136(10):e201639) carries a published corrigendum (PMID 42741946, PMC13574139). [41874563, 42741946, 13574139]
 - Read in full from PMC, it corrects exactly two things - a portion of qPCR data incorrectly duplicated in Supplementary Figure 2G, isolated to the A498 dataset, and a typographical error in the Figure 1 legend regarding panels I and J.
@@ -949,7 +954,44 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - STAT3 is HIGHER IN THE CHR3-INTACT CLONE, 73.0 against 36.4 per cent, p 1.9e-06.
 - Receptor and kinase do stand at matched depth (GSE214906, uncovered-figures table uncovered_figures_2026-12-22.csv, 2,881 UMI) - JAK1 50.3 per cent of the chr3-loss clone against 15.9 of the chr3-intact clone, p 2.5e-06, JAK2 25.2 against 15.9, IL6R 7.7 against 31.7, IL6ST 21.0 against 49.2, p 1.1e-04, and STAT3 the OTHER way at 36.4 against 73.0, p 1.9e-06; the brake is off on BOTH arms, SOCS3 0.7 per cent against 12.7 and SOCS1 0.7 against 0.0 - so read this row as brake off, kinase enriched in the clone, ligand source unproven and probably NOT the tumour cell itself.
 
-## Pirfenidone (sequence 8, not a rank)
+## LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use (sequence 8, not a rank)
+
+- Evidence label: HB nuclei and bulk tissue (expression only); never studied in HB
+- Form: not a therapy - a measurement problem
+- Cited ids for this row: (none)
+- Row last changed: 2026-12-21T14:48:42.072449-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- VERDICT: A LEAD, NOT A RANKED CANDIDATE - BOUND: there is NO DRUG - nothing to give a patient here. || BOUND FIRST: A LEAD, NOT A RANKED CANDIDATE: there is nothing to give a patient here and no drug against ARNT2 exists.
+- It matters only because an ARNT2-routed component of HIF signalling would be invisible to EPO and haemoglobin, the field's only pharmacodynamic markers, so absence of signal would not mean absence of activity.
+- ARNT2 has never been examined in hemangioblastoma and no primary study has tested beta-subunit competition in vivo in any tissue; this is expression data from the public HB single-nucleus dataset GSE214906 only (every figure on this row is now read out of the two data tables named beside it; the earlier analysis document is no longer the source of any figure here). || Carried as a LEAD, not a ranked candidate: there is nothing to give a patient here.
+- It matters because it would make the field's only pharmacodynamic markers blind.
+- IN THE CHR3-LOSS CLONE, ARNT2 EXCEEDS ARNT WITHIN SINGLE NUCLEI: 47 nuclei carry ARNT2 and not ARNT against 21 running the other way at 2,881 UMI (exact McNemar p 2.19e-03) and 45 against 21 at 4,937 UMI (p 4.27e-03), from GSE214906, paired within-nucleus table arnt2_vs_arnt_paired_within_nucleus.csv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, nuclei binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0.
+- BEING PAIRED, IT IS THE ONE ARNT2 RESULT HERE NOT CONFOUNDED WITH SAMPLE, and ARNT2 sits on chr15 and ARNT on chr1, so neither is hemizygous in a chr3-loss clone.
+- THE INVERSION IS SPECIFIC TO THAT CLONE, which this row has never been able to say: myeloid nuclei run the other way and hard (4 against 43 at 2,881, p 2.78e-09), pericytes the other way as well (3 against 13, p 2.13e-02), endothelium is EVEN at both matched depths (53 against 72, p 0.107) and the chr3-intact clone shows nothing at n=63 (5 against 7, p 0.774) - NOT SUPPORTED at that group size rather than refuted.
+- THE TWO EARLIER STROMAL-COMPARTMENT STATEMENTS THIS ROW CARRIED ARE WITHDRAWN AND ARE DELIBERATELY NOT RESTATED, in digits or rounded in words: they were two readings of a nucleus set this project no longer builds.
+- HIF-alpha/ARNT2 dimers do not transactivate the erythropoietin HRE, and EPO and haemoglobin are the field's only pharmacodynamic markers for HIF-2 engagement, including belzutifan's on-target anaemia.
+- An ARNT2-routed component of HIF signalling would therefore be invisible in both directions, and absence of signal would not mean absence of activity.
+- This is a biology lead, not an agent - no drug against ARNT2 exists, which is independent of any stain.
+- ARNT2 is separately enriched CLONE AGAINST CLONE, 37.1 per cent of the chr3-loss clone against 9.5 per cent of the chr3-intact at 2,881 UMI (p 4.33e-05, circuit table jak_stat_circuit_clone_resolved.csv, same accession and depths) - A DIFFERENT EXPERIMENT FROM THE PAIRED ONE AND NOT A SECOND LINE OF EVIDENCE FOR IT.
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- VERDICT: A LEAD, NOT A RANKED CANDIDATE - BOUND: there is NO DRUG - nothing to give a patient here. || A LEAD, NOT A RANKED CANDIDATE: there is nothing to give a patient here and no drug against ARNT2 exists.
+- It matters only because an ARNT2-routed component of HIF signalling would be invisible to EPO and haemoglobin, the field's only pharmacodynamic markers, so absence of signal would not mean absence of activity.
+- ARNT2 has never been examined in hemangioblastoma and no primary study has tested beta-subunit competition in vivo in any tissue; this is expression data from the public HB single-nucleus dataset GSE214906 only. || measure ARNT2 in archived HB tissue and test beta-subunit competition.
+- CAVEATS: ARNT2 has never been examined in hemangioblastoma, and no primary study has tested beta-subunit competition between HIF-1-alpha and HIF-2-alpha in vivo in any tissue.
+- This is expression data only, from GSE214906, and it is a hypothesis about what we cannot see rather than a finding about what is happening. || THE LEAD'S QUANTITATIVE BASIS, REBUILT 2026-12-22 AND NO LONGER A SINGLE COMPARTMENT COMPARISON.
+- Within single nuclei of the chr3-loss clone, 47 carry ARNT2 and not ARNT against 21 the other way at 2,881 UMI (exact McNemar p 2.19e-03) and 45 against 21 at 4,937 UMI (p 4.27e-03).
+- The inversion is SPECIFIC TO THAT CLONE: myeloid 4 against 43 (p 2.78e-09) and pericytes 3 against 13 (p 2.13e-02) run the OTHER way, endothelium is even at both matched depths (53 against 72, p 0.107), and the chr3-intact clone shows nothing at n=63 (5 against 7, p 0.774), which is NOT SUPPORTED at that group size and never refuted.
+- Separately and as a DIFFERENT EXPERIMENT, ARNT2 is enriched clone against clone, 37.1 per cent of the chr3-loss clone against 9.5 per cent of the chr3-intact at 2,881 UMI, p 4.33e-05.
+- SOURCE FOR EVERY FIGURE IN THIS PARAGRAPH: GSE214906, paired within-nucleus table arnt2_vs_arnt_paired_within_nucleus.csv and circuit table jak_stat_circuit_clone_resolved.csv (both built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, nuclei binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0.
+- ARNT2 is on chr15 and ARNT on chr1, so NEITHER IS HEMIZYGOUS in this clone and the result is not a dosage artefact. *** QUOTE THE ENDOTHELIAL COMPARISON AT MATCHED DEPTH ONLY: raw, endothelium reverses to ARNT-dominant, 58 against 137 at p 1.49e-08, and that reversal disappears entirely at both matched depths - a raw read of this panel would flip the endothelial sentence. *** THE TWO EARLIER STROMAL-COMPARTMENT STATEMENTS ARE WITHDRAWN AND DELIBERATELY NOT RESTATED, in digits or rounded in words: they were two readings of a nucleus set this project no longer builds.
+- It remains BIOLOGY, NOT AN AGENT - no drug against ARNT2 exists, which was always independent of any stain.
+- It remains BIOLOGY, NOT AN AGENT - no drug against ARNT2 exists, which was always independent of any stain.
+
+## Pirfenidone (sequence 9, not a rank)
 
 - Evidence label: cells (human glioma lines) + our own HB nuclei. 17234158 is pirfenidone in human malignant glioma cells and it runs IN FAVOUR of the mechanism. The demotion rests on a MEASUREMENT (wrong matrix class), not on an absence of evidence.
 - Form: oral
@@ -979,7 +1021,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -1055,7 +1097,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - It was originally carried for two reasons, junction sealing and a meningeal lymphatic drainage boost.
 - The drainage half is WITHDRAWN, and the reason matters more than the clause: the paper that half rested on makes NO VEGF-C measurement of any kind, so that mechanism was an inference and never a finding.
 - The junction half is STRONGER than the earlier text allowed - two independent brain-endothelial barrier papers with the PKA step pinned by inhibitor, an in vivo PDE3-class result showing reduced BBB damage with no excess haemorrhage and platelet function unaffected, in vivo brain bleeding safety against a warfarin positive control, and 12 months of human CNS dosing at 200 mg/d.
-- SIGN RISK AGAINST THE BACKBONE ITSELF, AND IT IS NOT YET SETTLED: raising cAMP through PKA - the arm this drug pulls - is reported to STABILISE HIF-1a, not lower it.
+- SIGN RISK AGAINST THE BACKBONE ITSELF, RESOLVED AND NOT SUPPORTED - this row states that verdict once and in one direction, and what follows is what resolved it: raising cAMP through PKA - the arm this drug pulls - is reported to STABILISE HIF-1a, not lower it.
 - PMID 27245613 (Semenza, Sci Signal 2016) has PKA phosphorylating HIF-1a at Thr63 and Ser692 and inhibiting its proteasomal degradation O2-independently - BUT IT ANSWERS THE ISOFORM QUESTION AGAINST ITSELF IN ITS OWN DISCUSSION: "Thr63 is not conserved in HIF-2a". [27245613]
 - A UniProt alignment of Q16665 and Q99814 puts ALANINE at the aligned position in a gap-free window of 64 per cent identity - EPAS1 is a natural copy of that paper's own T63A dead mutant - and neither HIF-1a site is a real R-R-X-S/T PKA consensus.
 - So this paper cannot be carried across to HIF-2a.
@@ -1081,7 +1123,8 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The inverse test is the strongest part: cilostazol DOES raise circulating VEGF-A by 45-72% in humans, a stronger permeability agonist than VEGF-C, and across the label, 6,230 adverse-event reports and 1,337 patients randomised for 29 months the entire yield is three points of mild ankle oedema, with no lymphatic events and no retinal thickening.
 - THE PROPOSED ELISA COULD NOT HAVE ANSWERED IT: no commercial assay distinguishes the mature form that binds VEGFR-2, and an antiplatelet biases the serum measurement downward for a non-biological reason.
 - The PKA route also does not reach HIF-2alpha - the site is an ALANINE in EPAS1, a natural copy of the dead mutant that paper used, and the only HIF-2alpha protein measurement after a cAMP agent found it FELL.
-- KEEP THE GATE, and the readout that actually speaks to it is the belzutifan dose-response on HIF-2alpha TARGET qPCR with and without cilostazol, not a protein blot - belzutifan does not change HIF-2alpha abundance, it breaks the PAS-B/ARNT dimer, so a stability-only effect is a weak threat to it but on its correct justification: it is a PRECAUTION AGAINST AN UNMEASURED EFFECT, not a prediction from the HIF-1 mechanism.
+- KEEP THE GATE, and the readout that actually speaks to it is the belzutifan dose-response on HIF-2alpha TARGET qPCR with and without cilostazol, not a protein blot - belzutifan does not change HIF-2alpha abundance, it breaks the PAS-B/ARNT dimer, so a stability-only effect is a weak threat to it.
+- The gate stands on its correct justification: it is a PRECAUTION AGAINST AN UNMEASURED EFFECT, not a prediction from the HIF-1 mechanism.
 - WHAT IS STILL OPEN is narrow and cheap: nobody has given a cAMP agent to endothelium and measured VEGF-C at all.
 - Barrier data remain human brain endothelium IN VITRO with no human in vivo endpoint; cheapest real one is DCE-MRI Patlak Ktrans in nodule and peritumoral rim, within-patient crossover, 12-16 patients, about 5,000-6,500 USD per patient.
 - The HIF-2a isoform answer is PMID 27245613.
@@ -1228,7 +1271,8 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 - The in-scope approved representative of the COX-2 route to angiopoietin-2, the limb that survives belzutifan if the HIF-independent route dominates.
 - 14702352 does show it: in HUVEC and in HIF-1-deficient hepatoma cells the pharmacological HIF inducers cobalt chloride and desferrioxamine did NOT affect Ang2, while COX-2 inhibition and COX-2 antisense cut its hypoxic induction dose-dependently and exogenous PGE2 rescued it. [14702352]
-- 12576462 was sitting under the Ang2 sentence, which it says nothing about - it is in fact the only DIRECT LEAK endpoint on this row. [12576462]
+- 12576462 was sitting under the Ang2 sentence, which it says nothing about - it is in fact the row's SECOND direct leak endpoint, the first being the randomised celecoxib trial 23551657. [12576462]
+- THE SENTENCE CALLING IT THE ONLY ONE IS FALSE AND IS REMOVED.
 - In rat C6 intracranial glioma, microglial COX-2 is the main PGE2 source and the COX-2 inhibitor rofecoxib was AS EFFECTIVE AS DEXAMETHASONE at reducing contrast diffusion into brain parenchyma (p=0.01 against control) - i.e. reduced blood-tumour-barrier permeability.
 - DIRECTION: lowering Ang2 is correct for a leak board, because Ang2 is a Tie2 antagonist that itself induces oedema, its blockade reduces oedema and barrier permeability, and Ang2 rises during blood-brain-barrier breakdown in brain.
 - TWO CAVEATS THAT MUST TRAVEL.
@@ -1484,7 +1528,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
@@ -1617,7 +1661,10 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- The toxicity yardstick here is two numbers and neither stands alone: 13 treatment-related grade 3 events in 11 of 61 patients with no grade 4 or 5 treatment-related at 49.9 months, one of whose four serious treatment-related events was an intracranial haemorrhage (40228516), against all-cause 38 per cent grade 3 and 46 per cent grade 3-5 in the 50-patient CNS subgroup at 38 months, whose two grade 4 events were a retinal vein occlusion and an embolism (39284337). [40228516, 39284337]
+- THE TOXICITY YARDSTICK BELOW IS THE BELZUTIFAN BACKBONE'S, NOT FERUMOXYTOL'S, and it is carried on this row only because an add-on is judged against it.
+- It is two numbers and neither stands alone.
+- Treatment-related: 13 grade 3 events in 11 of 61 patients with no grade 4 or 5 treatment-related at 49.9 months, and one of the trial's four serious treatment-related events was an intracranial haemorrhage (40228516). [40228516]
+- All-cause: 38 per cent grade 3 and 46 per cent grade 3-5 in the 50-patient CNS subgroup at 38 months, whose two grade 4 events were a retinal vein occlusion and an embolism (39284337). [39284337]
 - Incident hypophosphataemia 0.4 per cent, lowest in class; in PHOSPHARE-IBD fatigue improved MORE SLOWLY on carboxymaltose, tracking the phosphate fall.
 - Two infusions rather than one.
 
@@ -1718,8 +1765,9 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 - One argument against exemption from backbone concerns rests on vitamin C being a cofactor for FIH, which acts on the transactivation domain and needs no pVHL.
 - FIH turns out NOT to be an established HIF-2a regulator - the one published result says it has no effect on HIF-2a-mediated transcription (12832481), and that negative is itself confounded because HIF-2a was cytoplasmically trapped in those cells. [12832481]
-- With FIH out, ascorbate's remaining direct target is PHD, which acts on degradation, and degradation needs pVHL, so the direct route is CLOSED in a VHL-null cell.
-- ASCORBATE IS THEREFORE MORE EXEMPT BY THE DIRECT ROUTE, NOT LESS.
+- THE STRENGTH OF THAT STEP MUST BE STATED WITH THE STEP: FIH is UNESTABLISHED as a HIF-2a regulator rather than excluded, on a single negative this row itself calls confounded, so what follows is the better reading of thin evidence and NOT a settled result.
+- On that reading ascorbate's remaining direct target is PHD, which acts on degradation, and degradation needs pVHL, so the direct route is closed in a VHL-null cell and ascorbate is MORE exempt by the direct route rather than less.
+- ONE UNCONFOUNDED FIH EXPERIMENT ON HIF-2a WOULD SETTLE IT EITHER WAY AND NONE EXISTS.
 - Its real route is indirect: it raises iron absorption, and iron de-represses EPAS1 translation through IRP1, which is unquantified against an occupied PAS-B pocket.
 - Ordinary oral doses only - high-dose intravenous pharmacological ascorbate is a separate row, and the two must never be conflated.
 
@@ -1768,12 +1816,13 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- Fenofibrate has the strongest randomised microvascular-leak evidence of anything on this board and it is scored down anyway, because a PPAR-alpha agonist may help ocular lesions while feeding VHL renal lesions.
+- Fenofibrate carries the strongest randomised microvascular endpoint of anything on this board - and it is a retinopathy-PROGRESSION endpoint rather than a direct permeability measurement - and it is scored down anyway on a mechanism that is INFERRED AND NEVER MEASURED: a PPAR-alpha agonist may help ocular lesions while feeding VHL renal lesions, and no fibrate has been tested in VHL in either direction.
 - Harm that may promote the disease being treated is a different class from harm of the same grade.
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- LENS, n=1151, randomised, HR 0.73 for diabetic retinopathy progression, and the leak claim stands on its own evidence.
+- LENS, n=1151, randomised, HR 0.73 for diabetic retinopathy PROGRESSION.
+- That is a progression endpoint and NOT a permeability measurement, so the leak claim transfers by mechanism and this row may not call it a measured leak result.
 - CAUTION: the recorded rejection of fibrates concerns the ANTI-TUMOUR direction, where PPAR-alpha agonism runs toward antagonism (23951092), and it does not touch the leak claim, so that blanket rejection was too broad. [23951092]
 - CAUTION: the mechanism by which this may feed VHL renal lesions is INFERRED, NOT MEASURED, and no one has tested a fibrate in VHL in either direction.
 - CAUTION: the retinopathy population is diabetic, not VHL, so the endpoint transfers by mechanism and not by population.
@@ -1870,7 +1919,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
@@ -5706,10 +5755,34 @@ sequence 14 -> 15 (sequence, not rank). Earlier text is in this repository's his
 ## 2026-12-22 | B4 | Belzutifan + vorinostat (missense only)
 row text changed; evidence label was: mechanistic-only (the pair has never been given; UGT2B17 competition premise refuted, Km 300 uM vs Cmax 1.2 uM); now: mechanistic-only (the pair has never been given; UGT2B17 competition premise REFUTED ON THE KINETICS - UGT2B17 Km for vorinostat 300 uM, the lowest of any UGT against it, 19318555, against a clinical Cmax near 1.2 uM). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344023)
 
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B5 | Cilostazol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B5 | Celecoxib (COX-2 selective)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B7 | ferumoxytol (IV)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B7 | ascorbic acid (vitamin C), ordinary oral doses
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B7 | fenofibrate
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # Not in this export
 
@@ -5720,11 +5793,11 @@ Some records exist in the source but are not exported: they reference a person, 
 | B1 | 7 |
 | B2 | 8 |
 | B3 | 13 |
-| B4 | 8 |
+| B4 | 7 |
 | B5 | 2 |
 | B7 | 0 |
 
-Of these board entries, 22 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 7 are held back for revision; 0 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
+Of these board entries, 22 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 5 are held back for revision; 0 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
 
 A clearance is recorded against the exact text a person read, so editing a record withdraws it and the record is withheld again until someone reads the new text. That is why a board's count here can rise and fall between runs with nothing else having changed, and it is deliberate: a record is never published on a reading of an earlier version of itself. This run re-locked 0 board entries and 0 findings this way.
 

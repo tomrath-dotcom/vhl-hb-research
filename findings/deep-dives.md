@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344023 at 2026-12-22T15:40:41.931598-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344089 at 2026-12-22T15:47:14.484162-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 

@@ -976,3 +976,27 @@ sequence 14 -> 15 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-22 | B4 | Belzutifan + vorinostat (missense only)
 row text changed; evidence label was: mechanistic-only (the pair has never been given; UGT2B17 competition premise refuted, Km 300 uM vs Cmax 1.2 uM); now: mechanistic-only (the pair has never been given; UGT2B17 competition premise REFUTED ON THE KINETICS - UGT2B17 Km for vorinostat 300 uM, the lowest of any UGT against it, 19318555, against a clinical Cmax near 1.2 uM). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344023)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B5 | Cilostazol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B5 | Celecoxib (COX-2 selective)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B7 | ferumoxytol (IV)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B7 | ascorbic acid (vitamin C), ordinary oral doses
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)
+
+## 2026-12-22 | B7 | fenofibrate
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344089)

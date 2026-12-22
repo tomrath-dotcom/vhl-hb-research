@@ -227,7 +227,7 @@ b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b"
 assert not any(x["board"] == "b1" and x["rank"] == 2 for x in w21)
 rows21 = [rows[0], dict(rows[1], test="Edited later.")]
 b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha}]), snap, ranks, rows21, [], withhold)
-assert any(x["board"] == "b1" and x["rank"] == 2 and x["kind"] == "row_text" for x in w21)
+assert any(x["board"] == "b1" and x["rank"] == 2 and x["kind"] == "clearance_stale" for x in w21)
 rows21 = [rows[0], dict(rows[1], why="The owner approved this on his say. Our own nuclei agree.")]
 rt2 = ex.record_text(rows21[1], cfg["row_fields"]); sha2 = ex.hashlib.sha256(rt2.encode()).hexdigest()
 b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha2}]), snap, ranks, rows21, [], withhold)
@@ -239,4 +239,25 @@ same = "Our own nuclei (GSE214906, a.tsv, downsampled to 2,881 UMI) put CA12 at 
 apart = "Our own nuclei put CA12 at 46 per cent (GSE214906, a.tsv). The rebuild was downsampled to 2,881 UMI."
 assert not ex.unsourced_tissue_claim(same)
 assert ex.unsourced_tissue_claim(apart)
-print("ALL 22 TESTS PASSED")
+
+# 23 a retracted clearance is its own stated reason, counted, and distinct from a never-cleared personal reference
+rt23 = ex.record_text(rows[1], cfg["row_fields"])
+sha23 = ex.hashlib.sha256(rt23.encode()).hexdigest()
+cfg23 = dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha23}])
+rows23 = [rows[0], dict(rows[1], test="Edited after the reading.")]
+b23, w23, u23, fi23, sk23 = ex.classify(cfg23, snap, ranks, rows23, [], withhold)
+assert sum(x["kind"] == "clearance_stale" for x in w23) == 1
+assert sum(x["kind"] == "row_text" for x in w23) == 0
+assert sk23["clearance_stale_rows"] == 1 and sk23["clearance_stale_findings"] == 0
+o23, _ = ex.render(cfg23, {"id": 23, "at": "x"}, snap, b23, w23, u23, fi23, sk23, None, {})
+assert "re-locked because the record's text was edited after that reading" in o23["WITHHELD.md"]
+assert "This run re-locked 1 board entry and 0 findings this way." in o23["WITHHELD.md"]
+# and a row that was never cleared is still counted as a personal reference, not as a retracted clearance
+b23b, w23b, _, _, sk23b = ex.classify(cfg, snap, ranks, rows23, [], withhold)
+assert sum(x["kind"] == "row_text" for x in w23b) == 1 and sk23b["clearance_stale_rows"] == 0
+# a finding whose reviewed text changed is counted the same way
+f23 = fd(71, "The owner approved this on his say.", "publish_unchanged")
+cfgf = dict(cfg, release_findings=[{"ops_id": 71, "sha256": "stale-hash"}])
+_, _, _, fi23c, sk23c = ex.classify(cfgf, snap, ranks, rows, [f23], withhold)
+assert sk23c["clearance_stale_findings"] == 1 and [x["ops_id"] for x in fi23c] == []
+print("ALL 23 TESTS PASSED")

@@ -239,6 +239,12 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     # A row the private-term rule catches is released only by an explicit (board, key, sha256 of its exported
     # text) entry after a by-eye read; any later edit changes the sha and re-locks it. Tissue holds still apply.
     released_rows = {(x["board"], x["k"], x["sha256"]) for x in cfg.get("release_rows", [])}
+    # A clearance is keyed by the text it was read against, so ANY later edit retracts it silently. That is the
+    # behaviour we want (fail closed), but a withhold with no stated cause is a count without a record of why, so a
+    # retracted clearance is counted and labelled as its own reason rather than folded into the personal-reference
+    # count. Re-keying one is a privacy decision taken by a reader, never a refresh on a changed hash.
+    release_keys = {(x["board"], x["k"]) for x in cfg.get("release_rows", [])}
+    stale_rows = 0
     axis_to_board = {v: k for k, v in cfg["boards"].items()}
     boards, withheld = {}, []
     for rk in ranks:
@@ -256,7 +262,11 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
             if is_personal(rtext, withhold) and \
                     (board, rk["key"], hashlib.sha256(rtext.encode()).hexdigest()) not in released_rows:
                 entry["status"] = "withheld"
-                withheld.append({"board": board, "rank": rk["rank"], "kind": "row_text"})
+                if (board, rk["key"]) in release_keys:
+                    stale_rows += 1
+                    withheld.append({"board": board, "rank": rk["rank"], "kind": "clearance_stale"})
+                else:
+                    withheld.append({"board": board, "rank": rk["rank"], "kind": "row_text"})
             elif (board, rk["key"]) in held_rows:
                 entry["status"] = "withheld"
                 withheld.append({"board": board, "rank": rk["rank"], "kind": "held"})
@@ -270,10 +280,12 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     unranked = sorted(f"{r['board']}" for r in rows if (r["board"], r["k"]) not in ranked)
 
     findings, skipped = [], {"unparseable": 0, "withheld": 0, "withheld_by_review": 0, "awaiting_review": 0,
-                             "superseded": 0, "tissue_unsourced": 0, "held": 0, "review_classes": {}}
+                             "superseded": 0, "tissue_unsourced": 0, "held": 0, "review_classes": {},
+                             "clearance_stale_rows": stale_rows, "clearance_stale_findings": 0}
     # A finding the withhold rule catches can be released only by an explicit (ops_id, sha256) entry: any later
     # change to its source text changes the sha and re-locks it. The abort gate still scans every output byte.
     released = {(int(x["ops_id"]), x["sha256"]) for x in cfg.get("release_findings", [])}
+    release_finding_ids = {int(x["ops_id"]) for x in cfg.get("release_findings", [])}
     superseded = superseded_ids(raw_findings)
     held_findings = {int(x["ops_id"]) for x in cfg.get("hold_findings", [])}
     for f in raw_findings:
@@ -306,6 +318,8 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
         if is_personal(record_text(rec, cfg["finding_fields"]), withhold) and \
                 (f["ops_id"], f.get("sha")) not in released:
             skipped["withheld"] += 1
+            if f["ops_id"] in release_finding_ids:
+                skipped["clearance_stale_findings"] += 1
             continue
         if f["ops_id"] in held_findings:
             skipped["held"] += 1
@@ -458,8 +472,19 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     wl += [f"| {b.upper()} | {per.get(b, 0)} |" for b in cfg["boards"]]
     nt = sum(x["kind"] == "tissue_unsourced" for x in withheld)
     nh = sum(x["kind"] == "held" for x in withheld)
+    nc = sum(x["kind"] == "clearance_stale" for x in withheld)
     wl += ["", f"Of these board entries, {nt} {'is' if nt == 1 else 'are'} withheld because the row {TISSUE_REASON}; "
-               f"{nh} {'is' if nh == 1 else 'are'} held back for revision; the rest reference a person."]
+               f"{nh} {'is' if nh == 1 else 'are'} held back for revision; {nc} had been read and cleared for "
+               f"publication and {'has' if nc == 1 else 'have'} re-locked because the record's text was edited after "
+               f"that reading; the rest reference a person.",
+           "", "A clearance is recorded against the exact text a person read, so editing a record withdraws it and "
+               "the record is withheld again until someone reads the new text. That is why a board's count here can "
+               "rise and fall between runs with nothing else having changed, and it is deliberate: a record is never "
+               "published on a reading of an earlier version of itself. This run re-locked "
+               f"{skipped['clearance_stale_rows']} board "
+               f"{'entry' if skipped['clearance_stale_rows'] == 1 else 'entries'} and "
+               f"{skipped['clearance_stale_findings']} "
+               f"{'finding' if skipped['clearance_stale_findings'] == 1 else 'findings'} this way."]
     nf = (skipped["withheld_by_review"] + skipped["awaiting_review"] + skipped["withheld"] + skipped["unparseable"]
           + skipped["superseded"] + skipped["tissue_unsourced"] + skipped["held"])
     wl += ["", f"Findings not exported: {nf} (superseded by a later correction {skipped['superseded']}, withheld at review {skipped['withheld_by_review']}, awaiting review "
@@ -799,6 +824,8 @@ def main():
                            "skipped": "content unchanged (only run id/time/hashes differ)", "content_fingerprint": fp,
                            "counts": manifest["counts"], "files": len(files)})
             print(json.dumps({"run": run, "done": done, "commit": prev_head, "changed": False, "pushed": False,
+                              "clearances_relocked": {"rows": s["clearance_stale_rows"],
+                                                      "findings": s["clearance_stale_findings"]},
                               "skipped": "content unchanged"}))
             return 0
         bk = backup(cfg, run["id"])
@@ -819,7 +846,9 @@ def main():
         done = ops_log(cfg["db"], "public_export_done", {"run": run["id"], "snapshot": snap["id"], "commit": head,
                        "previous_commit": prev_head, "changed": changed, "pushed": pushed, "backup": bk,
                        "counts": manifest["counts"], "files": len(files)})
-        print(json.dumps({"run": run, "done": done, "commit": head, "changed": changed, "pushed": pushed}))
+        print(json.dumps({"run": run, "done": done, "commit": head, "changed": changed, "pushed": pushed,
+                          "clearances_relocked": {"rows": s["clearance_stale_rows"],
+                                                  "findings": s["clearance_stale_findings"]}}))
         return 0
     except Exception as e:  # anything unexpected is a refusal too
         msg = str(e) if isinstance(e, ExportRefused) else f"unexpected {type(e).__name__}"

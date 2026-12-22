@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 343917 at 2026-12-22T14:45:06.796704-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343929 at 2026-12-22T14:50:15.971293-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -15,6 +15,15 @@ entry in the corrections log; nothing here is silently replaced.
 - Claims are one per line. Ids (PubMed ids, NCT numbers, DOIs) found on a line are repeated in brackets on that line.
   Ids are extracted mechanically by the export; they are not re-verified by it.
 - [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace. Entries cite internal record numbers (written "record N", or "pdo_ops_log N" in older entries); these point into the project's own operations log, which is not public, and are published so that a reader can ask about a specific correction.
+- WHAT THE EXPORT CHECKS, AND WHAT IT DOES NOT. A record making a claim about the project's own tissue or nuclei
+  data is exported only if it names a public accession, the analysis table and the downsample depth, with the
+  table and the depth in one clause. That establishes that a source was NAMED; it does not establish that any
+  particular figure was read from it. A companion script (figcheck.py, in the project's export folder, not in
+  this repository) asks whether each percentage appears anywhere in the table its record cites. It is a FILTER
+  AND NOT A VERIFICATION: it matches a value anywhere in the file, and these tables hold roughly 200 distinct
+  one-decimal values between 0 and 100, so a wrong figure in the right range passes it about one time in five,
+  and it cannot tell whether the figure sits in the right gene's row or the right depth column. Records whose
+  cited table the project cannot open are withheld rather than published on an unchecked figure.
 - This repository is NOT the complete research set. One board is not included, and some records on the boards
   and in the findings are not exported; [WITHHELD.md](WITHHELD.md) gives the counts.
 
@@ -24,4 +33,4 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 343917 at 2026-12-22T14:45:06.796704-05:00.
+Export run record 343929 at 2026-12-22T14:50:15.971293-05:00.

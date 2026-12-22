@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 343917 at 2026-12-22T14:45:06.796704-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343929 at 2026-12-22T14:50:15.971293-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-272 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 5 superseded by a later correction, 19 withheld at review, 2 awaiting review, 0 withheld by the privacy rule, 37 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 9 held back for revision, 3 whose source record could not be parsed.
+270 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 6 superseded by a later correction, 19 withheld at review, 6 awaiting review, 0 withheld by the privacy rule, 37 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 10 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -1704,16 +1704,6 @@
 - Honest limit: the non-VEGF arms are five times smaller and no interaction test is reported, so absent means not demonstrated.
 - Zero PubMed records exist for losartan or any ARB in hemangioblastoma, any site or species.
 
-## 2026-12-15 - Our recorded CA9 figure of 22% of stromal nuclei was not depth-matched; at matched depth it is 5.5%
-
-- Finding id: hb-ca9-22pct-corrected-to-5pct | verdict: Corrected | line: HB compartment reads | record: 320326 (2026-12-15T11:11:05.332207-05:00)
-
-- The 12-13 compartment work recorded CA9 at 22% of stromal nuclei against 0% in every other compartment, and that split was used as the evidence that the stromal cell is the only compartment with an active HIF-1 programme.
-- The 0%-elsewhere part holds.
-- The 22% does not: at 2000 UMI matched depth it is 5.5% of tumour nuclei.
-- This is the tenth gene to move on depth matching and the rule in MEMORY.md applies again.
-- The HIF-1-programme conclusion itself survives on ANGPTL4 (36.0% tumour vs 0.7% endothelial), HILPDA (17.1 vs 0.2) and EGLN3 (74.4 vs 2.4), which are far stronger discriminators than CA9 ever was - so cite those, not CA9, when making that argument.
-
 ## 2026-12-14 - FSHR in HB: one study, unreplicated, and no transcript in our data
 
 - Finding id: hb-fshr-ghinea-vetting | verdict: Caveat | line: Direction 44 / outside submission (FSHR) | record: 320278 (2026-12-14T16:44:10.083029-05:00)
@@ -2368,16 +2358,6 @@
 - A 2026 Stroke paper adds a second mechanism: oral cilostazol expanded dural lymphatics and enhanced meningeal lymphatic drainage without expanding hematoma, so it is the only candidate touching both leak and clearance.
 - Does not inhibit CYP2C19, so it should not raise belzutifan exposure; halve to 50 mg BID in CYP2C19 poor metabolisers.
 - Against it: two 2-year RCTs show no effect on white matter hyperintensity progression, though neither measured barrier leak.
-
-## 2026-12-13 - The EPAS1 enhancer circuit is locally fuelled in HB, and this is one of the few lines with an approved oral asset
-
-- Finding id: hb-22-jak-stat3-fuelled | verdict: Added | line: HB-22 JAK1/STAT3 inhibition with belzutifan (new line) | record: 319956 (2026-12-13T17:43:40.750624-05:00)
-
-- The CRISPR-screen paper we already carried proposes in its own words that combined JAK1/STAT3 and HIF-2 inhibition may overcome resistance: SOCS3 loss activates JAK1-STAT3, STAT3 occupies distal EPAS1 enhancers that loop to the promoter, and CRISPR interference or pharmacologic JAK1/STAT3 inhibition suppressed HIF-2alpha and tumour growth.
-- The paper carries a JCI corrigendum (PMID 42741946, for PMID 41874563 / DOI 10.1172/JCI201639, confirmed by the linkage in PMC13574139): a portion of the qPCR data was incorrectly duplicated in Supplementary Figure 2G, isolated to the A498 dataset, and a typographical error appeared in the Figure 1 legend regarding panels I and J. [42741946, 41874563, 10.1172/JCI201639, 13574139]
-- Neither touches the SOCS3, JAK1-STAT3 or EPAS1-enhancer conclusions this line rests on, and the HTML, PDF and supporting data values were updated online.
-- Our compartment data show the circuit in HB is not merely permissive but locally fuelled: stromal IL6 23.6% against 3.4% endothelial makes the stromal cell the ligand source, receptors are high in both compartments, JAK1 and STAT3 are 69-88%, and the brake is near-absent with SOCS3 at 11.5% and SOCS1 essentially zero everywhere.
-- Ligand, receptor, kinase and effector present, brake off.
 
 ## 2026-12-13 - A partner-composition explanation for respond-but-do-not-shrink: HB stroma looks BMAL1-low
 

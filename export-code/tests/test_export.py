@@ -232,4 +232,11 @@ rows21 = [rows[0], dict(rows[1], why="The owner approved this on his say. Our ow
 rt2 = ex.record_text(rows21[1], cfg["row_fields"]); sha2 = ex.hashlib.sha256(rt2.encode()).hexdigest()
 b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha2}]), snap, ranks, rows21, [], withhold)
 assert any(x["board"] == "b1" and x["rank"] == 2 and x["kind"] == "tissue_unsourced" for x in w21)
-print("ALL 21 TESTS PASSED")
+
+# 22 the analysis table and the downsample depth must sit in ONE clause: naming them in separate sentences does
+# not say which analysis the depth belongs to
+same = "Our own nuclei (GSE214906, a.tsv, downsampled to 2,881 UMI) put CA12 at 46 per cent."
+apart = "Our own nuclei put CA12 at 46 per cent (GSE214906, a.tsv). The rebuild was downsampled to 2,881 UMI."
+assert not ex.unsourced_tissue_claim(same)
+assert ex.unsourced_tissue_claim(apart)
+print("ALL 22 TESTS PASSED")

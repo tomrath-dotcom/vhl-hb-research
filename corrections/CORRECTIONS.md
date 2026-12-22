@@ -772,3 +772,12 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B7 | ruxolitinib
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343917)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+sequence 7 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343929)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 10 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343929)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 12 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343929)

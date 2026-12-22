@@ -82,6 +82,31 @@
     {
       "board": "b5",
       "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
+    },
+    {
+      "board": "b4",
+      "k": "acetazolamide",
+      "why": "cites an analysis table we do not hold, or passes on an unrelated table; held pending filenames at source (coordinator 12-22)"
+    },
+    {
+      "board": "b4",
+      "k": "everolimus +- hydroxychloroquine",
+      "why": "cites an analysis table we do not hold, or passes on an unrelated table; held pending filenames at source (coordinator 12-22)"
+    },
+    {
+      "board": "b4",
+      "k": "lead: arnt2 as the operative beta-subunit - invisible to every pd marker in use",
+      "why": "cites an analysis table we do not hold, or passes on an unrelated table; held pending filenames at source (coordinator 12-22)"
+    },
+    {
+      "board": "b4",
+      "k": "ruxolitinib",
+      "why": "cites an analysis table we do not hold, or passes on an unrelated table; held pending filenames at source (coordinator 12-22)"
+    },
+    {
+      "board": "b4",
+      "k": "tocilizumab",
+      "why": "cites an analysis table we do not hold, or passes on an unrelated table; held pending filenames at source (coordinator 12-22)"
     }
   ],
   "unpinned_tables": [
@@ -181,6 +206,10 @@
     {
       "ops_id": 321558,
       "why": "names internal tables; held until rewritten (coordinator 12-22)"
+    },
+    {
+      "ops_id": 320326,
+      "why": "cites MEMORY.md as its analysis source (coordinator 12-22)"
     }
   ]
 }

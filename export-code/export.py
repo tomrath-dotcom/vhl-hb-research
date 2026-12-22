@@ -134,6 +134,8 @@ PUBLIC_ACCESSION = re.compile(r"\b(GSE\d{4,}|E-MTAB-\d+|PXD\d{5,}|SRP\d{5,}|PRJN
 ANALYSIS_TABLE = re.compile(r"\b[\w.-]+\.(tsv|csv|h5ad|parquet|md)\b|\bTable S?\d+\b", re.I)
 # "no downsampling" is a valid depth statement: a raw per-nucleus detection rate honestly has no depth.
 DOWNSAMPLE_DEPTH = re.compile(r"\b\d[\d,]*[ -]?UMIs?\b|\bdownsampl\w*\s+(to\s+)?\d|\bno downsampling\b", re.I)
+# Sentence boundaries only: a semicolon often joins a table to its own depth ("x.tsv; no downsampling").
+CLAUSE_SPLIT = re.compile(r"(?<=\.)\s+(?=[A-Z])|\n")
 TISSUE_REASON = ("claims tissue or nuclei data without naming a public source, the analysis table and the "
                  "downsample depth")
 
@@ -146,7 +148,12 @@ def unsourced_tissue_claim(text, unpinned_tables=()):
         return False
     if any(u.lower() in t.lower() for u in unpinned_tables):
         return True
-    return not (PUBLIC_ACCESSION.search(t) and ANALYSIS_TABLE.search(t) and DOWNSAMPLE_DEPTH.search(t))
+    # The table and the depth must sit in ONE clause: a record that names a table in one sentence and a depth in
+    # another has not said which analysis the depth belongs to. This does NOT bind a figure to a table - a record
+    # can still carry a sound clause for one number and an uncovered figure beside it; only a reader catches that.
+    if not any(ANALYSIS_TABLE.search(c) and DOWNSAMPLE_DEPTH.search(c) for c in CLAUSE_SPLIT.split(t)):
+        return True
+    return not PUBLIC_ACCESSION.search(t)
 
 
 def superseded_ids(raw_findings):
@@ -537,6 +544,15 @@ entry in the corrections log; nothing here is silently replaced.
 - Claims are one per line. Ids (PubMed ids, NCT numbers, DOIs) found on a line are repeated in brackets on that line.
   Ids are extracted mechanically by the export; they are not re-verified by it.
 - [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace. Entries cite internal record numbers (written "record N", or "pdo_ops_log N" in older entries); these point into the project's own operations log, which is not public, and are published so that a reader can ask about a specific correction.
+- WHAT THE EXPORT CHECKS, AND WHAT IT DOES NOT. A record making a claim about the project's own tissue or nuclei
+  data is exported only if it names a public accession, the analysis table and the downsample depth, with the
+  table and the depth in one clause. That establishes that a source was NAMED; it does not establish that any
+  particular figure was read from it. A companion script (figcheck.py, in the project's export folder, not in
+  this repository) asks whether each percentage appears anywhere in the table its record cites. It is a FILTER
+  AND NOT A VERIFICATION: it matches a value anywhere in the file, and these tables hold roughly 200 distinct
+  one-decimal values between 0 and 100, so a wrong figure in the right range passes it about one time in five,
+  and it cannot tell whether the figure sits in the right gene's row or the right depth column. Records whose
+  cited table the project cannot open are withheld rather than published on an unchecked figure.
 - This repository is NOT the complete research set. One board is not included, and some records on the boards
   and in the findings are not exported; [WITHHELD.md](WITHHELD.md) gives the counts.
 

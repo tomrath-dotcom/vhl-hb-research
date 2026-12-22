@@ -65,6 +65,21 @@
    "board": "b4",
    "k": "tocilizumab",
    "why": "7.1 pct from j3 table, depth not saved; pending reconcile (ops 321726)"
+  },
+  {
+   "board": "b3",
+   "k": "belzutifan + tocilizumab",
+   "why": "an archived HB cyst-fluid sample - specific sample, provenance unestablished"
+  },
+  {
+   "board": "b2",
+   "k": "cabozantinib",
+   "why": "why states authors do not rest it on temporal correlation; 42111285 contradicts (B1-B3 thread)"
+  },
+  {
+   "board": "b3",
+   "k": "belzutifan + pembrolizumab",
+   "why": "the archived HB panel - a specific holding, provenance unestablished"
   }
  ],
  "unpinned_tables": [

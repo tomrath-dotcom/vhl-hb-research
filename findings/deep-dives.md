@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343827 at 2026-12-22T13:53:45.432111-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: pdo_ops_log kind deep_dive_finding, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: pdo_ops_log 343833 at 2026-12-22T14:00:31.069446-05:00 | source snapshot: pdo_ops_log 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: pdo_ops_log kind deep_dive_finding, reviewed text -->
 
 # Deep-dive findings
 

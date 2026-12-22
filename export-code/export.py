@@ -42,6 +42,22 @@ class ExportRefused(Exception):
     """Raised whenever the export cannot prove an output is public-safe."""
 
 
+# Columns that hold internal provenance or working notes. They must never be selected, whatever the
+# config says: the config is refused if it lists one. approval_provenance is owner-approval provenance
+# (added 2026-12-22); note/source/search are internal working fields.
+NEVER_EXPORT_COLUMNS = ("approval_provenance", "note", "source", "search")
+_IDENT = re.compile(r"^[a-z][a-z0-9_]*$")
+
+
+def check_row_fields(fields):
+    for c in fields:
+        if not isinstance(c, str) or not _IDENT.match(c):
+            raise ExportRefused(f"row_fields entry {c!r} is not a plain column name (no *, no expressions)")
+        if c in NEVER_EXPORT_COLUMNS:
+            raise ExportRefused(f"row_fields lists {c}, which must never be exported")
+    return fields
+
+
 # ---------------------------------------------------------------- config / private list
 def load_config(path):
     with open(path) as f:
@@ -52,6 +68,7 @@ def load_config(path):
             raise ExportRefused(f"config missing key {k}")
     for k in ("private_terms_path", "repo_dir", "state_dir", "backup_dir"):
         cfg[k] = os.path.expanduser(cfg[k])
+    check_row_fields(cfg["row_fields"])
     return cfg
 
 
@@ -120,10 +137,11 @@ def fetch(cfg):
         select coalesce(json_agg(json_build_object('axis', axis, 'rank', rank, 'agent', agent,
                'level', level, 'key', pdo_repurposing_agent_key(agent)) order by axis, rank), '[]')
         from a""")
-    cols = ", ".join(cfg["row_fields"])        # the allow-list IS the select list
+    cols = ", ".join(check_row_fields(cfg["row_fields"]))   # the allow-list IS the select list
     rows = psql_json(db, f"""
         select coalesce(json_agg(r), '[]') from (select {cols} from pdo_brief_board_rows
         where board = any(array{boards!r}::text[])) r""")
+    rows = [{k: r.get(k) for k in cfg["row_fields"]} for r in rows]   # belt and braces: nothing else survives
     raw_findings = psql_json(db, """
         select coalesce(json_agg(json_build_object('ops_id', id, 'at', at, 'detail', detail)
                order by at, id), '[]') from pdo_ops_log where kind = 'deep_dive_finding'""")

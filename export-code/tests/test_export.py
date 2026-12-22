@@ -88,4 +88,36 @@ assert fpa == ex.content_fingerprint(cfg, snap, b_, w_, u_, fi_, s_, None, {})
 rows2 = [dict(rows[0], test="Run Y."), rows[1]]
 b2, w2, u2, f2, s2 = ex.classify(cfg, snap, ranks, rows2, finds, withhold)
 assert fpa != ex.content_fingerprint(cfg, snap, b2, w2, u2, f2, s2, None, {})
-print("ALL 11 TESTS PASSED")
+# 12 approval_provenance (and the other internal columns) can never be exported
+for bad_fields in (cfg["row_fields"] + ["approval_provenance"], cfg["row_fields"] + ["*"], ["board", "k, approval_provenance"]):
+    try:
+        ex.check_row_fields(bad_fields); raise SystemExit(f"FAIL: row_fields accepted {bad_fields}")
+    except ex.ExportRefused:
+        pass
+real_cfg = os.path.join(os.path.dirname(os.path.abspath(ex.__file__)), "config", "export.json")
+if os.path.isfile(real_cfg):
+    rf = json.load(open(real_cfg))["row_fields"]
+    assert "approval_provenance" not in rf and all(c not in rf for c in ex.NEVER_EXPORT_COLUMNS), rf
+seen_sql = []
+_orig = ex.psql_json
+def _fake(db, sql):
+    seen_sql.append(sql)
+    if "cso_repurposing_2_0" in sql and "limit 1" in sql: return snap
+    if "jsonb_each" in sql: return ranks
+    if "pdo_brief_board_rows" in sql:
+        return [dict(r, approval_provenance="PROVTOKENZQX approved by the owner", note="NOTETOKENZQX") for r in rows]
+    return finds
+ex.psql_json = _fake
+try:
+    s12, rk12, rw12, f12 = ex.fetch(cfg)
+finally:
+    ex.psql_json = _orig
+row_sql = [q for q in seen_sql if "pdo_brief_board_rows" in q][0]
+assert "approval_provenance" not in row_sql and "*" not in row_sql and " note" not in row_sql, row_sql
+assert all("approval_provenance" not in r and "note" not in r for r in rw12)
+b12, w12, u12, fi12, sk12 = ex.classify(cfg, snap, ranks, rw12, f12, withhold)
+out12, _ = ex.render(cfg, {"id": 7, "at": "2026-12-22T02:00:00"}, snap, b12, w12, u12, fi12, sk12, None, {})
+out12["llms-full.txt"] = ex.bundle(out12)
+assert not any(("PROVTOKENZQX" in v or "NOTETOKENZQX" in v) for k, v in out12.items() if not k.startswith("export-code/"))  # the code copy holds this test
+assert not any("approval_provenance" in v for k, v in out12.items() if not k.startswith("export-code/"))
+print("ALL 12 TESTS PASSED")

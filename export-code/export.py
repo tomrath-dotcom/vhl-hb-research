@@ -129,11 +129,19 @@ TISSUE_CLAIM = re.compile(
     r"|\bchr3-(loss|intact)\b[^.]{0,40}\b(clone|nuclei)\b|\bthe (banked|archived) (hb )?(block|tissue|specimen)\b"
     r"|\bour (archived|banked) ", re.I)
 PUBLIC_ACCESSION = re.compile(r"\b(GSE\d{4,}|E-MTAB-\d+|PXD\d{5,}|SRP\d{5,}|PRJNA\d+|EGAS\d+|phs\d{6})\b", re.I)
-TISSUE_REASON = "claims tissue or nuclei data without naming a public source"
+# An accession pins the data, not the analysis: two depth-matched runs of one dataset can disagree. So a sourced
+# tissue figure must also name the analysis table it came from and the downsample depth (coordinator, 12-22).
+ANALYSIS_TABLE = re.compile(r"\b[\w.-]+\.(tsv|csv|h5ad|parquet)\b|\bTable S?\d+\b", re.I)
+DOWNSAMPLE_DEPTH = re.compile(r"\b\d[\d,]*[ -]?UMIs?\b|\bdownsampl\w*\s+(to\s+)?\d", re.I)
+TISSUE_REASON = ("claims tissue or nuclei data without naming a public source, the analysis table and the "
+                 "downsample depth")
 
 
 def unsourced_tissue_claim(text):
-    return bool(TISSUE_CLAIM.search(text or "")) and not PUBLIC_ACCESSION.search(text or "")
+    t = text or ""
+    if not TISSUE_CLAIM.search(t):
+        return False
+    return not (PUBLIC_ACCESSION.search(t) and ANALYSIS_TABLE.search(t) and DOWNSAMPLE_DEPTH.search(t))
 
 
 def superseded_ids(raw_findings):

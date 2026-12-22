@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 343929 at 2026-12-22T14:50:15.971293-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343933 at 2026-12-22T14:51:21.920211-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -23,7 +23,10 @@ entry in the corrections log; nothing here is silently replaced.
   AND NOT A VERIFICATION: it matches a value anywhere in the file, and these tables hold roughly 200 distinct
   one-decimal values between 0 and 100, so a wrong figure in the right range passes it about one time in five,
   and it cannot tell whether the figure sits in the right gene's row or the right depth column. Records whose
-  cited table the project cannot open are withheld rather than published on an unchecked figure.
+  cited table the project cannot open are withheld rather than published on an unchecked figure. ONLY A DATA TABLE
+  COUNTS AS AN ANALYSIS SOURCE: a record may not rest a figure on a memory document, a board row or a report, which
+  are pointers and summaries that are rewritten as the work moves and cannot support a number. The one-clause rule
+  above holds no record in the current export, so its presence is not evidence that any figure has been covered.
 - This repository is NOT the complete research set. One board is not included, and some records on the boards
   and in the findings are not exported; [WITHHELD.md](WITHHELD.md) gives the counts.
 
@@ -33,4 +36,4 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 343929 at 2026-12-22T14:50:15.971293-05:00.
+Export run record 343933 at 2026-12-22T14:51:21.920211-05:00.

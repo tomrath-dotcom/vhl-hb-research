@@ -233,6 +233,10 @@ def provenance(run, snap, extra=""):
 
 
 # ---------------------------------------------------------------- render
+NO_TEXT_LINE = ("NO ASSESSMENT - this position carries no written assessment on the source board and is "
+                "NOT a recommendation; its place in the sequence says nothing about benefit or safety.")
+
+
 def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_corrections, state):
     files = {}
     titles = cfg.get("board_titles", {})
@@ -242,7 +246,8 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
                  "row_ids", "row_updated_at", "source_snapshot", "export_run"])
     ranks_csv = io.StringIO()
     rw = csv.writer(ranks_csv, lineterminator="\n")
-    rw.writerow(["board", "sequence_not_rank", "agent", "evidence_level", "row_text_in_export", "source_snapshot", "export_run"])
+    rw.writerow(["board", "sequence_not_rank", "agent", "evidence_level", "row_text_in_export", "assessment_note",
+                 "source_snapshot", "export_run"])
 
     for board in cfg["boards"]:
         # Withheld entries are dropped from the public order entirely and the rest renumbered, so no gap,
@@ -256,9 +261,9 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
               "## Sequence\n", "| Sequence | Agent | Evidence level | Row text in this export |", "|---|---|---|---|"]
         for e in es:
             md.append(f"| {e['pos']} | {md_escape_cell(e['agent'])} | {md_escape_cell(e['level'])} | "
-                      f"{'yes' if e['row'] is not None else 'no'} |")
+                      f"{'yes' if e['row'] is not None else 'no. ' + NO_TEXT_LINE} |")
             rw.writerow([board, e["pos"], e["agent"], e["level"], "yes" if e["row"] is not None else "no",
-                         snap["id"], run["id"]])
+                         "" if e["row"] is not None else NO_TEXT_LINE, snap["id"], run["id"]])
         md.append("")
         for e in es:
             if e["row"] is None:

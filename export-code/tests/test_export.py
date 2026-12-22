@@ -120,4 +120,16 @@ out12, _ = ex.render(cfg, {"id": 7, "at": "2026-12-22T02:00:00"}, snap, b12, w12
 out12["llms-full.txt"] = ex.bundle(out12)
 assert not any(("PROVTOKENZQX" in v or "NOTETOKENZQX" in v) for k, v in out12.items() if not k.startswith("export-code/"))  # the code copy holds this test
 assert not any("approval_provenance" in v for k, v in out12.items() if not k.startswith("export-code/"))
-print("ALL 12 TESTS PASSED")
+# 13 every position without row text carries the no-assessment line, in the board file and the CSV
+ranks13 = ranks + [{"axis": "B1", "rank": 3, "agent": "Drug Z", "level": "", "key": "drug z"},
+                   {"axis": "B1", "rank": 4, "agent": "Drug Y", "level": "", "key": "drug y"}]
+b13, w13, u13, fi13, sk13 = ex.classify(cfg, snap, ranks13, rows, finds, withhold)
+out13, _ = ex.render(cfg, {"id": 8, "at": "2026-12-22T03:00:00"}, snap, b13, w13, u13, fi13, sk13, None, {})
+no_text = sum(e["row"] is None for bd in b13.values() for e in ex.public_order(bd))
+assert no_text == 3, no_text   # Drug C on B7, Drug Z and Drug Y on B1
+assert sum(v.count(ex.NO_TEXT_LINE) for k, v in out13.items() if k.startswith("boards/") and k.endswith(".md")) == no_text
+import csv as _csv, io as _io
+seq = list(_csv.DictReader(_io.StringIO(out13["boards/sequence.csv"])))
+assert sum(r["assessment_note"] == ex.NO_TEXT_LINE for r in seq) == no_text
+assert all((r["assessment_note"] == ex.NO_TEXT_LINE) == (r["row_text_in_export"] == "no") for r in seq)
+print("ALL 13 TESTS PASSED")

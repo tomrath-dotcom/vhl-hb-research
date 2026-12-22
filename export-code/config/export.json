@@ -87,6 +87,21 @@
       "board": "b2",
       "k": "belzutifan + bevacizumab",
       "why": "six figures in the row name no analysis table; one of them we could not place in any table we hold - held, not called wrong (coordinator 12-22)"
+    },
+    {
+      "board": "b4",
+      "k": "everolimus +- hydroxychloroquine",
+      "why": "names GSE214906-compartment-resolved-reads.md as the source of its detection rates; a report is not a data table, so held until the figures cite the table they were derived from (coordinator 12-22)"
+    },
+    {
+      "board": "b4",
+      "k": "ruxolitinib",
+      "why": "names GSE214906-compartment-resolved-reads.md as the source of its detection rates; a report is not a data table, so held until the figures cite the table they were derived from (coordinator 12-22)"
+    },
+    {
+      "board": "b4",
+      "k": "lead: arnt2 as the operative beta-subunit - invisible to every pd marker in use",
+      "why": "names GSE214906-compartment-resolved-reads.md as the source of its detection rates; a report is not a data table, so held until the figures cite the table they were derived from (coordinator 12-22)"
     }
   ],
   "unpinned_tables": [

@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -48,12 +48,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 343969 at 2026-12-22T15:18:26.49024-05:00.
+Export run record 343973 at 2026-12-22T15:19:06.36513-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -80,7 +80,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -425,7 +425,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
@@ -554,7 +554,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -653,11 +653,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 12 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 343389 (2026-12-22T09:54:42.279683-05:00). 9 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -670,11 +670,8 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 5 | Tocilizumab (CRP-high stratum) | mechanistic-only | yes |
 | 6 | Acetazolamide | mechanistic-only | yes |
 | 7 | Dexamethasone (chronic) | human-other-disease | yes |
-| 8 | Everolimus +/- hydroxychloroquine | human-other-disease (vascular tumour) | yes |
-| 9 | Ruxolitinib | human-VHL cells | yes |
-| 10 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) | cells/animal (ccRCC CRISPR screen), our own HB nuclei (circuit present) | yes |
-| 11 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use | our own HB nuclei and bulk tissue (expression only) - never studied in HB | yes |
-| 12 | Pirfenidone | animal (mechanism) | yes |
+| 8 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) | cells/animal (ccRCC CRISPR screen), our own HB nuclei (circuit present) | yes |
+| 9 | Pirfenidone | animal (mechanism) | yes |
 
 ## Vorinostat (germline missense only) (sequence 1, not a rank)
 
@@ -909,57 +906,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Short courses only. || HARD FILTER: against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails this board's tolerability test harder than any other agent on it.
 - Gated fallback behind the dexamethasone-challenge probe, never maintenance. || A short diagnostic probe (dexamethasone challenge) first; chronic dosing only where the probe is positive and composition-resolved
 
-## Everolimus, with or without hydroxychloroquine (sequence 8, not a rank)
-
-- Evidence label: human-other-disease (vascular tumour)
-- Form: oral
-- Cited ids for this row: 28198567, 40897974, 31317677
-- Row last changed: 2026-12-21T12:26:40.148085-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: KEEP - BOUND: three caveats travel - kaposiform haemangioendothelioma with a consumptive coagulopathy is NOT hemangioblastoma; phospho-S6 is reported in only 2 HBs; and CLEVER showed the single agents about equal to the pair, so the HCQ arm is NOT carried. || BOUND FIRST: THREE CAVEATS TRAVEL WITH IT: Kasabach-Merritt is a kaposiform lesion with consumptive coagulopathy, not a hemangioblastoma, and nothing here makes it one; phospho-S6, the only direct pathway read in this disease, has been reported in just 2 hemangioblastomas; and in CLEVER the single agents did about as well as the pair, so the hydroxychloroquine arm is NOT carried by that paper. || The evidence is human and in a vascular tumour: in vincristine-resistant kaposiform haemangioendothelioma with Kasabach-Merritt phenomenon, sirolimus alone produced a haematologic response in 8 of 8 children, 3 shrank enough to be excised, and of 5 unresectable lesions 3 reached complete and 2 partial response over a mean 39.7 weeks, with no grade 3 or 4 adverse events.
-- That is an mTOR agent shrinking a vascular tumour in people at tolerable cost, which lifts the level from mechanistic to human-other-disease.
-- THREE CAVEATS TRAVEL WITH IT.
-- Kasabach-Merritt is a kaposiform lesion with consumptive coagulopathy, not a hemangioblastoma, and nothing here makes it one.
-- Phospho-S6, the only direct pathway read in this disease, has been reported in just 2 hemangioblastomas.
-- And in CLEVER the single agents did about as well as the pair, so the hydroxychloroquine arm is not carried by this paper.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: KEEP - BOUND: three caveats travel - kaposiform haemangioendothelioma with a consumptive coagulopathy is NOT hemangioblastoma; phospho-S6 is reported in only 2 HBs; and CLEVER showed the single agents about equal to the pair, so the HCQ arm is NOT carried. || THREE CAVEATS TRAVEL WITH IT: Kasabach-Merritt is a kaposiform lesion with consumptive coagulopathy, not a hemangioblastoma, and nothing here makes it one; phospho-S6, the only direct pathway read in this disease, has been reported in just 2 hemangioblastomas; and in CLEVER the single agents did about as well as the pair, so the hydroxychloroquine arm is NOT carried by that paper. || Phospho-S6 by compartment on an archived block, now as a scoring input rather than a gate.
-- The cheaper discriminator is whether the mTOR effect in vascular tumours tracks the mural and endothelial compartments rather than the chr3-loss tumour clone, which is answerable in the clustered nuclei of the public HB single-nucleus dataset GSE214906 (GSE214906-compartment-resolved-reads.md; raw per-nucleus detection rates, no downsampling, and any cross-clone read would need depth matching to 2,881 UMI).
-
-## Ruxolitinib (sequence 9, not a rank)
-
-- Evidence label: human-VHL TISSUE (not cells - 5 patients, symptomatic vs matched quiescent HB from the SAME patient, phospho-EPOR/STAT5/JAK2 in situ); the strongest hemangioblastoma-specific human tissue sourcing here
-- Form: oral
-- Cited ids for this row: 27748427, 32356150
-- Row last changed: 2026-12-21T14:48:42.072449-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: KEEP - BOUND: the signalling is FOCAL, with no change in serum EPO or haemoglobin across 60 patients, so there is NO blood marker to dose against; n=5, 2016; JAK boxed warnings rest on a randomised safety trial. || BOUND FIRST: THE STRONGEST HEMANGIOBLASTOMA-SPECIFIC HUMAN TISSUE SOURCING HERE, WITH THREE LIMITS.
-- Phospho-JAK2 is raised and largely confined to stromal cells in symptomatic hemangioblastomas against matched quiescent ones from the same patients, with raised phospho-EPO-receptor and phospho-STAT5 in all five.
-- But the signalling is FOCAL - no discernible change in serum EPO or haemoglobin across 60 patients, so there is no blood marker to dose against; the series is 5 matched pairs from 2016; and the JAK class boxed warnings rest on a randomised safety trial, which this project's toxicity rule does NOT dismiss, against treatment horizons of decades, as in young patients with VHL.
-- Its HB evidence is JAK2/STAT5, a different claim from the JAK1/STAT3 row. || In 5 VHL patients, symptomatic hemangioblastomas were resected alongside matched quiescent ones from the same patient: every symptomatic tumour showed a 2-fold rise in EPO expression, all showed raised phosphorylated EPO receptor and phosphorylated STAT5 against their own matched quiescent tumour, and raised phosphorylated JAK2 was largely confined to the stromal cells in clusters within the tumour (27748427). [27748427]
-- Independently, JAK2 and STAT3 are expressed in hemangioblastoma tissue and VHL re-expression ubiquitinates JAK2 in hemangioblast-like cells (32356150). [32356150]
-- So the kinase this drug inhibits is phosphorylated in the compartment that matters, in human tissue, in the transition from quiet to growing - which is the exact transition objective (c) of this board is about.
-- THREE LIMITS TRAVEL WITH IT.
-- The signalling is FOCAL, not systemic: EPO is detectable in cyst fluid but the same paper found no discernible change in serum EPO or haemoglobin across 60 patients, so there is no blood marker to dose against.
-- The series is 5 matched pairs and 2016.
-- And the JAK class carries boxed warnings that rest on a randomised safety trial rather than case reports, which is the kind this board's toxicity rule does NOT dismiss, against treatment horizons of decades, as in young patients with VHL.
-- Note also that ruxolitinib is a JAK1/JAK2 inhibitor and the human hemangioblastoma evidence here is JAK2/STAT5, while the separate JAK1/STAT3 row rests on a ccRCC CRISPR screen - the two rows are not the same claim and the better human tissue evidence sits on this one.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: KEEP - BOUND: the signalling is FOCAL, with no change in serum EPO or haemoglobin across 60 patients, so there is NO blood marker to dose against; n=5, 2016; JAK boxed warnings rest on a randomised safety trial. || THE STRONGEST HEMANGIOBLASTOMA-SPECIFIC HUMAN TISSUE SOURCING HERE, WITH THREE LIMITS.
-- Phospho-JAK2 is raised and largely confined to stromal cells in symptomatic hemangioblastomas against matched quiescent ones from the same patients, with raised phospho-EPO-receptor and phospho-STAT5 in all five.
-- But the signalling is FOCAL - no discernible change in serum EPO or haemoglobin across 60 patients, so there is no blood marker to dose against; the series is 5 matched pairs from 2016; and the JAK class boxed warnings rest on a randomised safety trial, which this board's toxicity rule does NOT dismiss, against treatment horizons of decades, as in young patients with VHL.
-- Its HB evidence is JAK2/STAT5, a different claim from the JAK1/STAT3 row. || Test CRP and the stain panel.
-- The sharper test, and it needs no new tissue: whether phospho-JAK2 and phospho-STAT5 track the chr3-loss tumour clone rather than the endothelial or mural compartments, which is answerable in the clustered nuclei of the public HB single-nucleus dataset GSE214906 (GSE214906-compartment-resolved-reads.md; raw per-nucleus detection rates, no downsampling, and any cross-clone read would need depth matching to 2,881 UMI).
-
-## JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) (sequence 10, not a rank)
+## JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) (sequence 8, not a rank)
 
 - Evidence label: cells/animal (ccRCC CRISPR screen), our own HB nuclei (circuit present)
 - Form: oral, approved assets exist
@@ -995,36 +942,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - STAT3 is HIGHER IN THE CHR3-INTACT CLONE, 73.0 against 36.4 per cent, p 1.9e-06.
 - Receptor and kinase do stand at matched depth (GSE214906, uncovered-figures table uncovered_figures_2026-12-22.csv, 2,881 UMI) - JAK1 50.3 per cent of the chr3-loss clone against 15.9 of the chr3-intact clone, p 2.5e-06, JAK2 25.2 against 15.9, IL6R 7.7 against 31.7, IL6ST 21.0 against 49.2, p 1.1e-04, and STAT3 the OTHER way at 36.4 against 73.0, p 1.9e-06; the brake is off on BOTH arms, SOCS3 0.7 per cent against 12.7 and SOCS1 0.7 against 0.0 - so read this row as brake off, kinase enriched in the clone, ligand source unproven and probably NOT the tumour cell itself.
 
-## LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use (sequence 11, not a rank)
-
-- Evidence label: HB nuclei and bulk tissue (expression only); never studied in HB
-- Form: not a therapy - a measurement problem
-- Cited ids for this row: (none)
-- Row last changed: 2026-12-21T14:48:42.072449-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: A LEAD, NOT A RANKED CANDIDATE - BOUND: there is NO DRUG - nothing to give a patient here. || BOUND FIRST: A LEAD, NOT A RANKED CANDIDATE: there is nothing to give a patient here and no drug against ARNT2 exists.
-- It matters only because an ARNT2-routed component of HIF signalling would be invisible to EPO and haemoglobin, the field's only pharmacodynamic markers, so absence of signal would not mean absence of activity.
-- ARNT2 has never been examined in hemangioblastoma and no primary study has tested beta-subunit competition in vivo in any tissue; this is expression data from the public HB single-nucleus dataset GSE214906 only (GSE214906-compartment-resolved-reads.md; raw per-nucleus detection rates, no downsampling). || Carried as a LEAD, not a ranked candidate: there is nothing to give a patient here.
-- It matters because it would make the field's only pharmacodynamic markers blind.
-- HB stromal cells express ARNT2 at or above ARNT, 53 to 54 percent of stromal nuclei against ARNT 45 percent, the reverse of the ordering in lesion endothelium.
-- HIF-alpha/ARNT2 dimers do not transactivate the erythropoietin HRE, and EPO and haemoglobin are the field's only pharmacodynamic markers for HIF-2 engagement, including belzutifan's on-target anaemia.
-- An ARNT2-routed component of HIF signalling would therefore be invisible in both directions, and absence of signal would not mean absence of activity.
-- This is a biology lead, not an agent - no drug against ARNT2 exists, which is independent of any stain.
-- ARNT2 exceeds ARNT in the stromal compartment, 52.7% against 45.1%.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: A LEAD, NOT A RANKED CANDIDATE - BOUND: there is NO DRUG - nothing to give a patient here. || A LEAD, NOT A RANKED CANDIDATE: there is nothing to give a patient here and no drug against ARNT2 exists.
-- It matters only because an ARNT2-routed component of HIF signalling would be invisible to EPO and haemoglobin, the field's only pharmacodynamic markers, so absence of signal would not mean absence of activity.
-- ARNT2 has never been examined in hemangioblastoma and no primary study has tested beta-subunit competition in vivo in any tissue; this is expression data from the public HB single-nucleus dataset GSE214906 only. || measure ARNT2 in archived HB tissue and test beta-subunit competition.
-- CAVEATS: ARNT2 has never been examined in hemangioblastoma, and no primary study has tested beta-subunit competition between HIF-1-alpha and HIF-2-alpha in vivo in any tissue.
-- This is expression data only, from GSE214906 (GSE214906-compartment-resolved-reads.md; raw per-nucleus detection rates, no downsampling), and it is a hypothesis about what we cannot see rather than a finding about what is happening. || THE LEAD'S ENTIRE QUANTITATIVE BASIS: ARNT2 EXCEEDS ARNT IN THE STROMAL COMPARTMENT, 52.7 against 45.1 per cent.
-- That single comparison is what makes this a lead at all, and without it the row is an assertion.
-- It remains BIOLOGY, NOT AN AGENT - no drug against ARNT2 exists, which was always independent of any stain.
-
-## Pirfenidone (sequence 12, not a rank)
+## Pirfenidone (sequence 9, not a rank)
 
 - Evidence label: cells (human glioma lines) + our own HB nuclei. 17234158 is pirfenidone in human malignant glioma cells and it runs IN FAVOUR of the mechanism. The demotion rests on a MEASUREMENT (wrong matrix class), not on an absence of evidence.
 - Form: oral
@@ -1054,7 +972,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -1538,7 +1456,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
@@ -1926,7 +1844,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
@@ -5615,10 +5533,16 @@ sequence 6 -> 10 (sequence, not rank). Earlier text is in this repository's hist
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 7 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343969)
 
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 10 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343973)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 12 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343973)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343973 at 2026-12-22T15:19:06.36513-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 -->
 
 # Not in this export
 
@@ -5629,11 +5553,11 @@ Some records exist in the source but are not exported: they reference a person, 
 | B1 | 8 |
 | B2 | 8 |
 | B3 | 13 |
-| B4 | 4 |
+| B4 | 7 |
 | B5 | 3 |
 | B7 | 0 |
 
-Of these board entries, 20 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 5 are held back for revision; the rest reference a person.
+Of these board entries, 20 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 8 are held back for revision; the rest reference a person.
 
 Findings not exported: 86 (superseded by a later correction 10, withheld at review 19, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 37, held back for revision 10, unparseable 3).
 

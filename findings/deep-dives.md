@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 343963 at 2026-12-22T15:17:01.477664-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 343969 at 2026-12-22T15:18:26.49024-05:00 | source snapshot: record 343389 at 2026-12-22T09:54:42.279683-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-270 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 8 superseded by a later correction, 19 withheld at review, 6 awaiting review, 0 withheld by the privacy rule, 37 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 10 held back for revision, 3 whose source record could not be parsed.
+270 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 37 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 10 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 

@@ -820,3 +820,12 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B2 | Belzutifan + lenvatinib
 sequence 5 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343963)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+sequence 5 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343969)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 6 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343969)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 7 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 343969)

@@ -1861,3 +1861,60 @@ sequence 12 -> 11 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-22 | B1 | 177Lu-DOTATATE
 sequence 13 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:40:07.322927-05:00)
+
+## 2026-12-22 | B1 | Faricimab (intravitreal anti-VEGF-A / anti-Ang-2)
+sequence 2 -> 3 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Belzutifan + lenvatinib
+sequence 3 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Pazopanib
+sequence 4 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Acetazolamide / methazolamide
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Belzutifan + pembrolizumab
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Everolimus (pancreatic NET)
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Lanreotide / octreotide
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Vandetanib
+sequence 9 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Metformin
+sequence 11 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | 177Lu-DOTATATE
+sequence 12 -> 13 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + zonisamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + acetazolamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B3 | Bevacizumab
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B3 | Atorvastatin
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + ruxolitinib
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B3 | ARNT2 as the operative beta-subunit
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + verteporfin
+sequence 9 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + fingolimod
+sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)

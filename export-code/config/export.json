@@ -106,8 +106,8 @@
     {
       "board": "b1",
       "k": "vorinostat",
-      "sha256": "e2a04b0d9bb7197cfe18c19c4caf784d6a6072afab41f70c51f03f074a6010c4",
-      "why": "re-read 2026-12-23 after the row was edited: the flagged sentences describe the 7 subjects of a published trial (37018064), each against their own baseline, plus the word 'regimen' in a dosing limit. No person of ours is described."
+      "sha256": "070bd2c89de599d1e2b71f1e5b164d7a97954669856699a9d845f352d15c0226",
+      "why": "re-read 2026-12-23 after the disclaimer rewrite: the flagged sentences describe the 7 subjects of a published trial (37018064), each against their own baseline, plus 'regimen' in a dosing limit. No person of ours."
     },
     {
       "board": "b2",
@@ -130,8 +130,8 @@
     {
       "board": "b3",
       "k": "belzutifan + lenvatinib",
-      "sha256": "c989aff2a78a9012c0cb64280cfd7c570d7674abd1e6388919c17241ffd5b11f",
-      "why": "read in full 2026-12-23: the hit is the word regimen in a registry description of a roll-over extension's cohorts"
+      "sha256": "7ed31d60b678ffb2c28a1b40403ec4c72fb6ae7f36e10e8251969a2f9239316f",
+      "why": "re-read 2026-12-23: the one flagged sentence is 'regimen' describing what participants continue in a registered roll-over extension (NCT07405164). No person is described."
     },
     {
       "board": "b5",

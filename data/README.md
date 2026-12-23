@@ -40,6 +40,27 @@ Two conventions that change what a figure means:
 the most useful file here for anyone deciding how much of the rest to trust, and it is the easiest one to leave
 out by accident.
 
+## Two of these tables count a different set of nuclei, and some of our own claims rest on both
+
+`board_gene_derivation_audit.csv` reports its `raw_transcripts` and `raw_nuclei` over the 2,330 nuclei of the
+deposited filtered matrices. `orphan_genes_compartment_resolved.csv` reports its `lane_transcripts` and
+`lane_nuclei` over the 2,176 nuclei of the quality-controlled object this project's compartment work is built on.
+Both columns are called a lane count, and they are not the same denominator. SSTR2 is the clearest case: the audit
+gives 133 transcripts in 82 nuclei, the compartment-resolved table 131 in 80, and the difference is the 154 nuclei
+that the second file does not carry.
+
+Neither figure is wrong. A sentence that pairs one file's counts with the other file's denominator is wrong, and we
+have written such sentences: a propranolol claim reported ADRB3 as one transcript in one nucleus of 2,176, where
+that count comes from the audit and belongs to 2,330. Until the two files state one reconciled denominator, read
+every count in them together with the header of the file it came from, and treat any claim naming a denominator
+from the other file as unverified. This note stays here until the reconciliation ships.
+
+## Why these tables are published at all
+
+They are here so that a reader can check our numbers against them. Doing exactly that is what found nineteen faults
+in our own boards, and those entries are withheld from this repository until each figure is re-derived against the
+table it cites, at a stated depth, or withdrawn. A repository that cannot be checked is not evidence of anything.
+
 ## Licence
 
 Tables: CC BY 4.0, with the repository's content. `derive_clone_table.py`: MIT, with the repository's code.

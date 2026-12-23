@@ -333,6 +333,22 @@
     {
       "ops_id": 320592,
       "why": "cold read 2026-12-23: the finding slug carries a living person's name, and slugs are published in deep-dives.md, deep-dives.csv and llms-full.txt. The prose was repaired; the slug was not. Held until the slug is rewritten."
+    },
+    {
+      "ops_id": 320590,
+      "why": "cold read 2026-12-23 slug sweep: the finding slug carries a name-shaped token and slugs are published in deep-dives.md, deep-dives.csv and llms-full.txt. Held until the slug is rewritten at source."
+    },
+    {
+      "ops_id": 320594,
+      "why": "cold read 2026-12-23 slug sweep: the finding slug carries a name-shaped token and slugs are published in deep-dives.md, deep-dives.csv and llms-full.txt. Held until the slug is rewritten at source."
+    },
+    {
+      "ops_id": 320596,
+      "why": "cold read 2026-12-23 slug sweep: the finding slug carries a name-shaped token and slugs are published in deep-dives.md, deep-dives.csv and llms-full.txt. Held until the slug is rewritten at source."
+    },
+    {
+      "ops_id": 320052,
+      "why": "cold read 2026-12-23 slug sweep: the finding slug carries a name-shaped token and slugs are published in deep-dives.md, deep-dives.csv and llms-full.txt. Held until the slug is rewritten at source."
     }
   ],
   "release_tissue": [

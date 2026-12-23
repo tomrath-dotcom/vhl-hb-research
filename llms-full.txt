@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -58,12 +58,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 344551 at 2026-12-22T20:48:46.340857-05:00.
+Export run record 344557 at 2026-12-22T20:49:38.345195-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -79,7 +79,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 - [All claims, one per line (CSV)](boards/claims.csv)
 
 ## Findings
-- [Deep-dive findings, newest first](findings/deep-dives.md) (264 entries)
+- [Deep-dive findings, newest first](findings/deep-dives.md) (260 entries)
 - [Findings table (CSV)](findings/deep-dives.csv)
 
 ## Integrity
@@ -90,7 +90,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -468,7 +468,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
@@ -597,7 +597,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -769,7 +769,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
@@ -813,11 +813,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The human evidence is TARGET ENGAGEMENT, not tumour control. || GENOTYPE GATE, ABSOLUTE: the mechanism rescues a MISFOLDED protein, so it has no substrate in a deletion, frameshift or nonsense allele - germline missense only.
 - And the human result is TARGET ENGAGEMENT in resected tissue, not tumour control: the authors write that further trials are needed to demonstrate tumour growth arrest, and the study carries no volumetric or composition endpoint. || HDAC2 lactylation immunoblot, est. $5k to $25k, unapproved.
 - That assay appears in NEITHER citation on this row - it was written for the axis, not from the paper.
-- The assay the evidence actually supports is the one already performed, pVHL and HIF-effector readout in resected stromal cells; the cheap open question is whether the engagement seen at 7 patients translates into any composition-resolved change on matched sequences, which no study has measured. || KDIGO PRECISION: subject 1's rise was 0.6 mg/dL at 1.46 times baseline, so he qualifies on the absolute criterion and NOT the ratio, 1.46 falling short of 1.5; subject 4's was 0.12 mg/dL at 1.11 times, meeting neither.
-- Follow-up was 42.0 plus or minus 17.5 months with no further events. || THROMBOSIS IS WHERE THESE TWO COMPOUND (MONITORING CLAUSE, NOT A DEMOTION).
+- The assay the evidence actually supports is the one already performed, pVHL and HIF-effector readout in resected stromal cells; the cheap open question is whether the engagement seen at 7 patients translates into any composition-resolved change on matched sequences, which no study has measured. || KDIGO PRECISION: subject 1's rise was 0.6 mg/dL at 1.46 times baseline, so subject 1 qualifies on the absolute criterion and NOT the ratio, 1.46 falling short of 1.5; subject 4's was 0.12 mg/dL at 1.11 times, meeting neither.
+- Follow-up was 42.0 plus or minus 17.5 months with no further events. || THROMBOSIS IS WHERE THIS AGENT AND A BELZUTIFAN BACKBONE WOULD COMPOUND, WHICH BEARS ON ANY COMBINATION BUILT ON IT (MONITORING CLAUSE, NOT A DEMOTION).
 - ZOLINZA label Table 1, n=86: grade 3-4 PULMONARY EMBOLISM 4 of 86, 4.7 per cent; fatigue 45 of 86, 52.3 per cent all grades with 3.5 per cent grade 3-4; thrombocytopenia 22 of 86, 25.6 per cent with 5.8 per cent grade 3-4; anaemia 12 of 86, 14.0 per cent with 2.3 per cent grade 3-4; discontinuation 9.3 per cent.
 - Every one of those reproduces exactly from n/86, and the approval summary's 26 and 14 are 25.6 and 14.0 ROUNDED, not a second set of figures - where two sources disagree on a rate, divide before calling either wrong.
-- The backbone has already produced a SERIOUS TREATMENT-RELATED INTRACRANIAL HAEMORRHAGE and two grade 4 events, a RETINAL VEIN OCCLUSION and an EMBOLISM, so a prothrombotic add-on meets bleeding-prone vascular CNS lesions from the other side: monitor, and do not read the absence of a reported interaction as absence of risk.
+- Belzutifan, the backbone such a combination would add to, has already produced a SERIOUS TREATMENT-RELATED INTRACRANIAL HAEMORRHAGE and two grade 4 events, a RETINAL VEIN OCCLUSION and an EMBOLISM, so a prothrombotic add-on meets bleeding-prone vascular CNS lesions from the other side: monitor, and do not read the absence of a reported interaction as absence of risk.
 - GOVERNING LIMIT, which must travel with every figure above: the label's exposure is CONTINUOUS 400 mg DAILY in cutaneous T-cell lymphoma, whereas the only time this drug has been given in THIS disease is 400 mg for SEVEN DAYS (37018064), so the label's rates are an upper bound on a schedule nobody has used here. [37018064]
 
 ## Dexamethasone challenge (short diagnostic probe) (sequence 2, not a rank)
@@ -836,7 +836,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 - VERDICT: KEEP AS A DIAGNOSTIC PROBE, BUT DO NOT DOSE IT WITHOUT EXCLUDING PHAEOCHROMOCYTOMA - glucocorticoids can trigger a fatal catecholamine crisis in a patient with an adrenal mass, the risk is DOSE-DEPENDENT, a probe sized to move an imaging endpoint is a HIGH dose, a normal catecholamine screen is NECESSARY BUT NOT SUFFICIENT, and dosing is a clinical decision, not this board's.
 - SAFETY CAUTION, ADRENAL MASS - AND THIS PROBE IS THE MOST EXPOSED OF THE DEXAMETHASONE USES CONSIDERED HERE, NOT THE SAFEST, because a dose sized to move an imaging endpoint is a HIGH dose.
-- Glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and DOSE-DEPENDENT, which matters here because adrenal phaeochromocytoma is a core VHL manifestation: 18299478 reports four cases, one fatal, two of them during HIGH-DOSE dexamethasone suppression testing; 25940577 reviews 25 cases and finds NO crisis reported after a low-dose 1 mg test, against three crises after high-dose testing with one death, 3 of 16 deaths on THERAPEUTIC glucocorticoids and 4 of 6 after cosyntropin, with no biochemical phenotype predicting who crashes; and 20963573 describes a crisis two hours after a 2 mg dose in a woman whose serum catecholamines and urinary VMA were ALL NORMAL beforehand - so a clean screen is NECESSARY BUT NOT SUFFICIENT. [18299478, 25940577, 20963573]
+- Glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and DOSE-DEPENDENT, which matters here because adrenal phaeochromocytoma is a core VHL manifestation: 18299478 reports four cases, one fatal, two of them during HIGH-DOSE dexamethasone suppression testing; 25940577 reviews 25 cases and finds NO crisis reported after a low-dose 1 mg test, against three crises after high-dose testing with one death, 3 of 16 deaths on THERAPEUTIC glucocorticoids and 4 of 6 after cosyntropin, with no biochemical phenotype predicting who crashes; and 20963573, a published case report, describes a crisis two hours after a 2 mg dose in a patient whose serum catecholamines and urinary VMA the authors report as ALL NORMAL beforehand - so a clean screen is NECESSARY BUT NOT SUFFICIENT. [18299478, 25940577, 20963573]
 - State this as a caution, not as a recommendation either way.
 - ANY DOSE-FINDING FOR THIS PROBE IS CLINICAL DIRECTION AND THEREFORE NOT THIS BOARD'S DECISION.
 - BOUND: A POSITIVE RESULT IS AMBIGUOUS - glucocorticoids suppress hyaluronan synthesis as well as permeability, and meningioma did not respond (Ki fell 4 per cent against 52; 9842429). [9842429]
@@ -847,7 +847,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 - Evidence label: mechanistic-only (the pair has never been given; UGT2B17 competition premise REFUTED ON THE KINETICS - UGT2B17 Km for vorinostat 300 uM, the lowest of any UGT against it, 19318555, against a clinical Cmax near 1.2 uM)
 - Form: oral
-- Cited ids for this row: 37018064, 20729791
+- Cited ids for this row: 37018064, 20729791, 19318555
 - Row last changed: 2026-12-22T09:24:29.105597-05:00
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
@@ -889,9 +889,8 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - ZOLINZA label Table 1, n=86: grade 3-4 PULMONARY EMBOLISM 4 of 86, 4.7 per cent; fatigue 45 of 86, 52.3 per cent all grades with 3.5 per cent grade 3-4; thrombocytopenia 22 of 86, 25.6 per cent with 5.8 per cent grade 3-4; anaemia 12 of 86, 14.0 per cent with 2.3 per cent grade 3-4; discontinuation 9.3 per cent.
 - Every one of those reproduces exactly from n/86, and the approval summary's 26 and 14 are 25.6 and 14.0 ROUNDED, not a second set of figures - where two sources disagree on a rate, divide before calling either wrong.
 - The backbone has already produced a SERIOUS TREATMENT-RELATED INTRACRANIAL HAEMORRHAGE and two grade 4 events, a RETINAL VEIN OCCLUSION and an EMBOLISM, so a prothrombotic add-on meets bleeding-prone vascular CNS lesions from the other side: monitor, and do not read the absence of a reported interaction as absence of risk.
-- GOVERNING LIMIT, which must travel with every figure above: the label's exposure is CONTINUOUS 400 mg DAILY in cutaneous T-cell lymphoma, whereas the only time this drug has been given in THIS disease is 400 mg for SEVEN DAYS (37018064), so the label's rates are an upper bound on a schedule nobody has used here. || HOW THIS ROW'S VERDICT WAS ARRIVED AT, recorded because it is the fault this project kept finding in other rows and nearly made here under instruction: the ruling was that the label's quantification should win over the body's assertion, and taken literally that would have left the verdict resting on a figure the row's own citation does not contain. [37018064]
-- The paper was opened first.
-- A DIRECTION TO PREFER ONE SIDE IS A READING OF THE EVIDENCE, NEVER A LICENCE TO SKIP READING IT.
+- GOVERNING LIMIT, which must travel with every figure above: the label's exposure is CONTINUOUS 400 mg DAILY in cutaneous T-cell lymphoma, whereas the only time this drug has been given in THIS disease is 400 mg for SEVEN DAYS (37018064), so the label's rates are an upper bound on a schedule nobody has used here. || CITATION NOTE: the UGT2B17 Km of 300 micromolar against vorinostat is reported in 19318555 (Balliet, Cancer Res 2009), which finds UGT2B17 to have the lowest Km of any UGT against this drug. [37018064, 19318555]
+- It is NOT in 20729791, which gives catalytic efficiencies and screens at serum-range concentrations, and that paper must not be cited for a Km. [20729791]
 
 ## Boswellia serrata (GRAS), gated on the probe (sequence 4, not a rank)
 
@@ -902,17 +901,16 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT: KEEP, GATED - BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (DERIVED, IN WORDS AND AT BOTH DEPTHS: from the public deposited hemangioblastoma single-nucleus data GSE214906, the chr3-loss clone is the 143 tumour and pericyte-cluster nuclei whose chr3 dosage z falls below -1.5 in samples S1285 and S1423, set against the 63 non-loss-called tumour nuclei of S1510, each percentage being the share of nuclei in which the gene is detected after both sides were binomially thinned to 2,881 UMI, seed 0, and again to 4,937 UMI; analysis table clone_table_symmetric_2881_4937.tsv, rebuilt 2026-12-22.
-- The earlier figure was a raw rate and is deliberately not restated), and 5-LOX is falsified at reachable doses.
-- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || BOUND FIRST: TARGET-ABSENT FLAG: PTGES, the principal boswellic-acid target, is not expressed in HB tissue.
-- Randomised oedema evidence exists but is positive in irradiated malignant brain tumours only, is 29 years unreplicated, and does NOT support the mechanism.
-- Full reasoning in this row's why-text. || TARGET-ABSENT FLAG: the principal boswellic-acid target is not expressed in HB tissue.
+- VERDICT: KEEP, GATED - BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (DERIVED, IN WORDS AND AT BOTH DEPTHS: from the public deposited hemangioblastoma single-nucleus data GSE214906, the chr3-loss clone is the 143 tumour and pericyte-cluster nuclei whose chr3 dosage z falls below -1.5 in samples S1285 and S1423, set against the 63 non-loss-called tumour nuclei of S1510, each percentage being the share of nuclei in which the gene is detected after both sides were binomially thinned to 2,881 UMI, seed 0, and again to 4,937 UMI; analysis table clone_table_symmetric_2881_4937.tsv, rebuilt 2026-12-22; the earlier figure was a raw rate and is deliberately not restated), and 5-LOX is falsified at reachable doses.
+- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || BOUND FIRST: TARGET-ABSENT FLAG: PTGES, the principal boswellic-acid target, is not detected above the floor in HB nuclei, which is a statement about transcript detection and not about protein.
+- Randomised oedema evidence exists but is positive in irradiated malignant brain tumours only, is 15 years unreplicated, and does NOT support the mechanism.
+- Full reasoning in this row's why-text. || TARGET-ABSENT FLAG: the principal boswellic-acid target is not detected above the floor in HB nuclei, a statement about transcript detection and not about protein.
 - Held behind the CYP2C19/UGT2B17 interaction test; carries an AKI flag.
 - Randomised oedema-volume evidence DOES exist and is positive, but in the wrong population: Kirste 2011 (PMID 21287538, Cancer 117:3788-95), prospective, randomised, double-blind, placebo-controlled, n=44 irradiated for primary or secondary malignant brain tumours, Boswellia serrata 4200 mg/day during radiotherapy, with T2 cerebral oedema volume as the PRIMARY endpoint: oedema reduced by more than 75% from baseline in 60% on Boswellia vs 26% on placebo, p=0.023, measured immediately after the end of radiotherapy. [21287538]
 - Four limits travel with the row and must not be dropped.
 - (a) The separation is gone by 4 weeks (73.9 vs 83.3 mL mean, from the paper's own tables).
 - (b) The paper's own tumour-volume result is STRONGER than its oedema result (p=0.008) and the authors write the oedema finding "may be based on an additional antitumour effect", so it may be downstream of tumour shrinkage.
-- (c) Never registered, never replicated, one randomisation in 29 years, all irradiated malignant disease.
+- (c) Never registered, never replicated, one randomisation in 15 years, all irradiated malignant disease.
 - (d) It does NOT support the mechanism: 5-LOX inhibition is falsified in human pharmacology and the pharmacology review on this row calls the assumed mode of action "questionable" (PMID 21553931). [21553931]
 - THIS ROW DEPARTS FROM THE AUTHORS' OWN CONCLUSION: Kirste 2011 concludes "BS could potentially be steroid-sparing for patients receiving brain irradiation", while the same abstract reports that "the dexamethasone dose during radiotherapy in both groups was not statistically different".
 - The steroid-sparing claim is the authors' inference from the imaging primary endpoint, NOT a finding of their steroid secondary endpoint, which was null.
@@ -927,10 +925,9 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Kirste 2011 concludes boswellia "could potentially be steroid-sparing", while the same abstract states the dexamethasone dose "was not statistically different" between arms - that is the authors' inference from the imaging endpoint, not a result of their steroid secondary endpoint, which was null.
 - NOT steroid-sparing on the trial's own data, which matters because dexamethasone is also under consideration here.
 - The imaging primary endpoint IS positive: edema reduction above 75 per cent in 60 per cent on boswellia against 26 per cent on placebo, n=44, no severe adverse events, and no significant effect on quality of life or cognitive function.
-- BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (DERIVED, IN WORDS AND AT BOTH DEPTHS: from the public deposited hemangioblastoma single-nucleus data GSE214906, the chr3-loss clone is the 143 tumour and pericyte-cluster nuclei whose chr3 dosage z falls below -1.5 in samples S1285 and S1423, set against the 63 non-loss-called tumour nuclei of S1510, each percentage being the share of nuclei in which the gene is detected after both sides were binomially thinned to 2,881 UMI, seed 0, and again to 4,937 UMI; analysis table clone_table_symmetric_2881_4937.tsv, rebuilt 2026-12-22.
-- The earlier figure was a raw rate and is deliberately not restated), and 5-LOX is falsified at reachable doses.
-- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || TARGET-ABSENT FLAG: PTGES, the principal boswellic-acid target, is not expressed in HB tissue.
-- Randomised oedema evidence exists but is positive in irradiated malignant brain tumours only, is 29 years unreplicated, and does NOT support the mechanism.
+- BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (DERIVED, IN WORDS AND AT BOTH DEPTHS: from the public deposited hemangioblastoma single-nucleus data GSE214906, the chr3-loss clone is the 143 tumour and pericyte-cluster nuclei whose chr3 dosage z falls below -1.5 in samples S1285 and S1423, set against the 63 non-loss-called tumour nuclei of S1510, each percentage being the share of nuclei in which the gene is detected after both sides were binomially thinned to 2,881 UMI, seed 0, and again to 4,937 UMI; analysis table clone_table_symmetric_2881_4937.tsv, rebuilt 2026-12-22; the earlier figure was a raw rate and is deliberately not restated), and 5-LOX is falsified at reachable doses.
+- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || TARGET-ABSENT FLAG: PTGES, the principal boswellic-acid target, is not detected above the floor in HB nuclei, which is a statement about transcript detection and not about protein.
+- Randomised oedema evidence exists but is positive in irradiated malignant brain tumours only, is 15 years unreplicated, and does NOT support the mechanism.
 - Full reasoning in this row's why-text. || Run the dexamethasone probe first. || THE FOUR LIMITS, WHICH MUST NOT BE DROPPED: (a) THE SEPARATION IS GONE BY 4 WEEKS, 73.9 against 83.3 mL mean, from the paper's own tables, while the positive primary endpoint (oedema reduction of more than 75 per cent from baseline in 60 per cent against 26 per cent on placebo, p=0.023) was measured IMMEDIATELY after radiotherapy ended.
 - (b) THE PAPER'S OWN TUMOUR-VOLUME RESULT IS STRONGER THAN ITS OEDEMA RESULT, p=0.008, and the authors themselves write that the oedema finding "may be based on an additional antitumour effect" - so this may not be an oedema drug at all.
 - Together (a) and (b) are the two facts most likely to decide whether this row belongs on an oedema board.
@@ -958,7 +955,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - SAFETY CAUTION, ADRENAL MASS: glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and DOSE-DEPENDENT, and adrenal phaeochromocytoma is a core VHL manifestation.
 - 25940577 reviews 25 cases: NO crisis reported after a low-dose 1 mg test, but 3 of 16 patients given THERAPEUTIC glucocorticoids died, and no biochemical phenotype predicted who crashed. [25940577]
 - 18299478 reports four cases with one fatal. [18299478]
-- 20963573 describes a crisis two hours after a 2 mg dose in a woman whose catecholamines and urinary VMA were all NORMAL beforehand, so a clean screen is necessary but NOT sufficient. [20963573]
+- 20963573, a published case report, describes a crisis two hours after a 2 mg dose in a patient whose catecholamines and urinary VMA the authors report as all NORMAL beforehand, so a clean screen is necessary but NOT sufficient. [20963573]
 - This is a caution, not a recommendation either way; dosing is clinical direction, not this board's decision.
 - BOUND: HARD FILTER - against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails harder than anything else on this board.
 - Short courses only. || HARD FILTER: against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails this board's tolerability test harder than any other agent on it.
@@ -1020,7 +1017,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -1491,7 +1488,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
@@ -1882,11 +1879,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-264 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 47 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 21 held back for revision, 3 whose source record could not be parsed.
+260 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 44 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 7 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 25 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -3028,34 +3025,6 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - PubMed carries no abstract for the paper, which is probably why our sweeps missed it.
 - Not a board row: no CNS data of any kind, and inobrodib causes grade 3-4 myelosuppression that is additive with belzutifan anaemia of 86.4% (grade not stated in the source), all-cause grade 3+ 16.9% in the same cohort (PMID 42610708, n=59). [42610708]
 
-## 2026-12-19 - Approved proteasome inhibitors stabilise the commonest hereditary VHL point mutant and restore HIF2a downregulation
-
-- Finding id: sid-pvhl-refolding-probe | verdict: New probe | line: Personalised therapy routes for VHL | record: 320596 (2026-12-19T14:59:32.730975-05:00)
-
-- VHL-R167Q, the commonest VHL point mutation in hereditary VHL disease, binds elongin C and elongin B with much less avidity than wild type but retains residual capacity to form the complex, downregulate HIF2a and suppress tumorigenesis, and its protein LEVELS dictate that ability.
-- The proteasome inhibitors bortezomib and carfilzomib, both already in clinical use, stabilise VHL-R167Q and increase its ability to downregulate HIF2a.
-- In silico work in the same paper identifies other missense VHL mutants plausibly rescuable the same way.
-- About one third of VHL mutations are missense.
-- A repurposing hypothesis with approved drugs, a germline-genotype-defined subset and a clean mechanistic readout, twelve years old with no clinical follow-up found.
-- Applies only to the missense subset; for nonsense VHL, readthrough agents such as ataluren and aminoglycosides return zero VHL-specific papers in either direction.
-
-## 2026-12-19 - A VHL-derived frameshift neoantigen was immunogenic in resected ccRCC, so low mutation burden is not disqualifying
-
-- Finding id: sid-vhl-neoantigen-is-immunogenic | verdict: New finding | line: Personalised therapy routes for VHL | record: 320594 (2026-12-19T14:59:24.156062-05:00)
-
-- In a phase 1 of a personalised long-peptide vaccine in nine patients with fully resected high-risk ccRCC, there were no recurrences at median 40.2 months and T-cell responses in all nine, including responses against peptides derived from VHL, PBRM1, BAP1, KDM5C and PIK3CA, with VHL-, PBRM1- and BAP1-derived peptides expanding T cells that recognised autologous tumour.
-- The tumours carried a median of only 45 high-quality coding mutations, and one patient's VHL-derived peptide contained a frameshift.
-- Two limits: nothing establishes that any VHL-derived neoantigen is shared across patients, and germline VHL loss is present in every cell, so only the somatic second-hit configuration plus a frameshift-derived novel peptide is tumour-restricted.
-- The gap underneath it is that there is effectively no PD-L1, TIL or immune single-cell characterisation of HB in the literature and no reported checkpoint-inhibitor outcome in any VHL patient.
-
-## 2026-12-19 - CAIX protein is present in essentially every HB, even though the tumour-cell transcript is CA12
-
-- Finding id: sid-caix-protein-in-hb | verdict: New finding | line: Theranostic targets in hemangioblastoma | record: 320590 (2026-12-19T14:59:04.043434-05:00)
-
-- Our single-nucleus reading that the HB tumour cell's carbonic anhydrase transcript is CA12 rather than CA9 stands at the transcript level, but CAIX PROTEIN is diffusely and membranously positive in effectively every HB ever stained: 112 of 112 in one series, 18 of 20 strong and diffuse in another, 10 of 10 in a third, with no difference between sporadic and VHL HB.
-- Transcript is not protein here.
-- That makes CAIX the best-supported biological target for a VHL theranostic even though its imaging evidence in HB is a single 2026 case with 68Ga-DPI-4452.
-
 ## 2026-12-19 - Boswellia is under-sourced on the boards, not unsupported
 
 - Finding id: hb-8-boswellia-under-sourced | verdict: Caveat | line: B4 and B5 Boswellia rows | record: 320588 (2026-12-19T14:56:55.46027-05:00)
@@ -3820,18 +3789,6 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Several apparently large positive effects collapsed or reversed - CA9 at the promoter block in 786-O went from +0.97 under filler 1 to -2.13 and -1.34 under the other two.
 - LOCALISATION was robust across all three; SIGN was not.
 - Any perturbation scan in this programme must use at least two independent perturbation types, one of them a composition-preserving shuffle, and must report sign only where they agree.
-
-## 2026-12-14 - The atlas aggregate variant score is AlphaMissense in disguise for coding variants - do not quote it as a regulatory result
-
-- Finding id: vhl-ag-avi-circularity | verdict: Caveat | line: Method discipline | record: 320052 (2026-12-13T20:11:27.838972-05:00)
-
-- AlphaGenome's precomputed atlas carries an aggregate variant-impact score that separates pathogenic from uncertain VHL missense variants emphatically: median 1.394 vs 0.466, p=2.4e-46, rank-biserial +0.759.
-- Querying the score's own feature importances shows why this is not a regulatory finding.
-- The score is a composite of 18 features, six of which are not regulatory at all: ALPHAMISSENSE, CACTUS_241_WAY, PROTEIN_TERMINATION, START_LOST, STOP_LOST and PHASTCONS_470_WAY.
-- For pathogenic/likely-pathogenic missense the regulatory share of the score is 5.5%, with AlphaMissense importance at 0.807.
-- So the apparent triumph is a protein-level pathogenicity predictor reproducing a classification that similar evidence helped produce.
-- For NON-coding variants the same score is 52-69% regulatory, and that is where it is worth using.
-- Always ask the service what its own composite score is made of before quoting it.
 
 ## 2026-12-14 - The cryptic exon E1' is the dominant splicing-sensitive region of VHL intron 1, but only once ascertainment bias is removed
 
@@ -5989,10 +5946,25 @@ sequence 14 -> 13 (sequence, not rank). Earlier text is in this repository's his
 ## 2026-12-22 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
 sequence 15 -> 14 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
 
+## 2026-12-22 | B4 | Vorinostat (germline missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)
+
+## 2026-12-22 | B4 | Dexamethasone challenge (short diagnostic probe)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)
+
+## 2026-12-22 | B4 | Belzutifan + vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)
+
+## 2026-12-22 | B4 | Boswellia serrata (GRAS), gated on the probe
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344557 at 2026-12-22T20:49:38.345195-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # Not in this export
 
@@ -6007,13 +5979,13 @@ Some records exist in the source but are not exported: they reference a person, 
 | B5 | 3 |
 | B7 | 0 |
 
-Of these board entries, 6 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 23 are held back for revision; 0 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
+Of these board entries, 6 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 22 are held back for revision; 1 had been read and cleared for publication and has re-locked because the record's text was edited after that reading; the rest reference a person.
 
-A clearance is recorded against the exact text a person read, so editing a record withdraws it and the record is withheld again until someone reads the new text. That is why a board's count here can rise and fall between runs with nothing else having changed, and it is deliberate: a record is never published on a reading of an earlier version of itself. This run re-locked 0 board entries and 0 findings this way.
+A clearance is recorded against the exact text a person read, so editing a record withdraws it and the record is withheld again until someone reads the new text. That is why a board's count here can rise and fall between runs with nothing else having changed, and it is deliberate: a record is never published on a reading of an earlier version of itself. This run re-locked 1 board entry and 0 findings this way.
 
 The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei without naming a public accession, how the figure was derived and the depth it was derived at, it is withheld; that rule cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one such record and clear it, again against the exact text they read and withdrawn by any later edit. 0 entries are withheld here because such a reading has been withdrawn that way, and this run withdrew 0 of them. No release of either kind is ever granted by a pattern, and neither rule is relaxed for any record that has not been read.
 
-Findings not exported: 92 (superseded by a later correction 10, withheld at review 47, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 4, held back for revision 21, unparseable 3).
+Findings not exported: 96 (superseded by a later correction 10, withheld at review 44, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 7, held back for revision 25, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|
@@ -6021,6 +5993,6 @@ Findings not exported: 92 (superseded by a later correction 10, withheld at revi
 | confidential third-party material | 1 |
 | data about an individual | 2 |
 | general on its own, but could identify an individual when read together with other findings | 5 |
-| other reason | 28 |
+| other reason | 25 |
 
 One board in the source is not included in this repository at all.

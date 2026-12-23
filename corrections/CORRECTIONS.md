@@ -1282,3 +1282,18 @@ sequence 14 -> 13 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-22 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
 sequence 15 -> 14 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B4 | Vorinostat (germline missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)
+
+## 2026-12-22 | B4 | Dexamethasone challenge (short diagnostic probe)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)
+
+## 2026-12-22 | B4 | Belzutifan + vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)
+
+## 2026-12-22 | B4 | Boswellia serrata (GRAS), gated on the probe
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344557)

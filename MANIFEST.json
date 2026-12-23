@@ -1,14 +1,14 @@
 {
  "export_run": {
-  "id": 344435,
-  "at": "2026-12-22T20:08:17.666159-05:00"
+  "id": 344441,
+  "at": "2026-12-22T20:14:07.617458-05:00"
  },
  "source_snapshot": {
   "id": 344219,
   "at": "2026-12-22T17:26:11.472288-05:00"
  },
  "canary": {
-  "token_sha256": "35a2f36cf42354af",
+  "token_sha256": "cec7752b59563f6a",
   "abort_terms_checked": 18
  },
  "sources": {
@@ -16,7 +16,7 @@
   "findings": "deep-dive findings, published only where a current review row matches the exact text (sha256), in its reviewed form (allow-listed keys: id, date, verdict, line, title, text)"
  },
  "counts": {
-  "withheld": 24,
+  "withheld": 23,
   "findings": 262,
   "findings_skipped": {
    "unparseable": 3,
@@ -40,7 +40,7 @@
  },
  "files": {
   "INDEX.md": {
-   "sha256": "f6e1b12cd84d53bc82026ae93a1947eb741cf87ca9ad11f48df5ec867d741554",
+   "sha256": "f5ed03d2e3c227da4af0533e183ea6872d9caf8e3c480f1407e91c567dc52d5a",
    "bytes": 1744
   },
   "LICENSE.md": {
@@ -48,44 +48,44 @@
    "bytes": 889
   },
   "README.md": {
-   "sha256": "4e4f7a395125dc9bf3a7f3123d3c0bcffb1bbc0bc973c2c3116253697715e0d3",
-   "bytes": 5409
+   "sha256": "a515c0a8a5967dab4ceeedb4ef4a8a4d8c24cbcb3c5c79efbe16151a63c29563",
+   "bytes": 6037
   },
   "WITHHELD.md": {
-   "sha256": "2de8a448bcd546eb1d4485908a58668d4e7071176d67136c59ce8ba1976b9982",
-   "bytes": 2616
+   "sha256": "671d2df88ac14cf1f1e6c0f2a58f334ed3503ed4fdbe29cddaf00abf8e5579f4",
+   "bytes": 2642
   },
   "boards/b1.md": {
-   "sha256": "55a15c0e7f35cc6dc98779b2950f0d865610d025d35f35dc7460e282279e97b8",
+   "sha256": "a50f503dec05edc34759ca8117cd515502c9452e34436da0ac9295b7bb4e6449",
    "bytes": 70156
   },
   "boards/b2.md": {
-   "sha256": "1f57501d88108f36c6575f05014ee9163dd951d6123e85c098cb625e71e3dc15",
+   "sha256": "0a066c2d6d7a7aa0f81a48e1676b40a9df8f7a2fe5c396c003bd5b8c5553225e",
    "bytes": 36022
   },
   "boards/b3.md": {
-   "sha256": "0b4e355eb089d249ebea1e1f818cf8348cf7bddb7636994025ee0ea0fc89b6be",
+   "sha256": "d19d3eddc9ab80c5a843200ffaf5625b69ad4bcb63f7dd6a52711dc33fb782d2",
    "bytes": 49596
   },
   "boards/b4.md": {
-   "sha256": "368b19096f0d03cdddb56524e9d919c6f7965feace883215d0e2a56c8b4fd06d",
+   "sha256": "5080253d9bb9d8f7f2f1de83092402d3285d2d158bd0e9e9557a783946571ee8",
    "bytes": 54756
   },
   "boards/b5.md": {
-   "sha256": "0d8938d0ddc409a9bc6f25c227272dddd00ce8ca472582066a56c0b9328b32c5",
+   "sha256": "697f2e965a1be839209637663d4bbab061fa11e8c5bc0ce70bcfb8102b88fd6f",
    "bytes": 65050
   },
   "boards/b7.md": {
-   "sha256": "ae643632fc2929cb237a1cd9f5bdcfb9622ac04976ca1e1a066d93c0ab410330",
-   "bytes": 38511
+   "sha256": "fad4681b4d2356814de7d234ac0ee3eb3643a9a1c1a914e6bfb0e1ac7454c423",
+   "bytes": 40477
   },
   "boards/claims.csv": {
-   "sha256": "162981cb1f2f301a2cba874eb3b724665fbaf8d76d3b5c821e2c3e1e9d44424e",
-   "bytes": 400304
+   "sha256": "fcb62befcb5c53bfb8ac8379f7530146a58650eb36e4c9713805cf772846f90e",
+   "bytes": 402260
   },
   "boards/sequence.csv": {
-   "sha256": "3645dad0e6e0737e9731448b7e135c2b728af88e5cb766dac13158faf37e3568",
-   "bytes": 22600
+   "sha256": "5667400d3c1a443cb7d170901085ec9973becdec6f26c35413c70cb0229a00b6",
+   "bytes": 22638
   },
   "corrections/CORRECTIONS.md": {
    "sha256": "e7a42dcefebdd0c208fe9ae7d2da6cb989498c445d94c872325516d72538ad4b",
@@ -96,24 +96,24 @@
    "bytes": 10215
   },
   "export-code/export.py": {
-   "sha256": "a55d9dd0ea1092615f58e96b5e392eedbbe8b9197714b4bc90144cae2f57b4e9",
-   "bytes": 52894
+   "sha256": "6c571cf97bfbd974363dfb0891ee7fe787b7a95c9443c70e5600b92637360f17",
+   "bytes": 53566
   },
   "export-code/tests/test_export.py": {
    "sha256": "c309a5000d174f1bde3ab9fbcb46f37d13d895abc146a104a49a968ecf565643",
    "bytes": 21881
   },
   "findings/deep-dives.csv": {
-   "sha256": "f274f49562c75388bf5debfff1937d2450eec3470c8d1c8b939f87c0738976f6",
+   "sha256": "019afe2ebcaa80ae5cdc02b01153538e54cfaed72d0854f4aaf1659d04b7076f",
    "bytes": 55048
   },
   "findings/deep-dives.md": {
-   "sha256": "20efafe54545a89deb6500ddf39745df743c9de9182d2f388ee8f87c91242e60",
+   "sha256": "f02f6f78b985fbe96728f2b06eb957e6ffa839017211d0cd738fde269f31cae4",
    "bytes": 325804
   },
   "llms-full.txt": {
-   "sha256": "a090cce4d7584aeb108496eacfdaf602efc27434864d1ff63ce0666a43af30fe",
-   "bytes": 738684
+   "sha256": "942f6a701592a1369b95c78f1303938f53c1e99a1a7f5b415ea5008f245ff79f",
+   "bytes": 741304
   },
   "llms.txt": {
    "sha256": "362fa52deb2a83b9e6139dd1a085f419138bb42cf38c7e5cb1296169251f200c",

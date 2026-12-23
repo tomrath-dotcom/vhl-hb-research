@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -16,17 +16,23 @@ entry in the corrections log; nothing here is silently replaced.
   Ids are extracted mechanically by the export; they are not re-verified by it.
 - [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace. Entries cite internal record numbers (written "record N", or "pdo_ops_log N" in older entries); these point into the project's own operations log, which is not public, and are published so that a reader can ask about a specific correction.
 - WHAT THE EXPORT CHECKS, AND WHAT IT DOES NOT. A record making a claim about the project's own tissue or nuclei
-  data is exported only if it names a public accession, the analysis table and the downsample depth, with the
-  table and the depth in one clause. That establishes that a source was NAMED; it does not establish that any
-  particular figure was read from it. A companion script (figcheck.py, in the project's export folder, not in
-  this repository) asks whether each percentage appears anywhere in the table its record cites. It is a FILTER
+  data is exported only if it names a public accession, HOW THE FIGURE WAS DERIVED, in words, and the depth it
+  was derived at, with the derivation and the depth in one sentence. A FILENAME IS NEITHER SUFFICIENT NOR
+  REQUIRED: a reader outside this project cannot open our analysis files, so a filename is the appearance of
+  provenance rather than provenance, and a record that named one and said nothing about the derivation used to
+  pass this rule. That rule establishes that a source was NAMED; it does not establish that any particular figure
+  was read from it. A companion script (figcheck.py, in the project's export folder, not in this repository) asks
+  whether each percentage appears anywhere in the table its record cites. It is a FILTER
   AND NOT A VERIFICATION: it matches a value anywhere in the file, and these tables hold roughly 200 distinct
   one-decimal values between 0 and 100, so a wrong figure in the right range passes it about one time in five,
   and it cannot tell whether the figure sits in the right gene's row or the right depth column. Records whose
   cited table the project cannot open are withheld rather than published on an unchecked figure. ONLY A DATA TABLE
   COUNTS AS AN ANALYSIS SOURCE: a record may not rest a figure on a memory document, a board row or a report, which
-  are pointers and summaries that are rewritten as the work moves and cannot support a number. The one-clause rule
+  are pointers and summaries that are rewritten as the work moves and cannot support a number. The one-sentence rule
   above holds no record in the current export, so its presence is not evidence that any figure has been covered.
+- THE DERIVED TABLES THEMSELVES ARE IN [data/](data/README.md), with the script that produced them. THE TABLES
+  ALONE DO NOT REPRODUCE A FIGURE: the depth, the detection floor and the chr3-loss call live in the script, so a
+  reader who takes the tables without it has this project's numbers and not its method.
   AND THE LIMIT THAT MATTERS MOST, STATED PLAINLY BECAUSE A READER CANNOT SEE IT FROM THE OUTPUT: THE CHECK IS MADE
   ON THE RECORD AND NOT ON THE SENTENCE. One sentence that names a source satisfies it for the whole record, so every
   other figure in that record is published on the strength of a sentence it has nothing to do with. That is also why
@@ -47,4 +53,4 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 344435 at 2026-12-22T20:08:17.666159-05:00.
+Export run record 344441 at 2026-12-22T20:14:07.617458-05:00.

@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -21,17 +21,23 @@ entry in the corrections log; nothing here is silently replaced.
   Ids are extracted mechanically by the export; they are not re-verified by it.
 - [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace. Entries cite internal record numbers (written "record N", or "pdo_ops_log N" in older entries); these point into the project's own operations log, which is not public, and are published so that a reader can ask about a specific correction.
 - WHAT THE EXPORT CHECKS, AND WHAT IT DOES NOT. A record making a claim about the project's own tissue or nuclei
-  data is exported only if it names a public accession, the analysis table and the downsample depth, with the
-  table and the depth in one clause. That establishes that a source was NAMED; it does not establish that any
-  particular figure was read from it. A companion script (figcheck.py, in the project's export folder, not in
-  this repository) asks whether each percentage appears anywhere in the table its record cites. It is a FILTER
+  data is exported only if it names a public accession, HOW THE FIGURE WAS DERIVED, in words, and the depth it
+  was derived at, with the derivation and the depth in one sentence. A FILENAME IS NEITHER SUFFICIENT NOR
+  REQUIRED: a reader outside this project cannot open our analysis files, so a filename is the appearance of
+  provenance rather than provenance, and a record that named one and said nothing about the derivation used to
+  pass this rule. That rule establishes that a source was NAMED; it does not establish that any particular figure
+  was read from it. A companion script (figcheck.py, in the project's export folder, not in this repository) asks
+  whether each percentage appears anywhere in the table its record cites. It is a FILTER
   AND NOT A VERIFICATION: it matches a value anywhere in the file, and these tables hold roughly 200 distinct
   one-decimal values between 0 and 100, so a wrong figure in the right range passes it about one time in five,
   and it cannot tell whether the figure sits in the right gene's row or the right depth column. Records whose
   cited table the project cannot open are withheld rather than published on an unchecked figure. ONLY A DATA TABLE
   COUNTS AS AN ANALYSIS SOURCE: a record may not rest a figure on a memory document, a board row or a report, which
-  are pointers and summaries that are rewritten as the work moves and cannot support a number. The one-clause rule
+  are pointers and summaries that are rewritten as the work moves and cannot support a number. The one-sentence rule
   above holds no record in the current export, so its presence is not evidence that any figure has been covered.
+- THE DERIVED TABLES THEMSELVES ARE IN [data/](data/README.md), with the script that produced them. THE TABLES
+  ALONE DO NOT REPRODUCE A FIGURE: the depth, the detection floor and the chr3-loss call live in the script, so a
+  reader who takes the tables without it has this project's numbers and not its method.
   AND THE LIMIT THAT MATTERS MOST, STATED PLAINLY BECAUSE A READER CANNOT SEE IT FROM THE OUTPUT: THE CHECK IS MADE
   ON THE RECORD AND NOT ON THE SENTENCE. One sentence that names a source satisfies it for the whole record, so every
   other figure in that record is published on the strength of a sentence it has nothing to do with. That is also why
@@ -52,12 +58,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 344435 at 2026-12-22T20:08:17.666159-05:00.
+Export run record 344441 at 2026-12-22T20:14:07.617458-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -84,7 +90,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -563,7 +569,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
@@ -815,7 +821,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -1195,7 +1201,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
@@ -1520,7 +1526,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -2028,11 +2034,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 15 entries carry row text here; 76 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 16 entries carry row text here; 76 are listed by name only.
 
 ## Sequence
 
@@ -2126,9 +2132,10 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 86 | dorzolamide (brinzolamide same claim) |  | yes |
 | 87 | cabozantinib |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
 | 88 | vorinostat |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 89 | structured exercise (aerobic and resistance) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 90 | UGT2B17 and CYP2C19 genotyping |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 91 | iron panel and MCV on belzutifan, plus a data request to Merck |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 89 | ruxolitinib |  | yes |
+| 90 | structured exercise (aerobic and resistance) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 91 | UGT2B17 and CYP2C19 genotyping |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 92 | iron panel and MCV on belzutifan, plus a data request to Merck |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
 
 ## ferric derisomaltose (iron isomaltoside), IV (sequence 1, not a rank)
 
@@ -2397,11 +2404,28 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - CAUTION: scope is a field on this board and rows rank WITHIN scope, so a topical agent's score is not comparable with a systemic one's.
 - Carbonic-anhydrase ventilatory liability is acetazolamide-specific and does not transfer to the topical route.
 
+## ruxolitinib (sequence 89, not a rank)
+
+- Evidence label: (none)
+- Cited ids for this row: (none)
+- Row last changed: 2026-12-21T18:07:00.162713-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- Carries the best hemangioblastoma-tissue mechanistic evidence of any candidate on this board, and the pathway argument runs FOR it rather than against: the absence of SOCS3 in the chr3-loss clone of GSE214906 (DERIVED, IN WORDS AND AT BOTH DEPTHS: in the public deposited hemangioblastoma single-nucleus data GSE214906, SOCS3 is detected in 0.7 per cent of the chr3-loss clone at both 2,881 and 4,937 UMI against 12.7 and 19.0 per cent of the chr3-intact comparator, where the clone is the 143 tumour and pericyte-cluster nuclei whose chr3 dosage z falls below -1.5 in samples S1285 and S1423, the comparator is the 63 non-loss-called tumour nuclei of S1510, and each percentage is the share of nuclei in which the gene is detected after both sides were binomially thinned to that depth, seed 0; analysis table clone_table_symmetric_2881_4937.tsv, rebuilt 2026-12-22) has been read as evidence the JAK-STAT circuit was quiet, when losing SOCS3 is what switches that circuit on.
+- COLLIDES WITH THE ANAEMIA CONSTRAINT: belzutifan suppresses erythropoietin production and ruxolitinib blocks erythropoietin signal transduction, because JAK2 is the kinase of the EPO receptor, so this is one axis hit at two consecutive points in the same pathway.
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- CAUTION: it is scored negative solely on the anaemia collision and not on its mechanism.
+- CAUTION: scored at 120 mg, and the headroom an add-on has on the anaemia axis is set by a backbone dose nobody has optimised.
+- CAUTION: scored as a successor for a failed or G323E backbone, against a failure state, not as an add-on to a working one.
+
 
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
@@ -6343,7 +6367,7 @@ sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's his
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344435 at 2026-12-22T20:08:17.666159-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344441 at 2026-12-22T20:14:07.617458-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # Not in this export
 
@@ -6356,13 +6380,13 @@ Some records exist in the source but are not exported: they reference a person, 
 | B3 | 5 |
 | B4 | 7 |
 | B5 | 2 |
-| B7 | 1 |
+| B7 | 0 |
 
-Of these board entries, 9 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 6 are held back for revision; 0 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
+Of these board entries, 8 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 6 are held back for revision; 0 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
 
 A clearance is recorded against the exact text a person read, so editing a record withdraws it and the record is withheld again until someone reads the new text. That is why a board's count here can rise and fall between runs with nothing else having changed, and it is deliberate: a record is never published on a reading of an earlier version of itself. This run re-locked 0 board entries and 0 findings this way.
 
-The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei without naming a public accession, the analysis table and the depth, it is withheld; that rule cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one such record and clear it, again against the exact text they read and withdrawn by any later edit. 0 entries are withheld here because such a reading has been withdrawn that way, and this run withdrew 0 of them. No release of either kind is ever granted by a pattern, and neither rule is relaxed for any record that has not been read.
+The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei without naming a public accession, how the figure was derived and the depth it was derived at, it is withheld; that rule cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one such record and clear it, again against the exact text they read and withdrawn by any later edit. 0 entries are withheld here because such a reading has been withdrawn that way, and this run withdrew 0 of them. No release of either kind is ever granted by a pattern, and neither rule is relaxed for any record that has not been read.
 
 Findings not exported: 94 (superseded by a later correction 10, withheld at review 19, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 34, held back for revision 21, unparseable 3).
 

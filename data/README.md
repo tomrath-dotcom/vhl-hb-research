@@ -35,6 +35,7 @@ Two conventions that change what a figure means:
 | `orphan_genes_compartment_resolved.csv` | 58 | Genes with no table behind them before this pass, resolved by compartment |
 | `jak_stat_circuit_clone_resolved.csv` | 43 | The JAK/STAT3 circuit by compartment, clone-resolved |
 | `arnt2_vs_arnt_paired_within_nucleus.csv` | 20 | ARNT2 against ARNT within the same nucleus, with the exact McNemar test on discordant nuclei. Shipped 12-23 because an exported entry rests on it and a reader could not otherwise open it |
+| `ca_isoform_paired_2026-12-15.txt` | - | The carbonic-anhydrase isoform read of the 2026-12-15 build at a common 2,000 UMI, with `ca_isoform_paired.py` beside it. Its section C is a WITHIN-NUCLEUS PAIRED test of CA9 against CA12 in the same 119 chr3-loss nuclei, exact McNemar p 2.43e-06, which the 2026-12-22 between-group rebuild does not supersede because it answers a different question. Shipped 12-23 because entries rest on it and three readers checking only the newer tables took it for a figure with no derivation |
 | `uncovered_figures_2026-12-22.csv` | 28 | Figures a sweep found uncovered, with what the rebuild says about each |
 
 `board_gene_derivation_audit.csv` is published deliberately. A list of the genes this project never measured is

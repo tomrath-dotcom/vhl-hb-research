@@ -1,0 +1,43 @@
+nuclei total 1631, with >=2000 UMI: 978
+
+=== A. MATCHED-DEPTH (2000 UMI) % OF NUCLEI EXPRESSING, BY COMPARTMENT (S1581 excluded) ===
+compartment   n  CA9  CA12  CA2  CA4  CA14  CA13  EPAS1  HIF1A  VHL  ANGPTL4  HILPDA  SLC2A1  NDRG1  VEGFA  EGLN3  TBX5  PECAM1
+  tumour_id 164  5.5  21.3  0.0  4.9   0.0   7.9   52.4   24.4  3.0     36.0    17.1    11.0   45.7   90.9   74.4  52.4     4.9
+endothelial 422  0.0   0.5 11.8  9.7   0.0   1.7   87.0   26.1  6.4      0.7     0.2     8.8   16.8    1.2    2.4   0.2    71.6
+   pericyte  64  0.0   0.0  6.2  0.0   0.0   3.1   82.8   34.4  3.1      6.2     1.6     1.6    3.1    7.8    4.7   1.6     3.1
+    myeloid 129  0.0   0.8  0.0  0.8   0.0   0.0    7.8   46.5 14.0      0.8     0.0     1.6    2.3   13.2    5.4   1.6    38.0
+   lymphoid 142  0.0   1.4  1.4  0.0   0.0   4.2    4.2   17.6 12.7      0.0     0.0     4.2    6.3    2.1    8.5   0.7    30.3
+  glia_peri  16  0.0   0.0  0.0  6.2   0.0   0.0    0.0    0.0  0.0      0.0     0.0     6.2    0.0    0.0    0.0   0.0    12.5
+      ambig  41  4.9  24.4  2.4  4.9   2.4   4.9   61.0   24.4  0.0      7.3    12.2    12.2   24.4   43.9   63.4   9.8    22.0
+
+=== B. GENOTYPED TUMOUR NUCLEI, MATCHED DEPTH: chr3-loss vs chr3-intact ===
+chr3-loss n=119, chr3-intact n=45
+   gene  pct_chr3loss  pct_chr3intact  mean_loss  mean_intact
+    CA9           5.0             6.7      0.050        0.089
+   CA12          29.4             0.0      0.395        0.000
+    CA2           0.0             0.0      0.000        0.000
+    CA4           6.7             0.0      0.084        0.000
+   CA14           0.0             0.0      0.000        0.000
+   CA13           2.5            22.2      0.025        0.244
+  EPAS1          50.4            57.8      0.882        2.133
+  HIF1A          22.7            28.9      0.294        0.378
+    VHL           3.4             2.2      0.034        0.044
+ANGPTL4          44.5            13.3      1.151        0.156
+ HILPDA          22.7             2.2      0.286        0.022
+ SLC2A1          10.9            11.1      0.143        0.133
+  NDRG1          44.5            48.9      0.723        0.844
+  VEGFA          94.1            82.2      5.840        3.867
+  EGLN3          84.0            48.9      2.672        1.089
+   TBX5          63.9            22.2      1.168        0.511
+ PECAM1           5.9             2.2      0.084        0.022
+
+=== C. CA9 vs CA12 WITHIN THE SAME chr3-LOSS TUMOUR NUCLEI (paired, matched depth) ===
+CA9+ CA12+ 1 | CA9+ only 5 | CA12+ only 34 | neither 79
+McNemar exact p (CA12-only vs CA9-only discordant pairs) = 2.43e-06
+CA9 %=5.0 mean=0.050  |  CA12 %=29.4 mean=0.395
+
+=== D. PER-SAMPLE SANITY (tumour_id, matched depth) ===
+sample  n  median_raw_umi  CA9  CA12  EPAS1  HIF1A  ANGPTL4
+ S1285 41          4061.0  7.3  29.3   41.5   24.4     61.0
+ S1423 77         15541.0  3.9  29.9   55.8   22.1     36.4
+ S1510 46         11558.0  6.5   0.0   56.5   28.3     13.0

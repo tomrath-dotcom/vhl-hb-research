@@ -890,7 +890,7 @@ def main():
         git(cfg, "add", "-A")
         changed = git(cfg, "status", "--porcelain").stdout.strip() != ""
         if changed:
-            git(cfg, "commit", "-q", "-m", f"Export run {run['id']} (source snapshot {snap['id']})")
+            git(cfg, "commit", "-q", "-m", f"Export of {run['at'][:19]} (source snapshot of {snap['at'][:19]})")
         head = git(cfg, "rev-parse", "HEAD", check=False).stdout.strip()
         pushed = False
         if cfg.get("push") and changed:

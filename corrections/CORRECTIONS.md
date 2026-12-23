@@ -1774,3 +1774,27 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B4 | Dasatinib + quercetin
 row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:30:41.810137-05:00)
+
+## 2026-12-22 | B1 | Pazopanib
+sequence 3 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:31:25.872139-05:00)
+
+## 2026-12-22 | B1 | Belzutifan + pembrolizumab
+sequence 4 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:31:25.872139-05:00)
+
+## 2026-12-22 | B1 | Lanreotide / octreotide
+sequence 5 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:31:25.872139-05:00)
+
+## 2026-12-22 | B1 | Vandetanib
+sequence 6 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:31:25.872139-05:00)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+sequence 7 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:31:25.872139-05:00)
+
+## 2026-12-22 | B1 | Metformin
+sequence 8 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:31:25.872139-05:00)
+
+## 2026-12-22 | B1 | 177Lu-DOTATATE
+sequence 9 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:31:25.872139-05:00)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:31:25.872139-05:00)

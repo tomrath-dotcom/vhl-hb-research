@@ -101,26 +101,26 @@
     {
       "board": "b1",
       "k": "vorinostat",
-      "sha256": "945b5c7e7728e61a86c2bd21139631dee6ec6b3a60b82d2e3c6f26e80a9c0784",
-      "why": "read in full 2026-12-23: the hits are a published trial's own design and denominators (7 subjects, each against their own banked untreated tumour, 37018064), impersonal"
+      "sha256": "e2a04b0d9bb7197cfe18c19c4caf784d6a6072afab41f70c51f03f074a6010c4",
+      "why": "re-read 2026-12-23 after the row was edited: the flagged sentences describe the 7 subjects of a published trial (37018064), each against their own baseline, plus the word 'regimen' in a dosing limit. No person of ours is described."
     },
     {
       "board": "b2",
       "k": "177lu-dotatate",
-      "sha256": "a7aa64381129e334758ba979ce6b01ab984051c69715ee1bcdd463b5eec991cd",
-      "why": "re-read 2026-12-23 (fourth reading tonight; the row keeps being edited): the one flagged sentence describes a published case report's patient (35319492) and carries that report's authors' non-attribution and conclusion."
+      "sha256": "35ae5ae89caed9e4df591f4fda0024212de782f62a5a7723a255f8cea4fc9d1c",
+      "why": "re-read 2026-12-23 (fifth reading tonight; the row is being edited repeatedly): the one flagged sentence describes a published case report's patient (35319492) with that report's own authors' conclusion."
     },
     {
       "board": "b1",
       "k": "belzutifan + lenvatinib",
-      "sha256": "6ab54090e5ae029518adfd1c2f0e4f1b377608e0708412fd14d9f8da64097d23",
-      "why": "re-read 2026-12-23: the one flagged sentence is the word 'regimen' in a statement about LITESPARK-012. No person is described."
+      "sha256": "0be35b02543c3981361a11f9b98264ca77cbc5bacebe4ba7a09eb93109766ad5",
+      "why": "re-read 2026-12-23: the one flagged sentence is 'regimen' in a statement about LITESPARK-012."
     },
     {
       "board": "b1",
       "k": "everolimus",
-      "sha256": "38d31dc135601dd810ab0e98886c43a8221951c1970b185597a30419120dc59a",
-      "why": "re-read sentence by sentence 2026-12-23 after the row was edited: the one flagged sentence is the word 'regimen' in a pharmacokinetic statement about CYP3A4 and P-gp. No person is described."
+      "sha256": "f3e9c8b5445b95bbd4e99dde64de0d9b40560db4c22762738cf144c8a2386e59",
+      "why": "re-read 2026-12-23: the one flagged sentence is 'regimen' in a CYP3A4 and P-gp pharmacokinetic statement."
     },
     {
       "board": "b3",

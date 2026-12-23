@@ -118,6 +118,7 @@ WITHHOLD_CLASS_LABELS = {
     "excluded_by_design_b6": "belongs to a board not included in this repository",
     "single_person_data": "data about an individual",
     "combination_identifies": "general on its own, but could identify an individual when read together with other findings",
+    "figure_not_reproducible_rederivation": "figure not reproducible from the dataset's own analysis table",
 }
 
 

@@ -197,8 +197,8 @@
     {
       "board": "b2",
       "k": "177lu-dotatate",
-      "sha256": "b2395880d6e517d8a5e3873d2cae0a452eadf978b3bd28f3feb519b20ee8d39f",
-      "why": "read in full again 2026-12-23 after the case report was named inline: the hits are a PUBLISHED SINGLE CASE REPORT (35319492) described in its authors own terms, now labelled as such in test, with no detail beyond the clinical course, and the sentence exists to correct an attribution those authors did not make"
+      "sha256": "6c021a2446121990fec8d172d6383a270988b433926771c8e7f586abc7eef0e1",
+      "why": "re-read sentence by sentence 2026-12-23 after the row was edited: the only flagged sentence describes the patient of a published case report (35319492) and now carries that report's own authors' non-attribution and their stated conclusion. No person of ours is described."
     },
     {
       "board": "b1",

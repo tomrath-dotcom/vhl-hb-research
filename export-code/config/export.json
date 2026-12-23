@@ -329,6 +329,10 @@
     {
       "ops_id": 342049,
       "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 320592,
+      "why": "cold read 2026-12-23: the finding slug carries a living person's name, and slugs are published in deep-dives.md, deep-dives.csv and llms-full.txt. The prose was repaired; the slug was not. Held until the slug is rewritten."
     }
   ],
   "release_tissue": [

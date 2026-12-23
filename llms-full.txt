@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -58,12 +58,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 344537 at 2026-12-22T20:46:17.120186-05:00.
+Export run record 344551 at 2026-12-22T20:48:46.340857-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -79,7 +79,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 - [All claims, one per line (CSV)](boards/claims.csv)
 
 ## Findings
-- [Deep-dive findings, newest first](findings/deep-dives.md) (265 entries)
+- [Deep-dive findings, newest first](findings/deep-dives.md) (264 entries)
 - [Findings table (CSV)](findings/deep-dives.csv)
 
 ## Integrity
@@ -90,7 +90,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -468,7 +468,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
@@ -597,7 +597,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -769,7 +769,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
@@ -1020,7 +1020,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -1491,7 +1491,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
@@ -1882,11 +1882,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-265 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 47 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 20 held back for revision, 3 whose source record could not be parsed.
+264 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 47 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 21 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -2059,7 +2059,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Measured from ChEMBL CHEMBL20 before rewriting, Ki by human isoform - CA XII 5.7 nM across 25 concordant records spanning 2005-2010 and several journals, CA II 12 nM over 24 records, CA XIII 17, CA IX 25, CA IV 220, CA I 250 nM over 8 records.
 - So CA XII is acetazolamide's BEST isoform in the panel and CA I its WEAKEST, 44-fold worse, and naming CA I a high-affinity target inverts the data.
 - CA II is genuinely high-affinity but is a cytosolic housekeeping isoform rather than a tumour target, so whether it is present says nothing about target match.
-- What is true and now renders: CA12 is the transcript the chr3-loss tumour clone carries at 45.5 per cent (public dataset GSE214906, detection in 143 chr3-loss nuclei binomially downsampled with seed 0 to 4,937 UMI, against 3.2 per cent of the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided p 6.3e-11), clone-specific, and CAIX protein is positive in 112 of 112 HBs, and acetazolamide binds both harder than anything else in the panel.
+- What is true and now renders: CA12 is the transcript the chr3-loss tumour clone carries at 45.5 per cent (public dataset GSE214906, detection in 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, binomially downsampled with seed 0 to 4,937 UMI, against 3.2 per cent of the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided p 6.3e-11), clone-specific, and CAIX protein is positive in 112 of 112 HBs, and acetazolamide binds both harder than anything else in the panel.
 - The TIER is unchanged at mechanistic-only because no human hemangioblastoma outcome exists for this drug - that is a statement about evidence, not about affinity, and the two were being conflated in one bracket.
 
 ## 2026-12-21 - Facts and sources survived three renderer changes in one evening; every placement decision was thrown away
@@ -2724,7 +2724,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 - Thalidomide sat at B3 rank 12 on a pericyte-recruitment rationale with no citation.
 - An IMiD works only by binding cereblon and redirecting the CRL4 ligase, and CRBN sits on chromosome 3 at 3p26.2 - the chromosome the HB tumour cell is defined by losing.
-- In our own chr3-loss tumour clone at matched depth CRBN is 4.9 per cent, far below the 20 per cent floor, against 21.7 per cent of lesion endothelium read at the same depth, so the absence is specific to the tumour cell and not an assay failure (public dataset GSE214906, detection in 143 chr3-loss nuclei binomially downsampled with seed 0 to 2,881 UMI, endothelium downsampled to the same depth), while the rest of the machinery is plainly present (DDB1 28.4, CUL4A 38.1, CUL4B 22.6, RBX1 31.0), so the failure is specific rather than an assay artefact.
+- In our own chr3-loss tumour clone at matched depth CRBN is 4.9 per cent, far below the 20 per cent floor, against 21.7 per cent of lesion endothelium read at the same depth, so the absence is specific to the tumour cell and not an assay failure (public dataset GSE214906, detection in 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, binomially downsampled with seed 0 to 2,881 UMI, endothelium downsampled to the same depth), while the rest of the machinery is plainly present (DDB1 28.4, CUL4A 38.1, CUL4B 22.6, RBX1 31.0), so the failure is specific rather than an assay artefact.
 - The pericyte leg fails separately: PDGFRB 5.8 and ACTA2 14.2 in the tumour clone, 0.1 and 0.2 in corrected CD31-sorted HB endothelium.
 - This is the same self-defeating architecture as the standing rule against VHL-recruiting degrons, and it is machine-checkable from the ligase name alone.
 
@@ -2888,7 +2888,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Finding id: b4-pirfenidone-wrong-matrix | verdict: New finding | line: B4 rank 5, pirfenidone, and every anti-fibrotic aimed at objective (b) | record: 320706 (2026-12-21T16:01:24.006033-05:00)
 
 - Pirfenidone has stood at B4 rank 5 since 2026-11-25 with no citation of any kind, and a live search confirms there are zero PubMed records for it in hemangioblastoma or in any brain tumour, so nothing in the literature can source it.
-- Its own stated test was answerable in data already held and has now been run clone by clone at matched depth in the chr3-loss tumour clone: the fibrillar collagen output this agent targets is absent at COL1A1 2.1 per cent, COL1A2 5.6 and COL3A1 3.5, while the basement-membrane and fibronectin programme the lesion does make is retained at COL4A2 29.4 and FN1 83.2, and TGFB1 itself is below the 20 per cent detection floor at 17.5 per cent, so the driver is not demonstrably present either - every figure here from public dataset GSE214906, detection in 143 chr3-loss nuclei binomially downsampled with seed 0 to 2,881 UMI, the 63 chr3-intact nuclei downsampled to the same depth.
+- Its own stated test was answerable in data already held and has now been run clone by clone at matched depth in the chr3-loss tumour clone: the fibrillar collagen output this agent targets is absent at COL1A1 2.1 per cent, COL1A2 5.6 and COL3A1 3.5, while the basement-membrane and fibronectin programme the lesion does make is retained at COL4A2 29.4 and FN1 83.2, and TGFB1 itself is below the 20 per cent detection floor at 17.5 per cent, so the driver is not demonstrably present either - every figure here from public dataset GSE214906, detection in 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, binomially downsampled with seed 0 to 2,881 UMI, the 63 chr3-intact nuclei downsampled to the same depth.
 - These are re-derived values; the figures this finding carried before were read with only one clone thinned, which is why they ran high.
 - This is the same shape that retired losartan from this board, and it generalises: an agent whose readout is TGF-beta-driven type-I collagen has little substrate in this tissue.
 
@@ -3048,19 +3048,6 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Two limits: nothing establishes that any VHL-derived neoantigen is shared across patients, and germline VHL loss is present in every cell, so only the somatic second-hit configuration plus a frameshift-derived novel peptide is tumour-restricted.
 - The gap underneath it is that there is effectively no PD-L1, TIL or immune single-cell characterisation of HB in the literature and no reported checkpoint-inhibitor outcome in any VHL patient.
 
-## 2026-12-19 - No radioligand therapy has ever been given to a hemangioblastoma, and the SSTR target may be endothelial
-
-- Finding id: sid-no-prrt-ever-given-to-an-hb | verdict: Caveat | line: Theranostic targets in hemangioblastoma | record: 320592 (2026-12-19T14:59:14.278-05:00)
-
-- The expression-to-PET-to-treat loop that worked in a publicly reported sarcoma case closes in HB only up to the PET step.
-- SSTR has the most HB imaging data, about 16 patients across 10 reports plus two VHL series, but the tissue evidence is conflicting and points away from the tumour cell: SSTR2A colocalises with endothelium rather than stromal cells in 43 samples from 26 VHL patients, and a 112-case series found no SSTR2A expression at all.
-- No PRRT has ever been given to an HB.
-- The only VHL patient on record to receive PRRT, for a pancreatic NET, died nine months later of acute haemorrhage into a hemangioblastoma, with no HB dosimetry reported.
-- That is a SINGLE CASE REPORT (35319492) of a man on haemodialysis given four cycles at a REDUCED DOSE; the authors attribute the bleed to nothing and their stated conclusion is the opposite, that PRRT seems a safe short-term option in this group. [35319492]
-- The PRRT treated the pancreatic neuroendocrine tumour and the hemangioblastoma was never the treated target, so this case is not a haemorrhage signal and does not retire the line above it.
-- There are no data anywhere on peritumoral oedema, cyst expansion, cord dose or haemorrhage after radioligand therapy in HB.
-- In RCC, PSMA PET avidity did not translate into dose: 0.2 to 0.5 Gy after 6.9 GBq.
-
 ## 2026-12-19 - CAIX protein is present in essentially every HB, even though the tumour-cell transcript is CA12
 
 - Finding id: sid-caix-protein-in-hb | verdict: New finding | line: Theranostic targets in hemangioblastoma | record: 320590 (2026-12-19T14:59:04.043434-05:00)
@@ -3150,7 +3137,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The proposed EPO/Hb depth-of-suppression test is also dead: a PHD inhibitor moves renal EPO UP in pVHL-intact cells, so the marker would move with no tumour effect, and dietary protein alone swings EPO 2.2-fold, more than molidustat 50 mg.
 - NO FOODS TO AVOID - NTP found no carcinogenicity in rats or male mice, the largest realistic single exposure sits 160x below the BMDL, and the mechanism is void in the tumour cell at any dose.
 - Our own data put EGLN3 at 74.4 pct of tumour nuclei vs 2.4 pct elsewhere, so the hypothesis picked the right hydroxylase and still fails.
-- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of that dataset, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
+- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
 - GLUT1 is as canonical a HIF target as either.
 - Two HIF targets detected and a third under the floor in the same cells is a SELECTIVE transcriptional output, not a running global hypoxic programme.
 - That is OUR READING of three detection rates, clearly labelled as ours and not a conclusion - snRNA-seq detection is not transcription and not protein, and a gene can be under this floor for reasons that have nothing to do with the programme driving it.
@@ -3255,7 +3242,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The unsorted library SRR17720203 is poor: all 14 clusters simultaneously carry RGS5 above 89%, NOTCH3 above 66%, CD68 28-63% and PTPRC 18-59%, which broke both the pre-registered margin rule (61% ambiguous) and a post-hoc enrichment rule (2,420 cells called erythroid off ambient haemoglobin). [17720203]
 - The same pipeline on the sorted library gave PTPRC 0.1%, so this is the material, not the code.
 - Two clusters survive: 181 cells carrying the HB tumour signature (VEGFA 77.3%, PGF 45.3%, EGLN3 61.9%, HILPDA 30.4%) and 91 fibroblasts.
-- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of that dataset, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
+- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
 - GLUT1 is as canonical a HIF target as either.
 - Two HIF targets detected and a third under the floor in the same cells is a SELECTIVE transcriptional output, not a running global hypoxic programme.
 - That is OUR READING of three detection rates, clearly labelled as ours and not a conclusion - snRNA-seq detection is not transcription and not protein, and a gene can be under this floor for reasons that have nothing to do with the programme driving it.
@@ -3790,7 +3777,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 - The reframed architecture question was whether CA9, EGLN3, HILPDA and ANGPTL4 differ from EPO in predicted regulatory architecture.
 - They do, but not along the promoter-versus-distal axis - the four do not share one architecture with each other (CA9 and HILPDA promoter-proximal, ANGPTL4 promoter-proximal plus a 3'-end element, EGLN3 intronic at +12 kb).
-- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of that dataset, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
+- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
 - GLUT1 is as canonical a HIF target as either.
 - Two HIF targets detected and a third under the floor in the same cells is a SELECTIVE transcriptional output, not a running global hypoxic programme.
 - That is OUR READING of three detection rates, clearly labelled as ours and not a conclusion - snRNA-seq detection is not transcription and not protein, and a gene can be under this floor for reasons that have nothing to do with the programme driving it.
@@ -4033,7 +4020,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - It was then run on public ARNT CUT&Tag in 786-O, which is the correct system because those cells are VHL-null and carry HIF-2alpha without HIF-1alpha, so ARNT occupancy reads as HIF-2 occupancy, and the track is GRCh38 so no liftover was needed.
 - Across 1,887 motifs in 20 loci, the HAS rate among bound motifs is 3.2%, 2.5%, 3.9% and 0.9% at increasing thresholds, never above the 4.5% background, so bound sites are not enriched for the element and are if anything depleted.
 - At the strict threshold CA9, EGLN3, HILPDA and ANGPTL4 are bound only at HREs with no HAS.
-- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of that dataset, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
+- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
 - GLUT1 is as canonical a HIF target as either.
 - Two HIF targets detected and a third under the floor in the same cells is a SELECTIVE transcriptional output, not a running global hypoxic programme.
 - That is OUR READING of three detection rates, clearly labelled as ours and not a conclusion - snRNA-seq detection is not transcription and not protein, and a gene can be under this floor for reasons that have nothing to do with the programme driving it.
@@ -4216,7 +4203,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Geometry was calibrated from the paper own constructs rather than its prose, after the prose definition failed its positive control: the HAS begins 6 bp after the RCGTG core in both fragments, and the control then passes, recovering the element 3.3 kb downstream of EPO.
 - Scanning 20 HIF-relevant loci plus 5 kb flanks on both strands, 1,887 motifs, 4.5% carry a HAS, enriched about 3.6-fold over a dinucleotide-preserving shuffle, so the element is real.
 - But the genes with an ACTIVE stromal HIF programme in HB sit at the HAS-poor end: CA9, HILPDA and EGLN3 have none at all, ANGPTL4 has one, while EPO, the archetype, is a gene the HB stromal cell does not depend on.
-- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of that dataset, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
+- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
 - GLUT1 is as canonical a HIF target as either.
 - Two HIF targets detected and a third under the floor in the same cells is a SELECTIVE transcriptional output, not a running global hypoxic programme.
 - That is OUR READING of three detection rates, clearly labelled as ours and not a conclusion - snRNA-seq detection is not transcription and not protein, and a gene can be under this floor for reasons that have nothing to do with the programme driving it.
@@ -4257,7 +4244,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - ARNT2 is predominantly a neural beta-subunit, consistent with a lesion arising from a developmentally arrested embryonic nervous-system cell.
 - ARNT2 has never been examined in hemangioblastoma, and no primary study has tested beta-subunit competition between HIF-1-alpha and HIF-2-alpha in vivo in any tissue.
 - Convergent from the parallel resistance-map thread (row hb-has-box-scan): its HAS-box scan finds CA9, HILPDA and EGLN3 carry no HRE-plus-HAS pair within gene plus 5 kb and ANGPTL4 sits at the bottom of the range, i.e. exactly the four genes that make up the active stromal HIF-1 programme, while EPO is the archetype and the only structurally demonstrated locus.
-- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of that dataset, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
+- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
 - GLUT1 is as canonical a HIF target as either.
 - Two HIF targets detected and a third under the floor in the same cells is a SELECTIVE transcriptional output, not a running global hypoxic programme.
 - That is OUR READING of three detection rates, clearly labelled as ours and not a conclusion - snRNA-seq detection is not transcription and not protein, and a gene can be under this floor for reasons that have nothing to do with the programme driving it.
@@ -4291,7 +4278,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 - The proposition that the cystic compartment is HIF-1-alpha driven is refuted, not merely unsupported.
 - Reanalysis of GSE148216 (3 solid vs 3 cystic human CNS HB, 20308 genes) shows the HIF1A:EPAS1 ratio separates the compartments completely with no overlap (0.005-0.083 solid, 0.996-1.950 cystic), but the cystic compartment carries NO active hypoxic programme of either isoform: ADM, ANGPTL4, VEGFA, EGLN3, NDRG1 and HILPDA all collapse with EPAS1 while housekeeping glycolytic genes stay flat.
-- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of that dataset, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
+- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
 - GLUT1 is as canonical a HIF target as either.
 - Two HIF targets detected and a third under the floor in the same cells is a SELECTIVE transcriptional output, not a running global hypoxic programme.
 - That is OUR READING of three detection rates, clearly labelled as ours and not a conclusion - snRNA-seq detection is not transcription and not protein, and a gene can be under this floor for reasons that have nothing to do with the programme driving it.
@@ -4346,7 +4333,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Finding id: hb-ligand-receptor-split | verdict: New finding | line: Remnant lane and the PGF/PlGF candidate | record: 319928 (2026-12-13T17:27:19.065778-05:00)
 
 - VEGFA 97.3% stromal versus 8.2% endothelial; PGF 71.4% stromal with NRP1 86.5% endothelial; CA9 20.9% stromal versus 0.0% endothelial; HILPDA 44.0% stromal versus 2.8% endothelial.
-- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of that dataset, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
+- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
 - GLUT1 is as canonical a HIF target as either.
 - Two HIF targets detected and a third under the floor in the same cells is a SELECTIVE transcriptional output, not a running global hypoxic programme.
 - That is OUR READING of three detection rates, clearly labelled as ours and not a conclusion - snRNA-seq detection is not transcription and not protein, and a gene can be under this floor for reasons that have nothing to do with the programme driving it.
@@ -4410,7 +4397,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - HB-13 Ang/Tie is transcriptionally live: TEK 2.9 to 29.1 percent, ANGPT2 4.1 to 27.5 percent above ANGPT1 2.7 to 6.1 percent in the two most vascular samples, matching the IHC direction independently.
 - Collagen IV and laminin dominate collagen I by about an order of magnitude (COL4A1 29 to 43 percent versus COL1A1 1 to 9 percent), the composition the ghost-sleeve propositions predict, though this is untreated tissue so it shows the sleeve material is made abundantly, not that it persists.
 - Our standing PGF/PlGF lead is supported: PGF 3 to 20 percent, NRP1 7.5 to 53 percent, FLT1 5 to 46 percent.
-- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of that dataset, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
+- (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
 - GLUT1 is as canonical a HIF target as either.
 - Two HIF targets detected and a third under the floor in the same cells is a SELECTIVE transcriptional output, not a running global hypoxic programme.
 - That is OUR READING of three detection rates, clearly labelled as ours and not a conclusion - snRNA-seq detection is not transcription and not protein, and a gene can be under this floor for reasons that have nothing to do with the programme driving it.
@@ -6005,7 +5992,7 @@ sequence 15 -> 14 (sequence, not rank). Earlier text is in this repository's his
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344551 at 2026-12-22T20:48:46.340857-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # Not in this export
 
@@ -6026,7 +6013,7 @@ A clearance is recorded against the exact text a person read, so editing a recor
 
 The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei without naming a public accession, how the figure was derived and the depth it was derived at, it is withheld; that rule cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one such record and clear it, again against the exact text they read and withdrawn by any later edit. 0 entries are withheld here because such a reading has been withdrawn that way, and this run withdrew 0 of them. No release of either kind is ever granted by a pattern, and neither rule is relaxed for any record that has not been read.
 
-Findings not exported: 91 (superseded by a later correction 10, withheld at review 47, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 4, held back for revision 20, unparseable 3).
+Findings not exported: 92 (superseded by a later correction 10, withheld at review 47, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 4, held back for revision 21, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|

@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-22T21:39:05.392999-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-22T21:40:07.322927-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 

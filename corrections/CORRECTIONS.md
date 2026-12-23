@@ -1120,3 +1120,18 @@ sequence 10 -> 9 (sequence, not rank). Earlier text is in this repository's hist
 
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 12 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344427)
+
+## 2026-12-22 | B4 | Everolimus, with or without hydroxychloroquine
+sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344427)
+
+## 2026-12-22 | B4 | Ruxolitinib
+sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344427)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344427)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 10 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344427)

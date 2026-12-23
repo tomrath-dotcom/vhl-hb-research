@@ -87,6 +87,11 @@
       "board": "b2",
       "k": "belzutifan + bevacizumab",
       "why": "six figures in the row name no analysis table; one of them we could not place in any table we hold - held, not called wrong (coordinator 12-22)"
+    },
+    {
+      "board": "b4",
+      "k": "acetazolamide",
+      "why": "cites lymph_senesc_pct.tsv, a table this project does not hold, so the figure beside it cannot be checked; held until the table is in hand or the row states its derivation without naming it (found 2026-12-23 after fixing a blind spot in the figure check)"
     }
   ],
   "unpinned_tables": [

@@ -1594,3 +1594,48 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B5 | Bevacizumab - RETIRED 2026-12-13 as a leak add-on (acute rescue only)
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344597)
+
+## 2026-12-22 | B1 | Belzutifan
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B1 | Lanreotide / octreotide
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B1 | Vandetanib
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+sequence 9 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B1 | Metformin
+sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B1 | 177Lu-DOTATATE
+sequence 11 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B2 | Belzutifan (backbone)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B2 | Acetazolamide / methazolamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B4 | Boswellia serrata (GRAS), gated on the probe
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B5 | Boswellia serrata (GRAS)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B5 | Celecoxib (COX-2 selective)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B5 | Tocilizumab
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B5 | Bevacizumab - RETIRED 2026-12-13 as a leak add-on (acute rescue only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B5 | Famotidine - RETIRED 2026-12-21: mechanism runs the wrong way
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)

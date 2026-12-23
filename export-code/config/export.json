@@ -107,8 +107,8 @@
     {
       "board": "b2",
       "k": "177lu-dotatate",
-      "sha256": "6c021a2446121990fec8d172d6383a270988b433926771c8e7f586abc7eef0e1",
-      "why": "re-read sentence by sentence 2026-12-23 after the row was edited: the only flagged sentence describes the patient of a published case report (35319492) and now carries that report's own authors' non-attribution and their stated conclusion. No person of ours is described."
+      "sha256": "c5e5bbf27fd1856b7e99606f834074ee3af23bb0a0eed08b31d4bb34ddc36825",
+      "why": "re-read sentence by sentence 2026-12-23 after the row was edited again: the one flagged sentence describes the patient of a published case report (35319492) and carries that report's own authors' non-attribution and stated conclusion. No person of ours is described."
     },
     {
       "board": "b1",
@@ -119,8 +119,8 @@
     {
       "board": "b1",
       "k": "everolimus",
-      "sha256": "4f252f1a8fb178a0a24ecf5ac3fae812fb9183d49ce75b73d4bcf4ab9bbbaefe",
-      "why": "read in full 2026-12-23: the hit is the word regimen in a pharmacokinetic sentence"
+      "sha256": "38d31dc135601dd810ab0e98886c43a8221951c1970b185597a30419120dc59a",
+      "why": "re-read sentence by sentence 2026-12-23 after the row was edited: the one flagged sentence is the word 'regimen' in a pharmacokinetic statement about CYP3A4 and P-gp. No person is described."
     },
     {
       "board": "b3",

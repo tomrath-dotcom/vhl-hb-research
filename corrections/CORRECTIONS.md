@@ -1066,3 +1066,57 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B4 | Acetazolamide
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B1 | Vandetanib
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B1 | Metformin
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B2 | Belzutifan + vorinostat (missense only)
+sequence 4 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B2 | Lanreotide / octreotide LAR
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | Belzutifan + vorinostat
+sequence 2 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | Belzutifan + ruxolitinib
+sequence 3 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | ARNT2 as the operative beta-subunit
+sequence 4 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | Belzutifan + atovaquone
+sequence 5 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | Belzutifan + fingolimod
+sequence 6 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Tocilizumab (CRP-high stratum only), RETIRED 2026-12-22 on the condition this row set for itself
+sequence 5 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Acetazolamide
+sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Everolimus, with or without hydroxychloroquine
+sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Ruxolitinib
+sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 10 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 12 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)

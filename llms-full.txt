@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -52,12 +52,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 344419 at 2026-12-22T20:02:52.071592-05:00.
+Export run record 344423 at 2026-12-22T20:05:08.467403-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -73,7 +73,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 - [All claims, one per line (CSV)](boards/claims.csv)
 
 ## Findings
-- [Deep-dive findings, newest first](findings/deep-dives.md) (260 entries)
+- [Deep-dive findings, newest first](findings/deep-dives.md) (262 entries)
 - [Findings table (CSV)](findings/deep-dives.csv)
 
 ## Integrity
@@ -84,11 +84,11 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 7 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 9 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -98,9 +98,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 2 | Faricimab (intravitreal anti-VEGF-A / anti-Ang-2) | human-other-disease | yes |
 | 3 | Pazopanib | human-VHL | yes |
 | 4 | Belzutifan + pembrolizumab | human-other-disease | yes |
-| 5 | Vandetanib | human-other-disease | yes |
-| 6 | Bortezomib or carfilzomib (rescuable VHL missense only) | human-other-disease (negative) | yes |
-| 7 | Metformin | cells | yes |
+| 5 | Lanreotide / octreotide | human-VHL (single case) | yes |
+| 6 | Vandetanib | human-other-disease | yes |
+| 7 | Bortezomib or carfilzomib (rescuable VHL missense only) | human-other-disease (negative) | yes |
+| 8 | Metformin | cells | yes |
+| 9 | 177Lu-DOTATATE | human-VHL | yes |
 
 ## Belzutifan (sequence 1, not a rank)
 
@@ -231,7 +233,51 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - THE TWO NULLS THAT CARRY THIS VERDICT: in LITESPARK-012 (42927856, NCT04736706) adding belzutifan to pembrolizumab plus lenvatinib in untreated advanced clear-cell RCC MISSED BOTH ENDPOINTS - median PFS 20.8 against 23.7 months, hazard ratio 1.08, p=0.8408, and overall survival hazard ratio 1.04, p=0.6622, across 1,688 patients at 43.6 months median follow-up - while adverse-event discontinuation rose from 36.2 to 51.6 per cent. [42927856, NCT04736706]
 - A failed combination in a larger, better-powered disease, quoted with its p-values so nobody reads the hazard ratios as trends.
 
-## Vandetanib (sequence 5, not a rank)
+## Lanreotide / octreotide (sequence 5, not a rank)
+
+- Evidence label: (none)
+- Form: depot injection
+- Cited ids for this row: 28094316, 38824656, 41762700, 38788146
+- Row last changed: 2026-12-22T09:04:19.864667-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- LEAD, 2026-12-21: THE RECEPTOR IS ENDOTHELIAL, NOT STROMAL - 40 of 43 cases colocalised with endothelial markers (38824656) and our own genotyped nuclei are a POWERED NEGATIVE for SSTR1 through SSTR5 in the chr3-loss tumour clone across 155 nuclei. [38824656]
+- So this row's rationale is vascular, not tumour-cell, and the octreotide stromal-cell kill in culture is not explained by receptor on the tumour cell.
+- The largest series, 112 tumours, found NO HB expressing SSTR2A at all (41762700). [41762700]
+- No therapeutic somatostatin-analogue trial in VHL or HB is registered anywhere.
+- Detail follows.
+- Somatostatin receptor subtypes 1, 2a, 4 and 5 are expressed in VHL hemangioblastoma by immunohistochemistry in 8 of 9, 8 of 9, 9 of 9 and 8 of 9 tumours (28094316), and in the same paper octreotide at 0.5 to 8 micrograms per millilitre cut primary VHL-HB stromal cell viability by 49 to 76 percent over 48 hours with a BAX/Bcl-2 mRNA rise significant only at 4 micrograms per millilitre, concentrations the authors state are serum-attainable. [28094316]
+- TWO LIMITS ON THAT EXPERIMENT, both new on 2026-12-21: the viability effect is essentially FLAT from 0.5 to 4 micrograms per millilitre (59, 50, 49, 58 percent) so dose-dependence is weak, and the cultures were maintained in medium containing 100 units per millilitre of EPOETIN ALFA as a survival factor.
+- THE RECEPTOR EVIDENCE IS THREE-WAY DISCORDANT AND THIS ROW MUST SAY SO: 28094316 finds SSTR2a in 8 of 9 tumours; PMID 38824656 finds SSTR2A in 40 of 43 samples from 26 patients but COLOCALISED WITH ENDOTHELIAL MARKERS AND NOT WITH STROMAL CELLS, the wrong compartment for a tumour-cell kill; and PMID 41762700, the largest series at 112 tumours, reports that NO HEMANGIOBLASTOMA EXPRESSED SSTR2A AT ALL. [28094316, 38824656, 41762700]
+- The reconciliation is that SSTR2A in hemangioblastoma is real but WEAK, PATCHY AND ENDOTHELIAL, which is why a tissue-microarray diagnostic read scores it absent - 41762700 used SSTR2A as a negative discriminator against meningioma on TMA cores at a diagnostic threshold, which will miss the sparse-to-moderate staining that made up most of the Utrecht positives. [41762700]
+- CORRECTED 2026-12-21: 38824656 was cited here as though it supplied the octreotide culture result; it contains NO culture work and NO octreotide experiment, and its actual finding runs AGAINST this row's own test line, which proposes to discover exactly what that paper already answered unfavourably. [38824656]
+- Clinical evidence is two single patients.
+- In 28094316 a 64-year-old with germline R167W and an inoperable suprasellar lesion went from 3.45 to 2.54 cubic centimetres over nine months of octreotide-LAR 30 mg monthly, measured by manual region of interest on NON-CONTRAST FLAIR because renal failure precluded gadolinium: a 26 percent change sitting at or barely above the 20 percent observer-repeatability floor this programme uses for CNS volumetry, so it is not a secure response, and the accompanying uptake fall is uninterpretable because the reference pituitary uptake rose from 24.9 to 50.3 SUV between the same two scans. [28094316]
+- PMID 38788146 is a VHL suprasellar hemangioblastoma whose 68Ga-DOTATOC uptake fell after a year of LANREOTIDE - the only lanreotide-specific human VHL datum in existence - which a somatostatin analogue can produce by receptor downregulation alone. [38788146]
+- NO THERAPEUTIC TRIAL OF ANY SOMATOSTATIN ANALOGUE IN VHL OR HEMANGIOBLASTOMA IS REGISTERED ANYWHERE, read live 2026-12-21.
+- Note that VHL renal cell carcinomas were NOT DOTATATE-avid in 28094316, so this is a CNS hemangioblastoma agent and not a VHL-wide one. [28094316]
+- Depot injection, tolerated for years in neuroendocrine-tumour practice, which is the right profile for indefinite dosing in well patients.
+- COMPARTMENT SETTLED 2026-12-21: the receptor is ENDOTHELIAL, NOT STROMAL.
+- Beyond the 40 of 43 endothelial colocalisation above, our own genotyped nuclei are a POWERED NEGATIVE for SSTR1 through SSTR5 in the chr3-loss tumour clone across 155 nuclei, above the 60-nucleus floor, so the octreotide stromal-cell kill in culture is NOT explained by receptor on the tumour cell.
+- Either the cultured "stromal cells" are not the chr3-loss clone, or the effect is off-target at 0.5 to 8 micrograms per millilitre - and the flat dose-response plus the 100 units per millilitre epoetin alfa in the medium both point that way.
+- This row's rationale is therefore vascular, not tumour-cell, and any text saying the compartment is unknown is now wrong.
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- KEEP: the somatostatin receptor in HB is ENDOTHELIAL, not stromal - 40 of 43 colocalised with endothelial markers in PMID 38824656, while the single-nucleus read MUST NO LONGER BE CITED AS SUPPORT FOR THAT LOCALISATION, because re-derived it does not show one: SSTR1 and SSTR5 carry ZERO transcripts in all 2,330 nuclei of the lane, SSTR2 is the only subtype with signal at 133 transcripts across 82 nuclei, and SSTR2 by compartment is 2.8 per cent of the chr3-loss clone at both 2,881 and 4,937 UMI against 0.6 and 0.9 per cent of ENDOTHELIUM, 0.0 of myeloid and 8.1 and 11.6 of PERICYTES - lowest in the compartment the stain calls positive. [38824656]
+- Transcript against protein immunohistochemistry is not a contradiction, so 38824656 stands on its own stain and our data simply cannot corroborate it. [38824656]
+- No derivation exists for SSTR3 or SSTR4, so SSTR1-5 as a blanket is not supportable.
+- Figures from orphan_genes_compartment_resolved.csv and board_gene_derivation_audit.csv, GSE214906 rebuild 2026-12-22, seed 0, 143 chr3-loss nuclei thinned to each depth; the superseded SSTR percentages from the earlier 155-nucleus build were carried here until 2026-12-22 and must not return in any form, rounded or paraphrased.
+- The receptor-absent verdict for the tumour cell is UNCHANGED.
+- The SSTR2A plus inhibin-alpha stain, asking whether the receptor is on stromal cells or only endothelium, HAS ALREADY BEEN RUN by 38824656 and answered "only endothelium". [38824656]
+- What remains useful is a quantitative, compartment-resolved SSTR2A read across all three cohorts' material, or a blood-pool-referenced PET.
+- THE NUMBERS BEHIND THE DISCORDANCE: 28094316 finds SSTR subtypes 1, 2a, 4 and 5 in 8 of 9, 8 of 9, 9 of 9 and 8 of 9 VHL hemangioblastomas by immunohistochemistry; 38824656 finds SSTR2A in 40 of 43 samples from 26 patients BUT COLOCALISED WITH ENDOTHELIAL MARKERS AND NOT WITH STROMAL CELLS, which is the wrong compartment for a tumour-cell kill; and 41762700, the largest series at 112 tumours, reports that NO HEMANGIOBLASTOMA EXPRESSED SSTR2A AT ALL. [28094316, 38824656, 41762700]
+- Three series, three incompatible answers, and the receptor question must never be quoted as settled.
+- TWO FIGURES THAT CUT AGAINST THIS AGENT: the octreotide viability effect is essentially FLAT from 0.5 to 4 micrograms per millilitre (59, 50, 49, 58 per cent), so dose-dependence is weak, and those cultures were maintained in medium containing 100 units per millilitre of EPOETIN ALFA as a survival factor, which is not a clean system for a viability claim.
+- And the single human lesion went 3.45 to 2.54 cubic centimetres over nine months, a 26 per cent change sitting AT OR BARELY ABOVE the 20 per cent observer-repeatability floor this programme uses for CNS volumes, measured on non-contrast FLAIR because renal failure precluded gadolinium.
+
+## Vandetanib (sequence 6, not a rank)
 
 - Evidence label: human-other-disease (negative)
 - Cited ids for this row: 22105611, NCT00566995
@@ -259,7 +305,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - THE COMPARATORS THAT MAKE THE 3 PER CENT MEANINGFUL: NCT00566995 gave vandetanib 300 mg daily to 37 VHL patients with renal tumours and the registry gives a renal partial response rate of 3 per cent with 75 per cent stable and 22 per cent not evaluable - AGAINST 52 PER CENT FOR PAZOPANIB AND 33 PER CENT FOR SUNITINIB IN THE SAME ORGAN. [NCT00566995]
 - A bare 3 per cent reads as a weak result; beside its comparators it reads as a failed one.
 
-## Bortezomib or carfilzomib (rescuable VHL missense only) (sequence 6, not a rank)
+## Bortezomib or carfilzomib (rescuable VHL missense only) (sequence 7, not a rank)
 
 - Evidence label: human-other-disease (negative)
 - Form: parenteral
@@ -310,7 +356,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - TWO PROHIBITIONS THAT MUST TRAVEL WITH THIS ROW WHEREVER IT IS QUOTED: the human trial is NEGATIVE, and that must travel with any quotation of the mechanism.
 - And no percentage from our own stability run may be quoted as if it were PoPMuSiC's - matching their 79 per cent needs a cut that misclassifies L89H, six labelled points fix the threshold only loosely, and kcal/mol does not transfer between predictors.
 
-## Metformin (sequence 7, not a rank)
+## Metformin (sequence 8, not a rank)
 
 - Evidence label: human-other-disease (NEGATIVE - both citations negative; meta-analysis says not prognostic or therapeutic)
 - Form: oral
@@ -336,15 +382,70 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Adjuvant trial null, cyst-volume trial numerically adverse, and no cheap test available.
 - PROHIBITION THAT MUST TRAVEL: tolerability is NOT the objection to metformin and must not be scored as one - metformin is a well-established chronic drug, serious adverse events matched placebo in TAME PKD, and NO ANAEMIA SIGNAL EXISTS IN EITHER CITED PAPER, MA.32's grade 3-or-worse events being hypertension, irregular menses and diarrhoea.
 
+## 177Lu-DOTATATE (sequence 9, not a rank)
+
+- Evidence label: human-VHL (no hemangioblastoma has ever been treated; the one VHL exposure targeted a pNET)
+- Form: IV radioligand
+- Cited ids for this row: 28094316, 38788146, 35319492, 23524618, 41762700, 38824656
+- Row last changed: 2026-12-21T19:10:39.039682-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- LEAD, 2026-12-21: THE RECEPTOR IS ENDOTHELIAL, NOT STROMAL (40 of 43 endothelial colocalisation, plus our own powered negative for SSTR1 to SSTR5 in the chr3-loss clone across 155 nuclei), so a radioligand aimed here irradiates the vessel, not the tumour cell.
+- NO PRRT HAS EVER BEEN GIVEN TO A HEMANGIOBLASTOMA and none is registered.
+- This row's level reads human-VHL and there is NO human VHL datum for 177Lu-DOTATATE of any kind.
+- Secondary MDS and acute leukaemia are labelled risks.
+- It also cannot be co-administered with the somatostatin analogue row.
+- Detail follows.
+- 177Lu-DOTATATE is approved ONLY for somatostatin-receptor-positive gastroenteropancreatic neuroendocrine tumours; any use in hemangioblastoma is off-label.
+- NO PEPTIDE RECEPTOR RADIONUCLIDE THERAPY HAS EVER BEEN GIVEN TO A HEMANGIOBLASTOMA ANYWHERE, and none is registered: a live ClinicalTrials.gov read on 2026-12-21 returns only DIAGNOSTIC imaging studies - NCT04081701 (Weill Cornell, recruiting, 68Ga-DOTATATE PET/MRI in somatostatin-receptor-positive CNS tumours including hemangioblastoma, status verified 2026-10) and NCT04074135 (NCI, recruiting, verified 2026-12-04, VHL pancreatic neuroendocrine tumours). [NCT04081701, NCT04074135]
+- Hemangioblastoma HAS been imaged: PMID 28094316 reports one suprasellar VHL lesion with 68Ga-DOTATATE SUVmax 22.6 and PMID 38788146 one avid on 68Ga-DOTATOC. [28094316, 38788146]
+- Neither is read against blood pool, and THE ONLY QUANTIFIED SERIES IS INTERNALLY INCONSISTENT: in 28094316 lesion uptake fell from SUVmax 22.6 to 12.0 over six months while the REFERENCE PITUITARY UPTAKE ROSE from 24.9 to 50.3 across the same two scans, so the fall cannot be read as receptor loss. [28094316]
+- CORRECTED 2026-12-21: this row's sole citation, 28094316, contains NOTHING WHATEVER about 177Lu-DOTATATE or about any radionuclide therapy - its radioligand content is diagnostic 68Ga-DOTATATE PET only and its therapeutic agent is unlabelled octreotide, so it cannot carry a radionuclide-therapy row. [28094316]
+- The receptor target itself is three-way discordant across series of 9, 43 and 112 tumours and sits on endothelium rather than stromal cells where it is found at all; see the somatostatin analogue row.
+- DELIVERY IS THE HARDER PROBLEM.
+- The label dose is 7.4 GBq intravenously every 8 weeks for four doses with mandatory intravenous amino-acid renal protection, and it requires long-acting somatostatin analogues to be STOPPED at least 4 weeks beforehand, SO THIS ROW AND THE SOMATOSTATIN ANALOGUE ROW CANNOT BOTH RUN IN ONE PATIENT.
+- The long-horizon radiation cost must travel with it: secondary myelodysplastic syndrome and acute leukaemia are labelled risks with median onset 29 and 55 months, a materially different trade in well patients with a multi-decade treatment horizon than in metastatic neuroendocrine disease.
+- The only VHL patients on record to receive this therapy got it for PANCREATIC neuroendocrine tumours, not hemangioblastoma (35319492, 23524618), and the first died nine months later of acute haemorrhage into a hemangioblastoma. [35319492, 23524618]
+- No hemangioblastoma dosimetry exists, and there are no data on oedema, cyst expansion, cord dose or haemorrhage after radioligand therapy in hemangioblastoma.
+- IMAGING FIRST, therapy only if dosimetry is ever read.
+- COMPARTMENT SETTLED 2026-12-21, and it cuts the rationale: the somatostatin receptor in hemangioblastoma is ENDOTHELIAL, NOT STROMAL - 40 of 43 cases colocalised with endothelial markers (38824656), and our own genotyped nuclei are a POWERED NEGATIVE for SSTR1 through SSTR5 in the chr3-loss tumour clone across 155 nuclei, above the 60-nucleus floor. [38824656]
+- So a radioligand aimed here irradiates the vessel, not the tumour cell.
+- That is not fatal for a lesion whose vasculature is its bulk, but it changes the claim from tumour-cell kill to vascular ablation, and the two have different endpoints and different haemorrhage risk.
+- Any text on this row saying the compartment is unknown is now wrong.
+- BY-NAME ABSENCE CHECK, 2026-12-21: all 21 PubMed records for hemangioblastoma against DOTATATE/DOTATOC/PRRT read individually - imaging or expression only, no therapeutic administration to an HB, so the standing line is verified rather than inherited.
+- Note the asymmetry it creates: the receptor-expression literature proposing PRRT here (28094316, 38788146, 38824656) is larger than the therapeutic literature, which is empty. [28094316, 38788146, 38824656]
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- THE ONE RADIOLIGAND CASE IN VHL, STATED AS THE PAPER STATES IT AND NOT AS A SAFETY SIGNAL (35319492, a SINGLE CASE REPORT): a 72-year-old man with VHL ON HEMODIALYSIS and a progressive pancreatic NET had four cycles of PRRT AT A REDUCED DOSE, with only mild thrombopenia during treatment, and died nine months after the LAST cycle of acute bleeding in a hemangioblastoma. [35319492]
+- THE PRRT TREATED THE pNET, NOT THE HEMANGIOBLASTOMA, AND THE AUTHORS DRAW NO CAUSAL LINK - their stated conclusion is the OPPOSITE, that PRRT seems a safe short-term option in dialysis patients.
+- Dialysis and a reduced dose also make it a poor basis for generalisation.
+- Our own observation, not the paper's: no dosimetry for any radioligand in a hemangioblastoma has ever been reported.
+- Further: the only quantified HB DOTATATE measurement is INVALID - the reference pituitary rose 24.9 to 50.3 between the same two scans - and SSTR in HB is ENDOTHELIAL, not stromal (PMID 38824656, 40 of 43 colocalised with endothelial markers), with a receptor-absent read in the tumour clone that is now re-derived and MUST NO LONGER BE CITED AS SUPPORT FOR THE ENDOTHELIAL LOCALISATION, because it does not show one: SSTR1 and SSTR5 carry ZERO transcripts in all 2,330 nuclei of the lane, SSTR2 is the only subtype with any signal at 133 transcripts across 82 nuclei, and by compartment SSTR2 is 2.8 per cent of the chr3-loss clone at both 2,881 and 4,937 UMI against 0.6 and 0.9 per cent of ENDOTHELIUM, 0.0 of myeloid and 8.1 and 11.6 of PERICYTES - so the transcript is LOWEST in the compartment the stain calls positive and highest in mural cells. [38824656]
+- That is transcript against their protein immunohistochemistry, so it is NOT a contradiction of 38824656 and the endothelial finding stands on its own stain; it simply cannot be propped up with our data. [38824656]
+- The rebuild holds no derivation for SSTR3 or SSTR4, so SSTR1-5 as a blanket is not supportable and only the subtypes above may be quoted.
+- Figures from orphan_genes_compartment_resolved.csv and board_gene_derivation_audit.csv, GSE214906 rebuild 2026-12-22, seed 0, 143 chr3-loss nuclei thinned to each depth.
+- THE SUPERSEDED SSTR PERCENTAGES TAKEN FROM THE EARLIER 155-NUCLEUS BUILD WERE CARRIED HERE UNTIL 2026-12-22 AND MUST NOT RETURN IN ANY FORM, ROUNDED OR PARAPHRASED: that nucleus set is not rebuilt, so any percentage quoted against it is unsourceable.
+- Take every receptor figure from the files named above.
+- The receptor-absent verdict for the tumour cell is UNCHANGED and survives at every depth.
+- 68Ga-DOTATATE PET read as lesion uptake against the superior sagittal sinus, not against brain.
+- ABSENCE CLAIM TESTED BY NAME, NOT INHERITED FROM A CLASS: PubMed for hemangioblastoma against DOTATATE, DOTATOC, PRRT and peptide receptor radionuclide returns 21 records and ALL 21 WERE READ.
+- Every one is either SSTR IMAGING (68Ga-DOTATATE or DOTATOC PET, the large majority) or receptor EXPRESSION work; the single therapeutic case, 35319492, gave PRRT for a pancreatic neuroendocrine tumour with the hemangioblastoma never the target. [35319492]
+- So "no PRRT has ever been given to a hemangioblastoma" survives a by-name search of the whole record set and is a POWERED absence, not an assumption.
+- The more useful form of it: three separate groups propose exactly this therapy and none has run it - 28094316 titles it "offers novel therapeutic target", 38788146 "a novel diagnostic, therapeutic, and follow-up opportunity", alongside 38824656. [28094316, 38788146]
+- The gap is named in the literature and still open, which is a stronger argument for a dosimetry study than silence would be.
+- PROHIBITION THAT MUST TRAVEL WITH THIS ROW: the long-horizon radiation cost is not optional context - secondary myelodysplastic syndrome and acute leukaemia are LABELLED risks with median onset 29 and 55 months, which is a materially different trade in well patients with a multi-decade treatment horizon than in metastatic neuroendocrine disease, and no quotation of this finding may omit it.
+
 
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 6 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 7 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -353,9 +454,10 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 1 | Belzutifan (backbone) | human-VHL | yes |
 | 2 | Vorinostat (missense only) | human-VHL | yes |
 | 3 | Acetazolamide / methazolamide | mechanistic-only (target confirmed) | yes |
-| 4 | Belzutifan + vorinostat (missense only) | mechanistic-only | yes |
-| 5 | Lanreotide / octreotide LAR | human-VHL | yes |
-| 6 | Belzutifan + lenvatinib | human-other-disease | yes |
+| 4 | Bevacizumab | human-VHL (case-level) | yes |
+| 5 | Belzutifan + vorinostat (missense only) | mechanistic-only | yes |
+| 6 | Lanreotide / octreotide LAR | human-VHL | yes |
+| 7 | Belzutifan + lenvatinib | human-other-disease | yes |
 
 ## Belzutifan (backbone) (sequence 1, not a rank)
 
@@ -424,7 +526,36 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Remaining test: dependency or marker.
 - Funding entry 12.
 
-## Belzutifan + vorinostat (missense only) (sequence 4, not a rank)
+## Bevacizumab (sequence 4, not a rank)
+
+- Evidence label: human-VHL (case-level; NCT01015300, the only registered HB trial, TERMINATED at n=1 with no results)
+- Form: IV
+- Cited ids for this row: 32088190, NCT01015300, 37463465, 43162581, 42111285
+- Row last changed: 2026-12-22T14:28:56.936467-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- Tissue immunohistochemistry only: the first quantitative VEGFR1 and VEGFR2 series, 29 hemangioblastomas (32088190, verified 2026-12-21 - the "first" is the paper's own claim and the n is exact). [32088190]
+- Corrected 2026-12-16: the citation carries no bevacizumab and no treated cases, so there is no case-level therapy evidence behind this row.
+- The strongest content in the citation: in hemangioblastoma the percentage of VEGFR-positive tumour cells was ASSOCIATED WITH SHORTER PROGRESSION-FREE SURVIVAL AND FASTER GROWTH, which makes it a prognostic read and not only a descriptive one.
+- OUR OWN NUCLEI DO NOT CORROBORATE THE RECEPTOR CLAIM - CORRECTED 2026-12-22 at matched depth (GSE214906, re-derived 2026-12-22, 2,881 and 4,937 UMI), where the 21 and 20 percent carried here were raw reads: FLT1 sits ON the floor in the tumour clone, 18.9 percent at the shallower match and 22.4 at the deeper, so it can be called neither present nor absent; and KDR is 4.9 and 9.1 percent against 50.4 and 60.1 percent on endothelium.
+- THE RECEPTORS READ AS A VESSEL FEATURE HERE AND NOT A TUMOUR-CELL ONE - the b3 bevacizumab row already said this correctly while this one did not, the same agent on two boards with one of them right.
+- What the tumour clone does carry is the LIGAND: VEGFA at 94.4 percent at both depths and raw, against 3.0 percent on endothelium, which this row understated at 75 percent.
+- Bevacizumab is a VEGF-A ligand trap, so a tumour clone transcribing the ligand at 94 percent is a better match to its mechanism than receptor presence ever was.
+- Set against that, 22105611 measured phospho-VEGFR-2 LOWER in HB than in renal endothelium, so an abundant ligand facing an unresponsive receptor arm is not an argument for the drug - OUR inference from two measured facts, not a cited finding. [22105611]
+- CORRECTED 2026-12-21, AND THE EARLIER "no trial" FRAMING WAS WRONG: NCT01015300 EXISTS and is the only bevacizumab-in-hemangioblastoma trial ever registered (verified live on ClinicalTrials.gov 2026-12-21). [NCT01015300]
+- Dartmouth-Hitchcock with Genentech, bevacizumab 10 mg/kg every two weeks for six months in unresectable or recurrent VHL hemangioblastoma, early phase 1, primary endpoint radiographic response at 24 months.
+- It was TERMINATED FOR LOW ACCRUAL with an ACTUAL ENROLLMENT OF ONE PATIENT and NO RESULTS POSTED.
+- So it is not evidence in either direction; it is a FEASIBILITY datum, and the feasibility it shows is negative - a single-site trial of this drug in this disease could not accrue between 2009 and 2012.
+- Do not cite it as support, and do not write that no such trial exists.
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- NO CASE-LEVEL THERAPY EVIDENCE, AND THE DIRECTION OF WHAT EXISTS IS ADVERSE, RE-CHECKED 2026-12-22: NCT01015300 is the only registered bevacizumab-in-HB trial and it TERMINATED AT ONE PATIENT with no results posted (verified live), so it settles nothing and must not be read as support, though the row must not say no such trial exists either; and THREE INDEPENDENT RETINAL-HB REPORTS NOW DESCRIBE A LESION FAILING INTRAVITREAL ANTI-VEGF AND THEN REGRESSING ON A SYSTEMIC AGENT - bevacizumab then belzutifan (37463465), repeated aflibercept then belzutifan with a 33.7 per cent OCTA lesion-area fall BY DAY 4 and sustained regression to 7 months (43162581), and anti-VEGF plus corticosteroid plus vitrectomy then cabozantinib (42111285) - which argues the effective mechanism in retinal HB is NOT VEGF-LIGAND NEUTRALISATION, the axis those lesions had already been given. [NCT01015300, 37463465, 43162581, 42111285]
+- THE LIMITS, WHICH MUST TRAVEL WITH IT: all three are n=1, all are SEQUENTIAL and none is a combination, and the authors of 43162581 state plainly that prior local treatment cannot be excluded and no causal relationship can be drawn from a single case. [43162581]
+- It converges with this board's own two independent signals - 22105611 found phospho-VEGFR-2 LOWER in HB than RCC endothelium and phospho-FRS2 higher, concluding for the FGF axis, and our chr3-loss clone carries MET at 54 versus 17 per cent. [22105611]
+
+## Belzutifan + vorinostat (missense only) (sequence 5, not a rank)
 
 - Evidence label: mechanistic-only (the pair has never been given; UGT2B17 competition premise refuted, Km 300 uM vs Cmax 1.2 uM)
 - Form: oral
@@ -463,7 +594,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - FATIGUE RESOLVES FOR THE PAIR, NOT AGAINST IT: 52.3 per cent all grades with only 3.5 per cent grade 3-4, against the backbone's own 64 and 5.
 - THE GOVERNING LIMIT ON EVERY FIGURE HERE: all of them are CONTINUOUS 400 mg DAILY IN LYMPHOMA, while the only human exposure in THIS disease was 400 mg for SEVEN DAYS (37018064) and a documented intracranial haemorrhage signal in a CNS-tumour population. [37018064]
 
-## Lanreotide / octreotide LAR (sequence 5, not a rank)
+## Lanreotide / octreotide LAR (sequence 6, not a rank)
 
 - Evidence label: human-VHL
 - Form: depot injection
@@ -492,7 +623,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - If the receptor is endothelial, judge this row as a vascular agent on a leak or perfusion endpoint, not on tumour volume.
 - A second receptor antibody clone remains worth running, but it no longer decides the row.
 
-## Belzutifan + lenvatinib (sequence 6, not a rank)
+## Belzutifan + lenvatinib (sequence 7, not a rank)
 
 - Evidence label: human-other
 - Form: oral
@@ -527,22 +658,26 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 6 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 10 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
 | Sequence | Agent | Evidence level | Row text in this export |
 |---|---|---|---|
 | 1 | Propranolol +/- belzutifan | human-VHL | yes |
-| 2 | Belzutifan + vorinostat | human-VHL (CNS hemangioblastoma tissue) | yes |
-| 3 | Belzutifan + ruxolitinib | cells | yes |
-| 4 | ARNT2 as the operative beta-subunit | our own HB nuclei and bulk tissue (expression only) - never studied in HB | yes |
-| 5 | Belzutifan + atovaquone | mechanistic-only | yes |
-| 6 | Belzutifan + fingolimod | animal | yes |
+| 2 | Belzutifan + zonisamide | mechanistic-only | yes |
+| 3 | Belzutifan + acetazolamide | mechanistic-only | yes |
+| 4 | Belzutifan + vorinostat | human-VHL (CNS hemangioblastoma tissue) | yes |
+| 5 | Atorvastatin | human-other-disease (safety), mechanistic-only for HB - possible contraindication unresolved | yes |
+| 6 | Belzutifan + ruxolitinib | cells | yes |
+| 7 | ARNT2 as the operative beta-subunit | our own HB nuclei and bulk tissue (expression only) - never studied in HB | yes |
+| 8 | Belzutifan + atovaquone | mechanistic-only | yes |
+| 9 | Belzutifan + verteporfin | mechanistic-only | yes |
+| 10 | Belzutifan + fingolimod | animal | yes |
 
 ## Propranolol, with or without belzutifan (sequence 1, not a rank)
 
@@ -569,7 +704,79 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - R-propranolol's target is SOX18, not the beta-2 receptor.
 - STATED TEST: growth rate on and off, from scans already taken.
 
-## Belzutifan + vorinostat (sequence 2, not a rank)
+## Belzutifan + zonisamide (sequence 2, not a rank)
+
+- Evidence label: mechanistic-only
+- Form: oral
+- Cited ids for this row: 42420329, 16039848, 16212811, 16675491, 20519553, 29671738, 35196526, 41762700
+- Row last changed: 2026-12-21T14:48:34.916293-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- RE-SOURCED 2026-12-21, closing the 2026-12-16 unsourced flag.
+- Zonisamide is a POTENT CA IX inhibitor, Ki 5.1 nM, and a WEAK CA XII inhibitor, Ki 11,000 nM (PMID 16039848, same sentence - the row that called it blind to our isoform quoted only half of it, and that argument was retracted within the hour on 2026-12-15). [16039848]
+- Both isoforms are present in VHL hemangioblastoma at PROTEIN level: PMID 16212811 (120 brain tumour specimens, IHC + Western + in situ hybridisation, Proescholdt/Oldfield 2005) reports high CA IX AND CA XII in VHL HB, and PMID 41762700 (2026, multicentric TMA) finds CA IX protein in 112 of 112 HBs. [16212811, 41762700]
+- Our own nuclei order the TRANSCRIPTS the other way (CA12 29.4 pct vs CA9 5.0 pct in the same genotyped chr3-loss nuclei, paired McNemar p=2.4e-06), but transcript is not protein and cannot carry an absence claim.
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- THIS LINE IS SOURCED: zonisamide is a POTENT CA IX inhibitor (Ki 5.1 nM) and a WEAK CA XII one (11,000 nM), both in the same sentence of PMID 16039848 - WHICH IS A PAPER ABOUT CA XIV, not CA IX: the 5.1 nM figure is an INCIDENTAL observation in a sulfonamide series screened against the transmembrane isozyme XIV, and the authors' own conclusion is the series-level statement that CA XII has the highest affinity for these compounds, followed by CA IX, with CA XIV lowest. [16039848]
+- The number is quoted faithfully; the paper was not written to answer this question.
+- The ventilatory objection on this line is ACETAZOLAMIDE-SPECIFIC and has never been measured for zonisamide.
+- Zonisamide is a POTENT CA IX inhibitor, Ki 5.1 nM, and a WEAK CA XII inhibitor, Ki 11,000 nM, both in the same sentence of PMID 16039848; calling it blind to the isoform at issue quotes only half of that sentence. [16039848]
+- CA IX protein is in 112 of 112 hemangioblastomas (41762700) and both isoforms have been shown by IHC, Western and in situ hybridisation since 2005 (16212811). [41762700, 16212811]
+- STATE THE SEPARATOR ACCURATELY.
+- Breadth favours acetazolamide (potent at BOTH: CA IX 25.0 nM, CA XII 5.7 nM, from Table 1 of 42420329, stopped-flow CO2 hydrase assay with acetazolamide as the standard inhibitor); potency at CA IX favours zonisamide; which matters depends on which isoform carries FUNCTION, and that is unanswered anywhere. [42420329]
+- "Acetazolamide dominates zonisamide" must not be written.
+- WHAT IS ACTUALLY OPEN: no CA inhibitor has ever been tested in a hemangioblastoma, in a patient or an animal, and no experiment anywhere shows CA IX or CA XII inhibition alone slows a VHL-null tumour.
+- NO STAIN IS NEEDED OR JUSTIFIED - presence was settled in 2005 and again in 2026.
+- The real test is a registry carrying drug history (VHL patients with serial MRI incidentally on zonisamide or acetazolamide, growth rates compared); gated to the 2027 outreach window, do not re-propose it as a runnable experiment.
+- SAFETY, scored not gated - AND THE VENTILATORY EVIDENCE IS ACETAZOLAMIDE-SPECIFIC, NOT CLASS-WIDE: the measurements below were made with acetazolamide and nothing equivalent has ever been measured for zonisamide, so treat the ventilatory cost as a plausible class effect that is UNPROVEN for this molecule, and cite the trial rather than a review for it.
+- CA-mediated metabolic acidosis on top of belzutifan hypoxia and an abolished hypoxic ventilatory response - acetazolamide cuts hypoxic sensitivity ~44 pct (16675491) and belzutifan has already removed the carotid-body limb (29671738), so a CA inhibitor compounds that lesion; plus nephrolithiasis HR 1.58 (40023213) in patients with a repeatedly resected kidney, and additive fatigue that MIMICS posterior fossa progression. [16675491, 29671738, 40023213]
+- Zonisamide is PK-inert toward belzutifan (touches neither UGT2B17 nor CYP2C19 nor CYP3A).
+- NO CYST RATIONALE APPLIES AND NONE MAY BE WRITTEN: HB cyst fluid is extravasated plasma (16130092), and there is no CA-dependent pump to inhibit. [16130092]
+- SCOPE-MATCHED ABSENCE CHECK: acetazolamide itself cut proliferation and induced apoptosis in CA IX-positive VHL-NULL 786-O cells while doing nothing to the isogenic VHL-restored pair (PMID 20519553, renal cells only, weakest of three compounds tested), and CA9 protein is diffusely positive in 15 of 15 VHL lesions including hemangioblastoma (PMID 35196526). [20519553, 35196526]
+- A FINDING THAT CUTS AGAINST THE TARGET NAMED HERE: in genotyped chr3-loss nuclei the transcripts order CA12 OVER CA9, at 30.1 per cent of the clone at 2,881 UMI and 45.5 at 4,937 against 4.8 and 3.2 per cent of the chr3-intact group, Fisher exact two-sided p 2.0e-05 and 6.3e-11, while CA9 sits BELOW the 20 per cent detection floor at both depths at 2.1 and 7.0 per cent and is no different between the clones (p 0.64 and 0.35) - so the tumour cell's own carbonic anhydrase transcript is CA XII, not CA IX.
+- Figures from rederived_board_figures.tsv, GSE214906 rebuild 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both binomially thinned, seed 0.
+- A PAIRED WITHIN-NUCLEUS COMPARISON QUOTED WITH A McNEMAR p WAS CARRIED HERE UNTIL 2026-12-22 AND IS SUPERSEDED, SO IT MUST NOT BE QUOTED AS CURRENT - BUT IT WAS PROPERLY DERIVED AND MUST NOT BE CALLED UNSOURCED: it comes from the 2026-12-15 build (119 genotyped chr3-loss nuclei at a common 2,000 UMI), which the 2026-12-22 rebuild replaces with 143 nuclei at 2,881 and 4,937 UMI.
+- THE TWO AGREE ON THE ORDERING, WHICH IS THE CLAIM, and differ on the percentages because the nucleus set and depth differ.
+- The rebuild carries no paired within-nucleus test of CA12 against CA9, so quote the depth-matched comparison above and do not restate the paired p as though it came from the current build.
+- CA IX PROTEIN is in 112 of 112 HBs (41762700) and both isoforms are confirmed at protein level (16212811), so the target exists - but a CA IX-selective argument is not the one these transcripts support, and the transcript-versus-protein distinction must travel with every CA claim. [41762700, 16212811]
+
+## Belzutifan + acetazolamide (sequence 3, not a rank)
+
+- Evidence label: mechanistic
+- Form: oral
+- Cited ids for this row: 42420329, 16039848, 16212811, 20519553, 29671738, 32251122, 35196526, 41762700
+- Row last changed: 2026-12-16T10:20:07.014602-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- The only trial evidence for a selective carbonic anhydrase inhibitor in any tumour is SLC-0111 (PMID 32251122, phase 1, advanced solid tumours): no objective responses, stable disease beyond 24 weeks in 2 patients, and no HB or VHL patient in it. [32251122]
+- That citation supplies no positive rationale for this pair and is retained as the honest negative.
+- The POSITIVE case for acetazolamide specifically is potency and breadth: it is potent at BOTH isoforms present in HB (CA IX 25 nM, CA XII 5.7 nM, PMID 16039848), where zonisamide covers only CA IX. [16039848]
+- Both isoforms are confirmed at protein level in VHL HB (16212811, 120 specimens by IHC + Western + ISH; 41762700, CA IX in 112 of 112 HBs), and our own genotyped chr3-loss nuclei order the transcripts CA12 29.4 pct over CA9 5.0 pct (paired McNemar p=2.4e-06), which favours the broader agent. [16212811, 41762700]
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- MECHANISTIC ONLY - no CA inhibitor has ever been tested in a hemangioblastoma, in a patient or an animal (at the CLASS scope the claim actually makes, not just at drug level: a search for "carbonic anhydrase inhibitor" AND hemangioblastoma returns ONE record, PMID 35196526, and it is immunohistochemistry - CA9 diffusely positive in 15 of 15 VHL lesions including HB - so the target is present and the treatment literature is genuinely empty), BUT THE CLASS CLAIM SITS ON TOP OF A NAME-LEVEL RESULT: in PMID 20519553 ACETAZOLAMIDE ITSELF cut proliferation and induced apoptosis in CA IX-positive VHL-NULL 786-O cells, and did NOTHING to the isogenic VHL-RESTORED CA IX-negative pair, nor lowered their intracellular pH - genotype-dependent evidence for the drug by name, though renal rather than HB, in cells only, and acetazolamide was the WEAKEST of the three inhibitors tested, and the only trial of a selective one in any tumour (SLC-0111, PMID 32251122) produced no objective responses - BUT READ THE AUTHORS' CONCLUSION BEFORE CALLING THAT A NEGATIVE: it is a first-in-human PHASE 1 whose endpoints were safety and dose, it reported no dose-limiting toxicities, stable disease beyond 24 weeks in 2 patients, and the authors concluded FOR further development, recommending 1000 mg daily as the phase 2 dose. [35196526, 20519553, 32251122]
+- Absence of responses in a dose-finding study is not an efficacy result, and it must not be called "the honest negative"; the ventilatory and renal costs set out below are ACETAZOLAMIDE'S OWN MEASUREMENTS and must not be transferred to zonisamide as a class cost.
+- The only trial evidence for a selective carbonic anhydrase inhibitor in any tumour is SLC-0111 (PMID 32251122, phase 1): NO objective responses, stable disease beyond 24 weeks in 2 patients, and no HB or VHL patient in it - retained as the only clinical exposure in the class, not as support and not as refutation. [32251122]
+- Breadth favours acetazolamide (CA IX 25.0 nM, CA XII 5.7 nM, both from Table 1 of 42420329, stopped-flow CO2 hydrase assay with acetazolamide as the standard inhibitor) while potency at CA IX favours zonisamide; "acetazolamide dominates zonisamide" must NOT be written. [42420329]
+- Does blocking carbonic anhydrase do ANYTHING in a hemangioblastoma?
+- Never tested in a patient or an animal, and no experiment anywhere shows CA IX or CA XII inhibition alone slows a VHL-null tumour.
+- Cheapest real test, no tissue and no counterparty: VHL patients with serial MRI who were incidentally on acetazolamide for epilepsy, altitude or raised ICP, lesion growth rates compared - needs a registry carrying drug history, so GATED to the 2027 outreach window.
+- Do not substitute a stain: presence is settled.
+- SAFETY, measured FOR THIS MOLECULE and not assumed for the class - the figures below are acetazolamide's own, and nothing equivalent has ever been measured for zonisamide, so do not transfer them to that row as a class cost: metabolic acidosis on top of belzutifan hypoxia and an abolished hypoxic ventilatory response - acetazolamide raises baseline ventilation but CUTS hypoxic sensitivity ~44 pct (16675491) and abolishes isocapnic HVR within an hour (1601777), and belzutifan has already removed the carotid-body limb (29671738); craniotomy patients on a CA inhibitor all needed intra-operative bicarbonate and 50 pct went to post-op ICU (39192186); nephrolithiasis HR 1.58 (40023213) in patients with a multifocally tumour-bearing, repeatedly resected kidney. [16675491, 1601777, 29671738, 39192186, 40023213]
+- Either the CA question is worth a ventilatory and renal price - paid with the drug that hits CA XII - or the whole line comes off.
+- A FINDING THAT CUTS AGAINST THE TARGET NAMED HERE: in genotyped chr3-loss nuclei the transcripts order CA12 OVER CA9, at 30.1 per cent of the clone at 2,881 UMI and 45.5 at 4,937 against 4.8 and 3.2 per cent of the chr3-intact group, Fisher exact two-sided p 2.0e-05 and 6.3e-11, while CA9 sits BELOW the 20 per cent detection floor at both depths at 2.1 and 7.0 per cent and is no different between the clones (p 0.64 and 0.35) - so the tumour cell's own carbonic anhydrase transcript is CA XII, not CA IX.
+- Figures from rederived_board_figures.tsv, GSE214906 rebuild 2026-12-22, chr3-loss n=143 against chr3-intact n=63, both binomially thinned, seed 0.
+- A PAIRED WITHIN-NUCLEUS COMPARISON QUOTED WITH A McNEMAR p WAS CARRIED HERE UNTIL 2026-12-22 AND IS SUPERSEDED, SO IT MUST NOT BE QUOTED AS CURRENT - BUT IT WAS PROPERLY DERIVED AND MUST NOT BE CALLED UNSOURCED: it comes from the 2026-12-15 build (119 genotyped chr3-loss nuclei at a common 2,000 UMI), which the 2026-12-22 rebuild replaces with 143 nuclei at 2,881 and 4,937 UMI.
+- THE TWO AGREE ON THE ORDERING, WHICH IS THE CLAIM, and differ on the percentages because the nucleus set and depth differ.
+- The rebuild carries no paired within-nucleus test of CA12 against CA9, so quote the depth-matched comparison above and do not restate the paired p as though it came from the current build.
+- CA IX PROTEIN is in 112 of 112 HBs (41762700) and both isoforms are confirmed at protein level (16212811), so the target exists - but a CA IX-selective argument is not the one these transcripts support, and the transcript-versus-protein distinction must travel with every CA claim. [41762700, 16212811]
+
+## Belzutifan + vorinostat (sequence 4, not a rank)
 
 - Evidence label: mechanistic-only (the pair has never been given; UGT2B17 competition premise refuted, Km 300 uM vs Cmax 1.2 uM)
 - Form: oral + oral
@@ -594,7 +801,42 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - NO TRIAL OF BELZUTIFAN PLUS VORINOSTAT EXISTS ANYWHERE, verified on ClinicalTrials.gov 2026-12-21: zero registered studies of the pair, and the only vorinostat-in-VHL study is NCT02108002 itself, completed, monotherapy. [NCT02108002]
 - DO NOT REPEAT these numbers for this agent - "7 days", "no volume change" and "2 of 7 kidney injury" are in no cited paper and the last runs against the paper's own "tolerated without serious adverse events by all patients".
 
-## Belzutifan + ruxolitinib (sequence 3, not a rank)
+## Atorvastatin (sequence 5, not a rank)
+
+- Evidence label: human-other-disease (safety), mechanistic-only for HB; possible contraindication unresolved
+- Form: oral
+- Cited ids for this row: 34353313
+- Row last changed: 2026-12-22T17:23:15.700738-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- Moved to ADVANCE as a belzutifan partner on 12-07.
+- Two lanes independently raised problems that do not kill it but change what it is FOR.
+- It is now a mechanism probe, not a partner bet.
+- Not held and not retired.
+- CITATION DIRECTION, STATED 2026-12-21: the row's only citation, PMID 34353313 (Arnaiz, BMC Cancer 2021), is evidence AGAINST pairing, not for it - verbatim, "HIF2alpha was associated with resistance to statins, addition to PT2385 did not increase the sensitivity". [34353313]
+- That is the only renal test of a HIF-2 inhibitor with a statin that exists, and it is negative, which is precisely why this entry is a mechanism probe rather than a partner bet.
+- CLASS CEILING, which outranks every mechanism argument here: no statin reaches an anti-tumour concentration outside the liver, so a statin is chosen on lipids and backbone compatibility and never on a VHL rationale.
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- Mechanism probe (not held, not retired); check the KLF2/KLF4 contraindication first.
+- KEEP AS A MECHANISM PROBE, NOT A BELZUTIFAN PARTNER - and the only citation behind it, PMID 34353313, is evidence AGAINST pairing rather than for it ("HIF2alpha was associated with resistance to statins, addition to PT2385 did not increase the sensitivity"), and it is an INCIDENTAL drug-screen result in a paper whose own conclusion is about the difference between inhibiting HIF2alpha and silencing it, not about statins at all - and check the KLF2/KLF4 narrowing first, since endothelial KLF2 is 7.3 pct and KLF4 3.2 pct at matched depth, both far under the 30 pct bar. [34353313]
+- THREE REASONS IT IS NO LONGER A PARTNER BET.
+- (1) Scheduling, not pairing: HIF-2alpha itself loads clear-cell membranes with polyunsaturated fatty acid via HILPDA, so belzutifan should DEPLETE the ferroptotic substrate and antagonise any ferroptosis-dependent partner.
+- If so, a pro-ferroptotic partner belongs before or between belzutifan, not concurrent with it, and schedule is the variable to test.
+- (2) Wrong lever: pVHL-null renal cells use reductive glutamine carboxylation for lipogenesis even at normal oxygen, so the pVHL-specific lever is carbon entry, not the mevalonate branch a statin blocks.
+- (3) THE KLF CONTRAINDICATION IS NARROW.
+- At matched depth (GSE214906, derived 2026-12-22, 2,881 and 4,937 UMI), HB endothelial KLF2 is 7.3% and KLF4 3.2%, and 1.4% and 0.7% in the chr3-loss tumour clone, so they are not merely under the pre-registered 30% bar for a cavernous-malformation-like gain but BELOW THE DETECTION FLOOR ALTOGETHER.
+- HB endothelium is NOT KLF-high and the premise that a statin would worsen an existing driver state is NOT supported.
+- THE SHEAR-RESPONSE HALF OF THIS LINE DOES NOT SURVIVE MATCHED DEPTH AT ALL.
+- The open question is only whether a statin raises endothelial KLF2/KLF4 DE NOVO from that low baseline.
+- Myeloid KLF4 is 1.4% at matched depth, so the beneficial myeloid-KLF4 mechanism in PMID 41609140 also lacks substrate in HB. [41609140]
+- MEKK3/MAP3K3 IS the half that survives: 22.3% endothelial and 29.5% myeloid at matched depth, rising to 38.6% and 34.8% at the deeper match.
+- It still clears the floor in both compartments, so the CCM-imported line survives on other grounds, on a narrow margin.
+- No normal-vessel comparator exists in that dataset.
+
+## Belzutifan + ruxolitinib (sequence 6, not a rank)
 
 - Evidence label: cells + human ccRCC tumour samples + in vivo (CRISPR screen recapitulated in patient ccRCC samples; NOT VHL tissue)
 - Form: oral
@@ -630,7 +872,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Cosmetic, and it does NOT touch the claim, but it must never be carried silently.
 - Stated test: phospho-STAT3 and IL-6 on the banked block.
 
-## ARNT2 as the operative beta-subunit (sequence 4, not a rank)
+## ARNT2 as the operative beta-subunit (sequence 7, not a rank)
 
 - Evidence label: our own HB nuclei and bulk tissue (expression only); never studied in HB
 - Form: not a therapy - a measurement problem
@@ -656,7 +898,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - CAVEATS: ARNT2 has never been examined in hemangioblastoma, and no primary study has tested beta-subunit competition between HIF-1-alpha and HIF-2-alpha in vivo in any tissue.
 - This is expression data only, and it is a hypothesis about what cannot be seen rather than a finding about what is happening.
 
-## Belzutifan + atovaquone (sequence 5, not a rank)
+## Belzutifan + atovaquone (sequence 8, not a rank)
 
 - Evidence label: mechanistic
 - Form: oral
@@ -688,7 +930,43 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Single-nucleus data CANNOT adjudicate the target: of the complex III subunits only UQCRC2 clears the floor (30.3 pct) while UQCRB 12.3, UQCRC1 9.0 and CYC1 9.0 fail, which for ubiquitous housekeeping subunits is an instrument result, not a biological one - record complex III as UNREADABLE here, never as absent.
 - MT-CYB (74.2 pct) must not be used at all: it is mitochondrially encoded in single-NUCLEUS data.
 
-## Belzutifan + fingolimod (sequence 6, not a rank)
+## Belzutifan + verteporfin (sequence 9, not a rank)
+
+- Evidence label: animal (ccRCC PDX) + cells; the named asset was never tested in it
+- Form: IV infusion
+- Cited ids for this row: 43127007, 22677547, 26443705, 28404908, 41111090
+- Row last changed: 2026-12-22T14:28:56.936467-05:00
+
+**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
+
+- CORRECTED 2026-12-21: the biology is real, the named asset is not the molecule that produced it, and the CLASS carries a recorded sign error.
+- PMID 43127007 (McIntosh, EMBO J 2026) is the right paper and says what the row says: HIF-2alpha co-occupies AP-1 motifs with YAP/TAZ and JUN family members, and genetic silencing of YAP/TAZ or pharmacologic YAP-TEAD inhibition enhanced response and DELAYED ACQUIRED RESISTANCE TO BELZUTIFAN in patient-derived ccRCC models. [43127007]
+- It did not test verteporfin.
+- VERTEPORFIN IS NOT A SYSTEMIC YAP-TEAD DRUG: it is Visudyne, a 15 mg lyophilised benzoporphyrin for a single 10-minute IV infusion at 6 mg/m2 triggered by 689 nm laser light, approved only for subfoveal choroidal neovascularisation, with a 5-6 h half-life and no oral or repeat-dose form.
+- Light-independent TEAD-YAP complex disruption needs 10 uM in cells (PMID 22677547, partial at 2.5 uM; the mouse arm was 100 mg/kg IP every other day) against a measured human peak of 1.03-1.14 mcg/mL = 1.4-1.6 uM for minutes (PMID 12017349) - roughly 6-7x short and transient. [22677547, 12017349]
+- Worse for the mechanism: its light-independent anti-tumour effect is YAP-INDEPENDENT proteotoxicity from impaired clearance of oligomerised p62 and STAT3 at about the human Cmax (PMID 26443705, which worked across genetic and chemical mouse models, PDXs and enteroids and found the drug accumulates MORE in normal tissue than tumour), and cytotoxicity appears at 10 nM within 15 minutes and survives YAP siRNA knockdown (PMID 28404908). [26443705, 28404908]
+
+**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
+
+- THE NAMED ASSET IS NOT THE MOLECULE THAT PRODUCED THE BIOLOGY: PMID 43127007 never tested verteporfin, which exists only as a single laser-activated IV infusion reaching 1.4-1.6 uM against the 10 uM needed. [43127007]
+- PMID 43127007 is the right paper and does show YAP-TEAD block delaying belzutifan resistance in ccRCC PDX, but IT NEVER TESTED VERTEPORFIN. [43127007]
+- Verteporfin is Visudyne: a single 10-minute 6 mg/m2 IV infusion activated by 689 nm laser for subfoveal CNV, no oral or repeat-dose form, half-life 5-6 h.
+- TEAD-YAP disruption needs 10 uM (22677547) against a measured human peak of 1.4-1.6 uM for minutes (12017349), and its light-independent effect is published as YAP-INDEPENDENT proteotoxicity (26443705, 28404908). [22677547, 12017349, 26443705, 28404908]
+- CARRY THE CLASS SIGN PROBLEM: YAP-TEAD inhibitors are CONTRAINDICATED for fluid endpoints because Hippo signalling is biphasic with no safe direction.
+- The selective oral TEAD palmitoylation inhibitor VT3989 (PMID 41111090, Nat Med 2025, phase 1/2, n=172, 135 mesothelioma) produced increased urine albumin:creatinine ratio in 31 pct, PROTEINURIA IN 28 pct and PERIPHERAL OEDEMA IN 23 pct. [41111090]
+- STATE IT ACCURATELY: grade 3-4 proteinuria was 0 pct, it reversed with dose reduction without renal impairment, and no DLTs or MTD were reported - so the correct phrase is a class oedema and proteinuria signal, NOT "dose-limiting proteinuria".
+- In patients whose morbidity is peritumoral fluid, an agent class with a 23 pct oedema signal needs that charged against it explicitly.
+- IN THE chr3-loss TUMOUR CLONE: READ THIS OFF THE OUTPUT ARM, NOT OFF JUN - at matched depth (GSE214906, derived 2026-12-22, 2,881 and 4,937 UMI).
+- THE OUTPUT ARM IS THE PART THAT HOLDS, AND IT HOLDS HARD: every canonical output is well below the 20 pct floor in the chr3-loss clone and significantly higher in the chr3-intact clone - CCN1 5.6 and 7.0 pct, CCN2 2.8 and 3.5 (p=6.9e-07), FOSL1 4.9 and 6.3, JUNB 5.6 and 7.0 - so there is NO TRANSCRIPTIONAL FOOTPRINT OF THE PATHWAY BEING ON.
+- The machinery claim is weak: YAP1 50.3 and 60.1 pct and TEAD1 39.2 and 55.9 hold at both depths, but WWTR1 is 19.6 and 24.5, sitting on the floor itself - for which its hemizygosity on chr3 is the right explanation.
+- AND JUN CANNOT CARRY WEIGHT IN EITHER DIRECTION: 20.3 pct at the shallower match and 18.2 at the deeper, the only one of the nine depth-dependent genes in that sweep that FALLS rather than rises with depth, so it can be called neither present nor absent from transcript.
+- AN EARLIER, LOWER JUN FIGURE FOR THIS CLONE IS PROHIBITED: do not quote it in any form.
+- THE VERDICT RESTS ON THE SILENT OUTPUT ARM.
+- Note WWTR1 sits on chr3 and is hemizygous in this clone, biasing it downward.
+- THE TESTABLE QUESTION IS THE CLASS, NOT THIS MOLECULE: a selective oral TEAD inhibitor plus belzutifan in a VHL-null line carrying EPAS1 G323E.
+- Verteporfin cannot answer it at a reachable concentration.
+
+## Belzutifan + fingolimod (sequence 10, not a rank)
 
 - Evidence label: animal
 - Form: oral
@@ -728,11 +1006,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 12 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 10 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -741,15 +1019,13 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 1 | Vorinostat (germline missense only) | human-VHL (target engagement only) | yes |
 | 2 | Dexamethasone challenge (diagnostic probe) | human-other-disease | yes |
 | 3 | Belzutifan + vorinostat (missense only) | mechanistic-only | yes |
-| 4 | Boswellia serrata (GRAS), gated on the CYP2C19/UGT2B17 interaction assay - acute-kidney-injury flag attached | human-other-disease (radiation brain oedema) | yes |
-| 5 | Tocilizumab (CRP-high stratum) | mechanistic-only | yes |
-| 6 | Acetazolamide | mechanistic-only | yes |
-| 7 | Dexamethasone (chronic) | human-other-disease | yes |
-| 8 | Everolimus +/- hydroxychloroquine | human-other-disease (vascular tumour) | yes |
-| 9 | Ruxolitinib | human-VHL cells | yes |
-| 10 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) | cells/animal (ccRCC CRISPR screen), our own HB nuclei (circuit present) | yes |
-| 11 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use | our own HB nuclei and bulk tissue (expression only) - never studied in HB | yes |
-| 12 | Pirfenidone | animal (mechanism) | yes |
+| 4 | Tocilizumab (CRP-high stratum) | mechanistic-only | yes |
+| 5 | Acetazolamide | mechanistic-only | yes |
+| 6 | Dexamethasone (chronic) | human-other-disease | yes |
+| 7 | Everolimus +/- hydroxychloroquine | human-other-disease (vascular tumour) | yes |
+| 8 | Ruxolitinib | human-VHL cells | yes |
+| 9 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) | cells/animal (ccRCC CRISPR screen), our own HB nuclei (circuit present) | yes |
+| 10 | Pirfenidone | animal (mechanism) | yes |
 
 ## Vorinostat (germline missense only) (sequence 1, not a rank)
 
@@ -857,47 +1133,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The paper was opened first.
 - A DIRECTION TO PREFER ONE SIDE IS A READING OF THE EVIDENCE, NEVER A LICENCE TO SKIP READING IT.
 
-## Boswellia serrata (GRAS), gated on the probe (sequence 4, not a rank)
-
-- Evidence label: human-other-disease, RANDOMISED placebo-controlled double-blind, n=44; imaging primary endpoint POSITIVE, steroid secondary endpoint NULL
-- Form: oral supplement
-- Cited ids for this row: 21287538, 21553931
-- Row last changed: 2026-12-21T14:48:34.916293-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: KEEP, GATED - BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; the earlier 2.6 per cent was a raw rate), and 5-LOX is falsified at reachable doses.
-- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || BOUND FIRST: TARGET-ABSENT FLAG: PTGES, the principal boswellic-acid target, is not expressed in HB tissue.
-- Randomised oedema evidence exists but is positive in irradiated malignant brain tumours only, is 29 years unreplicated, and does NOT support the mechanism.
-- Full reasoning in this row's why-text. || TARGET-ABSENT FLAG: the principal boswellic-acid target is not expressed in HB tissue.
-- Held behind the CYP2C19/UGT2B17 interaction test; carries an AKI flag.
-- Randomised oedema-volume evidence DOES exist and is positive, but in the wrong population: Kirste 2011 (PMID 21287538, Cancer 117:3788-95), prospective, randomised, double-blind, placebo-controlled, n=44 irradiated for primary or secondary malignant brain tumours, Boswellia serrata 4200 mg/day during radiotherapy, with T2 cerebral oedema volume as the PRIMARY endpoint: oedema reduced by more than 75% from baseline in 60% on Boswellia vs 26% on placebo, p=0.023, measured immediately after the end of radiotherapy. [21287538]
-- Four limits travel with the row and must not be dropped.
-- (a) The separation is gone by 4 weeks (73.9 vs 83.3 mL mean, from the paper's own tables).
-- (b) The paper's own tumour-volume result is STRONGER than its oedema result (p=0.008) and the authors write the oedema finding "may be based on an additional antitumour effect", so it may be downstream of tumour shrinkage.
-- (c) Never registered, never replicated, one randomisation in 29 years, all irradiated malignant disease.
-- (d) It does NOT support the mechanism: 5-LOX inhibition is falsified in human pharmacology and the pharmacology review on this row calls the assumed mode of action "questionable" (PMID 21553931). [21553931]
-- THIS ROW DEPARTS FROM THE AUTHORS' OWN CONCLUSION: Kirste 2011 concludes "BS could potentially be steroid-sparing for patients receiving brain irradiation", while the same abstract reports that "the dexamethasone dose during radiotherapy in both groups was not statistically different".
-- The steroid-sparing claim is the authors' inference from the imaging primary endpoint, NOT a finding of their steroid secondary endpoint, which was null.
-- So this row is NOT a non-VEGF entry and is NOT steroid-sparing on the trial's own data.
-- On this evidence boswellia does not displace a steroid.
-- No hemangioblastoma or VHL data of any kind exist.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: KEEP, GATED, AND NOT STEROID-SPARING ON ITS OWN TRIAL'S DATA - the authors infer steroid-sparing from their imaging endpoint while the same abstract reports the dexamethasone dose did not differ between arms, which matters because dexamethasone is also under consideration here.
-- AUTHOR-CONCLUSION CHECK: this row DEPARTS from this trial's own conclusion and says so.
-- Kirste 2011 concludes boswellia "could potentially be steroid-sparing", while the same abstract states the dexamethasone dose "was not statistically different" between arms - that is the authors' inference from the imaging endpoint, not a result of their steroid secondary endpoint, which was null.
-- NOT steroid-sparing on the trial's own data, which matters because dexamethasone is also under consideration here.
-- The imaging primary endpoint IS positive: edema reduction above 75 per cent in 60 per cent on boswellia against 26 per cent on placebo, n=44, no severe adverse events, and no significant effect on quality of life or cognitive function.
-- BOUND: TARGET-ABSENT FLAG - PTGES, the principal boswellic-acid target, is 0.7 per cent of the chr3-loss clone at 2,881 UMI and 2.1 at 4,937, below the detection floor at both (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0; the earlier 2.6 per cent was a raw rate), and 5-LOX is falsified at reachable doses.
-- Gated on the CYP2C19/UGT2B17 assay; AKI flag attached. || TARGET-ABSENT FLAG: PTGES, the principal boswellic-acid target, is not expressed in HB tissue.
-- Randomised oedema evidence exists but is positive in irradiated malignant brain tumours only, is 29 years unreplicated, and does NOT support the mechanism.
-- Full reasoning in this row's why-text. || Run the dexamethasone probe first. || THE FOUR LIMITS, WHICH MUST NOT BE DROPPED: (a) THE SEPARATION IS GONE BY 4 WEEKS, 73.9 against 83.3 mL mean, from the paper's own tables, while the positive primary endpoint (oedema reduction of more than 75 per cent from baseline in 60 per cent against 26 per cent on placebo, p=0.023) was measured IMMEDIATELY after radiotherapy ended.
-- (b) THE PAPER'S OWN TUMOUR-VOLUME RESULT IS STRONGER THAN ITS OEDEMA RESULT, p=0.008, and the authors themselves write that the oedema finding "may be based on an additional antitumour effect" - so this may not be an oedema drug at all.
-- Together (a) and (b) are the two facts most likely to decide whether this row belongs on an oedema board.
-
-## Tocilizumab (CRP-high stratum only), RETIRED 2026-12-22 on the condition this row set for itself (sequence 5, not a rank)
+## Tocilizumab (CRP-high stratum only), RETIRED 2026-12-22 on the condition this row set for itself (sequence 4, not a rank)
 
 - Evidence label: RETIRED 2026-12-22 - the row's own gate was read and failed: IL6 is 0.0 per cent of HB MYELOID nuclei at both matched depths. Prior evidence, kept as record: human-other-disease (a 108-patient randomised tocilizumab-vs-placebo stroke arm with serum occludin, plus the only direct barrier endpoint, intrathecal mouse)
 - Form: IV or subcutaneous
@@ -945,7 +1181,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Receptor present plus ligand unread is a GATE, not a refutation, which is why this is a demotion and not a kill. || DO NOT RE-ATTACH 43166656 TO THIS ROW: it is siltuximab in idiopathic multicentric Castleman disease, the wrong drug - a ligand antibody rather than a receptor antibody - and the wrong disease. [43166656]
 - Nor does the IL6-absent-from-the-tumour-clone argument belong here: it answers the AUTOCRINE claim on the JAK1/STAT3 row, since the ligand this row needs is macrophage IL-6.
 
-## Acetazolamide (sequence 6, not a rank)
+## Acetazolamide (sequence 5, not a rank)
 
 - Evidence label: mechanistic-only (target MATCHED - CA12 is the HB transcript and acetazolamide's best isoform, Ki 5.7 nM; CA IX 25 nM, CA I 250 nM); CA XII now confirmed at PROTEIN level in VHL hemangioblastoma by 16212811 (120 specimens, IHC/Western/ISH), not transcript alone
 - Form: oral
@@ -975,7 +1211,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - That matters because acetazolamide's best isoform is CA XII (Ki 5.7 nM) and the row's other human citation, 41762700, carries CAIX ONLY - so the CA XII half rested on transcript data alone and now has independent HUMAN PROTEIN-LEVEL confirmation IN THE RIGHT DISEASE. [41762700]
 - TWO HONEST LIMITS: in that paper hemangioblastoma is a SECONDARY observation in a study about malignant brain tumours and the statement is qualitative, with no HB-specific quantity given; and its CA IX/XII staining correlated with Ki67, which does NOT transfer here, since MKI67 runs about 2.7 per cent in the GSE214906 chr3-loss clone.
 
-## Dexamethasone (chronic) (sequence 7, not a rank)
+## Dexamethasone (chronic) (sequence 6, not a rank)
 
 - Evidence label: human-other-disease; SAFETY FLAG - fatal catecholamine crisis reported with THERAPEUTIC glucocorticoids in patients with an unexcluded adrenal mass, 3 of 16 deaths
 - Form: oral
@@ -1004,7 +1240,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Short courses only. || HARD FILTER: against a decades-long horizon in a benign lifelong disease, chronic corticosteroid exposure fails this board's tolerability test harder than any other agent on it.
 - Gated fallback behind the dexamethasone-challenge probe, never maintenance. || A short diagnostic probe (dexamethasone challenge) first; chronic dosing only where the probe is positive and composition-resolved
 
-## Everolimus, with or without hydroxychloroquine (sequence 8, not a rank)
+## Everolimus, with or without hydroxychloroquine (sequence 7, not a rank)
 
 - Evidence label: human-other-disease (vascular tumour)
 - Form: oral
@@ -1026,7 +1262,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The cheaper discriminator is whether the mTOR effect in vascular tumours tracks the mural and endothelial compartments rather than the chr3-loss tumour clone, which is answerable in clustered single-nucleus data from hemangioblastoma.
 - THIS IS A PROPOSAL AND NOT A RESULT: NO FIGURE ON THIS ROW COMES FROM ANY SINGLE-NUCLEUS DATASET, THIS ROW MAKES NO TISSUE CLAIM OF ITS OWN, and any cross-clone read would need depth matching before it could be quoted.
 
-## Ruxolitinib (sequence 9, not a rank)
+## Ruxolitinib (sequence 8, not a rank)
 
 - Evidence label: human-VHL TISSUE (not cells - 5 patients, symptomatic vs matched quiescent HB from the SAME patient, phospho-EPOR/STAT5/JAK2 in situ); the strongest hemangioblastoma-specific human tissue sourcing here
 - Form: oral
@@ -1056,7 +1292,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The sharper test, and it needs no new tissue: whether phospho-JAK2 and phospho-STAT5 track the chr3-loss tumour clone rather than the endothelial or mural compartments, which is answerable in clustered single-nucleus data from hemangioblastoma.
 - THIS IS A PROPOSAL AND NOT A RESULT: NO FIGURE ON THIS ROW COMES FROM ANY SINGLE-NUCLEUS DATASET, THIS ROW MAKES NO TISSUE CLAIM OF ITS OWN, and any cross-clone read would need depth matching before it could be quoted.
 
-## JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) (sequence 10, not a rank)
+## JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) (sequence 9, not a rank)
 
 - Evidence label: cells/animal (ccRCC CRISPR screen), our own HB nuclei (circuit present)
 - Form: oral, approved assets exist
@@ -1096,45 +1332,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - STAT3 is HIGHER IN THE CHR3-INTACT CLONE, 73.0 against 36.4 per cent, p 1.9e-06.
 - Receptor and kinase do stand at matched depth (GSE214906, uncovered-figures table uncovered_figures_2026-12-22.csv, 2,881 UMI) - JAK1 50.3 per cent of the chr3-loss clone against 15.9 of the chr3-intact clone, p 2.5e-06, JAK2 25.2 against 15.9, IL6R 7.7 against 31.7, IL6ST 21.0 against 49.2, p 1.1e-04, and STAT3 the OTHER way at 36.4 against 73.0, p 1.9e-06; the brake is off on BOTH arms, SOCS3 0.7 per cent against 12.7 and SOCS1 0.7 against 0.0 - so read this row as brake off, kinase enriched in the clone, ligand source unproven and probably NOT the tumour cell itself.
 
-## LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use (sequence 11, not a rank)
-
-- Evidence label: HB nuclei and bulk tissue (expression only); never studied in HB
-- Form: not a therapy - a measurement problem
-- Cited ids for this row: (none)
-- Row last changed: 2026-12-21T14:48:42.072449-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: A LEAD, NOT A RANKED CANDIDATE - BOUND: there is NO DRUG - nothing to give a patient here. || BOUND FIRST: A LEAD, NOT A RANKED CANDIDATE: there is nothing to give a patient here and no drug against ARNT2 exists.
-- It matters only because an ARNT2-routed component of HIF signalling would be invisible to EPO and haemoglobin, the field's only pharmacodynamic markers, so absence of signal would not mean absence of activity.
-- ARNT2 has never been examined in hemangioblastoma and no primary study has tested beta-subunit competition in vivo in any tissue; this is expression data from the public HB single-nucleus dataset GSE214906 only (every figure on this row is now read out of the two data tables named beside it; the earlier analysis document is no longer the source of any figure here). || Carried as a LEAD, not a ranked candidate: there is nothing to give a patient here.
-- It matters because it would make the field's only pharmacodynamic markers blind.
-- IN THE CHR3-LOSS CLONE, ARNT2 EXCEEDS ARNT WITHIN SINGLE NUCLEI: 47 nuclei carry ARNT2 and not ARNT against 21 running the other way at 2,881 UMI (exact McNemar p 2.19e-03) and 45 against 21 at 4,937 UMI (p 4.27e-03), from GSE214906, paired within-nucleus table arnt2_vs_arnt_paired_within_nucleus.csv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, nuclei binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0.
-- BEING PAIRED, IT IS THE ONE ARNT2 RESULT HERE NOT CONFOUNDED WITH SAMPLE, and ARNT2 sits on chr15 and ARNT on chr1, so neither is hemizygous in a chr3-loss clone.
-- THE INVERSION IS SPECIFIC TO THAT CLONE, which this row has never been able to say: myeloid nuclei run the other way and hard (4 against 43 at 2,881, p 2.78e-09), pericytes the other way as well (3 against 13, p 2.13e-02), endothelium is EVEN at both matched depths (53 against 72, p 0.107) and the chr3-intact clone shows nothing at n=63 (5 against 7, p 0.774) - NOT SUPPORTED at that group size rather than refuted.
-- THE TWO EARLIER STROMAL-COMPARTMENT STATEMENTS THIS ROW CARRIED ARE WITHDRAWN AND ARE DELIBERATELY NOT RESTATED, in digits or rounded in words: they were two readings of a nucleus set this project no longer builds.
-- HIF-alpha/ARNT2 dimers do not transactivate the erythropoietin HRE, and EPO and haemoglobin are the field's only pharmacodynamic markers for HIF-2 engagement, including belzutifan's on-target anaemia.
-- An ARNT2-routed component of HIF signalling would therefore be invisible in both directions, and absence of signal would not mean absence of activity.
-- This is a biology lead, not an agent - no drug against ARNT2 exists, which is independent of any stain.
-- ARNT2 is separately enriched CLONE AGAINST CLONE, 37.1 per cent of the chr3-loss clone against 9.5 per cent of the chr3-intact at 2,881 UMI (p 4.33e-05, circuit table jak_stat_circuit_clone_resolved.csv, same accession and depths) - A DIFFERENT EXPERIMENT FROM THE PAIRED ONE AND NOT A SECOND LINE OF EVIDENCE FOR IT.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- VERDICT: A LEAD, NOT A RANKED CANDIDATE - BOUND: there is NO DRUG - nothing to give a patient here. || A LEAD, NOT A RANKED CANDIDATE: there is nothing to give a patient here and no drug against ARNT2 exists.
-- It matters only because an ARNT2-routed component of HIF signalling would be invisible to EPO and haemoglobin, the field's only pharmacodynamic markers, so absence of signal would not mean absence of activity.
-- ARNT2 has never been examined in hemangioblastoma and no primary study has tested beta-subunit competition in vivo in any tissue; this is expression data from the public HB single-nucleus dataset GSE214906 only. || measure ARNT2 in archived HB tissue and test beta-subunit competition.
-- CAVEATS: ARNT2 has never been examined in hemangioblastoma, and no primary study has tested beta-subunit competition between HIF-1-alpha and HIF-2-alpha in vivo in any tissue.
-- This is expression data only, from GSE214906, and it is a hypothesis about what we cannot see rather than a finding about what is happening. || THE LEAD'S QUANTITATIVE BASIS, REBUILT 2026-12-22 AND NO LONGER A SINGLE COMPARTMENT COMPARISON.
-- WHAT MAKES THE PAIRED TEST THE BETTER EVIDENCE IS NOT A SMALLER p-VALUE BUT THE COMPARISON IT REMOVES: both genes are counted IN THE SAME NUCLEUS, so the result cannot be an artefact of which sample the cells came from - a confound every group-against-group figure on this row carries, and one the chr3-intact comparator makes unavoidable, being a single sample.
-- Within single nuclei of the chr3-loss clone, 47 carry ARNT2 and not ARNT against 21 the other way at 2,881 UMI (exact McNemar p 2.19e-03) and 45 against 21 at 4,937 UMI (p 4.27e-03).
-- The inversion is SPECIFIC TO THAT CLONE: myeloid 4 against 43 (p 2.78e-09) and pericytes 3 against 13 (p 2.13e-02) run the OTHER way, endothelium is even at both matched depths (53 against 72, p 0.107), and the chr3-intact clone shows nothing at n=63 (5 against 7, p 0.774), which is NOT SUPPORTED at that group size and never refuted.
-- Separately and as a DIFFERENT EXPERIMENT, ARNT2 is enriched clone against clone, 37.1 per cent of the chr3-loss clone against 9.5 per cent of the chr3-intact at 2,881 UMI, p 4.33e-05.
-- SOURCE FOR EVERY FIGURE IN THIS PARAGRAPH: GSE214906, paired within-nucleus table arnt2_vs_arnt_paired_within_nucleus.csv and circuit table jak_stat_circuit_clone_resolved.csv (both built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, nuclei binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0.
-- ARNT2 is on chr15 and ARNT on chr1, so NEITHER IS HEMIZYGOUS in this clone and the result is not a dosage artefact. *** QUOTE THE ENDOTHELIAL COMPARISON AT MATCHED DEPTH ONLY: raw, endothelium reverses to ARNT-dominant, 58 against 137 at p 1.49e-08, and that reversal disappears entirely at both matched depths - a raw read of this panel would flip the endothelial sentence. *** THE TWO EARLIER STROMAL-COMPARTMENT STATEMENTS ARE WITHDRAWN AND DELIBERATELY NOT RESTATED, in digits or rounded in words: they were two readings of a nucleus set this project no longer builds.
-- It remains BIOLOGY, NOT AN AGENT - no drug against ARNT2 exists, which was always independent of any stain.
-- It remains BIOLOGY, NOT AN AGENT - no drug against ARNT2 exists, which was always independent of any stain.
-
-## Pirfenidone (sequence 12, not a rank)
+## Pirfenidone (sequence 10, not a rank)
 
 - Evidence label: cells (human glioma lines) + our own HB nuclei. 17234158 is pirfenidone in human malignant glioma cells and it runs IN FAVOUR of the mechanism. The demotion rests on a MEASUREMENT (wrong matrix class), not on an absence of evidence.
 - Form: oral
@@ -1164,7 +1362,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -1672,11 +1870,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 16 entries carry row text here; 76 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 15 entries carry row text here; 76 are listed by name only.
 
 ## Sequence
 
@@ -1770,10 +1968,9 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 86 | dorzolamide (brinzolamide same claim) |  | yes |
 | 87 | cabozantinib |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
 | 88 | vorinostat |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 89 | ruxolitinib |  | yes |
-| 90 | structured exercise (aerobic and resistance) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 91 | UGT2B17 and CYP2C19 genotyping |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 92 | iron panel and MCV on belzutifan, plus a data request to Merck |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 89 | structured exercise (aerobic and resistance) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 90 | UGT2B17 and CYP2C19 genotyping |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
+| 91 | iron panel and MCV on belzutifan, plus a data request to Merck |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
 
 ## ferric derisomaltose (iron isomaltoside), IV (sequence 1, not a rank)
 
@@ -2042,32 +2239,15 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - CAUTION: scope is a field on this board and rows rank WITHIN scope, so a topical agent's score is not comparable with a systemic one's.
 - Carbonic-anhydrase ventilatory liability is acetazolamide-specific and does not transfer to the topical route.
 
-## ruxolitinib (sequence 89, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: (none)
-- Row last changed: 2026-12-21T18:07:00.162713-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Carries the best hemangioblastoma-tissue mechanistic evidence of any candidate on this board, and the pathway argument runs FOR it rather than against: the absence of SOCS3 in the chr3-loss clone of GSE214906 (clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22): SOCS3 0.7 per cent of 143 chr3-loss nuclei at both 2,881 and 4,937 UMI against 12.7 and 19.0 per cent of the 63 chr3-intact nuclei, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0) has been read as evidence the JAK-STAT circuit was quiet, when losing SOCS3 is what switches that circuit on.
-- COLLIDES WITH THE ANAEMIA CONSTRAINT: belzutifan suppresses erythropoietin production and ruxolitinib blocks erythropoietin signal transduction, because JAK2 is the kinase of the EPO receptor, so this is one axis hit at two consecutive points in the same pathway.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- CAUTION: it is scored negative solely on the anaemia collision and not on its mechanism.
-- CAUTION: scored at 120 mg, and the headroom an add-on has on the anaemia axis is set by a backbone dose nobody has optimised.
-- CAUTION: scored as a successor for a failed or G323E backbone, against a failure state, not as an add-on to a working one.
-
 
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-260 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 36 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 21 held back for revision, 3 whose source record could not be parsed.
+262 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 34 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 21 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -3647,6 +3827,21 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The shortfall is roughly 50-fold and it fails in plasma before any blood-brain-barrier discount.
 - Comparing a nominal culture concentration against a total plasma concentration is how most statins-reach-antiangiogenic-levels claims are built.
 
+## 2026-12-15 - AGTR1 is absent from the HB tumour clone and endothelium, and the matrix losartan reduces is not the matrix HB makes
+
+- Finding id: hb-agtr1-absent-nuclei | verdict: New finding | line: The expression gate both losartan rows carried, now run | record: 320334 (2026-12-15T14:26:15.91881-05:00)
+
+- Both losartan board rows carried an unrun gate (AGTR1, plus COL1A1 for the matrix half).
+- Run today on the rebuilt GSE214906 nuclei.
+- AGTR1 is 1.0 percent of the chr3-loss tumour clone (292 nuclei, powered) and 0.4 percent of endothelium (464 nuclei, powered); 50 UMI and 21 positive nuclei in the whole 2176-nucleus dataset; AGTR2 is not in the matrix at all.
+- The only group above noise is the clean pericyte compartment at 9.0 percent, which is 7 of 78 nuclei - a hypothesis, and a pericyte target is a vessel drug not a tumour drug.
+- Second half of the gate: losartan acts on fibrillar collagen I and hyaluronan, and in the tumour clone COL1A1 is 3.8 percent with the three hyaluronan synthases at 0.0, 8.9 and 0.7 percent.
+- What HB carries instead is a BASEMENT-MEMBRANE programme - COL4A1/COL4A2 at 75-88 percent of pericytes and 78 percent of endothelium, LAMA4 at 68-70 percent - the same collagen-IV/laminin sleeve the structural-floor hypothesis rests on.
+- A desmoplasia drug has no substrate here.
+- Depth rule enforced: the chr3-intact group sequences 2.7x deeper and every intact number is inflated by it (CCN2 35.8 vs 4.5 raw becomes 25.4 vs 2.4 matched; COL4A1 64.2 vs 30.8 becomes 53.7 vs 17.8).
+- Separately this rebuild returned 67 intact nuclei where earlier rebuilds returned 39-41, so leiden numbering is not stable and the intact column is indicative only; the load-bearing claims rest on the loss clone and the endothelium.
+- This is an expression query on data we already hold, not a stain.
+
 ## 2026-12-15 - Losartan comes off B4 and B5: its citations are two negative trials and a paper that never measured what the row claims
 
 - Finding id: hb-losartan-off-boards | verdict: Retired | line: B4 #3 and B5 #2 losartan | record: 320332 (2026-12-15T14:26:15.91881-05:00)
@@ -3658,6 +3853,17 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Belzutifan is a non-VEGF agent.
 - Honest limit: the non-VEGF arms are five times smaller and no interaction test is reported, so absent means not demonstrated.
 - Zero PubMed records exist for losartan or any ARB in hemangioblastoma, any site or species.
+
+## 2026-12-15 - CA XII is high in the HB tumour cell alongside CA IX - presence is settled, function is not
+
+- Finding id: hb-ca12-tumour-cell-probe | verdict: New probe | line: Carbonic anhydrase in the HB tumour cell | record: 320324 (2026-12-15T11:11:05.332207-05:00)
+
+- CORRECTED 12-16: this row previously said CA XII needs protein confirmation and that this is why it stays a probe.
+- That was wrong and is withdrawn - presence is already settled at protein level.
+- 16212811 (Proescholdt/Oldfield/Merrill, 120 specimens by IHC, Western AND in situ hybridisation) shows VHL hemangioblastomas carry HIGH CA IX AND CA XII protein, and 41762700 (2026, 112 HB, multicentric TMA, verified) finds CA IX protein in 100%. [16212811, 41762700]
+- Do NOT queue a CA IX or CA XII stain to settle presence.
+- What the transcript read adds is only an ORDERING within the tumour cell: at matched depth (2000 UMI) in genotyped chr3-loss nuclei (n=119) CA12 is 29.4% against CA9 5.0% in the same nuclei, paired McNemar p=2.4e-06, CA12 tumour-restricted (0.5% endothelial, 0% pericyte/glia), replicating in both chr3-loss patients and 0% in the chr3-intact sample, with bulk GSE148216 agreeing that CA12 is ~3x nodule-enriched while CA9 is not.
+- That ordering is a transcript statement and cannot carry an absence claim about CA IX, which is present in every tumour tested.
 
 ## 2026-12-14 - FSHR in HB: one study, unreplicated, and no transcript in our data
 
@@ -5862,10 +6068,64 @@ row text changed. Earlier text is in this repository's history at the previous e
 ## 2026-12-22 | B4 | Acetazolamide
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
 
+## 2026-12-22 | B1 | Vandetanib
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B1 | Metformin
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B2 | Belzutifan + vorinostat (missense only)
+sequence 4 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B2 | Lanreotide / octreotide LAR
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | Belzutifan + vorinostat
+sequence 2 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | Belzutifan + ruxolitinib
+sequence 3 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | ARNT2 as the operative beta-subunit
+sequence 4 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | Belzutifan + atovaquone
+sequence 5 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B3 | Belzutifan + fingolimod
+sequence 6 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Tocilizumab (CRP-high stratum only), RETIRED 2026-12-22 on the condition this row set for itself
+sequence 5 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Acetazolamide
+sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Everolimus, with or without hydroxychloroquine
+sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Ruxolitinib
+sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 10 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
+## 2026-12-22 | B4 | Pirfenidone
+sequence 12 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344423)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # Not in this export
 
@@ -5873,20 +6133,20 @@ Some records exist in the source but are not exported: they reference a person, 
 
 | Board | Entries not exported |
 |---|---|
-| B1 | 10 |
-| B2 | 6 |
-| B3 | 10 |
-| B4 | 4 |
+| B1 | 8 |
+| B2 | 5 |
+| B3 | 6 |
+| B4 | 6 |
 | B5 | 2 |
-| B7 | 0 |
+| B7 | 1 |
 
-Of these board entries, 13 are withheld because the row claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth; 5 are held back for revision; 5 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
+Of these board entries, 9 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 5 are held back for revision; 5 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
 
 A clearance is recorded against the exact text a person read, so editing a record withdraws it and the record is withheld again until someone reads the new text. That is why a board's count here can rise and fall between runs with nothing else having changed, and it is deliberate: a record is never published on a reading of an earlier version of itself. This run re-locked 5 board entries and 0 findings this way.
 
 The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei without naming a public accession, the analysis table and the depth, it is withheld; that rule cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one such record and clear it, again against the exact text they read and withdrawn by any later edit. 0 entries are withheld here because such a reading has been withdrawn that way, and this run withdrew 0 of them. No release of either kind is ever granted by a pattern, and neither rule is relaxed for any record that has not been read.
 
-Findings not exported: 96 (superseded by a later correction 10, withheld at review 19, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 36, held back for revision 21, unparseable 3).
+Findings not exported: 94 (superseded by a later correction 10, withheld at review 19, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 34, held back for revision 21, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|

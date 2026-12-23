@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344419 at 2026-12-22T20:02:52.071592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344423 at 2026-12-22T20:05:08.467403-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-260 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 36 that claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth, 21 held back for revision, 3 whose source record could not be parsed.
+262 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 34 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 21 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -1582,6 +1582,21 @@
 - The shortfall is roughly 50-fold and it fails in plasma before any blood-brain-barrier discount.
 - Comparing a nominal culture concentration against a total plasma concentration is how most statins-reach-antiangiogenic-levels claims are built.
 
+## 2026-12-15 - AGTR1 is absent from the HB tumour clone and endothelium, and the matrix losartan reduces is not the matrix HB makes
+
+- Finding id: hb-agtr1-absent-nuclei | verdict: New finding | line: The expression gate both losartan rows carried, now run | record: 320334 (2026-12-15T14:26:15.91881-05:00)
+
+- Both losartan board rows carried an unrun gate (AGTR1, plus COL1A1 for the matrix half).
+- Run today on the rebuilt GSE214906 nuclei.
+- AGTR1 is 1.0 percent of the chr3-loss tumour clone (292 nuclei, powered) and 0.4 percent of endothelium (464 nuclei, powered); 50 UMI and 21 positive nuclei in the whole 2176-nucleus dataset; AGTR2 is not in the matrix at all.
+- The only group above noise is the clean pericyte compartment at 9.0 percent, which is 7 of 78 nuclei - a hypothesis, and a pericyte target is a vessel drug not a tumour drug.
+- Second half of the gate: losartan acts on fibrillar collagen I and hyaluronan, and in the tumour clone COL1A1 is 3.8 percent with the three hyaluronan synthases at 0.0, 8.9 and 0.7 percent.
+- What HB carries instead is a BASEMENT-MEMBRANE programme - COL4A1/COL4A2 at 75-88 percent of pericytes and 78 percent of endothelium, LAMA4 at 68-70 percent - the same collagen-IV/laminin sleeve the structural-floor hypothesis rests on.
+- A desmoplasia drug has no substrate here.
+- Depth rule enforced: the chr3-intact group sequences 2.7x deeper and every intact number is inflated by it (CCN2 35.8 vs 4.5 raw becomes 25.4 vs 2.4 matched; COL4A1 64.2 vs 30.8 becomes 53.7 vs 17.8).
+- Separately this rebuild returned 67 intact nuclei where earlier rebuilds returned 39-41, so leiden numbering is not stable and the intact column is indicative only; the load-bearing claims rest on the loss clone and the endothelium.
+- This is an expression query on data we already hold, not a stain.
+
 ## 2026-12-15 - Losartan comes off B4 and B5: its citations are two negative trials and a paper that never measured what the row claims
 
 - Finding id: hb-losartan-off-boards | verdict: Retired | line: B4 #3 and B5 #2 losartan | record: 320332 (2026-12-15T14:26:15.91881-05:00)
@@ -1593,6 +1608,17 @@
 - Belzutifan is a non-VEGF agent.
 - Honest limit: the non-VEGF arms are five times smaller and no interaction test is reported, so absent means not demonstrated.
 - Zero PubMed records exist for losartan or any ARB in hemangioblastoma, any site or species.
+
+## 2026-12-15 - CA XII is high in the HB tumour cell alongside CA IX - presence is settled, function is not
+
+- Finding id: hb-ca12-tumour-cell-probe | verdict: New probe | line: Carbonic anhydrase in the HB tumour cell | record: 320324 (2026-12-15T11:11:05.332207-05:00)
+
+- CORRECTED 12-16: this row previously said CA XII needs protein confirmation and that this is why it stays a probe.
+- That was wrong and is withdrawn - presence is already settled at protein level.
+- 16212811 (Proescholdt/Oldfield/Merrill, 120 specimens by IHC, Western AND in situ hybridisation) shows VHL hemangioblastomas carry HIGH CA IX AND CA XII protein, and 41762700 (2026, 112 HB, multicentric TMA, verified) finds CA IX protein in 100%. [16212811, 41762700]
+- Do NOT queue a CA IX or CA XII stain to settle presence.
+- What the transcript read adds is only an ORDERING within the tumour cell: at matched depth (2000 UMI) in genotyped chr3-loss nuclei (n=119) CA12 is 29.4% against CA9 5.0% in the same nuclei, paired McNemar p=2.4e-06, CA12 tumour-restricted (0.5% endothelial, 0% pericyte/glia), replicating in both chr3-loss patients and 0% in the chr3-intact sample, with bulk GSE148216 agreeing that CA12 is ~3x nodule-enriched while CA9 is not.
+- That ordering is a transcript statement and cannot carry an absence claim about CA IX, which is present in every tumour tested.
 
 ## 2026-12-14 - FSHR in HB: one study, unreplicated, and no transcript in our data
 

@@ -130,14 +130,24 @@ TISSUE_CLAIM = re.compile(
     r"|\bour (archived|banked) ", re.I)
 PUBLIC_ACCESSION = re.compile(r"\b(GSE\d{4,}|E-MTAB-\d+|PXD\d{5,}|SRP\d{5,}|PRJNA\d+|EGAS\d+|phs\d{6})\b", re.I)
 # An accession pins the data, not the analysis: two depth-matched runs of one dataset can disagree. So a sourced
-# tissue figure must also name the analysis table it came from and the downsample depth (coordinator, 12-22).
+# tissue figure must also say HOW IT WAS DERIVED, in words, and at what depth (coordinator, 12-23). A bare analysis
+# filename neither satisfies this nor is required by it: a file an outside reader cannot open is the appearance of
+# provenance rather than provenance, which is the same fault as citing a paper that does not hold the number. The
+# pattern below can tell that a derivation was STATED; only a reader can tell whether it is the right one for the
+# figure beside it, and the reader-keyed release exists because this pattern cannot read a sentence.
+DERIVATION = re.compile(
+    r"\b(detection rates?|detected in|per-nucleus detection|positive nuclei|nuclei positive|"
+    r"(fraction|proportion|percentage|per cent) of (the )?\w*\s?nuclei|of \d[\d,]* nuclei|"
+    r"pseudobulk|mean expression|median expression|normalised counts|normalized counts|counts per|"
+    r"re-derived|depth-matched|matched depth|clone-resolved|compartment-resolved|"
+    r"wilcoxon|fisher|mann-whitney|t-test)\b", re.I)
 ANALYSIS_TABLE = re.compile(r"\b[\w.-]+\.(tsv|csv|h5ad|parquet|md)\b|\bTable S?\d+\b", re.I)
 # "no downsampling" is a valid depth statement: a raw per-nucleus detection rate honestly has no depth.
 DOWNSAMPLE_DEPTH = re.compile(r"\b\d[\d,]*[ -]?UMIs?\b|\bdownsampl\w*\s+(to\s+)?\d|\bno downsampling\b", re.I)
 # Sentence boundaries only: a semicolon often joins a table to its own depth ("x.tsv; no downsampling").
 CLAUSE_SPLIT = re.compile(r"(?<=\.)\s+(?=[A-Z])|\n")
-TISSUE_REASON = ("claims tissue or nuclei data without naming a public source, the analysis table and the "
-                 "downsample depth")
+TISSUE_REASON = ("claims tissue or nuclei data without naming a public source, how the figure was derived and "
+                 "the depth it was derived at")
 
 
 def unsourced_tissue_claim(text, unpinned_tables=()):
@@ -148,10 +158,11 @@ def unsourced_tissue_claim(text, unpinned_tables=()):
         return False
     if any(u.lower() in t.lower() for u in unpinned_tables):
         return True
-    # The table and the depth must sit in ONE clause: a record that names a table in one sentence and a depth in
-    # another has not said which analysis the depth belongs to. This does NOT bind a figure to a table - a record
-    # can still carry a sound clause for one number and an uncovered figure beside it; only a reader catches that.
-    if not any(ANALYSIS_TABLE.search(c) and DOWNSAMPLE_DEPTH.search(c) for c in CLAUSE_SPLIT.split(t)):
+    # The derivation and the depth must sit in ONE clause: a record that says how a figure was derived in one
+    # sentence and gives a depth in another has not said which analysis the depth belongs to. This does NOT bind a
+    # figure to its derivation - a record can carry a sound clause for one number and an uncovered figure beside
+    # it; only a reader catches that.
+    if not any(DERIVATION.search(c) and DOWNSAMPLE_DEPTH.search(c) for c in CLAUSE_SPLIT.split(t)):
         return True
     return not PUBLIC_ACCESSION.search(t)
 

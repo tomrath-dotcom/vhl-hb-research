@@ -160,7 +160,7 @@ for tok in ("ORIGTOKENAAA", "WITHHELDTOKENCCC", "UNREVIEWEDTOKENDDD", "UNPARSETO
     assert not any(tok in v for v in pub.values()), tok
 assert "REVTOKENBBB" in pub["findings/deep-dives.md"] and "KEEPTOKENEEE" in pub["findings/deep-dives.md"]
 assert "New title" in pub["findings/deep-dives.md"]
-assert "superseded by a later correction 0, withheld at review 1, awaiting review 1, privacy rule 0, claims tissue or nuclei data without naming a public source, the analysis table and the downsample depth 0, held back for revision 0, unparseable 1" in pub["WITHHELD.md"], pub["WITHHELD.md"]
+assert "superseded by a later correction 0, withheld at review 1, awaiting review 1, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 0, held back for revision 0, unparseable 1" in pub["WITHHELD.md"], pub["WITHHELD.md"]
 assert "| data about an individual | 1 |" in pub["WITHHELD.md"] and "single_person_data" not in pub["WITHHELD.md"]
 fsql = [q for q in seen_sql if "pdo_public_finding_overrides" in q][0]
 assert all(c not in fsql for c in ("reason", "edits", "review_ref")), fsql
@@ -195,22 +195,26 @@ assert sk18["superseded"] == 1 and fi18 == []
 #    a proposed test on archived tissue in general is not a claim
 for txt, out in (("Our own nuclei put CA12 at 46 per cent.", False), ("MET is 54 per cent in the chr3-loss tumour clone.", False),
                  ("Stain IL6R on the banked block.", False), ("Our own nuclei (GSE214906) put CA12 at 46 per cent.", False),
-                 ("Our own nuclei (GSE214906, two_clone_de_depthmatched.tsv, 2,881 UMI) put CA12 at 46 per cent.", True),
-                 ("Our own nuclei (GSE214906, downsampled to 2881, two_clone_de_depthmatched.tsv) put CA12 at 46.", True),
+                 # a filename and a depth no longer satisfy it: the record must say HOW the figure was derived
+                 ("Our own nuclei (GSE214906, two_clone_de_depthmatched.tsv, 2,881 UMI) put CA12 at 46 per cent.", False),
+                 ("Our own nuclei (GSE214906, detection rates at 2,881 UMI) put CA12 at 46 per cent.", True),
+                 ("Our own nuclei (GSE214906, raw per-nucleus detection, no downsampling) put CA12 at 46.", True),
+                 ("Our own nuclei (GSE214906, detection rates) put CA12 at 46 per cent.", False),
+                 ("Our own nuclei (detection rates at 2,881 UMI) put CA12 at 46 per cent.", False),
                  ("Our own nuclei (GSE214906, two_clone_de_depthmatched.tsv) put CA12 at 46 per cent.", False),
                  ("Our own nuclei (GSE214906, x-reads.tsv; raw detection rates, no downsampling) put CA12 at 46.", True),
                  ("Stain IL6R on archived blocks, compartments scored separately.", True)):
     assert ex.unsourced_tissue_claim(txt) != out, txt
 rows19 = [dict(rows[0], why="Our own nuclei put MET at 54 per cent.")] + rows[1:]
 b19, w19, u19, fi19, sk19 = ex.classify(cfg, snap, ranks, rows19, [fd(51, "Our own nuclei say so.", "publish_unchanged"),
-                                                                   fd(52, "GSE214906 nuclei (x.tsv, 2,881 UMI) say so; our own nuclei agree.", "publish_unchanged")], withhold)
+                                                                   fd(52, "GSE214906 nuclei (detection rates, 2,881 UMI) say so; our own nuclei agree.", "publish_unchanged")], withhold)
 assert any(x["kind"] == "tissue_unsourced" and x["rank"] == 1 for x in w19) and sk19["tissue_unsourced"] == 1
 assert [x["ops_id"] for x in fi19] == [52]
 o19, _ = ex.render(cfg, {"id": 11, "at": "x"}, snap, b19, w19, u19, fi19, sk19, None, {})
 assert "Of these board entries, 1 is withheld because the row claims tissue" in o19["WITHHELD.md"]
 assert "MET at 54" not in o19["boards/b1.md"]
 # 20 rows and findings held by name, and an unpinned analysis table never counts as a source
-good = "Our own nuclei (GSE214906, a.tsv, 2,881 UMI) put CA12 at 46 per cent."
+good = "Our own nuclei (GSE214906, a.tsv, detection rates at 2,881 UMI) put CA12 at 46 per cent."
 assert not ex.unsourced_tissue_claim(good) and ex.unsourced_tissue_claim(good, ("A.TSV",))
 rows20 = [dict(rows[0], why=good)] + rows[1:]
 cfg20 = dict(cfg, hold_rows=[{"board": "b1", "k": "drug a", "why": "t"}], hold_findings=[{"ops_id": 61}])
@@ -233,10 +237,10 @@ rt2 = ex.record_text(rows21[1], cfg["row_fields"]); sha2 = ex.hashlib.sha256(rt2
 b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha2}]), snap, ranks, rows21, [], withhold)
 assert any(x["board"] == "b1" and x["rank"] == 2 and x["kind"] == "tissue_unsourced" for x in w21)
 
-# 22 the analysis table and the downsample depth must sit in ONE clause: naming them in separate sentences does
-# not say which analysis the depth belongs to
-same = "Our own nuclei (GSE214906, a.tsv, downsampled to 2,881 UMI) put CA12 at 46 per cent."
-apart = "Our own nuclei put CA12 at 46 per cent (GSE214906, a.tsv). The rebuild was downsampled to 2,881 UMI."
+# 22 the derivation and the depth must sit in ONE clause: stating them in separate sentences does not say which
+# analysis the depth belongs to
+same = "Our own nuclei (GSE214906, detection rates, downsampled to 2,881 UMI) put CA12 at 46 per cent."
+apart = "Our own nuclei put CA12 at 46 per cent, as detection rates (GSE214906). The rebuild was downsampled to 2,881 UMI."
 assert not ex.unsourced_tissue_claim(same)
 assert ex.unsourced_tissue_claim(apart)
 

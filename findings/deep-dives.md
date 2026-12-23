@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344569 at 2026-12-22T20:51:58.859448-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344577 at 2026-12-22T20:55:36.579924-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-260 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 44 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 7 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 25 held back for revision, 3 whose source record could not be parsed.
+262 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 44 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 26 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -920,6 +920,17 @@
 - Sunitinib is the hard one: 6 of 18 renal cell carcinomas responded against 0 of 21 hemangioblastomas, p=0.014, prospectively, in the exact disease, and the same paper measured why - phospho-VEGFR2 significantly LOWER and phospho-FRS2 significantly HIGHER in HB than in renal endothelium.
 - That paper was on our record only as a nuisance miscitation on a B2 bevacizumab row and had never been read for what it says.
 
+## 2026-12-21 - Propranolol has no beta-adrenoceptor on the hemangioblastoma tumour cell
+
+- Finding id: b2-propranolol-no-tumour-receptor | verdict: Caveat | line: B2 rank 2, propranolol | record: 320754 (2026-12-21T16:14:53.533698-05:00)
+
+- Propranolol sits at B2 rank 2 on direct human growth-rate data.
+- This pass adds a mechanism caveat to the sourcing caveat already on the row.
+- Our own nuclei put ADRB1 at 0.7 per cent and ADRB2 at 0.7 per cent of the chr3-loss tumour clone, each figure being the share of nuclei in which the gene is detected after both sides were binomially thinned to the same depth, with ADRB3 undetected in the lane at one transcript in one nucleus of the whole object, so it falls out of the clone table on the minimum-cells filter rather than on the biology (public dataset GSE214906, detection in 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, binomially downsampled with seed 0 to 2,881 UMI, ADRB3 read instead from the unfiltered deposited matrices), a powered negative in 143 nuclei, so whatever propranolol does in this disease it is not direct beta-blockade of the tumour cell.
+- That is consistent with the in-vitro IC50 of 50 and 200 micromolar in the row's own citation, concentrations far above receptor saturation and indicating an off-target or membrane effect.
+- Taken with the growth number's published null twin, the dormant trial and the retracted mechanistic paper that once supported the noradrenaline to HIF-1-alpha to VEGF bridge, rank 2 rests on less than the board implies.
+- The agent remains cheap and well tolerated, which is why it is not being demoted outright.
+
 ## 2026-12-21 - No row on B2 carries a toxicity figure, on a board whose combinations are judged on added toxicity
 
 - Finding id: b2-toxicity-yardstick-missing | verdict: Caveat | line: B2 as a whole, and belzutifan plus lenvatinib at rank 12 | record: 320750 (2026-12-21T16:14:53.533698-05:00)
@@ -954,6 +965,31 @@
 - And, as our inference from two label-anchored halves rather than a cited finding, acidosis right-shifts the oxyhaemoglobin dissociation curve, so at any PaO2 the measured SpO2 falls, while belzutifan's entire withhold, reduce and discontinue algorithm is pegged to a pulse-oximeter reading below 88 per cent.
 - A chronic carbonic anhydrase inhibitor could therefore trigger spurious holds or permanent discontinuation of the standard of care in a patient whose tissue oxygen delivery is unchanged or better.
 - No belzutifan plus carbonic-anhydrase-inhibitor combination exists anywhere.
+
+## 2026-12-21 - Belzutifan plus propranolol has no pharmacokinetic premise and no receptor to act on
+
+- Finding id: b2-belz-propranolol-no-premise | verdict: Retired | line: B2 rank 6, belzutifan plus propranolol | record: 320744 (2026-12-21T16:14:15.845747-05:00)
+
+- The row carried no citation and no stated mechanism.
+- Established live from both labels: there is no interaction by any route either names.
+- Belzutifan is cleared by UGT2B17 and CYP2C19; propranolol is a CYP2D6, CYP1A2 and CYP2C19 substrate, not an inhibitor of either belzutifan route and not a named UGT2B17 inhibitor; belzutifan inhibits no CYP including 2C19, its only perpetrator effect being weak CYP3A induction, to which propranolol is not subject.
+- Our own nuclei remove the pharmacodynamic rationale too, with ADRB1 at 0.7 per cent and ADRB2 at 0.7 per cent of the chr3-loss tumour clone, each figure being the share of nuclei in which the gene is detected after both sides were binomially thinned to the same depth, with ADRB3 undetected in the lane at one transcript in one nucleus of the whole object, so it falls out of the clone table on the minimum-cells filter rather than on the biology (public dataset GSE214906, detection in 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, binomially downsampled with seed 0 to 2,881 UMI, ADRB3 read instead from the unfiltered deposited matrices).
+- What the pair does add is risk: beta-blockade impairs the compensatory cardiac-output response to anaemia, with major adverse cardiac events at 6.5 against 3.0 per cent in 827 propensity-matched pairs, though only once haemoglobin fell more than 35 per cent in an acute perioperative cohort, so transfer to belzutifan's gradual decline over a median 31 days is unestablished.
+- The backbone causes 93 per cent decreased haemoglobin in VHL with no established ESA rescue.
+- No belzutifan plus beta-blocker combination exists anywhere.
+
+## 2026-12-21 - Carvedilol has no receptor on the hemangioblastoma tumour cell and no evidence in any vascular tumour but angiosarcoma
+
+- Finding id: b2-carvedilol-collapse | verdict: Retired | line: B2 rank 5, carvedilol | record: 320742 (2026-12-21T16:14:15.845747-05:00)
+
+- The row carried no citation and existed only as the non-selective alternative to propranolol.
+- Sourced and failed this pass.
+- There is no carvedilol evidence in hemangioblastoma, haemangioma or any vascular malformation; PubMed returns zero for carvedilol with hemangioma.
+- The only human vascular-tumour data is metastatic angiosarcoma, where carvedilol is pooled with propranolol in a single-arm study, and the field review states plainly that apart from one carvedilol case only propranolol efficacy data exist.
+- Decisively, our own nuclei put ADRB1 at 0.7 per cent and ADRB2 at 0.7 per cent of the chr3-loss tumour clone, each figure being the share of nuclei in which the gene is detected after both sides were binomially thinned to the same depth, with ADRB3 undetected in the lane at one transcript in one nucleus of the whole object, so it falls out of the clone table on the minimum-cells filter rather than on the biology (public dataset GSE214906, detection in 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, binomially downsampled with seed 0 to 2,881 UMI, ADRB3 read instead from the unfiltered deposited matrices), a powered negative in 143 nuclei, so receptor selectivity cannot matter when the receptor is absent from the tumour cell.
+- One correction in carvedilol's favour so it is not killed for the wrong reason: it is brain-penetrant, in the same high-penetration tier as propranolol, and on receptor pharmacology it beats propranolol.
+- Neither rescues it.
+- At rank 5 it currently outranks cabozantinib, bevacizumab and belzutifan plus lenvatinib, all of which carry real citations.
 
 ## 2026-12-21 - No peptide receptor radionuclide therapy has ever been given to a hemangioblastoma
 
@@ -1622,15 +1658,6 @@
 - Do NOT queue a CA IX or CA XII stain to settle presence.
 - What the transcript read adds is only an ORDERING within the tumour cell: at matched depth (2000 UMI) in genotyped chr3-loss nuclei (n=119) CA12 is 29.4% against CA9 5.0% in the same nuclei, paired McNemar p=2.4e-06, CA12 tumour-restricted (0.5% endothelial, 0% pericyte/glia), replicating in both chr3-loss patients and 0% in the chr3-intact sample, with bulk GSE148216 agreeing that CA12 is ~3x nodule-enriched while CA9 is not.
 - That ordering is a transcript statement and cannot carry an absence claim about CA IX, which is present in every tumour tested.
-
-## 2026-12-14 - FSHR in HB: one study, unreplicated, and no transcript in our data
-
-- Finding id: hb-fshr-ghinea-vetting | verdict: Caveat | line: Direction 44 / outside submission (FSHR) | record: 320278 (2026-12-14T16:44:10.083029-05:00)
-
-- Ghinea 2025 (41024941) reports FSHR by IHC on HB endothelium 42/42 and stromal cells 41/42; our agenda omitted the endothelial half, which he correctly flagged. [41024941]
-- For HB it is still the only study; the wider tumour-vessel literature (20961245 onward) is almost all his group and antibody lineage, an explicit independent replication failed (30610821), an independent panNET study found FSHR in tumour cells but not vessels (22732316), and orthogonal RNA work finds no extragonadal FSHR (27848975, 30778333). [20961245, 30610821, 22732316, 27848975, 30778333]
-- Our free test: FSHR is 0 reads in bulk RNA-seq of 3 solid HB (GSE148216) while ADRB2 gives 22-74, and is below floor in every snRNA compartment, lowest in endothelium (0.9% of 464); snRNA is instrument-limited for GPCRs, so this does not refute protein IHC.
-- CONFLICT, quoted verbatim from the paper: "NG is an inventor on US Patent 20210130481"; the author founded FSHR Theranostics, which owns the A02 antibody he offers.
 
 ## 2026-12-14 - PLVAP lead (B5 #26) fails vetting: wrong direction for a leak drug, no agent, stain-dependent
 

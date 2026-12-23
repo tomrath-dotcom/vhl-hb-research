@@ -1342,3 +1342,18 @@ sequence 13 -> 14 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-22 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
 sequence 14 -> 15 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344569)
+
+## 2026-12-22 | B2 | Belzutifan + vorinostat (missense only)
+sequence 3 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344577)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 4 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344577)
+
+## 2026-12-22 | B3 | Atorvastatin
+sequence 4 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344577)
+
+## 2026-12-22 | B3 | Belzutifan + verteporfin
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344577)
+
+## 2026-12-22 | B4 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344577)

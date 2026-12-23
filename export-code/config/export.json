@@ -324,6 +324,10 @@
     {
       "ops_id": 320052,
       "why": "cold read 2026-12-23 slug sweep: the finding slug carries a name-shaped token and slugs are published in deep-dives.md, deep-dives.csv and llms-full.txt. Held until the slug is rewritten at source."
+    },
+    {
+      "ops_id": 320278,
+      "why": "cold read 2026-12-23 slug sweep: the slug carries a bare surname and slugs are published. The person is an author of the work cited, which the rule permits in prose that shows the reader who they are; the name appears in no sentence in the corpus, so an identifier is all a reader gets."
     }
   ],
   "release_tissue": [

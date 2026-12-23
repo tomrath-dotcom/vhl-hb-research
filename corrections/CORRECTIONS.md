@@ -1210,3 +1210,75 @@ sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's histo
 
 ## 2026-12-22 | B2 | Belzutifan + lenvatinib
 sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344513)
+
+## 2026-12-22 | B1 | Vandetanib
+sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+sequence 10 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B1 | Metformin
+sequence 11 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B2 | Belzutifan + vorinostat (missense only)
+sequence 5 -> 3 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 8 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B3 | Belzutifan + vorinostat
+sequence 4 -> 2 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B3 | Belzutifan + lenvatinib
+sequence 5 -> 3 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B3 | Atorvastatin
+sequence 6 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B3 | Belzutifan + verteporfin
+sequence 10 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B4 | Dexamethasone (chronic)
+sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B4 | Everolimus, with or without hydroxychloroquine
+sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B4 | Ruxolitinib
+sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | RZ402 (oral plasma kallikrein inhibitor) - GATED: metabolic route not public
+sequence 4 -> 3 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Azeliragon (RAGE inhibitor) - watch item, published AD safety data, no CNS efficacy data
+sequence 5 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Boswellia serrata (GRAS)
+sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Celecoxib (COX-2 selective)
+sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Vorinostat
+sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Melatonin (dietary)
+sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Tocilizumab
+sequence 10 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Dexamethasone (bridging only)
+sequence 11 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Acetazolamide
+sequence 12 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Bevacizumab - RETIRED 2026-12-13 as a leak add-on (acute rescue only)
+sequence 13 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | Famotidine - RETIRED 2026-12-21: mechanism runs the wrong way
+sequence 14 -> 13 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)
+
+## 2026-12-22 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
+sequence 15 -> 14 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344531)

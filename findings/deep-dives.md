@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344513 at 2026-12-22T20:28:38.299478-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344531 at 2026-12-22T20:40:30.123749-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-261 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 34 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 22 held back for revision, 3 whose source record could not be parsed.
+253 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 43 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 21 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -1133,6 +1133,19 @@
 - Two limits: nothing establishes that any VHL-derived neoantigen is shared across patients, and germline VHL loss is present in every cell, so only the somatic second-hit configuration plus a frameshift-derived novel peptide is tumour-restricted.
 - The gap underneath it is that there is effectively no PD-L1, TIL or immune single-cell characterisation of HB in the literature and no reported checkpoint-inhibitor outcome in any VHL patient.
 
+## 2026-12-19 - No radioligand therapy has ever been given to a hemangioblastoma, and the SSTR target may be endothelial
+
+- Finding id: sid-no-prrt-ever-given-to-an-hb | verdict: Caveat | line: Theranostic targets in hemangioblastoma | record: 320592 (2026-12-19T14:59:14.278-05:00)
+
+- The expression-to-PET-to-treat loop that worked for Sid Sijbrandij's osteosarcoma closes in HB only up to the PET step.
+- SSTR has the most HB imaging data, about 16 patients across 10 reports plus two VHL series, but the tissue evidence is conflicting and points away from the tumour cell: SSTR2A colocalises with endothelium rather than stromal cells in 43 samples from 26 VHL patients, and a 112-case series found no SSTR2A expression at all.
+- No PRRT has ever been given to an HB.
+- The only VHL patient on record to receive PRRT, for a pancreatic NET, died nine months later of acute haemorrhage into a hemangioblastoma, with no HB dosimetry reported.
+- That is a SINGLE CASE REPORT (35319492) of a man on haemodialysis given four cycles at a REDUCED DOSE; the authors attribute the bleed to nothing and their stated conclusion is the opposite, that PRRT seems a safe short-term option in this group. [35319492]
+- The PRRT treated the pancreatic neuroendocrine tumour and the hemangioblastoma was never the treated target, so this case is not a haemorrhage signal and does not retire the line above it.
+- There are no data anywhere on peritumoral oedema, cyst expansion, cord dose or haemorrhage after radioligand therapy in HB.
+- In RCC, PSMA PET avidity did not translate into dose: 0.2 to 0.5 Gy after 6.9 GBq.
+
 ## 2026-12-19 - CAIX protein is present in essentially every HB, even though the tumour-cell transcript is CA12
 
 - Finding id: sid-caix-protein-in-hb | verdict: New finding | line: Theranostic targets in hemangioblastoma | record: 320590 (2026-12-19T14:59:04.043434-05:00)
@@ -1208,20 +1221,6 @@
 - Yet a PubMed search for belzutifan AND iron returns three records, none about iron status in treated patients, and the WELIREG label does not mention iron anywhere, including in the anaemia warning and the dose-modification table - management is specified as transfusion and dose modification only.
 - HYPOTHESIS, not a finding: part of belzutifan-associated anaemia may be a drug-induced functional block on duodenal iron absorption rather than EPO suppression alone, in which case some patients being transfused or dose-reduced may be iron-deficient in a way oral iron could address, protecting dose intensity.
 - The HMF paper is incidental evidence that a dietary route into the same duodenal pathway exists; it is not the candidate.
-
-## 2026-12-18 - Dietary HMF cannot blunt belzutifan, and there is no food to avoid
-
-- Finding id: hmf-dietary-phd-no-effect | verdict: Retired | line: belz_resistance - dietary 5-HMF as a PHD inhibitor blunting belzutifan | record: 320544 (2026-12-18T09:30:46.009386-05:00)
-
-- The briefing item is a real paper (PMID 43125283): food-browning 5-HMF is oxidised presystemically to 5-HMFA, which stabilises HIF-2a in rat duodenum, liver and kidney and acts as a mixed-type PHD3 inhibitor. [43125283]
-- It cannot blunt belzutifan, for two independent reasons.
-- Belzutifan binds a buried PAS-B cavity and blocks HIF-2a:ARNT allosterically; it is not competitive with oxygen, 2-OG, ARNT or DNA, so stabilised HIF-2a has nothing to out-compete, and across ccRCC lines spanning a wide range of HIF-2a protein the PT2399 IC50 did not shift (Cho 2016) while LOW HIF-2a is the resistant phenotype (Chen 2016).
-- Second and stronger: PHDs act upstream of pVHL, so in the VHL-null stromal cell a PHD inhibitor has zero stabilisation headroom - the degron is already broken distal to the enzyme.
-- Exposure falls short by 2-3 orders of magnitude anyway (habitual 3-10 mg/day, measured P95 25-30 mg/day, parent HMF plasma ~0.04 uM, against a 6.73 uM Ki for the nearest sibling in the same lab assay and 0.7-30 nM for clinical PHD inhibitors).
-- The widely quoted 150 mg/day heavy-consumer figure is a 1984 estimate the food literature itself calls an overestimate.
-- The proposed EPO/Hb depth-of-suppression test is also dead: a PHD inhibitor moves renal EPO UP in pVHL-intact cells, so the marker would move with no tumour effect, and dietary protein alone swings EPO 2.2-fold, more than molidustat 50 mg.
-- NO FOODS TO AVOID - NTP found no carcinogenicity in rats or male mice, the largest realistic single exposure sits 160x below the BMDL, and the mechanism is void in the tumour cell at any dose.
-- Our own data put EGLN3 at 74.4 pct of tumour nuclei vs 2.4 pct elsewhere, so the hypothesis picked the right hydroxylase and still fails.
 
 ## 2026-12-17 - Half the back-catalogue sweep was being spent on 370 topics measured dead over 866,543 papers, because the bandit's smoothing floor ignores sample size
 
@@ -1307,22 +1306,6 @@
 
 - Finding id: statin-fluvastatin-cyp2c9-cap-vs-ldl-efficacy | verdict: None | line: None | record: 320392 (2026-12-15T17:48:54.480521-05:00)
 
-
-## 2026-12-15 - Chromosome 3 loss CANNOT stand in for the unrecorded germline VHL status in this dataset, and the unsorted library is ambient-dominated
-
-- Finding id: hb-sra-chr3-genotype-unmeasurable | verdict: Caveat | line: Genotype-defined HB tumour cell / data sources | record: 320384 (2026-12-15T17:10:02.930432-05:00)
-
-- The pre-registered kill criterion for question 1 fired.
-- Per-cell 100-gene-window dosage against an immune/fibroblast/lymphoid reference from the same library returned absolute scores of 0.02 or less for EVERY chromosome in EVERY cluster.
-- Pseudobulk dosage per cluster (12,898 genes, 0.4-5.4M UMI a cluster) gives chr3-minus-autosome-median of -0.028 for the candidate tumour cluster, inside the -0.034 to +0.044 range of every other cluster; a heterozygous loss should read near -0.3.
-- So NO genotype claim is made from this dataset, as pre-registered.
-- The honest word is UNMEASURABLE, not chr3-intact: the candidate tumour cluster is 181 of 6,749 cells and ambient from normal cells dilutes dosage in exactly the direction observed.
-- More reads will not fix it - the limit is ambient, not depth.
-- The unsorted library SRR17720203 is poor: all 14 clusters simultaneously carry RGS5 above 89%, NOTCH3 above 66%, CD68 28-63% and PTPRC 18-59%, which broke both the pre-registered margin rule (61% ambiguous) and a post-hoc enrichment rule (2,420 cells called erythroid off ambient haemoglobin). [17720203]
-- The same pipeline on the sorted library gave PTPRC 0.1%, so this is the material, not the code.
-- Two clusters survive: 181 cells carrying the HB tumour signature (VEGFA 77.3%, PGF 45.3%, EGLN3 61.9%, HILPDA 30.4%) and 91 fibroblasts.
-- CONSEQUENCE: no compartment-composition or mural-fraction claim from this tumour.
-- Separately, the metastasis-into-HB rival is NOT SUPPORTED for this tumour (EPCAM 0.1%, PAX8 0.0%, KRT18 1.4% across 16,403 cells, well past the 60-cell null floor) - which says nothing about the 8% at NINDS, so keep PAX8 on the ghost-sleeve panel.
 
 ## 2026-12-16 - PLVAP replicated in a second patient on cells, and stronger than the first pass suggested
 
@@ -1845,18 +1828,6 @@
 - The strict pre-registered control rule was not met because single-nucleus allele counts are overdispersed; the positive reading is rank-based and post hoc.
 - The VHL coding variant cannot be read per nucleus (11-135 coding-exon reads per sample).
 
-## 2026-12-14 - EPO is a poor architectural proxy for the HB stromal HIF programme, by a sharper argument than the one we had
-
-- Finding id: vhl-ag-epo-marker-architecture | verdict: New finding | line: HIF-2 pharmacodynamic markers | record: 320060 (2026-12-13T20:11:55.066973-05:00)
-
-- The reframed architecture question was whether CA9, EGLN3, HILPDA and ANGPTL4 differ from EPO in predicted regulatory architecture.
-- They do, but not along the promoter-versus-distal axis - the four do not share one architecture with each other (CA9 and HILPDA promoter-proximal, ANGPTL4 promoter-proximal plus a 3'-end element, EGLN3 intronic at +12 kb).
-- What separates EPO is sharper: it is the only one of the five whose predicted regulatory dependence lies OUTSIDE the gene AND is restricted to a tissue that is not its physiological adult source.
-- The element that makes EPO the textbook hypoxia gene is a liver element; in kidney, where adult HIF-2-dependent EPO comes from, the model predicts essentially nothing there, and the renal regulatory machinery has never been mapped by anyone.
-- So the field's two PD markers for HIF-2 engagement are anchored on a gene whose only well-characterised hypoxia element is not the element producing the signal being measured.
-- This holds regardless of ARNT2 and does not rest on the HAS-box claim a sibling thread killed on real ARNT occupancy data.
-- It is NOT evidence for an ARNT2 route.
-
 ## 2026-12-14 - VHL burden variation is structurally unanswerable by any germline sequence model, and two pre-registered tests returned nulls
 
 - Finding id: vhl-ag-burden-untestable | verdict: Caveat | line: VHL genotype-phenotype | record: 320058 (2026-12-13T20:11:55.066973-05:00)
@@ -2081,16 +2052,6 @@
 - So the lesion leaks through a structural and transcellular route while the junctions are still built, which makes junction-tightening agents additive rather than alternative.
 - The separate and more consequential read: the efflux transporters are RETAINED, ABCB1 72.1% and ABCG2 68.0% of endothelial nuclei.
 
-## 2026-12-13 - Assembly-state escape KILLED for the HB programme, by a criterion fixed before the test was run
-
-- Finding id: hb-dohd-killed | verdict: Retired | line: Class-wide PAS-B liability, assembly-state escape | record: 319988 (2026-12-13T17:48:19.29244-05:00)
-
-- The criterion was that if HIF-2 occupancy in a VHL-null system shows the HB-core targets bound at HREs with no HRE-adjacent sequence nearby, the escape does not apply here.
-- It was then run on public ARNT CUT&Tag in 786-O, which is the correct system because those cells are VHL-null and carry HIF-2alpha without HIF-1alpha, so ARNT occupancy reads as HIF-2 occupancy, and the track is GRCh38 so no liftover was needed.
-- Across 1,887 motifs in 20 loci, the HAS rate among bound motifs is 3.2%, 2.5%, 3.9% and 0.9% at increasing thresholds, never above the 4.5% background, so bound sites are not enriched for the element and are if anything depleted.
-- At the strict threshold CA9, EGLN3, HILPDA and ANGPTL4 are bound only at HREs with no HAS.
-- PDGFB, the one locus dense enough for the escape to have mattered, is not an occupancy site in this system at all.
-
 ## 2026-12-13 - PRO-HEB, the randomised propranolol trial, has flipped to Unknown status
 
 - Finding id: nct05424016-status-unknown | verdict: Caveat | line: Trials we are watching on the leak line | record: 319986 (2026-12-13T17:45:47.772194-05:00)
@@ -2259,16 +2220,6 @@
 - Rank it no higher than a bottom entry until the free knockdown re-analysis promotes it.
 - NPAS2 being the most abundant bHLH-PAS partner transcript in the HB stromal cell is itself unexamined anywhere in VHL.
 
-## 2026-12-13 - The assembly-state escape probably does NOT apply to the HB stromal programme, which walks back our own earlier report
-
-- Finding id: hb-has-box-scan | verdict: Caveat | line: Class-wide PAS-B liability, assembly-state escape | record: 319952 (2026-12-13T17:40:52.740578-05:00)
-
-- The dimer-of-heterodimers escape needs an HRE-adjacent sequence to recruit the second heterodimer, and the paper itself says many HIF genes lack one.
-- Geometry was calibrated from the paper own constructs rather than its prose, after the prose definition failed its positive control: the HAS begins 6 bp after the RCGTG core in both fragments, and the control then passes, recovering the element 3.3 kb downstream of EPO.
-- Scanning 20 HIF-relevant loci plus 5 kb flanks on both strands, 1,887 motifs, 4.5% carry a HAS, enriched about 3.6-fold over a dinucleotide-preserving shuffle, so the element is real.
-- But the genes with an ACTIVE stromal HIF programme in HB sit at the HAS-poor end: CA9, HILPDA and EGLN3 have none at all, ANGPTL4 has one, while EPO, the archetype, is a gene the HB stromal cell does not depend on.
-- PDGFB is the most HAS-dense locus and is 69.3% endothelial.
-
 ## 2026-12-13 - The 5-LOX pathway in HB is a macrophage programme, not a stromal or glial one
 
 - Finding id: hb-12-alox5-is-myeloid | verdict: Corrected | line: HB-12 leukotriene blockade | record: 319948 (2026-12-13T17:35:47.015813-05:00)
@@ -2292,21 +2243,6 @@
 - Watch but do not act on the 2026 Hopkins/Maryland direct dual HIF-1/HIF-2 class (lead 1.21S9N), which notably did NOT reproduce the breathing abnormalities PT2385 caused in mice, but is mouse-stage, university-owned under a pending patent with no licensee and no CNS data.
 - Nearest practical substitute is vorinostat, not a HIF-1 inhibitor but reaching the same node by rescuing missense pVHL, with a completed VHL CNS HB trial, measured human CSF penetration above 10 nM and a marketed supply; its DLTs (thrombocytopenia, anaemia, fatigue) are all additive with belzutifan, so it is a dose-exploration question.
 
-## 2026-12-13 - HB-20: ARNT2 may be the operative beta-subunit in the HB stromal cell, and it is invisible to every PD marker in use
-
-- Finding id: hb-18-arnt2 | verdict: Added | line: HIF-1 vs HIF-2 isoform gap | record: 319944 (2026-12-13T17:35:26.120939-05:00)
-
-- HB stromal cells express ARNT2 at or above ARNT (53-54 percent of stromal nuclei vs ARNT 45 percent), the reverse of the ordering in the lesion endothelium (ARNT2 26 percent vs ARNT 44).
-- In bulk tissue ARNT2 is also the only HIF-pathway transcript besides HIF1A that is higher in the rim, with complete separation.
-- This matters beyond curiosity: HIF-alpha/ARNT2 dimers do not transactivate the erythropoietin HRE, and EPO and haemoglobin are the field only pharmacodynamic markers for HIF-2 engagement, including belzutifan on-target anaemia.
-- An ARNT2-routed component of HIF signalling in a CNS lesion would be invisible in both directions, unmeasured and with absence of signal not meaning absence of activity.
-- ARNT2 is predominantly a neural beta-subunit, consistent with a lesion arising from a developmentally arrested embryonic nervous-system cell.
-- ARNT2 has never been examined in hemangioblastoma, and no primary study has tested beta-subunit competition between HIF-1-alpha and HIF-2-alpha in vivo in any tissue.
-- Convergent from the parallel resistance-map thread (row hb-has-box-scan): its HAS-box scan finds CA9, HILPDA and EGLN3 carry no HRE-plus-HAS pair within gene plus 5 kb and ANGPTL4 sits at the bottom of the range, i.e. exactly the four genes that make up the active stromal HIF-1 programme, while EPO is the archetype and the only structurally demonstrated locus.
-- The 3.6-fold enrichment is WITHDRAWN as support: the same thread then tested the element against real occupancy (ARNT CUT&Tag in 786-O, GSE255999/GSM8720651, VHL-null and HIF-2-only, GRCh38) and the element rate among BOUND motifs was 3.2, 2.5, 3.9 and 0.9 percent at rising thresholds across 1,887 motifs, never above the 4.5 percent background, so the assembly-state escape is dead. [8720651]
-- What survives is the descriptive half: at the strict threshold CA9, EGLN3, HILPDA and ANGPTL4 are bound at HREs with no adjacent element, while EPO has the highest proportion of it and no occupancy in 786-O at all.
-- Both results say the same thing from two directions - the field only pharmacodynamic markers are anchored on a gene that may not represent this cell.
-
 ## 2026-12-13 - HB-18: PLVAP is the molecular identity of HB vascular leak
 
 - Finding id: hb-16-plvap-leak | verdict: Added | line: Leak-directed targets (non-VEGF) | record: 319942 (2026-12-13T17:35:26.120939-05:00)
@@ -2325,16 +2261,6 @@
 - Applying it reclassifies that dataset: its cystic samples are predominantly cerebellar parenchyma and reactive glia, not tumour (inhibin-alpha 165 to 7 FPKM, CD34 147 to 4, with GABRA6 and NEUROD1 dominating), which confounds the published lipid-metabolism conclusion and nobody has said so.
 - Independently, sample VS4 of GSE214906 shows the same signature at single-nucleus resolution, 94 percent brain parenchyma with 3 endothelial nuclei against 91 in the matched sample from the same patient.
 - Two datasets, two platforms, same hazard.
-
-## 2026-12-13 - HB-15: the cyst is not HIF-1 driven. HB has exactly one HIF-driven compartment
-
-- Finding id: hb-13-one-hif-compartment | verdict: Retired | line: Cystic compartment | record: 319938 (2026-12-13T17:35:10.60073-05:00)
-
-- The proposition that the cystic compartment is HIF-1-alpha driven is refuted, not merely unsupported.
-- Reanalysis of GSE148216 (3 solid vs 3 cystic human CNS HB, 20308 genes) shows the HIF1A:EPAS1 ratio separates the compartments completely with no overlap (0.005-0.083 solid, 0.996-1.950 cystic), but the cystic compartment carries NO active hypoxic programme of either isoform: ADM, ANGPTL4, VEGFA, EGLN3, NDRG1 and HILPDA all collapse with EPAS1 while housekeeping glycolytic genes stay flat.
-- The cyst wall is HIF-1-competent and HIF-1-quiet.
-- This fits the tissue biology: the wall is VHL wild-type reactive gliosis with intact pVHL, so pseudohypoxia is impossible there, and the convective-leak model describes a rim that is perfused, not ischaemic.
-- The LITESPARK-004 44 vs 76 percent gap is best read as a measurement artefact of including a hydrodynamically slaved fluid compartment in a RECIST diameter, compounded by a denominator difference, not as a second drug-resistant biology.
 
 ## 2026-12-13 - HB is not HIF-2-only: HIF-1-alpha is present and active in the stromal cell
 
@@ -2376,15 +2302,6 @@
 - Two things came out of running it anyway.
 - The numbering in the molecular-dynamics paper checks out against the real sequence, residue 323 is glycine and 324 is threonine.
 - And the tryptic peptide HGGYVWLETQGTVIYNPR, residues 313 to 330, carries G323 at position 11 and T324 at position 12, so one targeted assay reads the gatekeeper mutation and the phospho-gate together.
-
-## 2026-12-13 - Every HIF output is stromal and every receptor endothelial, and the basement-membrane sleeve is endothelium-made
-
-- Finding id: hb-ligand-receptor-split | verdict: New finding | line: Remnant lane and the PGF/PlGF candidate | record: 319928 (2026-12-13T17:27:19.065778-05:00)
-
-- VEGFA 97.3% stromal versus 8.2% endothelial; PGF 71.4% stromal with NRP1 86.5% endothelial; CA9 20.9% stromal versus 0.0% endothelial; HILPDA 44.0% stromal versus 2.8% endothelial.
-- The stromal cell is the transmitter and the endothelium the responder, cleanly, in the same dataset.
-- Separately, COL4A1 and COL4A2 are 77.7% and LAMB1 58.6% in endothelium while COL1A1 is 1.3% endothelial against 19.7% pericyte, so the sleeve that would persist is laid by the endothelium that later disappears and any interstitial scar would come from the pericyte or stromal compartment.
-- ARNT2 also exceeds ARNT in the stromal cell, 52.7% against 45.1%, and nobody has looked at ARNT2 in HB.
 
 ## 2026-12-13 - Cyclin D1 is transcribed in the HB stromal cell while nothing is cycling, so the kill criterion must be Ki-67
 
@@ -2430,22 +2347,6 @@
 - Our IHC panel recorded that GR had never been shown in HB and predicted a stromal-negative, endothelium-positive pattern as the strongest support for steroid acting on the junction rather than the ligand.
 - That prediction is wrong: GR is in both.
 - The dexamethasone line is not killed, but presence no longer adjudicates it.
-
-## 2026-12-13 - The public HB single-nucleus data answer several of this maps propositions for free, and contradict two of the programme's own earlier positions
-
-- Finding id: hb-gse214906-proposition-reads | verdict: New finding | line: Post-belzutifan remnant propositions | record: 319916 (2026-12-13T17:17:59.375605-05:00)
-
-- Reads from GSE214906, per-sample fraction of nuclei, NOT compartment-resolved because the cells are not yet clustered.
-- SUPPORTED: HB tissue is HIF-1-competent, HIF1A 21.6 to 45.3 percent alongside EPAS1 in every sample, which was an inference and is now a measurement; ARNT2 is genuinely present at 4 to 25.5 percent, so the ARNT2 blind-spot idea survives.
-- The missing proliferation number now exists: MKI67 is 0.0 to 1.3 percent and TOP2A 0.3 to 4.2 percent, so non-proliferative is measured rather than assumed, while CCND1 is present at 4 to 20 percent - cyclin D1 expressed without proliferation, as the proposition predicts.
-- HB-13 Ang/Tie is transcriptionally live: TEK 2.9 to 29.1 percent, ANGPT2 4.1 to 27.5 percent above ANGPT1 2.7 to 6.1 percent in the two most vascular samples, matching the IHC direction independently.
-- Collagen IV and laminin dominate collagen I by about an order of magnitude (COL4A1 29 to 43 percent versus COL1A1 1 to 9 percent), the composition the ghost-sleeve propositions predict, though this is untreated tissue so it shows the sleeve material is made abundantly, not that it persists.
-- Our standing PGF/PlGF lead is supported: PGF 3 to 20 percent, NRP1 7.5 to 53 percent, FLT1 5 to 46 percent.
-- TWO OF OUR OWN EARLIER POSITIONS ARE CONTRADICTED.
-- First, we predicted the ccRCC SOCS3-JAK1-STAT3 EPAS1-enhancer circuit would NOT operate in HB because the enhancer needs renal lineage factors; instead JAK1 is 37 to 67 percent and STAT3 22 to 58 percent while SOCS3 is near-absent in three of four samples, which is exactly the permissive configuration the circuit needs.
-- A JAK-inhibitor line for HB is now worth writing rather than dropped.
-- Second, this morning we retired the arrested haemangioblast framing in favour of the PAX2-positive basket/stellate progenitor model; PAX2 transcript is 0.3 to 0.5 percent, essentially absent.
-- The haemangioblast retirement stands but the PAX2 replacement must NOT be adopted - the HB cell of origin is unresolved and no current model survives this data.
 
 ## 2026-12-13 - GSE214906 marker test done: the data ARE hemangioblastoma, the schwannoma label is a metadata error, and the outreach ask is closed
 

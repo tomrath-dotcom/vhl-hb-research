@@ -300,4 +300,18 @@ assert ex.unsourced_tissue_claim("Our own nuclei put CA12 at 46 per cent (GSE214
                                  "binomially thinned to 2,881 UMI, seed 0.")
 assert ex.unsourced_tissue_claim("Our own nuclei put CA12 at 46 per cent, downsampled to 2,881 UMI (GSE214906).")
 
-print("ALL 25 TESTS PASSED")
+# 26 A SLUG IS PUBLISHED TEXT. deep-dives.md, deep-dives.csv and llms-full.txt all print the finding id, so a
+# slug rewritten in the review layer must reach the output; on 2026-12-23 a slug carrying a living person's name
+# survived the repair of the sentence it came from, because the export read the id out of the ops_log alone.
+raw26 = [{"ops_id": 999001, "at": "2026-12-19T00:00:00-05:00", "sha": "x" * 64,
+          "detail": '{"id": "sid-no-prrt-ever-given-to-an-hb", "date": "2026-12-19", "verdict": "Caveat", '
+                    '"line": "L", "title": "T", "text": "A published report says so (35319492)."}',
+          "review": "publish_with_overrides", "wclass": None, "o_title": None, "o_line": None, "o_text": None,
+          "o_slug": "no-prrt-ever-given-to-an-hb"}]
+*_, f26, s26 = ex.classify(cfg, snap, ranks, [], raw26, withhold)
+assert [x["id"] for x in f26] == ["no-prrt-ever-given-to-an-hb"], f26
+raw26b = [dict(raw26[0], o_slug=None)]
+*_, f26b, _ = ex.classify(cfg, snap, ranks, [], raw26b, withhold)
+assert [x["id"] for x in f26b] == ["sid-no-prrt-ever-given-to-an-hb"], f26b
+
+print("ALL 26 TESTS PASSED")

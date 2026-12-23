@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344585 at 2026-12-22T20:56:57.983693-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344589 at 2026-12-22T20:57:52.074592-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-262 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 44 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 26 held back for revision, 3 whose source record could not be parsed.
+267 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 44 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 21 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -1180,6 +1180,47 @@
 - PubMed carries no abstract for the paper, which is probably why our sweeps missed it.
 - Not a board row: no CNS data of any kind, and inobrodib causes grade 3-4 myelosuppression that is additive with belzutifan anaemia of 86.4% (grade not stated in the source), all-cause grade 3+ 16.9% in the same cohort (PMID 42610708, n=59). [42610708]
 
+## 2026-12-19 - Approved proteasome inhibitors stabilise the commonest hereditary VHL point mutant and restore HIF2a downregulation
+
+- Finding id: pvhl-refolding-probe | verdict: New probe | line: Personalised therapy routes for VHL | record: 320596 (2026-12-19T14:59:32.730975-05:00)
+
+- VHL-R167Q, the commonest VHL point mutation in hereditary VHL disease, binds elongin C and elongin B with much less avidity than wild type but retains residual capacity to form the complex, downregulate HIF2a and suppress tumorigenesis, and its protein LEVELS dictate that ability.
+- The proteasome inhibitors bortezomib and carfilzomib, both already in clinical use, stabilise VHL-R167Q and increase its ability to downregulate HIF2a.
+- In silico work in the same paper identifies other missense VHL mutants plausibly rescuable the same way.
+- About one third of VHL mutations are missense.
+- A repurposing hypothesis with approved drugs, a germline-genotype-defined subset and a clean mechanistic readout, twelve years old with no clinical follow-up found.
+- Applies only to the missense subset; for nonsense VHL, readthrough agents such as ataluren and aminoglycosides return zero VHL-specific papers in either direction.
+
+## 2026-12-19 - A VHL-derived frameshift neoantigen was immunogenic in resected ccRCC, so low mutation burden is not disqualifying
+
+- Finding id: vhl-neoantigen-is-immunogenic | verdict: New finding | line: Personalised therapy routes for VHL | record: 320594 (2026-12-19T14:59:24.156062-05:00)
+
+- In a phase 1 of a personalised long-peptide vaccine in nine patients with fully resected high-risk ccRCC, there were no recurrences at median 40.2 months and T-cell responses in all nine, including responses against peptides derived from VHL, PBRM1, BAP1, KDM5C and PIK3CA, with VHL-, PBRM1- and BAP1-derived peptides expanding T cells that recognised autologous tumour.
+- The tumours carried a median of only 45 high-quality coding mutations, and one patient's VHL-derived peptide contained a frameshift.
+- Two limits: nothing establishes that any VHL-derived neoantigen is shared across patients, and germline VHL loss is present in every cell, so only the somatic second-hit configuration plus a frameshift-derived novel peptide is tumour-restricted.
+- The gap underneath it is that there is effectively no PD-L1, TIL or immune single-cell characterisation of HB in the literature and no reported checkpoint-inhibitor outcome in any VHL patient.
+
+## 2026-12-19 - No radioligand therapy has ever been given to a hemangioblastoma, and the SSTR target may be endothelial
+
+- Finding id: no-prrt-ever-given-to-an-hb | verdict: Caveat | line: Theranostic targets in hemangioblastoma | record: 320592 (2026-12-19T14:59:14.278-05:00)
+
+- The expression-to-PET-to-treat loop that worked in a publicly reported sarcoma case closes in HB only up to the PET step.
+- SSTR has the most HB imaging data, about 16 patients across 10 reports plus two VHL series, but the tissue evidence is conflicting and points away from the tumour cell: SSTR2A colocalises with endothelium rather than stromal cells in 43 samples from 26 VHL patients, and a 112-case series found no SSTR2A expression at all.
+- No PRRT has ever been given to an HB.
+- The only VHL patient on record to receive PRRT, for a pancreatic NET, died nine months later of acute haemorrhage into a hemangioblastoma, with no HB dosimetry reported.
+- That is a SINGLE CASE REPORT (35319492) of a man on haemodialysis given four cycles at a REDUCED DOSE; the authors attribute the bleed to nothing and their stated conclusion is the opposite, that PRRT seems a safe short-term option in this group. [35319492]
+- The PRRT treated the pancreatic neuroendocrine tumour and the hemangioblastoma was never the treated target, so this case is not a haemorrhage signal and does not retire the line above it.
+- There are no data anywhere on peritumoral oedema, cyst expansion, cord dose or haemorrhage after radioligand therapy in HB.
+- In RCC, PSMA PET avidity did not translate into dose: 0.2 to 0.5 Gy after 6.9 GBq.
+
+## 2026-12-19 - CAIX protein is present in essentially every HB, even though the tumour-cell transcript is CA12
+
+- Finding id: caix-protein-in-hb | verdict: New finding | line: Theranostic targets in hemangioblastoma | record: 320590 (2026-12-19T14:59:04.043434-05:00)
+
+- Our single-nucleus reading that the HB tumour cell's carbonic anhydrase transcript is CA12 rather than CA9 stands at the transcript level, but CAIX PROTEIN is diffusely and membranously positive in effectively every HB ever stained: 112 of 112 in one series, 18 of 20 strong and diffuse in another, 10 of 10 in a third, with no difference between sporadic and VHL HB.
+- Transcript is not protein here.
+- That makes CAIX the best-supported biological target for a VHL theranostic even though its imaging evidence in HB is a single 2026 case with 68Ga-DPI-4452.
+
 ## 2026-12-19 - Boswellia is under-sourced on the boards, not unsupported
 
 - Finding id: hb-8-boswellia-under-sourced | verdict: Caveat | line: B4 and B5 Boswellia rows | record: 320588 (2026-12-19T14:56:55.46027-05:00)
@@ -1935,6 +1976,18 @@
 - Several apparently large positive effects collapsed or reversed - CA9 at the promoter block in 786-O went from +0.97 under filler 1 to -2.13 and -1.34 under the other two.
 - LOCALISATION was robust across all three; SIGN was not.
 - Any perturbation scan in this programme must use at least two independent perturbation types, one of them a composition-preserving shuffle, and must report sign only where they agree.
+
+## 2026-12-14 - The atlas aggregate variant score is AlphaMissense in disguise for coding variants - do not quote it as a regulatory result
+
+- Finding id: vhl-alphagenome-circularity | verdict: Caveat | line: Method discipline | record: 320052 (2026-12-13T20:11:27.838972-05:00)
+
+- AlphaGenome's precomputed atlas carries an aggregate variant-impact score that separates pathogenic from uncertain VHL missense variants emphatically: median 1.394 vs 0.466, p=2.4e-46, rank-biserial +0.759.
+- Querying the score's own feature importances shows why this is not a regulatory finding.
+- The score is a composite of 18 features, six of which are not regulatory at all: ALPHAMISSENSE, CACTUS_241_WAY, PROTEIN_TERMINATION, START_LOST, STOP_LOST and PHASTCONS_470_WAY.
+- For pathogenic/likely-pathogenic missense the regulatory share of the score is 5.5%, with AlphaMissense importance at 0.807.
+- So the apparent triumph is a protein-level pathogenicity predictor reproducing a classification that similar evidence helped produce.
+- For NON-coding variants the same score is 52-69% regulatory, and that is where it is worth using.
+- Always ask the service what its own composite score is made of before quoting it.
 
 ## 2026-12-14 - The cryptic exon E1' is the dominant splicing-sensitive region of VHL intron 1, but only once ascertainment bias is removed
 

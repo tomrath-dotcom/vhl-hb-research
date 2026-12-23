@@ -231,10 +231,10 @@ def fetch(cfg):
         select coalesce(json_agg(json_build_object('ops_id', f.id, 'at', f.at, 'detail', f.detail,
                'sha', encode(sha256(convert_to(f.detail, 'UTF8')), 'hex'),
                'review', o.action, 'wclass', o.withhold_class,
-               'o_title', o.title, 'o_line', o.line, 'o_text', o.body_text)
+               'o_title', o.title, 'o_line', o.line, 'o_text', o.body_text, 'o_slug', o.finding_slug)
                order by f.at, f.id), '[]')
         from pdo_public_findings_source f
-        left join lateral (select action, withhold_class, title, line, body_text from pdo_public_finding_overrides o
+        left join lateral (select action, withhold_class, title, line, body_text, finding_slug from pdo_public_finding_overrides o
                            where o.ops_id = f.id and o.superseded_at is null
                              and o.source_sha256 = encode(sha256(convert_to(f.detail, 'UTF8')), 'hex')
                            order by o.reviewed_at desc limit 1) o on true
@@ -345,7 +345,7 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
             skipped["unparseable"] += 1
             continue
         rec = {k: d.get(k) for k in cfg["finding_fields"]}
-        for fld, ofld in (("title", "o_title"), ("line", "o_line"), ("text", "o_text")):
+        for fld, ofld in (("title", "o_title"), ("line", "o_line"), ("text", "o_text"), ("id", "o_slug")):
             if f.get(ofld) is not None:
                 rec[fld] = f[ofld]
         rec["ops_id"], rec["at"] = f["ops_id"], f["at"]

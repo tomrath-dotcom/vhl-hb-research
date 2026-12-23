@@ -131,8 +131,8 @@
     {
       "board": "b5",
       "k": "belzutifan",
-      "sha256": "37c73d5053e9e3530860ef5aa04921e68a0db83ba8516e8057ecdb55219c41d4",
-      "why": "private-term hit is generic (the word regimen in a pharmacology or published-cohort sentence); re-read sentence by sentence and re-keyed 2026-12-22 after the text passes"
+      "sha256": "45af32cbb5d28fe7fb094911715c80f6826b251d60ee8478515b0b97e783a821",
+      "why": "re-read sentence by sentence 2026-12-23 after the row was edited: both flagged sentences are the word 'regimen' in statements about a published cohort (42610708, n=59). No person of ours is described."
     },
     {
       "board": "b7",

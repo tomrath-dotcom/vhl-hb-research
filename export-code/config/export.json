@@ -101,32 +101,32 @@
     {
       "board": "b1",
       "k": "vorinostat",
-      "sha256": "d7965d7139579ccf5c4d3c831b195872d50c71109e49b617dab5010758c328eb",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+      "sha256": "945b5c7e7728e61a86c2bd21139631dee6ec6b3a60b82d2e3c6f26e80a9c0784",
+      "why": "read in full 2026-12-23: the hits are a published trial's own design and denominators (7 subjects, each against their own banked untreated tumour, 37018064), impersonal"
     },
     {
       "board": "b2",
       "k": "177lu-dotatate",
-      "sha256": "2ff1bf67376f7cf441e67eef03e6eff1c9c65c25060e28cd0ba1dfded9953681",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+      "sha256": "99d7073a1a69b643aeec1ce68028e89e1df87c6572104f1621d9fe162547d385",
+      "why": "read in full 2026-12-23: the hits are a PUBLISHED CASE REPORT's single patient, described in its authors' own terms with no detail beyond the clinical course, and the sentence exists to correct an attribution the authors did not make"
     },
     {
       "board": "b1",
       "k": "belzutifan + lenvatinib",
-      "sha256": "4f30d90fc750844200945e9fa75d6a4b72a7b4134f1c3199d25c4488777aacd5",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+      "sha256": "62bacb369a1f3c7a00e165e2b56faf4a54666545125534bf966242948f1c624d",
+      "why": "read in full 2026-12-23: the hit is the word regimen in a published trial result (LITESPARK-012 hazard ratio and discontinuation figures)"
     },
     {
       "board": "b1",
       "k": "everolimus",
-      "sha256": "fe64c16ebd2a0f0f97621d9f54533bec60ac3856a6578b05a0e58c985f997949",
-      "why": "private-term hit is generic (the word regimen in a pharmacology or published-cohort sentence); re-read sentence by sentence and re-keyed 2026-12-22 after the text passes"
+      "sha256": "4f252f1a8fb178a0a24ecf5ac3fae812fb9183d49ce75b73d4bcf4ab9bbbaefe",
+      "why": "read in full 2026-12-23: the hit is the word regimen in a pharmacokinetic sentence"
     },
     {
       "board": "b3",
       "k": "belzutifan + lenvatinib",
-      "sha256": "54d231cb12360c93e19e315a82363607ab16c322ae2b19c9b2a9a8f3202085c7",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); signed clean by board thread; pending by-eye read 12-22"
+      "sha256": "c989aff2a78a9012c0cb64280cfd7c570d7674abd1e6388919c17241ffd5b11f",
+      "why": "read in full 2026-12-23: the hit is the word regimen in a registry description of a roll-over extension's cohorts"
     },
     {
       "board": "b5",

@@ -1639,3 +1639,63 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B5 | Famotidine - RETIRED 2026-12-21: mechanism runs the wrong way
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344601)
+
+## 2026-12-22 | B1 | Faricimab (intravitreal anti-VEGF-A / anti-Ang-2)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B1 | Pazopanib
+sequence 5 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B1 | Belzutifan + pembrolizumab
+sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B1 | Everolimus (pancreatic NET)
+sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B1 | Lanreotide / octreotide
+row text changed; sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B1 | Vandetanib
+sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+row text changed; sequence 10 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B1 | Metformin
+sequence 11 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B1 | 177Lu-DOTATATE
+row text changed; sequence 12 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B2 | Vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B2 | Propranolol
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B2 | Acetazolamide / methazolamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B2 | Bevacizumab
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B2 | Belzutifan + vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B2 | Lanreotide / octreotide LAR
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+row text changed; sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B3 | Propranolol, with or without belzutifan
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B3 | Belzutifan + zonisamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B3 | Atorvastatin
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B3 | Belzutifan + atovaquone
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)

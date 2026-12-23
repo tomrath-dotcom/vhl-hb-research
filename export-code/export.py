@@ -399,8 +399,8 @@ def md_escape_cell(s):
 
 
 def provenance(run, snap, extra=""):
-    return (f"<!-- GENERATED FILE - do not edit by hand. export run: record {run['id']} at {run['at']}"
-            f" | source snapshot: record {snap['id']} at {snap['at']}{extra} -->\n")
+    return (f"<!-- GENERATED FILE - do not edit by hand. Exported {run['at']}"
+            f" from a source snapshot taken {snap['at']}{extra} -->\n")
 
 
 # ---------------------------------------------------------------- render
@@ -427,7 +427,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
         title = titles.get(board, f"Board {board.upper()}")
         md = [provenance(run, snap, ""),
               f"# {board.upper()}: {title}\n",
-              f"SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record {snap['id']} ({snap['at']}). {sum(e['row'] is not None for e in es)} entries carry row "
+              f"SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of {snap['at']}. {sum(e['row'] is not None for e in es)} entries carry row "
               f"text here; {sum(e['row'] is None for e in es)} are listed by name only.\n",
               "## Sequence\n", "| Sequence | Agent | Evidence level | Row text in this export |", "|---|---|---|---|"]
         for e in es:
@@ -556,7 +556,7 @@ def corrections_entries(run, snap, boards, findings, state):
         ids = ids_in(f.get("text"))
         entries.append(f"\n## {f.get('date') or f['at'][:10]} | finding {f.get('id')} | {f.get('verdict')}\n"
                        f"{f.get('title')} (ids: {', '.join(ids) or 'none'}; record {f['ops_id']}; "
-                       f"logged by export run {run['id']})\n")
+                       f"logged in the export of {run['at'][:10]})\n")
         logged.add(f.get("id"))
     for board, es0 in boards.items():
         for e in public_order(es0):
@@ -578,7 +578,7 @@ def corrections_entries(run, snap, boards, findings, state):
             if notes:
                 entries.append(f"\n## {run['at'][:10]} | {board.upper()} | {r.get('name') or e['agent']}\n"
                                f"{'; '.join(notes)}. Earlier text is in this repository's history at the previous "
-                               f"export commit. (source snapshot {snap['id']}, export run {run['id']})\n")
+                               f"export commit. (exported {run['at']})\n")
     return entries, {"logged_findings": sorted(x for x in logged if x), "rows": rows_now}
 
 
@@ -609,7 +609,7 @@ entry in the corrections log; nothing here is silently replaced.
 
 ## How to read it
 - Start at [INDEX.md](INDEX.md), or give a model [llms.txt](llms.txt) or the single bundle [llms-full.txt](llms-full.txt).
-- Boards order candidate treatments for one question each. SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Each row's evidence label states the tier and its sign.
+- Boards order candidate treatments for one question each. SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Each row's evidence label states the tier and its sign.
 - Claims are one per line. Ids (PubMed ids, NCT numbers, DOIs) found on a line are repeated in brackets on that line.
   Ids are extracted mechanically by the export; they are not re-verified by it.
 - [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace. Entries cite internal record numbers (written "record N", or "pdo_ops_log N" in older entries); these point into the project's own operations log, which is not public, and are published so that a reader can ask about a specific correction.
@@ -651,7 +651,7 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record {run['id']} at {run['at']}.
+Exported {run['at']}.
 """
     index = f"""{provenance(run, snap)}# Index
 
@@ -673,7 +673,7 @@ Export run record {run['id']} at {run['at']}.
 """
     llms = f"""# {t}
 
-> {cfg.get('summary', '')} SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Generated nightly from a research database; every file names its source record. Claims are one per line with their ids on the same line.
+> {cfg.get('summary', '')} SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Generated nightly from a research database; every file states when it was generated. Claims are one per line with their ids on the same line.
 
 {nar}
 

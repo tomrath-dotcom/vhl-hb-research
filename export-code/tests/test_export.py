@@ -314,4 +314,22 @@ raw26b = [dict(raw26[0], o_slug=None)]
 *_, f26b, _ = ex.classify(cfg, snap, ranks, [], raw26b, withhold)
 assert [x["id"] for x in f26b] == ["sid-no-prrt-ever-given-to-an-hb"], f26b
 
-print("ALL 26 TESTS PASSED")
+# 27 WE GENERATE THE HEADER, SO NO PASS THAT READ ENTRIES EVER READ IT. It carried our export-run and
+# source-snapshot record ids - internal identifiers of the kind the finding-text rule keeps out of published text
+# - and the sequence preamble announced to a public reader that records are withheld, which invites the one
+# question an aggregate count is meant to close. Neither is reachable from any row, so only an output-level test
+# holds them out.
+o27, _ = ex.render(cfg, {"id": 987654, "at": "2026-12-23T02:30:00-05:00"},
+                   {"id": 123456, "at": "2026-12-23T01:00:00-05:00"},
+                   {"b1": []}, [], [], [], {"unparseable": 0, "withheld": 0, "withheld_by_review": 0,
+                   "awaiting_review": 0, "superseded": 0, "tissue_unsourced": 0, "held": 0, "review_classes": {},
+                   "clearance_stale_rows": 0, "clearance_stale_findings": 0, "tissue_clearance_stale_rows": 0},
+                   None, {})
+for name, body in o27.items():
+    if name.startswith("export-code/"):   # the shipped copy of this suite contains the fixture ids above
+        continue
+    assert "987654" not in body and "123456" not in body, name
+    assert "record 9" not in body and "record 1" not in body, name
+    assert "are withheld from this export" not in body or name == "WITHHELD.md", name
+
+print("ALL 27 TESTS PASSED")

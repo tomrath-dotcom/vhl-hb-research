@@ -1798,3 +1798,54 @@ sequence 9 -> 11 (sequence, not rank). Earlier text is in this repository's hist
 
 ## 2026-12-22 | B2 | Belzutifan + lenvatinib
 sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:31:25.872139-05:00)
+
+## 2026-12-22 | B1 | Belzutifan + pembrolizumab
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B1 | Everolimus (pancreatic NET)
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B1 | Lanreotide / octreotide
+row text changed; sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B1 | Vandetanib
+sequence 8 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+sequence 9 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B1 | Metformin
+sequence 10 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B1 | 177Lu-DOTATATE
+sequence 11 -> 13 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | Propranolol, with or without belzutifan
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + zonisamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + acetazolamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + vorinostat
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | Bevacizumab
+row text changed; sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | Atorvastatin
+row text changed; sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + ruxolitinib
+row text changed; sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | ARNT2 as the operative beta-subunit
+row text changed; sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + verteporfin
+row text changed; sequence 11 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)
+
+## 2026-12-22 | B3 | Belzutifan + fingolimod
+row text changed; sequence 12 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:39:05.392999-05:00)

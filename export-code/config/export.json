@@ -107,14 +107,14 @@
     {
       "board": "b2",
       "k": "177lu-dotatate",
-      "sha256": "c5e5bbf27fd1856b7e99606f834074ee3af23bb0a0eed08b31d4bb34ddc36825",
-      "why": "re-read sentence by sentence 2026-12-23 after the row was edited again: the one flagged sentence describes the patient of a published case report (35319492) and carries that report's own authors' non-attribution and stated conclusion. No person of ours is described."
+      "sha256": "a7aa64381129e334758ba979ce6b01ab984051c69715ee1bcdd463b5eec991cd",
+      "why": "re-read 2026-12-23 (fourth reading tonight; the row keeps being edited): the one flagged sentence describes a published case report's patient (35319492) and carries that report's authors' non-attribution and conclusion."
     },
     {
       "board": "b1",
       "k": "belzutifan + lenvatinib",
-      "sha256": "62bacb369a1f3c7a00e165e2b56faf4a54666545125534bf966242948f1c624d",
-      "why": "read in full 2026-12-23: the hit is the word regimen in a published trial result (LITESPARK-012 hazard ratio and discontinuation figures)"
+      "sha256": "6ab54090e5ae029518adfd1c2f0e4f1b377608e0708412fd14d9f8da64097d23",
+      "why": "re-read 2026-12-23: the one flagged sentence is the word 'regimen' in a statement about LITESPARK-012. No person is described."
     },
     {
       "board": "b1",

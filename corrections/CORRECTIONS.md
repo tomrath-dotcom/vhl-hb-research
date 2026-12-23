@@ -1699,3 +1699,33 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B3 | Belzutifan + atovaquone
 row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344613)
+
+## 2026-12-22 | B1 | Pazopanib
+sequence 4 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)
+
+## 2026-12-22 | B1 | Belzutifan + pembrolizumab
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)
+
+## 2026-12-22 | B1 | Everolimus (pancreatic NET)
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)
+
+## 2026-12-22 | B1 | Lanreotide / octreotide
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)
+
+## 2026-12-22 | B1 | Vandetanib
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+sequence 9 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)
+
+## 2026-12-22 | B1 | Metformin
+sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)
+
+## 2026-12-22 | B1 | 177Lu-DOTATATE
+sequence 11 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)
+
+## 2026-12-22 | B3 | Belzutifan + zonisamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344619)

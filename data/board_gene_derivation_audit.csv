@@ -1,0 +1,159 @@
+# Which board-named genes have a derivation, GSE214906 rebuild 2026-12-22. One row per gene token found on a board
+# in a sentence about our own nuclei. 'compartment-resolved' = a table holds it by compartment. 'clone-only' = the
+# 21,727-gene clone table holds loss vs intact ONLY, so a compartment figure for it had no derivation until derived here.
+# raw_transcripts / raw_nuclei are over the 2,330 nuclei of the deposited filtered matrices: they separate ABSENT from LOW.
+token,official,alias,in_rebuild,n_tables,tables,measurement,where,raw_transcripts,raw_nuclei,verdict
+MCT1,CMA1,True,False,0,,NO TABLE,,0,0,ALIAS ARTEFACT - the board token is another gene
+TAZ,TAFAZZIN,True,False,1,clone_table_symmetric_2881_4937,NO TABLE,,,,ALIAS ARTEFACT - the board token is another gene
+ACTA2,ACTA2,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+ALOX5,ALOX5,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+ANGPT1,ANGPT1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+ANGPT2,ANGPT2,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CCN1,CCN1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CCN2,CCN2,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CCNE1,CCNE1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CD274,CD274,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CD34,CD34,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CD68,CD68,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CD8A,CD8A,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CDC25A,CDC25A,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CREBBP,CREBBP,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CYC1,CYC1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+EP300,EP300,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+FOSL1,FOSL1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+FRS2,FRS2,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+GPX4,GPX4,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+HILPDA,HILPDA,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+KIT,KIT,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+NRP1,NRP1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+PAX2,PAX2,False,True,0,,NO TABLE,,11,10,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+PCNA,PCNA,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+PDCD1,PDCD1,False,True,0,,NO TABLE,,12,11,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+PDCD1LG2,PDCD1LG2,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+PDGFR,PDGFRB,True,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+PDGFRB,PDGFRB,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+CD31,PECAM1,True,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+OCT1,POU2F1,True,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+PTPRC,PTPRC,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+RGS5,RGS5,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+S1P1,S1PR1,True,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+S1PR1,S1PR1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+S1PR2,S1PR2,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+S1PR3,S1PR3,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+S1PR5,S1PR5,False,True,0,,NO TABLE,,20,18,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+SGPL1,SGPL1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+SPHK1,SPHK1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+TEK,TEK,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+UQCRB,UQCRB,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+UQCRC1,UQCRC1,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+UQCRC2,UQCRC2,False,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,DERIVED 12-22: orphan_genes_compartment_resolved.csv
+SSTR1,SSTR1,False,False,0,,NO TABLE,,0,0,"NEVER MEASURED, AND ZERO IN THE WHOLE LANE (0 transcripts / 2,330 nuclei)"
+SSTR5,SSTR5,False,False,0,,NO TABLE,,0,0,"NEVER MEASURED, AND ZERO IN THE WHOLE LANE (0 transcripts / 2,330 nuclei)"
+ADRB3,ADRB3,False,False,0,,NO TABLE,,1,1,"NEVER MEASURED; 1 transcript in 1 nucleus of 2,330 - fails min_cells=3 honestly"
+CRP,CRP,False,False,0,,NO TABLE,,1,1,"NEVER MEASURED; 1 transcript in 1 nucleus of 2,330 - fails min_cells=3 honestly"
+SASP,ASPRV1,True,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,clone-only (loss vs intact)
+COX,COX8A,True,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,clone-only (loss vs intact)
+S1P,MBTPS1,True,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,clone-only (loss vs intact)
+FSP1,S100A4,True,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,clone-only (loss vs intact)
+MCT4,SLC16A4,True,True,1,clone_table_symmetric_2881_4937,clone-only (loss vs intact),clone_table_symmetric,,,clone-only (loss vs intact)
+ABCB1,ABCB1,False,True,2,abcb1_abcg2_efflux;clone_table_symmetric_2881_4937,compartment-resolved,abcb1_abcg2_efflux_clone_resolved,,,compartment-resolved
+ABCG2,ABCG2,False,True,2,abcb1_abcg2_efflux;clone_table_symmetric_2881_4937,compartment-resolved,abcb1_abcg2_efflux_clone_resolved,,,compartment-resolved
+ADRB1,ADRB1,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,22,18,compartment-resolved
+ADRB2,ADRB2,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,47,37,compartment-resolved
+AIFM2,AIFM2,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+AKT1,AKT1,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+ARNT,ARNT,False,True,3,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures,compartment-resolved,jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+ARNT2,ARNT2,False,True,3,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures,compartment-resolved,jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+AXL,AXL,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+BCL2L1,BCL2L1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+BIRC5,BIRC5,False,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+CA1,CA1,False,True,1,rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+CA12,CA12,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+CA2,CA2,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+CA9,CA9,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+CAIX,CA9,True,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+CCND1,CCND1,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+CDK6,CDK6,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+CDKN1A,CDKN1A,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+CDKN2A,CDKN2A,False,True,4,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+CISH,CISH,False,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+COL1A1,COL1A1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+COL1A2,COL1A2,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+COL3A1,COL3A1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+COL4A2,COL4A2,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+CRBN,CRBN,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+CUL4A,CUL4A,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+CUL4B,CUL4B,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+CYSLTR1,CYSLTR1,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+CYSLTR2,CYSLTR2,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+DDB1,DDB1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+EGLN3,EGLN3,False,True,2,clone_table_symmetric_2881_4937;huwe1_egln3_hif_degradation,compartment-resolved,huwe1_egln3_hif_degradation,,,compartment-resolved
+EPAS1,EPAS1,False,True,4,clone_table_symmetric_2881_4937;huwe1_egln3_hif_degradation;jak_stat_circuit;rederived_board_figures,compartment-resolved,jak_stat_circuit_clone_resolved;huwe1_egln3_hif_degradation;rederived_board_figures,,,compartment-resolved
+EPOR,EPOR,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+FLT1,FLT1,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+VEGFR1,FLT1,True,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+FN1,FN1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+GLB1,GLB1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+HIF1A,HIF1A,False,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+HK2,HK2,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+HUWE1,HUWE1,False,True,2,clone_table_symmetric_2881_4937;huwe1_egln3_hif_degradation,compartment-resolved,huwe1_egln3_hif_degradation,,,compartment-resolved
+IL6,IL6,False,True,4,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+IL6R,IL6R,False,True,3,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures,compartment-resolved,jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+IL6ST,IL6ST,False,True,4,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+JAK1,JAK1,False,True,4,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+JAK2,JAK2,False,True,4,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+JUN,JUN,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+JUNB,JUNB,False,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+KDR,KDR,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+VEGFR,KDR,True,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+VEGFR2,KDR,True,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+KLF2,KLF2,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+KLF4,KLF4,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+LMNB1,LMNB1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+LOX,LOX,False,True,4,clone_table_symmetric_2881_4937;lox_family;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;lox_family_clone_resolved;rederived_board_figures,,,compartment-resolved
+LOXL1,LOXL1,False,True,3,clone_table_symmetric_2881_4937;lox_family;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;lox_family_clone_resolved,,,compartment-resolved
+LOXL2,LOXL2,False,True,5,abcb1_abcg2_efflux;clone_table_symmetric_2881_4937;lox_family;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;lox_family_clone_resolved;abcb1_abcg2_efflux_clone_resolved;rederived_board_figures,,,compartment-resolved
+LOXL3,LOXL3,False,True,4,abcb1_abcg2_efflux;clone_table_symmetric_2881_4937;lox_family;rederived_board_figures,compartment-resolved,lox_family_clone_resolved;abcb1_abcg2_efflux_clone_resolved;rederived_board_figures,,,compartment-resolved
+LOXL4,LOXL4,False,True,2,clone_table_symmetric_2881_4937;lox_family,compartment-resolved,lox_family_clone_resolved,,,compartment-resolved
+LTC4S,LTC4S,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+MAP3K3,MAP3K3,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+MEKK3,MAP3K3,True,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+MCL1,MCL1,False,True,4,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;jak_stat_circuit;rederived_board_figures,compartment-resolved,jak_stat_circuit_clone_resolved;rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+MET,MET,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+MKI67,MKI67,False,True,4,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+MTOR,MTOR,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+MYC,MYC,False,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+OSMR,OSMR,False,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+PGF,PGF,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+PIM1,PIM1,False,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+PLVAP,PLVAP,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+PTGES,PTGES,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+RB1,RB1,False,True,2,clone_table_symmetric_2881_4937;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22,,,compartment-resolved
+RBX1,RBX1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+RPS6,RPS6,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+RPS6KB1,RPS6KB1,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+RPTOR,RPTOR,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+SERPINE1,SERPINE1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+SLC16A1,SLC16A1,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+SLC16A3,SLC16A3,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+SLC22A1,SLC22A1,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+GLUT1,SLC2A1,True,True,2,abcb1_abcg2_efflux;clone_table_symmetric_2881_4937,compartment-resolved,abcb1_abcg2_efflux_clone_resolved,,,compartment-resolved
+SLC2A1,SLC2A1,False,True,2,abcb1_abcg2_efflux;clone_table_symmetric_2881_4937,compartment-resolved,abcb1_abcg2_efflux_clone_resolved,,,compartment-resolved
+MATE1,SLC47A1,True,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+SLC47A1,SLC47A1,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+SLC7A11,SLC7A11,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+SOCS1,SOCS1,False,True,3,jak_stat_circuit;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+SOCS3,SOCS3,False,True,4,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+SSTR2,SSTR2,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,133,82,compartment-resolved
+STAT1,STAT1,False,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+STAT3,STAT3,False,True,4,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+STAT5,STAT5A,True,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+TEAD1,TEAD1,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+TGFB1,TGFB1,False,True,3,clone_table_symmetric_2881_4937;depth_ladder_senolytic_panel;rederived_board_figures,compartment-resolved,rederived_board_figures;depth_ladder_senolytic_panel,,,compartment-resolved
+TOP2A,TOP2A,False,True,3,clone_table_symmetric_2881_4937;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;rederived_board_figures,,,compartment-resolved
+TYK2,TYK2,False,True,2,clone_table_symmetric_2881_4937;jak_stat_circuit,compartment-resolved,jak_stat_circuit_clone_resolved,,,compartment-resolved
+VEGF,VEGFA,True,True,4,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+VEGFA,VEGFA,False,True,4,clone_table_symmetric_2881_4937;jak_stat_circuit;rederived_board_figures;uncovered_figures_2026-12-22,compartment-resolved,uncovered_figures_2026-12-22;jak_stat_circuit_clone_resolved;rederived_board_figures,,,compartment-resolved
+WWTR1,WWTR1,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+YAP,YAP1,True,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved
+YAP1,YAP1,False,True,2,clone_table_symmetric_2881_4937;rederived_board_figures,compartment-resolved,rederived_board_figures,,,compartment-resolved

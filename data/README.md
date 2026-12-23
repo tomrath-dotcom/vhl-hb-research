@@ -34,6 +34,7 @@ Two conventions that change what a figure means:
 | `rederived_board_figures.tsv` | 96 | The figures quoted on boards and findings, re-derived at both depths, with a floor call |
 | `orphan_genes_compartment_resolved.csv` | 58 | Genes with no table behind them before this pass, resolved by compartment |
 | `jak_stat_circuit_clone_resolved.csv` | 43 | The JAK/STAT3 circuit by compartment, clone-resolved |
+| `arnt2_vs_arnt_paired_within_nucleus.csv` | 20 | ARNT2 against ARNT within the same nucleus, with the exact McNemar test on discordant nuclei. Shipped 12-23 because an exported entry rests on it and a reader could not otherwise open it |
 | `uncovered_figures_2026-12-22.csv` | 28 | Figures a sweep found uncovered, with what the rebuild says about each |
 
 `board_gene_derivation_audit.csv` is published deliberately. A list of the genes this project never measured is

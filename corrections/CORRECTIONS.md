@@ -1030,3 +1030,39 @@ sequence 9 -> 11 (sequence, not rank). Earlier text is in this repository's hist
 
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 10 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 343389, export run 344101)
+
+## 2026-12-22 | B1 | Belzutifan
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B1 | Faricimab (intravitreal anti-VEGF-A / anti-Ang-2)
+row text changed; sequence 3 -> 2 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B1 | Pazopanib
+row text changed; sequence 5 -> 3 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B1 | Belzutifan + pembrolizumab
+row text changed; sequence 6 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B1 | Vandetanib
+row text changed; sequence 8 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+row text changed; sequence 9 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B1 | Metformin
+row text changed; sequence 10 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B2 | Belzutifan + vorinostat (missense only)
+sequence 3 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 4 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B3 | Propranolol, with or without belzutifan
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B3 | Belzutifan + vorinostat
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)
+
+## 2026-12-22 | B4 | Acetazolamide
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344419)

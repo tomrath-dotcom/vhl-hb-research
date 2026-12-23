@@ -190,6 +190,50 @@
     {
       "ops_id": 320326,
       "why": "cites MEMORY.md as its analysis source (coordinator 12-22)"
+    },
+    {
+      "ops_id": 320260,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 320262,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 320500,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 320502,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 320752,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 320794,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 320816,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 320818,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 320996,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 321020,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "ops_id": 342049,
+      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
     }
   ],
   "release_tissue": [

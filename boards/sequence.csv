@@ -1,133 +1,138 @@
 board,sequence_not_rank,agent,evidence_level,row_text_in_export,assessment_note,source_snapshot,export_run
-b1,1,Belzutifan,human-VHL,yes,,344219,344563
-b1,2,Vorinostat (germline missense only),human-VHL,yes,,344219,344563
-b1,3,Faricimab (intravitreal anti-VEGF-A / anti-Ang-2),human-other-disease,yes,,344219,344563
-b1,4,Belzutifan + lenvatinib,human-other-disease,yes,,344219,344563
-b1,5,Pazopanib,human-VHL,yes,,344219,344563
-b1,6,Belzutifan + pembrolizumab,human-other-disease,yes,,344219,344563
-b1,7,Everolimus (pNET),human-other-disease,yes,,344219,344563
-b1,8,Vandetanib,human-other-disease,yes,,344219,344563
-b1,9,Bortezomib or carfilzomib (rescuable VHL missense only),human-other-disease (negative),yes,,344219,344563
-b1,10,Metformin,cells,yes,,344219,344563
-b2,1,Belzutifan (backbone),human-VHL,yes,,344219,344563
-b2,2,Vorinostat (missense only),human-VHL,yes,,344219,344563
-b2,3,Belzutifan + vorinostat (missense only),mechanistic-only,yes,,344219,344563
-b2,4,Belzutifan + lenvatinib,human-other-disease,yes,,344219,344563
-b3,1,Propranolol +/- belzutifan,human-VHL,yes,,344219,344563
-b3,2,Belzutifan + vorinostat,human-VHL (CNS hemangioblastoma tissue),yes,,344219,344563
-b3,3,Belzutifan + lenvatinib,human-other-disease,yes,,344219,344563
-b3,4,Atorvastatin,"human-other-disease (safety), mechanistic-only for HB - possible contraindication unresolved",yes,,344219,344563
-b3,5,Belzutifan + verteporfin,mechanistic-only,yes,,344219,344563
-b4,1,Vorinostat (germline missense only),human-VHL (target engagement only),yes,,344219,344563
-b4,2,Dexamethasone challenge (diagnostic probe),human-other-disease,yes,,344219,344563
-b4,3,Belzutifan + vorinostat (missense only),mechanistic-only,yes,,344219,344563
-b4,4,"Boswellia serrata (GRAS), gated on the CYP2C19/UGT2B17 interaction assay - acute-kidney-injury flag attached",human-other-disease (radiation brain oedema),yes,,344219,344563
-b4,5,Dexamethasone (chronic),human-other-disease,yes,,344219,344563
-b4,6,Everolimus +/- hydroxychloroquine,human-other-disease (vascular tumour),yes,,344219,344563
-b4,7,Ruxolitinib,human-VHL cells,yes,,344219,344563
-b5,1,Belzutifan (cyst-inclusive scoring),human-VHL,yes,,344219,344563
-b5,2,Cilostazol,animal,yes,,344219,344563
-b5,3,RZ402 (oral plasma kallikrein inhibitor) - GATED: metabolic route not public,"human-other-disease (diabetic macular oedema, phase 2 complete)",yes,,344219,344563
-b5,4,"Azeliragon (RAGE inhibitor) - no paper yet, registrations only","human-other-disease (phase 2 in high-grade glioma, not yet recruiting)",yes,,344219,344563
-b5,5,"Boswellia serrata (GRAS), gated on the CYP2C19/UGT2B17 interaction assay - acute-kidney-injury flag attached",human-other-disease,yes,,344219,344563
-b5,6,Celecoxib (COX-2 selective),animal,yes,,344219,344563
-b5,7,Vorinostat,human-VHL (fluid result unknown),yes,,344219,344563
-b5,8,Melatonin (dietary),animal,yes,,344219,344563
-b5,9,Tocilizumab,mechanistic-only,yes,,344219,344563
-b5,10,Dexamethasone (bridging only),human-other-disease,yes,,344219,344563
-b5,11,Acetazolamide,human-other-disease,yes,,344219,344563
-b5,12,Bevacizumab (acute rescue only - retired 2026-12-13 as a leak add-on),human-other-disease,yes,,344219,344563
-b5,13,Famotidine,cells (direction reversed),yes,,344219,344563
-b5,14,SAR247799 (G-protein-biased S1P1 agonist),"human-other-disease (phase 2, endothelial function)",yes,,344219,344563
-b7,1,"ferric derisomaltose (iron isomaltoside), IV",,yes,,344219,344563
-b7,2,ferumoxytol (IV),,yes,,344219,344563
-b7,3,cholecalciferol (vitamin D3),,yes,,344219,344563
-b7,4,vitamin B12 (cyanocobalamin / hydroxocobalamin),,yes,,344219,344563
-b7,5,desloratadine (loratadine same claim),,yes,,344219,344563
-b7,6,"ferric carboxymaltose, IV",,yes,,344219,344563
-b7,7,folate / folic acid,,yes,,344219,344563
-b7,8,"ascorbic acid (vitamin C), ordinary oral doses",,yes,,344219,344563
-b7,9,"omega-3 fatty acids (EPA and DHA; fish oil, icosapent ethyl)",,yes,,344219,344563
-b7,10,turkey tail / Coriolus versicolor / PSK,,yes,,344219,344563
-b7,11,American ginseng (Panax quinquefolius),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,12,black seed oil / Nigella sativa / thymoquinone,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,13,dapagliflozin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,14,"evolocumab, alirocumab",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,15,fenofibrate,,yes,,344219,344563
-b7,16,ginger (Zingiber officinale),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,17,magnesium,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,18,dietary fibre and prebiotics,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,19,melatonin,,yes,,344219,344563
-b7,20,"protein and amino-acid supplements, including leucine/HMB and glutamine",,yes,,344219,344563
-b7,21,alternate-day (single morning) oral iron dosing,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,22,dexamethasone,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,23,alpha-lipoic acid,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,24,"ferrous bisglycinate (amino-acid chelate, oral)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,25,ferrous sulfate / fumarate / gluconate (oral ferrous salts),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,26,calcium,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,27,cannabidiol and medical cannabis,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,28,copper,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,29,probiotics,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,30,creatine monohydrate,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,31,ketotifen,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,32,modified citrus pectin (PectaSol),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,33,Panax ginseng (Asian / red),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,34,ferric citrate (oral),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,35,itraconazole,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,36,vitamin E (alpha-tocopherol),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,37,"boswellia serrata (frankincense, AKBA)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,38,"epoetin alfa (class representative; darbepoetin, methoxy PEG-epoetin beta)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,39,astragalus (Astragalus membranaceus),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,40,AHCC (active hexose correlated compound),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,41,lion's mane (Hericium erinaceus),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,42,low-dose naltrexone (LDN),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,43,milk thistle / silymarin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,44,methazolamide,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,45,reishi / Ganoderma lucidum,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,46,sucrosomial iron (oral),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,47,cat's claw (Uncaria tomentosa),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,48,mistletoe / Viscum album,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,49,coenzyme Q10 (ubiquinone),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,50,dichloroacetate (DCA),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,51,nobiletin / tangeretin (polymethoxyflavones),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,52,sulforaphane / broccoli sprout extract,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,53,vitamin K2 (menaquinone / menatetrenone),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,54,zinc,,yes,,344219,344563
-b7,55,berberine,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,56,bromelain,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,57,calcitriol and 1a-hydroxylated vitamin D analogues,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,58,"testosterone replacement (any route); also aromatase inhibitors, anti-androgens",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,59,high-dose intravenous pharmacological ascorbate,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,60,graviola / soursop / Annona muricata,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,61,apigenin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,62,Essiac / Flor-Essence and similar proprietary blends,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,63,grape seed extract / Pycnogenol (proanthocyanidins),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,64,selenium (L-selenomethionine),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,65,green tea extract / EGCG,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,66,ashwagandha (Withania somnifera),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,67,"garlic supplements (concentrated extract, allicin)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,68,Ginkgo biloba extract,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,69,Hypericum perforatum extract,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,70,"iodine (supplemental, at supraphysiological doses)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,71,ivermectin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,72,pterostilbene,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,73,chaga (Inonotus obliquus),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,74,"daprodustat (class representative for roxadustat, vadadustat, molidustat)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,75,N-acetylcysteine,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,76,resveratrol,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,77,artemisinin and artesunate,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,78,"curcumin, plain (unformulated turmeric extract)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,79,fenbendazole (and the veterinary-antiparasitic protocols),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,80,"vitamin A, retinoids and beta-carotene",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,81,ibuprofen; diclofenac,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,82,quercetin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,83,"NAD precursors (NR, NMN)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,84,methylene blue,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,85,imatinib mesylate,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,86,dorzolamide (brinzolamide same claim),,yes,,344219,344563
-b7,87,cabozantinib,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,88,vorinostat,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,89,ruxolitinib,,yes,,344219,344563
-b7,90,structured exercise (aerobic and resistance),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,91,UGT2B17 and CYP2C19 genotyping,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
-b7,92,"iron panel and MCV on belzutifan, plus a data request to Merck",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344563
+b1,1,Belzutifan,human-VHL,yes,,344219,344569
+b1,2,Vorinostat (germline missense only),human-VHL,yes,,344219,344569
+b1,3,Faricimab (intravitreal anti-VEGF-A / anti-Ang-2),human-other-disease,yes,,344219,344569
+b1,4,Belzutifan + lenvatinib,human-other-disease,yes,,344219,344569
+b1,5,Pazopanib,human-VHL,yes,,344219,344569
+b1,6,Belzutifan + pembrolizumab,human-other-disease,yes,,344219,344569
+b1,7,Everolimus (pNET),human-other-disease,yes,,344219,344569
+b1,8,Vandetanib,human-other-disease,yes,,344219,344569
+b1,9,Bortezomib or carfilzomib (rescuable VHL missense only),human-other-disease (negative),yes,,344219,344569
+b1,10,Metformin,cells,yes,,344219,344569
+b2,1,Belzutifan (backbone),human-VHL,yes,,344219,344569
+b2,2,Vorinostat (missense only),human-VHL,yes,,344219,344569
+b2,3,Belzutifan + vorinostat (missense only),mechanistic-only,yes,,344219,344569
+b2,4,Belzutifan + lenvatinib,human-other-disease,yes,,344219,344569
+b3,1,Propranolol +/- belzutifan,human-VHL,yes,,344219,344569
+b3,2,Belzutifan + vorinostat,human-VHL (CNS hemangioblastoma tissue),yes,,344219,344569
+b3,3,Belzutifan + lenvatinib,human-other-disease,yes,,344219,344569
+b3,4,Atorvastatin,"human-other-disease (safety), mechanistic-only for HB - possible contraindication unresolved",yes,,344219,344569
+b3,5,Belzutifan + verteporfin,mechanistic-only,yes,,344219,344569
+b4,1,Vorinostat (germline missense only),human-VHL (target engagement only),yes,,344219,344569
+b4,2,Dexamethasone challenge (diagnostic probe),human-other-disease,yes,,344219,344569
+b4,3,Belzutifan + vorinostat (missense only),mechanistic-only,yes,,344219,344569
+b4,4,"Boswellia serrata (GRAS), gated on the CYP2C19/UGT2B17 interaction assay - acute-kidney-injury flag attached",human-other-disease (radiation brain oedema),yes,,344219,344569
+b4,5,Tocilizumab (CRP-high stratum),mechanistic-only,yes,,344219,344569
+b4,6,Dexamethasone (chronic),human-other-disease,yes,,344219,344569
+b4,7,Everolimus +/- hydroxychloroquine,human-other-disease (vascular tumour),yes,,344219,344569
+b4,8,Ruxolitinib,human-VHL cells,yes,,344219,344569
+b4,9,JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit),"cells/animal (ccRCC CRISPR screen), our own HB nuclei (circuit present)",yes,,344219,344569
+b4,10,LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use,our own HB nuclei and bulk tissue (expression only) - never studied in HB,yes,,344219,344569
+b4,11,Pirfenidone,animal (mechanism),yes,,344219,344569
+b5,1,Belzutifan (cyst-inclusive scoring),human-VHL,yes,,344219,344569
+b5,2,Cilostazol,animal,yes,,344219,344569
+b5,3,Propranolol,human-VHL,yes,,344219,344569
+b5,4,RZ402 (oral plasma kallikrein inhibitor) - GATED: metabolic route not public,"human-other-disease (diabetic macular oedema, phase 2 complete)",yes,,344219,344569
+b5,5,"Azeliragon (RAGE inhibitor) - no paper yet, registrations only","human-other-disease (phase 2 in high-grade glioma, not yet recruiting)",yes,,344219,344569
+b5,6,"Boswellia serrata (GRAS), gated on the CYP2C19/UGT2B17 interaction assay - acute-kidney-injury flag attached",human-other-disease,yes,,344219,344569
+b5,7,Celecoxib (COX-2 selective),animal,yes,,344219,344569
+b5,8,Vorinostat,human-VHL (fluid result unknown),yes,,344219,344569
+b5,9,Melatonin (dietary),animal,yes,,344219,344569
+b5,10,Tocilizumab,mechanistic-only,yes,,344219,344569
+b5,11,Dexamethasone (bridging only),human-other-disease,yes,,344219,344569
+b5,12,Acetazolamide,human-other-disease,yes,,344219,344569
+b5,13,Bevacizumab (acute rescue only - retired 2026-12-13 as a leak add-on),human-other-disease,yes,,344219,344569
+b5,14,Famotidine,cells (direction reversed),yes,,344219,344569
+b5,15,SAR247799 (G-protein-biased S1P1 agonist),"human-other-disease (phase 2, endothelial function)",yes,,344219,344569
+b7,1,"ferric derisomaltose (iron isomaltoside), IV",,yes,,344219,344569
+b7,2,ferumoxytol (IV),,yes,,344219,344569
+b7,3,cholecalciferol (vitamin D3),,yes,,344219,344569
+b7,4,vitamin B12 (cyanocobalamin / hydroxocobalamin),,yes,,344219,344569
+b7,5,desloratadine (loratadine same claim),,yes,,344219,344569
+b7,6,"ferric carboxymaltose, IV",,yes,,344219,344569
+b7,7,folate / folic acid,,yes,,344219,344569
+b7,8,"ascorbic acid (vitamin C), ordinary oral doses",,yes,,344219,344569
+b7,9,"omega-3 fatty acids (EPA and DHA; fish oil, icosapent ethyl)",,yes,,344219,344569
+b7,10,turkey tail / Coriolus versicolor / PSK,,yes,,344219,344569
+b7,11,American ginseng (Panax quinquefolius),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,12,black seed oil / Nigella sativa / thymoquinone,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,13,dapagliflozin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,14,"evolocumab, alirocumab",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,15,fenofibrate,,yes,,344219,344569
+b7,16,ginger (Zingiber officinale),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,17,magnesium,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,18,dietary fibre and prebiotics,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,19,melatonin,,yes,,344219,344569
+b7,20,"protein and amino-acid supplements, including leucine/HMB and glutamine",,yes,,344219,344569
+b7,21,alternate-day (single morning) oral iron dosing,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,22,dexamethasone,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,23,alpha-lipoic acid,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,24,"ferrous bisglycinate (amino-acid chelate, oral)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,25,ferrous sulfate / fumarate / gluconate (oral ferrous salts),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,26,calcium,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,27,cannabidiol and medical cannabis,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,28,copper,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,29,probiotics,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,30,creatine monohydrate,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,31,ketotifen,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,32,modified citrus pectin (PectaSol),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,33,Panax ginseng (Asian / red),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,34,ferric citrate (oral),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,35,itraconazole,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,36,vitamin E (alpha-tocopherol),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,37,"boswellia serrata (frankincense, AKBA)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,38,"epoetin alfa (class representative; darbepoetin, methoxy PEG-epoetin beta)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,39,astragalus (Astragalus membranaceus),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,40,AHCC (active hexose correlated compound),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,41,lion's mane (Hericium erinaceus),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,42,low-dose naltrexone (LDN),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,43,milk thistle / silymarin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,44,methazolamide,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,45,reishi / Ganoderma lucidum,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,46,sucrosomial iron (oral),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,47,cat's claw (Uncaria tomentosa),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,48,mistletoe / Viscum album,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,49,coenzyme Q10 (ubiquinone),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,50,dichloroacetate (DCA),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,51,nobiletin / tangeretin (polymethoxyflavones),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,52,sulforaphane / broccoli sprout extract,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,53,vitamin K2 (menaquinone / menatetrenone),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,54,zinc,,yes,,344219,344569
+b7,55,berberine,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,56,bromelain,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,57,calcitriol and 1a-hydroxylated vitamin D analogues,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,58,"testosterone replacement (any route); also aromatase inhibitors, anti-androgens",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,59,high-dose intravenous pharmacological ascorbate,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,60,graviola / soursop / Annona muricata,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,61,apigenin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,62,Essiac / Flor-Essence and similar proprietary blends,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,63,grape seed extract / Pycnogenol (proanthocyanidins),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,64,selenium (L-selenomethionine),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,65,green tea extract / EGCG,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,66,ashwagandha (Withania somnifera),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,67,"garlic supplements (concentrated extract, allicin)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,68,Ginkgo biloba extract,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,69,Hypericum perforatum extract,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,70,"iodine (supplemental, at supraphysiological doses)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,71,ivermectin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,72,pterostilbene,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,73,chaga (Inonotus obliquus),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,74,"daprodustat (class representative for roxadustat, vadadustat, molidustat)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,75,N-acetylcysteine,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,76,resveratrol,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,77,artemisinin and artesunate,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,78,"curcumin, plain (unformulated turmeric extract)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,79,fenbendazole (and the veterinary-antiparasitic protocols),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,80,"vitamin A, retinoids and beta-carotene",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,81,ibuprofen; diclofenac,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,82,quercetin,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,83,"NAD precursors (NR, NMN)",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,84,methylene blue,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,85,imatinib mesylate,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,86,dorzolamide (brinzolamide same claim),,yes,,344219,344569
+b7,87,cabozantinib,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,88,vorinostat,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,89,ruxolitinib,,yes,,344219,344569
+b7,90,structured exercise (aerobic and resistance),,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,91,UGT2B17 and CYP2C19 genotyping,,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569
+b7,92,"iron panel and MCV on belzutifan, plus a data request to Merck",,no,NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety.,344219,344569

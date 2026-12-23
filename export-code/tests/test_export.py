@@ -287,4 +287,17 @@ assert "this run withdrew 1 of them" in o24["WITHHELD.md"]
 rows24c = [dict(rows24[0]), dict(rows[1], why="Our own nuclei put MET at 54 per cent.")]
 b24, w24, *_ = ex.classify(cfg24, snap, ranks, rows24c, [], withhold)
 assert any(x["kind"] == "tissue_unsourced" and x["rank"] == 2 for x in w24)
-print("ALL 24 TESTS PASSED")
+# 25 THE GATE'S VOCABULARY IS PART OF THE GATE. The form this project actually writes its derivations in must
+# pass; two correctly repaired records were withheld on 2026-12-23 because none of the gate's phrases matched
+# "the share of nuclei in which the gene is detected". And the depth words alone must still NOT satisfy the
+# derivation half, or a sentence that states only its depth would satisfy the whole rule by itself.
+house = ("SOURCE, DERIVED IN WORDS AND AT BOTH DEPTHS: from the public deposited hemangioblastoma single-nucleus "
+         "data GSE214906, the chr3-loss clone is the 143 tumour and pericyte-cluster nuclei whose chr3 dosage z "
+         "falls below -1.5, each percentage being the share of nuclei in which the gene is detected after both "
+         "sides were binomially thinned to 2,881 UMI, seed 0, and again to 4,937 UMI.")
+assert not ex.unsourced_tissue_claim(house)
+assert ex.unsourced_tissue_claim("Our own nuclei put CA12 at 46 per cent (GSE214906). Both sides were "
+                                 "binomially thinned to 2,881 UMI, seed 0.")
+assert ex.unsourced_tissue_claim("Our own nuclei put CA12 at 46 per cent, downsampled to 2,881 UMI (GSE214906).")
+
+print("ALL 25 TESTS PASSED")

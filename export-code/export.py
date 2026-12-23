@@ -140,7 +140,16 @@ DERIVATION = re.compile(
     r"(fraction|proportion|percentage|per cent) of (the )?\w*\s?nuclei|of \d[\d,]* nuclei|"
     r"pseudobulk|mean expression|median expression|normalised counts|normalized counts|counts per|"
     r"re-derived|depth-matched|matched depth|clone-resolved|compartment-resolved|"
-    r"wilcoxon|fisher|mann-whitney|t-test)\b", re.I)
+    # the thinning vocabulary this project actually writes. ADDED 2026-12-23 after the gate
+    # withheld two CORRECTLY repaired records: their derivation sentence said "the share of nuclei
+    # in which the gene is detected after both sides were binomially thinned", which none of the
+    # phrases above match. A GATE'S VOCABULARY IS PART OF THE GATE, and a rule that only accepts
+    # the words its author happened to think of fails in the direction that looks like rigour.
+    # NOT the depth words themselves (downsampled, thinned to): a sentence saying only what depth it
+    # was taken at would then satisfy both halves of the rule and the one-sentence requirement would
+    # collapse. Test 22 caught exactly that when this was first written too loosely.
+    r"share of (the )?\w*\s?nuclei|nuclei in which|dosage z|z falls below|"
+    r"wilcoxon|fisher|mann-whitney|t-test|mcnemar)\b", re.I)
 ANALYSIS_TABLE = re.compile(r"\b[\w.-]+\.(tsv|csv|h5ad|parquet|md)\b|\bTable S?\d+\b", re.I)
 # "no downsampling" is a valid depth statement: a raw per-nucleus detection rate honestly has no depth.
 DOWNSAMPLE_DEPTH = re.compile(r"\b\d[\d,]*[ -]?UMIs?\b|\bdownsampl\w*\s+(to\s+)?\d|\bno downsampling\b", re.I)

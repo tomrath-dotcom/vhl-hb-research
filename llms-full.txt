@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -58,12 +58,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Export run record 344483 at 2026-12-22T20:20:44.428321-05:00.
+Export run record 344509 at 2026-12-22T20:27:48.479986-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -79,7 +79,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 - [All claims, one per line (CSV)](boards/claims.csv)
 
 ## Findings
-- [Deep-dive findings, newest first](findings/deep-dives.md) (262 entries)
+- [Deep-dive findings, newest first](findings/deep-dives.md) (261 entries)
 - [Findings table (CSV)](findings/deep-dives.csv)
 
 ## Integrity
@@ -90,7 +90,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -569,11 +569,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 8 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative order only. Some records are withheld from this export, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from source snapshot record 344219 (2026-12-22T17:26:11.472288-05:00). 7 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -585,8 +585,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 | 4 | Bevacizumab | human-VHL (case-level) | yes |
 | 5 | Belzutifan + vorinostat (missense only) | mechanistic-only | yes |
 | 6 | Lanreotide / octreotide LAR | human-VHL | yes |
-| 7 | 177Lu-DOTATATE | human-VHL (target engagement) | yes |
-| 8 | Belzutifan + lenvatinib | human-other-disease | yes |
+| 7 | Belzutifan + lenvatinib | human-other-disease | yes |
 
 ## Belzutifan (backbone) (sequence 1, not a rank)
 
@@ -624,7 +623,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - Dosing was 400 mg orally daily for the 7 days before resection, and no volume change was detected within 4 days, on radiographic data for only 2 of the 7.
 - CLOTTING CLAUSE, AND IT TRAVELS WITH THIS AGENT ON EVERY BOARD: the ZOLINZA label carries GRADE 3-4 PULMONARY EMBOLISM AT ABOUT 5 PER CENT, about one patient in twenty, and the belzutifan backbone has already produced a serious treatment-related INTRACRANIAL HAEMORRHAGE (40228516) plus two grade 4 events that were a RETINAL VEIN OCCLUSION and an EMBOLISM (39284337). [40228516, 39284337]
 - In a disease whose characteristic catastrophic event is bleeding into a vascular CNS or retinal lesion, THROMBOSIS IS WHERE VORINOSTAT AND THE BACKBONE GENUINELY COMPOUND.
-- READ THESE AS ONE PATTERN, NOT THREE FOOTNOTES: with the only human VHL radioligand exposure on record having ended in fatal haemangioblastoma haemorrhage (35319492), this board now carries THREE INDEPENDENT HAEMORRHAGE-OR-THROMBOSIS SIGNALS POINTING THE SAME WAY. [35319492]
+- READ THESE AS ONE PATTERN, NOT THREE FOOTNOTES: with the only human VHL radioligand exposure on record having ended in fatal haemangioblastoma haemorrhage - a PUBLISHED SINGLE CASE REPORT (35319492) in which the PRRT treated a pancreatic neuroendocrine tumour, the hemangioblastoma was never the target, and THE AUTHORS DREW NO CAUSAL LINK, concluding the opposite, that PRRT looks safe short-term on dialysis - this board now carries THREE INDEPENDENT HAEMORRHAGE-OR-THROMBOSIS SIGNALS POINTING THE SAME WAY. [35319492]
 - Every one is a single case or a single rate, NONE IS A POOLED ESTIMATE AND NONE IS DECISIVE BY ITSELF, but in a disease whose catastrophic event is bleeding into a vascular CNS or retinal lesion the convergence is a reason to look rather than three unrelated asides, and it matters more than any haematology rate on this row.
 - THE GOVERNING LIMIT: every vorinostat toxicity figure is CONTINUOUS 400 mg DAILY IN LYMPHOMA (label Table 1, N=86 across two CTCL trials), while the only human exposure in THIS disease was 400 mg for SEVEN DAYS.
 
@@ -714,7 +713,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - THE ACTIONABLE CORE, AND IT APPLIES TO THE BACKBONE ALONE: UGT2B17 poor metabolisers run 2.5-fold higher steady-state belzutifan AUC, and dual UGT2B17 plus CYP2C19 poor metabolisers 3.2-fold (WELIREG label 12.5) - and that genotype is COMMON, about 15 per cent of White and up to 77 per cent of some Asian populations.
 - THE EXPOSURE INTERACTION DOES NOT FOLLOW: vorinostat's Km of 300 micromolar sits about 250-fold above its clinical Cmax of 1.2 micromolar, so it cannot compete for belzutifan's glucuronidation, and neither drug inhibits the other's routes.
 - What the shared enzyme predicts is a SHARED GENOTYPE LIABILITY, not a monitoring problem.
-- AGAINST THE PAIR: in 26 Asian patients the null genotype trended to more serious adverse events, 31 against 0 per cent (21849928); and THE AXIS THAT ACTUALLY COMPOUNDS IS THROMBOSIS, NOT ANAEMIA, AND IT IS ONE PATTERN RATHER THAN THREE FOOTNOTES - counting the only human VHL radioligand exposure on record, which ended in fatal haemangioblastoma haemorrhage (35319492), this board now carries THREE INDEPENDENT HAEMORRHAGE-OR-THROMBOSIS SIGNALS POINTING THE SAME WAY, every one a single case or a single rate, NONE POOLED AND NONE DECISIVE BY ITSELF, but converging in a disease whose catastrophic event is bleeding into a vascular CNS or retinal lesion: the ZOLINZA label carries GRADE 3-4 PULMONARY EMBOLISM AT ABOUT 5 PER CENT, roughly one patient in twenty, while the backbone has already produced a SERIOUS TREATMENT-RELATED INTRACRANIAL HAEMORRHAGE (40228516) and two grade 4 events that were a RETINAL VEIN OCCLUSION and an EMBOLISM (39284337) - clotting and bleeding in a disease of vascular CNS and retinal lesions is where these two genuinely stack, and no haematology number on this row matters as much. [21849928, 35319492, 40228516, 39284337]
+- AGAINST THE PAIR: in 26 Asian patients the null genotype trended to more serious adverse events, 31 against 0 per cent (21849928); and THE AXIS THAT ACTUALLY COMPOUNDS IS THROMBOSIS, NOT ANAEMIA, AND IT IS ONE PATTERN RATHER THAN THREE FOOTNOTES - counting the only human VHL radioligand exposure on record, which ended in fatal haemangioblastoma haemorrhage - a PUBLISHED SINGLE CASE REPORT (35319492) in which the PRRT treated a pancreatic neuroendocrine tumour, the hemangioblastoma was never the target, and THE AUTHORS DREW NO CAUSAL LINK, concluding the opposite, that PRRT looks safe short-term on dialysis - this board now carries THREE INDEPENDENT HAEMORRHAGE-OR-THROMBOSIS SIGNALS POINTING THE SAME WAY, every one a single case or a single rate, NONE POOLED AND NONE DECISIVE BY ITSELF, but converging in a disease whose catastrophic event is bleeding into a vascular CNS or retinal lesion: the ZOLINZA label carries GRADE 3-4 PULMONARY EMBOLISM AT ABOUT 5 PER CENT, roughly one patient in twenty, while the backbone has already produced a SERIOUS TREATMENT-RELATED INTRACRANIAL HAEMORRHAGE (40228516) and two grade 4 events that were a RETINAL VEIN OCCLUSION and an EMBOLISM (39284337) - clotting and bleeding in a disease of vascular CNS and retinal lesions is where these two genuinely stack, and no haematology number on this row matters as much. [21849928, 35319492, 40228516, 39284337]
 - ON THE HAEMATOLOGY, AFTER I WRONGLY CALLED IT UNSOURCED: ZOLINZA label Table 1, 400 mg once daily, N=86 across two CTCL trials - thrombocytopenia 22 of 86, 25.6 per cent, grade 3-4 5.8 per cent; anaemia 12 of 86, 14.0 per cent.
 - WHETHER THESE ARE CLINICAL EVENTS OR LABORATORY ABNORMALITIES CANNOT BE READ OFF THIS TABLE AND NEITHER WE NOR ANYONE ELSE MAY ASSERT IT: the table's own title conjoins the two, "Clinical or Laboratory Adverse Reactions Occurring in CTCL Patients (Incidence >=10% of patients)", arm ZOLINZA 400 mg once daily, N=86.
 - A table that does not separate them cannot tell you which a given row is.
@@ -752,41 +751,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - If the receptor is endothelial, judge this row as a vascular agent on a leak or perfusion endpoint, not on tumour volume.
 - A second receptor antibody clone remains worth running, but it no longer decides the row.
 
-## 177Lu-DOTATATE (sequence 7, not a rank)
-
-- Evidence label: human-VHL (target engagement, compartment now resolved)
-- Form: IV radioligand
-- Cited ids for this row: 28094316, 38824656, 35319492
-- Row last changed: 2026-12-22T09:27:14.387684-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- RE-SOURCED AND RE-FRAMED 2026-12-21.
-- The row's old premise, "receptor compartment unknown", is answered, and the answer runs in this row's favour.
-- PMID 38824656 (Cancer 2024, Utrecht, 43 samples from 26 patients) finds SSTR2A expressed in 40 of 43 hemangioblastomas, skewed toward strong, and COLOCALISED WITH ENDOTHELIAL MARKERS AND NOT WITH STROMAL CELLS. [38824656]
-- That paper was cited on neither this row nor the lanreotide row and is the most relevant paper to both.
-- Our own nuclei settle the compartment independently: SSTR1, 2, 3, 4 and 5 at 0, 2, 0, 0 and 0 percent of the chr3-loss tumour clone at 155 nuclei, a powered negative for the tumour cell.
-- So the receptor is on the vessel.
-- The old sentence said vessel-only expression would make a positive scan worthless; FOR A RADIOLIGAND THAT IS BACKWARDS, because Lu-177 beta particles carry about 2 mm, so endothelial binding irradiates the stromal compartment by crossfire.
-- That is physics, not a measured result in hemangioblastoma, and the same fact is close to fatal for octreotide and lanreotide, which act on the cell that bears the receptor.
-- AGAINST: Ga-68 DOTATATE is about 1,500-fold SSTR2-selective, so this stands or falls on SSTR2 alone and no marketed analogue touches SSTR4; NO PRRT HAS EVER BEEN GIVEN TO A HEMANGIOBLASTOMA AS THE TARGET, in a trial or a case report, BUT ONE VHL PATIENT DID RECEIVE PRRT AND THE OUTCOME IS THE DATUM (35319492, verified live 2026-12-21): four reduced-dose cycles for a progressive pNET on haemodialysis, death nine months after the last cycle from acute haemorrhage into a hemangioblastoma, NOT attributed to PRRT by its authors, whose own conclusion is that PRRT is a safe short-term option on dialysis - an n=1 temporal association in a disease where spontaneous hemangioblastoma haemorrhage is a known natural-history event, and it comes from the SAME UTRECHT GROUP as 38824656, the paper that establishes the endothelial compartment this row rests on; the only HB-relevant SSTR trial, NCT04081701, is imaging only; and no validated SUV or tumour-to-background threshold separates receptor uptake from perfusion in a hypervascular lesion. [35319492, 38824656, NCT04081701]
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- SAFETY GATE, ESTABLISHED 2026-12-21: the only VHL patient on record to receive PRRT (35319492) died NINE MONTHS after the last cycle of ACUTE HAEMORRHAGE INTO A HEMANGIOBLASTOMA. [35319492]
-- That patient had four reduced-dose cycles for a progressive pancreatic neuroendocrine tumour while on haemodialysis, so the hemangioblastoma was never the target, and that patient's own authors did NOT attribute the death to PRRT - their stated conclusion is that PRRT looks safe short-term on dialysis.
-- So this row earlier line, that no PRRT has ever been given to a hemangioblastoma, is literally intact but now MISLEADING and must never be quoted alone.
-- The mechanism that makes it more than coincidence is OUR inference and is not measured: SSTR2A in HB is ENDOTHELIAL, not stromal (38824656, 40 of 43 HBs), so a beta emitter concentrates on the vessel wall of a lesion whose characteristic catastrophic event is haemorrhage. [38824656]
-- Re-derived, SSTR1 and SSTR5 carry ZERO transcripts in all 2,330 nuclei of the lane and SSTR2 is the only subtype with signal, at 133 transcripts across 82 nuclei: 2.8 per cent of the chr3-loss clone at both 2,881 and 4,937 UMI, 0.6 and 0.9 per cent of ENDOTHELIUM, 0.0 of myeloid, 8.1 and 11.6 of PERICYTES, with no derivation for SSTR3 or SSTR4 (orphan_genes_compartment_resolved.csv and board_gene_derivation_audit.csv, GSE214906 rebuild 2026-12-22, seed 0, 143 chr3-loss nuclei thinned to each depth; the superseded subtype-by-subtype set from the earlier 155-nucleus build was carried here until 2026-12-22 and must not return in any form, rounded or paraphrased).
-- THIS CANNOT BE CITED AS SUPPORT FOR AN ENDOTHELIAL RECEPTOR - the transcript is LOWEST in endothelium and highest in mural cells - and because that is transcript against protein immunohistochemistry it is also no contradiction of 38824656, which stands on its own stain. [38824656]
-- The vessel-wall concentration argument therefore rests on 38824656 ALONE and not on our data, so a radioligand survives that only by about 2 mm beta crossfire into stroma, which is inference from particle range and has NOT been measured in HB. [38824656]
-- The test is SSTR2 by compartment on our own HB endothelial nuclei, which would close the question for this row and for lanreotide, plus a dosimetry estimate for an endothelium-bound source; the claim that no dosimetry for any radioligand in a hemangioblastoma has ever been reported is NOT verified by this thread.
-- A stain would settle the antibody-clone question: 41762700 scored tumour-cell membrane only, and 28094316 used polyclonal PA3-109, not the standard UMB-1 clone. [41762700, 28094316]
-- PART OF A PATTERN: this case is not isolated on this board.
-- With the ZOLINZA label's grade 3-4 pulmonary embolism at about one patient in twenty and the belzutifan backbone's own serious treatment-related intracranial haemorrhage plus two grade 4 events, a retinal vein occlusion and an embolism, THIS BOARD NOW CARRIES THREE INDEPENDENT HAEMORRHAGE-OR-THROMBOSIS SIGNALS POINTING THE SAME WAY.
-- Every one is a single case or a single rate, NONE IS POOLED AND NONE IS DECISIVE BY ITSELF, but read them together rather than as three unrelated asides.
-
-## Belzutifan + lenvatinib (sequence 8, not a rank)
+## Belzutifan + lenvatinib (sequence 7, not a rank)
 
 - Evidence label: human-other
 - Form: oral
@@ -821,7 +786,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -1201,7 +1166,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
@@ -1607,7 +1572,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -2115,7 +2080,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
@@ -2506,11 +2471,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-262 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 34 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 21 held back for revision, 3 whose source record could not be parsed.
+261 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 34 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 22 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -3640,17 +3605,6 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence preserves the board's relative orde
 - The tumours carried a median of only 45 high-quality coding mutations, and one patient's VHL-derived peptide contained a frameshift.
 - Two limits: nothing establishes that any VHL-derived neoantigen is shared across patients, and germline VHL loss is present in every cell, so only the somatic second-hit configuration plus a frameshift-derived novel peptide is tumour-restricted.
 - The gap underneath it is that there is effectively no PD-L1, TIL or immune single-cell characterisation of HB in the literature and no reported checkpoint-inhibitor outcome in any VHL patient.
-
-## 2026-12-19 - No radioligand therapy has ever been given to a hemangioblastoma, and the SSTR target may be endothelial
-
-- Finding id: sid-no-prrt-ever-given-to-an-hb | verdict: Caveat | line: Theranostic targets in hemangioblastoma | record: 320592 (2026-12-19T14:59:14.278-05:00)
-
-- The expression-to-PET-to-treat loop that worked for Sid Sijbrandij's osteosarcoma closes in HB only up to the PET step.
-- SSTR has the most HB imaging data, about 16 patients across 10 reports plus two VHL series, but the tissue evidence is conflicting and points away from the tumour cell: SSTR2A colocalises with endothelium rather than stromal cells in 43 samples from 26 VHL patients, and a 112-case series found no SSTR2A expression at all.
-- No PRRT has ever been given to an HB.
-- The only VHL patient on record to receive PRRT, for a pancreatic NET, died nine months later of acute haemorrhage into a hemangioblastoma, with no HB dosimetry reported.
-- There are no data anywhere on peritumoral oedema, cyst expansion, cord dose or haemorrhage after radioligand therapy in HB.
-- In RCC, PSMA PET avidity did not translate into dose: 0.2 to 0.5 Gy after 6.9 GBq.
 
 ## 2026-12-19 - CAIX protein is present in essentially every HB, even though the tumour-cell transcript is CA12
 
@@ -6463,10 +6417,19 @@ sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's histo
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 9 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344483)
 
+## 2026-12-22 | B2 | Vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344509)
+
+## 2026-12-22 | B2 | Belzutifan + vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344509)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344509)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # Not in this export
 
@@ -6475,19 +6438,19 @@ Some records exist in the source but are not exported: they reference a person, 
 | Board | Entries not exported |
 |---|---|
 | B1 | 5 |
-| B2 | 4 |
+| B2 | 5 |
 | B3 | 5 |
 | B4 | 5 |
 | B5 | 2 |
 | B7 | 0 |
 
-Of these board entries, 6 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 6 are held back for revision; 0 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
+Of these board entries, 6 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 6 are held back for revision; 1 had been read and cleared for publication and has re-locked because the record's text was edited after that reading; the rest reference a person.
 
-A clearance is recorded against the exact text a person read, so editing a record withdraws it and the record is withheld again until someone reads the new text. That is why a board's count here can rise and fall between runs with nothing else having changed, and it is deliberate: a record is never published on a reading of an earlier version of itself. This run re-locked 0 board entries and 0 findings this way.
+A clearance is recorded against the exact text a person read, so editing a record withdraws it and the record is withheld again until someone reads the new text. That is why a board's count here can rise and fall between runs with nothing else having changed, and it is deliberate: a record is never published on a reading of an earlier version of itself. This run re-locked 1 board entry and 0 findings this way.
 
 The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei without naming a public accession, how the figure was derived and the depth it was derived at, it is withheld; that rule cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one such record and clear it, again against the exact text they read and withdrawn by any later edit. 0 entries are withheld here because such a reading has been withdrawn that way, and this run withdrew 0 of them. No release of either kind is ever granted by a pattern, and neither rule is relaxed for any record that has not been read.
 
-Findings not exported: 94 (superseded by a later correction 10, withheld at review 19, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 34, held back for revision 21, unparseable 3).
+Findings not exported: 95 (superseded by a later correction 10, withheld at review 19, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 34, held back for revision 22, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|

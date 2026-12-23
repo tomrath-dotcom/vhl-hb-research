@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344483 at 2026-12-22T20:20:44.428321-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344509 at 2026-12-22T20:27:48.479986-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-262 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 34 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 21 held back for revision, 3 whose source record could not be parsed.
+261 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 10 superseded by a later correction, 19 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 34 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 22 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
@@ -1132,17 +1132,6 @@
 - The tumours carried a median of only 45 high-quality coding mutations, and one patient's VHL-derived peptide contained a frameshift.
 - Two limits: nothing establishes that any VHL-derived neoantigen is shared across patients, and germline VHL loss is present in every cell, so only the somatic second-hit configuration plus a frameshift-derived novel peptide is tumour-restricted.
 - The gap underneath it is that there is effectively no PD-L1, TIL or immune single-cell characterisation of HB in the literature and no reported checkpoint-inhibitor outcome in any VHL patient.
-
-## 2026-12-19 - No radioligand therapy has ever been given to a hemangioblastoma, and the SSTR target may be endothelial
-
-- Finding id: sid-no-prrt-ever-given-to-an-hb | verdict: Caveat | line: Theranostic targets in hemangioblastoma | record: 320592 (2026-12-19T14:59:14.278-05:00)
-
-- The expression-to-PET-to-treat loop that worked for Sid Sijbrandij's osteosarcoma closes in HB only up to the PET step.
-- SSTR has the most HB imaging data, about 16 patients across 10 reports plus two VHL series, but the tissue evidence is conflicting and points away from the tumour cell: SSTR2A colocalises with endothelium rather than stromal cells in 43 samples from 26 VHL patients, and a 112-case series found no SSTR2A expression at all.
-- No PRRT has ever been given to an HB.
-- The only VHL patient on record to receive PRRT, for a pancreatic NET, died nine months later of acute haemorrhage into a hemangioblastoma, with no HB dosimetry reported.
-- There are no data anywhere on peritumoral oedema, cyst expansion, cord dose or haemorrhage after radioligand therapy in HB.
-- In RCC, PSMA PET avidity did not translate into dose: 0.2 to 0.5 Gy after 6.9 GBq.
 
 ## 2026-12-19 - CAIX protein is present in essentially every HB, even though the tumour-cell transcript is CA12
 

@@ -1198,3 +1198,12 @@ sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's histo
 
 ## 2026-12-22 | B4 | Pirfenidone
 sequence 9 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344483)
+
+## 2026-12-22 | B2 | Vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344509)
+
+## 2026-12-22 | B2 | Belzutifan + vorinostat (missense only)
+row text changed. Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344509)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344509)

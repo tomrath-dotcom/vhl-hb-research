@@ -239,6 +239,10 @@
     {
       "ops_id": 342049,
       "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+    },
+    {
+      "why": "cites the single published PRRT case (35319492) as a haemorrhage observation without naming it a case report or carrying the authors' own non-attribution; the clearance for that patient rests on the authors describing him themselves, so a record using it must carry what they concluded. Repair drafted by the findings thread.",
+      "ops_id": 320592
     }
   ],
   "release_tissue": [

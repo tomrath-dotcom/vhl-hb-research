@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. export run: record 344531 at 2026-12-22T20:40:30.123749-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. export run: record 344537 at 2026-12-22T20:46:17.120186-05:00 | source snapshot: record 344219 at 2026-12-22T17:26:11.472288-05:00 -->
 
 # Not in this export
 
@@ -19,7 +19,7 @@ A clearance is recorded against the exact text a person read, so editing a recor
 
 The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei without naming a public accession, how the figure was derived and the depth it was derived at, it is withheld; that rule cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one such record and clear it, again against the exact text they read and withdrawn by any later edit. 0 entries are withheld here because such a reading has been withdrawn that way, and this run withdrew 0 of them. No release of either kind is ever granted by a pattern, and neither rule is relaxed for any record that has not been read.
 
-Findings not exported: 103 (superseded by a later correction 10, withheld at review 19, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 43, held back for revision 21, unparseable 3).
+Findings not exported: 91 (superseded by a later correction 10, withheld at review 47, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 4, held back for revision 20, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|
@@ -27,5 +27,6 @@ Findings not exported: 103 (superseded by a later correction 10, withheld at rev
 | confidential third-party material | 1 |
 | data about an individual | 2 |
 | general on its own, but could identify an individual when read together with other findings | 5 |
+| other reason | 28 |
 
 One board in the source is not included in this repository at all.

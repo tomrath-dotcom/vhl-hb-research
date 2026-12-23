@@ -92,11 +92,6 @@
       "board": "b4",
       "k": "acetazolamide",
       "why": "cites lymph_senesc_pct.tsv, a table this project does not hold, so the figure beside it cannot be checked; held until the table is in hand or the row states its derivation without naming it (found 2026-12-23 after fixing a blind spot in the figure check)"
-    },
-    {
-      "board": "b1",
-      "k": "omega-3 pufa",
-      "why": "cold read 2026-12-23: the repaired row publishes BOTH figures at once - the superseded AIFM2 13.2 per cent against 0.9 in one field and the re-derived 4.9 and 8.4 against 0.4 and 0.2 in the other. The repair reached one field only."
     }
   ],
   "unpinned_tables": [

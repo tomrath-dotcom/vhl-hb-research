@@ -1918,3 +1918,15 @@ sequence 9 -> 10 (sequence, not rank). Earlier text is in this repository's hist
 
 ## 2026-12-22 | B3 | Belzutifan + fingolimod
 sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:41:29.49151-05:00)
+
+## 2026-12-22 | B1 | Vandetanib
+sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:44:41.273241-05:00)
+
+## 2026-12-22 | B1 | Bortezomib or carfilzomib (rescuable VHL missense only)
+sequence 11 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:44:41.273241-05:00)
+
+## 2026-12-22 | B1 | Metformin
+sequence 12 -> 13 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:44:41.273241-05:00)
+
+## 2026-12-22 | B1 | 177Lu-DOTATATE
+sequence 13 -> 14 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:44:41.273241-05:00)

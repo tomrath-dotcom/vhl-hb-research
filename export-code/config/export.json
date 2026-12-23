@@ -107,8 +107,8 @@
     {
       "board": "b2",
       "k": "177lu-dotatate",
-      "sha256": "99d7073a1a69b643aeec1ce68028e89e1df87c6572104f1621d9fe162547d385",
-      "why": "read in full 2026-12-23: the hits are a PUBLISHED CASE REPORT's single patient, described in its authors' own terms with no detail beyond the clinical course, and the sentence exists to correct an attribution the authors did not make"
+      "sha256": "b2395880d6e517d8a5e3873d2cae0a452eadf978b3bd28f3feb519b20ee8d39f",
+      "why": "read in full again 2026-12-23 after the case report was named inline: the hits are a PUBLISHED SINGLE CASE REPORT (35319492) described in its authors own terms, now labelled as such in test, with no detail beyond the clinical course, and the sentence exists to correct an attribution those authors did not make"
     },
     {
       "board": "b1",

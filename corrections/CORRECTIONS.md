@@ -1207,3 +1207,6 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-22 | B2 | Belzutifan + lenvatinib
 sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344509)
+
+## 2026-12-22 | B2 | Belzutifan + lenvatinib
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (source snapshot 344219, export run 344513)

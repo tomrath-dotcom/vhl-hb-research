@@ -399,4 +399,21 @@ try:
     assert e31["repo_still_on_commit"] == "abc1234", e31                  # what a reader is still being served
 finally:
     ex.psql_json, ex.git, ex.ops_log = _o31, _g31, _l31
-print("ALL 31 TESTS PASSED")
+# 32 A DECLARED REDACTION APPLIES TO THE PUBLISHED CORRECTIONS LOG, AND TO NOTHING ELSE. The source log is never
+# touched and no entry is dropped: silently losing a correction from a public corrections log is worse than
+# publishing the phrase, so the marker stands in the entry and says so. The append-only guard compares against
+# the previous file WITH THE SAME REDACTION APPLIED, or a declared redaction would read as a rewrite.
+cfg32 = dict(cfg, publication_redactions=[{"text": "the programme lead", "as": "[redacted in publication]"}])
+prev32 = ("# Corrections log\n\nAPPEND-ONLY.\n"
+          "## 2026-12-01 | finding x | Corrected\nI told the programme lead it was wrong (ids: none)\n")
+b32, w32, u32, fi32, sk32 = ex.classify(cfg32, snap, ranks, rows, finds, withhold)
+out32, _ = ex.render(cfg32, {"id": 32, "at": "2026-12-27T13:00:00"}, snap, b32, w32, u32, fi32, sk32, prev32, {})
+corr32 = out32["corrections/CORRECTIONS.md"]
+assert "the programme lead" not in corr32, corr32[:200]
+assert "[redacted in publication]" in corr32 and "I told [redacted in publication] it was wrong" in corr32
+assert "## 2026-12-01 | finding x | Corrected" in corr32, "the entry itself must survive redaction"
+assert corr32.startswith(ex.redact(cfg32, prev32)), "the guard must accept a redacted prefix"
+assert not corr32.startswith(prev32), "and the unredacted prefix must no longer match, which is the whole point"
+assert ex.redact(dict(cfg), prev32) == prev32, "no redaction declared means no text changed"
+
+print("ALL 32 TESTS PASSED")

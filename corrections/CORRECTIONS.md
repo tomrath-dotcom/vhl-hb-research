@@ -291,7 +291,7 @@ Nidogen-1 withdrawn and reversed; the remnant lane cannot rest on a broad matrix
 B3 zonisamide relabelled from 'animal' to 'mechanistic-only' - APPLIED (ids: 36052737, 26252502; source pdo_ops_log 320446; logged by export run 343757)
 
 ## 2026-12-17 | finding sweep-age-not-the-driver | Corrected
-Publication age is NOT why the back-catalogue sweep stopped yielding - I told the programme lead it was, and that was wrong (ids: none; source pdo_ops_log 336257; logged by export run 343757)
+Publication age is NOT why the back-catalogue sweep stopped yielding - I told [a role reference, redacted in publication] it was, and that was wrong (ids: none; source pdo_ops_log 336257; logged by export run 343757)
 
 ## 2026-12-21 | finding b4-tocilizumab-wrong-drug | Corrected
 The tocilizumab kill is withdrawn, and the load-bearing error was ours rather than the sourcing path's (ids: 43157602, 36624478; source pdo_ops_log 320702; logged by export run 343757)

@@ -279,6 +279,20 @@ def stale_alarm(cfg, msg):
     return entry
 
 
+def redact(cfg, text):
+    """Redact declared phrases from the APPEND-ONLY corrections log AT EXPORT TIME ONLY. The source log in
+    pdo_ops_log is never touched and no entry is ever dropped: the marker stands in the published entry and says
+    in its own words that something was redacted in publication.
+    Coordinator's reasoning, 2026-12-27, worth keeping because the two halves pull against each other: in a
+    project with one funder an approval-role phrase has a SINGLE POSSIBLE REFERENT, which is the class we spent
+    the day moving off published text - but SILENTLY REMOVING A CORRECTION FROM A PUBLIC CORRECTIONS LOG IS WORSE
+    THAN PUBLISHING THE ROLE, because a corrections log that quietly loses entries is not a corrections log.
+    Redacted and labelled is the only version that is both."""
+    for r in cfg.get("publication_redactions", []):
+        text = text.replace(r["text"], r["as"])
+    return text
+
+
 def fetch(cfg):
     db = cfg["db"]
     boards = list(cfg["boards"].keys())
@@ -571,7 +585,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     head = prev_corrections or (
         "# Corrections log\n\nAPPEND-ONLY. Entries are added by the export job and never rewritten or removed. "
         "A correction here can itself be wrong; a later entry corrects it, the earlier one stays.\n")
-    files["corrections/CORRECTIONS.md"] = head + "".join(new_entries)
+    files["corrections/CORRECTIONS.md"] = redact(cfg, head + "".join(new_entries))
 
     # withheld manifest: AGGREGATE COUNTS PER BOARD ONLY - never a rank, position, key or name
     wl = [provenance(run, snap), "# Not in this export\n",
@@ -924,7 +938,7 @@ def main():
         b, w, u, f, s = classify(cfg, snap, ranks, rows, raw_findings, withhold)
         files, new_state = render(cfg, run, snap, b, w, u, f, s, prev_corr, state)
         files["llms-full.txt"] = bundle(files)
-        if prev_corr is not None and not files[APPEND_ONLY[0]].startswith(prev_corr):
+        if prev_corr is not None and not files[APPEND_ONLY[0]].startswith(redact(cfg, prev_corr)):
             raise ExportRefused("corrections log would be rewritten, not appended")
         gate(files, abort)
         manifest = {"export_run": run, "source_snapshot": snap, "canary": canary,

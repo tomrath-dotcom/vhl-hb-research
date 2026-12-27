@@ -419,7 +419,9 @@ assert ex.redact(dict(cfg), prev32) == prev32, "no redaction declared means no t
 # 33 THE PUBLISHED DEDUCTION LADDER MUST CLOSE. Two threads could not account for a thirty-finding gap between
 # "cleared by the privacy layer" and "published here"; the ladder is the answer and an unclosed ladder is worse
 # than none, so render() asserts it and this pins that the rendered table carries every gate and the total.
-out33 = out["WITHHELD.md"]
+b33, w33, u33, f33, s33 = ex.classify(cfg, snap, ranks, rows, finds, withhold)
+o33, _ = ex.render(cfg, {"id": 33, "at": "2026-12-27T13:00:00"}, snap, b33, w33, u33, f33, s33, None, {})
+out33 = o33["WITHHELD.md"]
 assert "## How many records reach this file" in out33
 for step in ("records read from the source", "corrected by a later record", "withheld by a reader's review",
              "not yet reviewed", "withheld as a personal reference", "held back for revision",

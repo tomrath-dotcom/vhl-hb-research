@@ -845,7 +845,10 @@ Exported {run['at']}.
     for rel in ("export.py", "tests/test_export.py", "config/export.json"):
         p = os.path.join(HERE, rel)
         if os.path.isfile(p):
-            code["export-code/" + rel] = open(p).read()
+            text = open(p).read()
+            if rel == "config/export.json":
+                text = strip_paths(text)
+            code["export-code/" + rel] = text
     return {"README.md": readme, "INDEX.md": index, "llms.txt": llms, "LICENSE.md": lic, **code}
 
 
@@ -911,6 +914,36 @@ def ops_log(db, kind, detail):
     sql = ("with i as (insert into pdo_ops_log(kind, detail) values ('" + kind + "', $exp$" + json.dumps(detail)
            + "$exp$) returning id, at) select json_build_object('id', id, 'at', at) from i")
     return psql_json(db, sql)
+
+
+def strip_paths(text):
+    """The config SHIPS under export-code/, and the object census deliberately does not read that directory, so
+    every filesystem path in it published unmeasured. Paths are forbidden in published text by the same standing
+    bound that forbids database objects, so the shipped copy carries the KEY and not the location. Applying that
+    bound, not making a new one. The keys stay visible: a reader can still see that the private term list, the
+    redaction rules and the sign-off record live outside the repository, which is the point of naming them.
+    Hold and release entries' own reasons go the same way: a reviewer's reasoning is not published text, and this
+    file is the one place it was reaching a reader."""
+    def walk(o):
+        if isinstance(o, dict):
+            out = {}
+            for k, v in o.items():
+                if isinstance(v, str) and (k.endswith(("_path", "_dir")) or v.startswith(("~/", "/Users/", "/home/"))):
+                    out[k] = "(internal path; not published)"
+                elif k in ("why", "reason", "note") and isinstance(v, str):
+                    # A HOLD OR RELEASE ENTRY'S REASON IS A REVIEWER'S REASONING, which the standing rule keeps out
+                    # of published text wherever it lives - including here, where it rode in on the config copy.
+                    out[k] = "(reviewer's reason; recorded internally, not published)"
+                else:
+                    out[k] = walk(v)
+            return out
+        if isinstance(o, list):
+            return [walk(v) for v in o]
+        return o
+    try:
+        return json.dumps(walk(json.loads(text)), indent=1) + "\n"
+    except Exception:
+        raise ExportRefused("config could not be parsed for path redaction; nothing shipped")
 
 
 def load_signoff(cfg):

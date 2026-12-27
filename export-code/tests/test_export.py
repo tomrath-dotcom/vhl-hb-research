@@ -471,4 +471,19 @@ with _tf.NamedTemporaryFile("w", delete=False, suffix=".json") as _g:
     _g.write("not json")
 assert ex.load_signoff({"signoff_path": _g.name}) == {}      # unreadable reads as unsigned, never as signed
 
-print("ALL 37 TESTS PASSED")
+
+# 38 no shipped file names a filesystem path of ours, the config copy included
+cfgtext = json.dumps({"private_terms_path": "~/DrVon/private/terms.txt", "repo_dir": "/Users/someone/x",
+                      "boards": {"b1": "B1"}, "hold_rows": [{"board": "b1", "k": "drug a"}],
+                      "nested": {"state_dir": "~/DrVon/state", "keep": "a value that stays"}}, indent=1)
+red = ex.strip_paths(cfgtext)
+assert "DrVon" not in red and "/Users/" not in red, red
+assert '"private_terms_path": "(internal path; not published)"' in red      # the key stays readable
+assert '"keep": "a value that stays"' in red and '"b1": "B1"' in red        # nothing else is touched
+red2 = ex.strip_paths(json.dumps({"release_tissue": [{"board": "b1", "k": "drug a",
+        "why": "A reviewer's 1,000-character account of why this record was released."}]}, indent=1))
+assert "reviewer's account" not in red2 and "1,000-character" not in red2, red2
+assert '"why": "(reviewer\'s reason; recorded internally, not published)"' in red2, red2
+assert '"k": "drug a"' in red2                                             # the entry itself stays legible
+
+print("ALL 38 TESTS PASSED")

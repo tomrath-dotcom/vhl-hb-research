@@ -377,4 +377,26 @@ for k, v in f30.items():
     assert "record: 9" not in v and "record: 10" not in v, k
 assert "recorded 2026-12-21T00:00:00" in f30["findings/deep-dives.md"]
 
-print("ALL 30 TESTS PASSED")
+
+# 31 A REFUSAL THAT HAS OUTLASTED A DAY ESCALATES, CARRYING THE CAUSE AND NOT A REMEDY. The 12-26 and 12-27
+# refusals were recorded correctly with the cause in the row and nobody read them, so the repository sat three
+# days stale while looking fine. Under 26 hours it must stay SILENT: a daily all-clear is noise, and noise is
+# how a real alarm gets ignored.
+logged31 = []
+_o31, _g31, _l31 = ex.psql_json, ex.git, ex.ops_log
+class _P31:
+    stdout = "abc1234\n"
+try:
+    ex.git = lambda cfg, *a, **k: _P31()
+    ex.ops_log = lambda db, kind, detail: logged31.append((kind, detail))
+    ex.psql_json = lambda db, sql: ({"hours": 0.4, "last_success": "2026-12-27 12:13:54"} if "json_build_object" in sql else 0)
+    assert ex.stale_alarm(cfg, "a reason") is None and logged31 == [], "fresh success must stay silent"
+    ex.psql_json = lambda db, sql: ({"hours": 57.2, "last_success": "2026-12-24 03:30:10"} if "json_build_object" in sql else 2)
+    e31 = ex.stale_alarm(cfg, "rank snapshot 324000 carries no axis for B7")
+    assert logged31 and logged31[0][0] == "public_export_stale", logged31
+    assert e31["reason"].startswith("rank snapshot 324000"), e31          # the cause, verbatim
+    assert e31["hours_since_last_success"] == 57.2 and e31["refusals_since"] == 2, e31
+    assert e31["repo_still_on_commit"] == "abc1234", e31                  # what a reader is still being served
+finally:
+    ex.psql_json, ex.git, ex.ops_log = _o31, _g31, _l31
+print("ALL 31 TESTS PASSED")

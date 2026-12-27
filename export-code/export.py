@@ -252,6 +252,33 @@ def pick_snapshot(cfg, db):
                         f"{len(cands)} covers every configured board")
 
 
+def stale_alarm(cfg, msg):
+    """A refusal that has outlasted a day escalates to a kind of its own.
+    THE REFUSALS WERE ALWAYS RECORDED, WITH THE CAUSE IN THE ROW: 2026-12-26 and 2026-12-27 both refused
+    correctly and nobody looked, so the repository sat three days stale while every surface a person reads said
+    nothing. THIS IS NOT INSTRUMENTATION THAT WAS ABSENT; IT IS A RECORD THAT HAD NO READER. The entry carries
+    the refusal's own cause verbatim and never a remedy, for whatever already reads this log daily - cheaper
+    than a watch that fires on its own schedule."""
+    stale = psql_json(cfg["db"], """select json_build_object(
+        'hours', round(extract(epoch from now() - max(at)) / 3600.0, 1),
+        'last_success', max(at)::text) from pdo_ops_log where kind = 'public_export_done'""")
+    if not stale or (stale.get("hours") or 0) <= 26:
+        return None
+    nights = psql_json(cfg["db"], """select count(*) from pdo_ops_log
+        where kind = 'public_export_refused' and at > (select max(at) from pdo_ops_log
+        where kind = 'public_export_done')""")
+    head = git(cfg, "rev-parse", "--short", "HEAD", check=False).stdout.strip()
+    entry = {"reason": msg[:300], "hours_since_last_success": stale["hours"],
+             "last_success": stale["last_success"], "refusals_since": nights,
+             "repo_still_on_commit": head,
+             "note": "The export has published nothing for over a day. The string in `reason` is the refusal's "
+                     "own cause, not a diagnosis. This entry exists because the refusal record had no reader."}
+    ops_log(cfg["db"], "public_export_stale", entry)
+    print(f"EXPORT STALE: no successful export for {stale['hours']} hours; repository still on {head}",
+          file=sys.stderr)
+    return entry
+
+
 def fetch(cfg):
     db = cfg["db"]
     boards = list(cfg["boards"].keys())
@@ -960,10 +987,17 @@ def main():
         return 0
     except Exception as e:  # anything unexpected is a refusal too
         msg = str(e) if isinstance(e, ExportRefused) else f"unexpected {type(e).__name__}"
-        print("EXPORT REFUSED: " + msg, file=sys.stderr)
+        print(f"{dt.datetime.now().astimezone().isoformat(timespec='seconds')} EXPORT REFUSED: {msg}", file=sys.stderr)
         if not a.dry_run:
             try:
                 ops_log(cfg["db"], "public_export_refused", {"run": run and run["id"], "reason": msg[:300]})
+                # THE REFUSALS WERE ALWAYS RECORDED, WITH THE CAUSE IN THE ROW. WHAT WAS MISSING WAS A READER:
+                # 12-26 and 12-27 both refused correctly and nobody looked, so the repository sat three days
+                # stale while every surface a person reads said nothing. This is not absent instrumentation.
+                # So a refusal that has outlasted a day escalates to a kind of its own, carrying the cause
+                # verbatim and never a remedy, for whatever already reads this log - the briefing's own run
+                # reads it daily, which is cheaper than standing up a watch that fires on its own.
+                stale_alarm(cfg, msg)
             except Exception:
                 pass
         return 2

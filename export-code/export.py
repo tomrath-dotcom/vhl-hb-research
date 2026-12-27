@@ -404,7 +404,7 @@ def classify(cfg, snap, ranks, rows, raw_findings, withhold):
     ranked = {(b, e["key"]) for b, es in boards.items() for e in es}
     unranked = sorted(f"{r['board']}" for r in rows if (r["board"], r["k"]) not in ranked)
 
-    findings, skipped = [], {"unparseable": 0, "withheld": 0, "withheld_by_review": 0, "awaiting_review": 0,
+    findings, skipped = [], {"read": len(raw_findings), "unparseable": 0, "withheld": 0, "withheld_by_review": 0, "awaiting_review": 0,
                              "superseded": 0, "tissue_unsourced": 0, "held": 0, "review_classes": {},
                              "clearance_stale_rows": stale_rows, "clearance_stale_findings": 0,
                              "tissue_clearance_stale_rows": stale_tissue}
@@ -591,6 +591,30 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
         "A correction here can itself be wrong; a later entry corrects it, the earlier one stays.\n")
     files["corrections/CORRECTIONS.md"] = redact(cfg, head + "".join(new_entries))
 
+    # The ladder from every record read to every record published, one line per gate, in the order they apply.
+    # It is counts only: no id, rank, key, class or name, which is the same bound as the rest of this file.
+    # "read" is carried from classify so the assert below compares two independently counted things; a fixture
+    # that does not carry it falls back to the derived total, which keeps the table correct but proves nothing.
+    read_n = skipped.get("read", len(findings) + skipped["superseded"] + skipped["unparseable"]
+                         + skipped["withheld_by_review"] + skipped["awaiting_review"] + skipped["withheld"]
+                         + skipped["held"] + skipped["tissue_unsourced"])
+    steps = [("records read from the source", read_n),
+             ("corrected by a later record, so the older text is never published", -skipped["superseded"]),
+             ("source text could not be parsed", -skipped["unparseable"]),
+             ("withheld by a reader's review", -skipped["withheld_by_review"]),
+             ("not yet reviewed, so withheld by default", -skipped["awaiting_review"]),
+             ("withheld as a personal reference", -skipped["withheld"]),
+             ("held back for revision", -skipped["held"]),
+             ("rest on tissue data whose public source the record does not name", -skipped["tissue_unsourced"])]
+    assert sum(n for _, n in steps) == len(findings), "the published ladder must close on the published count"
+    lad = ["", "## How many records reach this file", "",
+           "Every gate below is applied in this order. A record removed by one is not counted again by a later "
+           "one, so the arithmetic closes on the number published.", "",
+           "| Step | Records |", "|---|---|"]
+    for label, n in steps:
+        lad.append(f"| {label} | {n:+d} |" if n <= 0 else f"| {label} | {n} |")
+    lad.append(f"| **published in this export** | **{len(findings)}** |")
+
     # withheld manifest: AGGREGATE COUNTS PER BOARD ONLY - never a rank, position, key or name
     wl = [provenance(run, snap), "# Not in this export\n",
           *([snap["gap_note"] + "\n"] if snap.get("gap_note") else []),
@@ -637,7 +661,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
         wl += [f"| {lab} | {n} |" for lab, n in sorted(skipped["review_classes"].items())]
     wl += ["",
            "One board in the source is not included in this repository at all."]
-    files["WITHHELD.md"] = "\n".join(wl) + "\n"
+    files["WITHHELD.md"] = "\n".join(wl + lad) + "\n"
 
     files.update(front_matter(cfg, run, snap, boards, findings))
     return files, new_state

@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:17:57.383812-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:19:13.431585-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # Not in this export
 
@@ -31,3 +31,19 @@ Findings not exported: 84 (superseded by a later correction 11, withheld at revi
 | other reason | 5 |
 
 One board in the source is not included in this repository at all.
+
+## How many records reach this file
+
+Every gate below is applied in this order. A record removed by one is not counted again by a later one, so the arithmetic closes on the number published.
+
+| Step | Records |
+|---|---|
+| records read from the source | 359 |
+| corrected by a later record, so the older text is never published | -11 |
+| source text could not be parsed | -3 |
+| withheld by a reader's review | -49 |
+| not yet reviewed, so withheld by default | +0 |
+| withheld as a personal reference | +0 |
+| held back for revision | -15 |
+| rest on tissue data whose public source the record does not name | -6 |
+| **published in this export** | **275** |

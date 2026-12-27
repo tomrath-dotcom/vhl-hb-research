@@ -416,4 +416,18 @@ assert corr32.startswith(ex.redact(cfg32, prev32)), "the guard must accept a red
 assert not corr32.startswith(prev32), "and the unredacted prefix must no longer match, which is the whole point"
 assert ex.redact(dict(cfg), prev32) == prev32, "no redaction declared means no text changed"
 
-print("ALL 32 TESTS PASSED")
+# 33 THE PUBLISHED DEDUCTION LADDER MUST CLOSE. Two threads could not account for a thirty-finding gap between
+# "cleared by the privacy layer" and "published here"; the ladder is the answer and an unclosed ladder is worse
+# than none, so render() asserts it and this pins that the rendered table carries every gate and the total.
+out33 = out["WITHHELD.md"]
+assert "## How many records reach this file" in out33
+for step in ("records read from the source", "corrected by a later record", "withheld by a reader's review",
+             "not yet reviewed", "withheld as a personal reference", "held back for revision",
+             "rest on tissue data", "published in this export"):
+    assert step in out33, step
+import re as _re33
+nums33 = [int(x) for x in _re33.findall(r"\| ([+-]?\d+) \|", out33.split("## How many records reach this file")[1])]
+pub33 = int(_re33.search(r"\*\*published in this export\*\* \| \*\*(\d+)\*\*", out33).group(1))
+assert sum(nums33) == pub33, (nums33, pub33)
+
+print("ALL 33 TESTS PASSED")

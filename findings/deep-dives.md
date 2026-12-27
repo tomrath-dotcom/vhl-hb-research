@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:19:40.595256-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:24:11.729702-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-275 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 11 superseded by a later correction, 49 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 6 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 15 held back for revision, 3 whose source record could not be parsed.
+237 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 11 superseded by a later correction, 83 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 11 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 14 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-27 - A ban declared in machine-readable configuration publishes the value it bans
 
@@ -45,17 +45,6 @@
 - That is how three write-ups came to speak of the planned panel as though blocks already exist, and the JAK/STAT lane did it again the same day by specifying an experiment on archived blocks.
 - It is this project's familiar fault one level up: not a caveat living only in the analysis it came from, but a caveat living in the authority document and still not arriving.
 - The fix needs no new discipline from any reader, because both constraints were restated at the top, which is the only part that always loads.
-
-## 2026-12-22 - Two JAK inhibitors are dual P-gp and BCRP substrates on their own labels, and the class has never been tested in VHL
-
-- Finding id: hb-jak-inhibitor-cns-exposure | verdict: Caveat | line: Any JAK or STAT3 agent ranked for CNS hemangioblastoma | recorded 2026-12-22T14:48:44.098706-05:00
-
-- Hemangioblastoma lesion endothelium retains both efflux pumps (ABCB1 72.1 and ABCG2 68.0 per cent of endothelial nuclei, row hb-plvap-mfsd2a-efflux), so exposure is this lane's binding constraint and a leaky enhancing lesion is not evidence a drug gets in.
-- DEUCRAVACITINIB AND BARICITINIB ARE STATED SUBSTRATES OF BOTH P-GLYCOPROTEIN AND BCRP ON THEIR OWN US LABELS - precisely the two pumps retained here - which makes them the least likely of the class to reach lesion tissue, not options; for baricitinib this is corroborated in vitro by PMID 28749581.
-- Tofacitinib, upadacitinib and itacitinib have NO established substrate status: their labels characterise what the drug INHIBITS, a different question that is routinely misread as answering it, so citing those labels to call them non-substrates is over-reading them.
-- Ruxolitinib is the only member its label clears of P-gp, and its BCRP substrate status is an unfilled gap answerable by a standard vesicular or Caco-2 assay.
-- The only human CNS number for any JAK inhibitor is a single retrospective study of 10 patients in secondary HLH, a population with likely barrier disruption and a report with internal arithmetic inconsistencies, so it is a permissive upper bound and is not quoted as a figure here.
-- No JAK or STAT3 agent has ever entered a von Hippel-Lindau or hemangioblastoma trial.
 
 ## 2026-12-22 - HB-22's local-IL-6 claim does not survive clone resolution - the ligand is not in the tumour clone, and the gloss was ours
 
@@ -1364,27 +1353,6 @@
 - So the honest statement is narrower on both sides: an agent marketed on a 5-LOX rationale was tested against brain-tumour oedema and worked, its mechanism is not established, and no CysLT1 receptor antagonist has ever been tested.
 - Neither the trial nor its absence carries the montelukast removal; the LTC4S null carries that alone.
 
-## 2026-12-19 - The one leukotriene receptor hemangioblastoma clearly carries is CysLT2, and it is mural
-
-- Finding id: hb-cyslt2-mural-receptor | verdict: New finding | line: B5 leak board, leukotriene receptors in HB | recorded 2026-12-19T14:00:11.671596-05:00
-
-- CYSLTR2 is 37.0 per cent of pericyte and mural nuclei raw and 23.4 per cent at matched depth, against 0.5 per cent endothelial, n=64 against 417.
-- It survives the depth check that withdrew the CysLT1 reading, and it reverses the 12-13 statement that CYSLTR2 is below 7 per cent everywhere, which was made before the mural compartment was read separately.
-- It agrees with the published human localisation of CysLT2 to vascular smooth muscle and explicitly not to endothelium (PMID 15916734). [15916734]
-- Montelukast does not block CysLT2.
-- The only dual CysLT1 and CysLT2 asset ever in humans is gemilukast, which needs a counterparty and is behind the outreach pause.
-- The pericyte compartment call is the weakest in this dataset, so treat the cell type as provisional while the contrast itself is sound.
-
-## 2026-12-19 - Endothelial CysLT1 at 15 per cent does not survive depth matching
-
-- Finding id: hb-cysltr1-depth-withdrawn | verdict: Corrected | line: B5 leak board, HB-12 montelukast | recorded 2026-12-19T14:00:11.671596-05:00
-
-- We have cited CYSLTR1 at 15.0 to 15.3 per cent of hemangioblastoma lesion endothelium as the predicted-and-confirmed receiver for HB-12.
-- With every nucleus downsampled to 2,000 UMI it is 4.3 per cent endothelial, and the highest value in any compartment is myeloid at 7.8 per cent.
-- At matched depth CysLT1 clears the 10 per cent positive floor nowhere.
-- The raw figure was partly library size, the same failure mode as the CA12 co-detection result on 12-15.
-- Withdraw the positive call; the honest statement is that CysLT1 is not detected above floor in any hemangioblastoma compartment in this assay.
-
 ## 2026-12-19 - LTC4 synthase is a powered null in every hemangioblastoma compartment
 
 - Finding id: hb-12-ltc4s-powered-null | verdict: New finding | line: B5 leak board, HB-12 montelukast | recorded 2026-12-19T14:00:11.671596-05:00
@@ -1465,19 +1433,6 @@
 - This is new input material for the idle thinking lanes, not a lowered bar: combo_min_score stays 55 and the judge pass mark stays 60/90.
 - Expect a lower pass rate than approved drugs, because phase 1-2 agents mostly lack the chronic tolerability data the toxicity gate judges on and many are dead assets.
 
-## 2026-12-17 - The two carbonic anhydrase rows on B3 are now adjacent, same tier, separated by ordering alone
-
-- Finding id: hb-b3-ca-rows-not-separated | verdict: Caveat | line: B3 belzutifan + zonisamide (rank 2), belzutifan + acetazolamide (rank 3) | recorded 2026-12-17T09:05:29.813184-05:00
-
-- After the 12-16 relabel both rows read mechanistic-only, and zonisamide sits directly above acetazolamide.
-- Zonisamide reached rank 2 by VACANCY (pralsetinib left B3 on 12-16), the same mechanism that put it at rank 3 and prompted the original flag.
-- So two rows covering one target class are separated by nothing but position, which is the exact pattern the board-citation sweep warns about: a position-seeded row sits for weeks looking like a judgement.
-- STATE THE SEPARATOR ACCURATELY, because the strong version of it was already retracted once on 12-15.
-- Acetazolamide is potent at BOTH relevant isoforms (CA IX Ki 25 nM, CA XII 5.7 nM).
-- Zonisamide covers only one of the two, but covers it BETTER than acetazolamide does (CA IX Ki 5.1 nM) and is weak at CA XII (11,000 nM) - source sentence 16039848, quoted whole this time. [16039848]
-- Our own depth-matched nuclei put the tumour cell transcript at CA12 29.4% against CA9 5.0% (paired p=2.4e-06), which favours acetazolamide - but that is a TRANSCRIPT ordering, and CA IX PROTEIN is present in 100% of 112 HB (41762700) and high alongside CA XII by IHC, Western and ISH (16212811). [41762700, 16212811]
-- So the breadth argument for acetazolamide is real and the potency argument for zonisamide is also real, and which one matters depends on which isoform carries FUNCTION in HB - the question nobody anywhere has answered.
-
 ## 2026-12-17 - Zonisamide evidence tier corrected to mechanistic-only on both stores
 
 - Finding id: hb-b3-zonisamide-cloud-label | verdict: Corrected | line: B3 carbonic anhydrase line | recorded 2026-12-17T08:58:04.501994-05:00
@@ -1494,21 +1449,6 @@
 - Presence is settled and needs no further work: CA IX and CA XII protein are both high in VHL hemangioblastoma (16212811, 120 specimens by IHC, Western and in situ hybridisation; 41762700, CA IX in 100% of 112 HB). [16212811, 41762700]
 - What has NEVER been answered anywhere is whether blocking carbonic anhydrase does anything in a hemangioblastoma - it has never been tested in a patient or in an animal, and no trial anywhere combines a CA inhibitor with a HIF inhibitor.
 - The cheapest route needs no new tissue, no animal and no trial: acetazolamide and zonisamide are already taken chronically for epilepsy, altitude and raised intracranial pressure, so VHL patients with serial MRI who were on one for an unrelated reason form a natural comparison of lesion growth rates.
-
-## 2026-12-16 - Claudin-5 is halved in hemangioblastoma endothelium, and it replicates across platform, patient and pipeline
-
-- Finding id: hb-cldn5-halved-in-hb-endothelium | verdict: New finding | line: Non-VEGF leak: why does the hemangioblastoma vessel leak, and what is the stain that shows it? | recorded 2026-12-16T01:49:20.426172-05:00
-
-- In a CD31-sorted hemangioblastoma library rebuilt from raw reads, claudin-5 is detected in 47.9 per cent of endothelial cells against 99.5 in a same-lab glioblastoma, 91.1 in a brain metastasis, 99.4 in a low-grade glioma sorted the same day, 99.7 in a cavernoma and 99.9 in normal temporal lobe.
-- It is the only gene in the whole comparison that separates the hemangioblastoma from every comparator in one direction, enhancing and non-enhancing alike.
-- Three things make it solid.
-- It replicates across platform, patient and pipeline: the GSE214906 single-nucleus data give endothelial claudin-5 at 45.3 per cent, and the comparators establish that 45 to 48 per cent is abnormally low rather than a technical floor.
-- The other endothelial identity and junction genes do not move with it, VE-cadherin at 1.25 times the enhancing median, CD31 at 0.96, ERG at 1.38 and von Willebrand factor at 0.70, so this is not a general tissue-quality effect.
-- And the depth-matching retention filter keeps the hemangioblastoma library richer half of cells while keeping almost all glioblastoma cells, which biases the hemangioblastoma upward, so a deficit that survives is conservative.
-- It is mechanistically coherent with PLVAP at 86.8 per cent in the same cells: a vessel that gains fenestral diaphragms and loses half its claudin-5 leaks by two routes at once.
-- Claudin-5 has never been examined in hemangioblastoma.
-- A PubMed search for hemangioblastoma with claudin-5 or CLDN5 returns zero records, verified live; the single hit for hemangioblastoma with claudin, PMID 17284108, concerns claudin-1 in meningioma. [17284108]
-- LIMITS: one patient, untreated tissue, cells from a CD31 sort so nothing about compartment proportions, germline VHL status not recorded, and no mitochondrial quality control was applied in any library because the transcriptome index excluded mitochondrial transcripts.
 
 ## 2026-12-15 - Non-statin LDL agents on a belzutifan backbone: the PCSK9 agents are the only ones with nothing to interact through, and bempedoic acid is the one to argue against
 
@@ -1546,17 +1486,6 @@
 - But it narrows what the PGF result may be used for, and the narrower claim is the more interesting one: a clone-specific detection inside a selective output, not a clone running the hypoxic programme.) CONSEQUENCE: no compartment-composition or mural-fraction claim from this tumour.
 - Separately, the metastasis-into-HB rival is NOT SUPPORTED for this tumour (EPCAM 0.1%, PAX8 0.0%, KRT18 1.4% across 16,403 cells, well past the 60-cell null floor) - which says nothing about the 8% at NINDS, so keep PAX8 on the ghost-sleeve panel.
 
-## 2026-12-16 - PLVAP replicated in a second patient on cells, and stronger than the first pass suggested
-
-- Finding id: hb-18-plvap-replicated-second-patient | verdict: New finding | line: HB-18: is hemangioblastoma endothelium formally fenestrated (PLVAP-positive)? | recorded 2026-12-15T17:10:02.930432-05:00
-
-- On the corrected rebuild of all six libraries, PLVAP is detected in 86.8 per cent of hemangioblastoma endothelial cells at matched depth, against 25.4 per cent in a same-lab glioblastoma, 52.1 in a brain metastasis, and 0.1 to 0.2 per cent in a low-grade glioma, a cavernoma and normal temporal lobe.
-- That is 2.2 times the median of the two enhancing tumours and several hundred times the non-enhancing vessels.
-- The 12-15 figure of 57.9 per cent and the caveat that it was only 1.7 times the nearest enhancing tumour were both artefacts of a broken gene-assignment step and are withdrawn.
-- HB-18 is therefore replicated in a second patient, on cells rather than nuclei, with a tumour sorted by the same lab on the same chemistry the day before serving as the batch control.
-- State it as: fenestral identity is a hemangioblastoma feature that is shared in part with other enhancing tumours and absent from non-enhancing vessels; never state it against normal brain alone.
-- In the same cells claudin-5 is halved, so the vessel gains a large-pore route while losing half its tight-junction protein.
-
 ## 2026-12-16 - Nidogen-1 withdrawn and reversed; the remnant lane cannot rest on a broad matrix signature
 
 - Finding id: hb-sleeve-survives-falsification | verdict: Corrected | line: Post-belzutifan remnant: is the non-shrinking remnant a retained basement-membrane sleeve? | recorded 2026-12-15T17:09:38.955156-05:00
@@ -1572,17 +1501,6 @@
 - The practical consequence is that the geometric readout already specified for the ghost-sleeve panel, tube versus interstitial fill, is the only defensible one; no abundance comparison in this dataset can carry the remnant lane.
 - The error was caught by the sort marker itself: this library is CD31-sorted, and CD31 read 25.8 per cent in the broken run against 72.9 in the correct one.
 - Four clean negative controls were identical in both runs and could never have caught a gene-assignment fault.
-
-## 2026-12-16 - The hidden SRA hemangioblastoma gives about 15,800 endothelial cells, and the first pass of it had to be redone
-
-- Finding id: hb-sra-endothelium-16403-cells | verdict: Corrected | line: Data supply: how many hemangioblastoma endothelial cells do we actually have? | recorded 2026-12-15T17:09:26.028003-05:00
-
-- A CD31-sorted hemangioblastoma library that was left out of its own paper deposit and exists only in the raw sequence archive yields 15,804 endothelial cells after quality control, against the 466 endothelial nuclei every previous compartment claim rested on.
-- That part holds.
-- The cell count itself moved only slightly on rebuild, from 16,403 to 15,804, but every per-gene percentage from the first pass was wrong and has been withdrawn: the pipeline chunked each library into six kallisto runs and decoded the merged output with one chunk equivalence-class map.
-- Two quality limits also have to travel with this dataset.
-- The mitochondrial quality filter never fired in any library, because the transcriptome index was filtered to the primary assembly and RefSeq files mitochondrial transcripts as non-nuclear, so these libraries have no mitochondrial quality control at all.
-- And the sort marker must itself be checked: CD31 read 25.8 per cent in the broken run and 75.3 per cent in the correct one, which is the number that exposed the fault when four clean negative controls did not.
 
 ## 2026-12-15 - Read in full, the paper is thinner than its abstract and its mechanism argues against high-bioavailability formulations
 
@@ -1887,74 +1805,6 @@
 - Finding id: hb-chek1-phospho-gate | verdict: Caveat | line: None | recorded 2026-12-14T06:59:54.114289-05:00
 
 
-## 2026-12-14 - A recruited-looking monocyte population DOES exist in HB, but CCR2 itself is unreadable, so the rows neither open nor close
-
-- Finding id: hb-myeloid-resident-vs-recruited | verdict: New finding | line: 19 CCR2 rows, including the cenicriviroc remnant row | recorded 2026-12-14T06:01:46.59794-05:00
-
-- Asked as resident versus recruited; declared in advance as a THREE-way question, because CNS border/perivascular macrophages are resident but are not microglia and a two-way split would mislabel them as recruited.
-- Subclustering the 308 myeloid nuclei rather than averaging them (which is the whole point, since an average hides a minority population) gives four groups.
-- Two are border/perivascular MACROPHAGE, resident: 134 and 55 nuclei with MRC1 82/47%, CD163 87/71%, F13A1 73/53%, STAB1 72/62% and C1QA/C1QB present.
-- One, 71 nuclei, carries a classical MONOCYTE identity: VCAN 66.2%, FCN1 52.1%, LYZ 42.3%, S100A9 12.7%, with border markers low (MRC1 1.4%) and C1QA 4.2% / C1QB 0.0% - and C1Q is acquired on differentiation, so a C1Q-negative VCAN/FCN1-high population is the signature of cells that arrived recently rather than resident cells.
-- PARENCHYMAL MICROGLIA ARE ESSENTIALLY ABSENT: TMEM119 1.0%, SALL1 1.0%, OLFML3 1.0%, CX3CR1 4.5%, P2RY12 13.0% compartment-wide.
-- So the compartment is NOT resident-microglia-dominant, it is border-macrophage-dominant with a distinct putative recruited population of about a quarter.
-- 59 of those 71 nuclei come from ONE tumour, S1423.
-
-## 2026-12-14 - No local renin-angiotensin target in HB, so the ARB row closes as a local-mechanism line
-
-- Finding id: hb-agtr1-no-local-target | verdict: Retired | line: ARB / angiotensin leak candidate | recorded 2026-12-14T05:57:45.172071-05:00
-
-- The compartment to watch was named in advance, because AGTR1 in brain sits on vascular smooth muscle and pericytes rather than on tumour cells.
-- It fails there: AGTR1 is 4.7% of 193 genotype-clean pericytes, 0.8% of tumour nuclei, 0.2% of 466 endothelial nuclei and 0.0% of myeloid.
-- AGTR2 is detected in zero nuclei anywhere.
-- The rest of the local system is absent with it: AGT 3.1% at best, REN 1.6%, ACE 12.4% in endothelium and under 2% elsewhere, ACE2 1.0%, MAS1 0.8%, CMA1 zero.
-- Every compartment clears the 60-nucleus floor, so this is a powered negative.
-- There is no assembled local angiotensin axis for an ARB to act on in this lesion.
-
-## 2026-12-14 - The entire IL-8 axis is absent from HB, ligand and both receptors
-
-- Finding id: hb-il8-axis-absent | verdict: Retired | line: Both IL-8 rows | recorded 2026-12-14T05:57:45.172071-05:00
-
-- Rule fixed in advance: the axis needs CXCL8 above the 20% floor in some compartment AND at least one receptor above floor.
-- Both legs fail, and not marginally.
-- CXCL8 is 0.4% of tumour nuclei, 0.5% pericyte, 0.6% endothelial, 1.0% myeloid.
-- CXCR1 is detected in ZERO of 1,526 nuclei in the whole core.
-- CXCR2 is around 1% everywhere.
-- The wider family is absent with it: CXCL1 0.2% at best, CXCL2 under 2.6%, CXCL5 and CXCL6 at zero, PPBP 0.2%, and the decoy receptor ACKR1 3.4% at most.
-- Every compartment is above the 60-nucleus floor, so these are powered negatives rather than thin ones.
-- Both IL-8 rows close at once.
-
-## 2026-12-14 - Periostin passes as a candidate readout in HB, and its source paper reverses the MMP9 argument
-
-- Finding id: hb-postn-readout-not-target | verdict: New probe | line: Cyst burden readouts / matrix programme | recorded 2026-12-14T02:58:51.801868-05:00
-
-- Framed before looking as a READOUT not a target, because the corpus holds 20 hypotheses proposing to block periostin and none proposing to measure it.
-- POSTN passes the floor in both compartments that matter: 25.3% of genotype-defined tumour nuclei and 23.2% of endothelial nuclei, with the highest mean counts in endothelium (4.2 per nucleus against 1.1 tumour), and only 4.7% in clean pericytes and 1.3% myeloid.
-- So it is made in the lesion, in the compartments a cyst-wall readout would need.
-- ITGA5, named in the cystic-kidney matrix module, is endothelial here at 62.9%, and ITGAV, ITGB1, ITGB5, FBN1 and LOXL2 are all above floor, so the broader matrix programme is present even though LOX itself stays below floor (2.3% tumour, 2.8% endothelial).
-- Recorded consequence is one analyte, not a drug: POSTN on the archived cyst-fluid-versus-paired-serum aspirate already specified, alongside IL-6, prekallikrein, ANGPTL4, soluble VE-cadherin, the sieving ladder, thrombin-antithrombin and PAPP-A.
-- If cyst fluid is far above paired serum, periostin becomes the first candidate blood readout for HB cyst burden, which the programme has none of.
-
-## 2026-12-14 - The tPA-LRP1-ERK-MMP9 membrane analogy fails at both ends, and MMP9 has no resident source in HB
-
-- Finding id: hb-tpa-lrp1-mmp9-fails | verdict: Retired | line: Chronic intracranial membrane maintenance (burst C row 111, cSDH analogy) | recorded 2026-12-14T02:58:18.110165-05:00
-
-- Rule fixed in advance: the axis needs a ligand (PLAT or PLAU) above the 20% floor somewhere AND LRP1 above floor, with MMP9 alone insufficient because it is a shared end-effector.
-- The ligand leg fails.
-- PLAT is 18.9% in endothelium, under floor, and lower everywhere else; PLAU is below floor in every compartment.
-- LRP1 is in fact present (myeloid 40.6%, tumour 20.3%, endothelium 1.7%), so the receptor sits there with no local ligand.
-- The end-effector leg fails independently and harder: MMP9 is 0.8% of tumour nuclei, 1.6% pericyte, 0.0% of 466 endothelial nuclei and 0.3% myeloid, with MMP2 and MMP14 below floor as well.
-- SERPINE1 (PAI-1) is the one axis member clearly present and shared (30.7% tumour, 27.3% endothelial), which points the opposite way, towards suppressed rather than active plasmin generation.
-- The proposition own stated weakness also stands: the cSDH loop is fed by recurrent microhaemorrhage and HB cysts are not haemorrhagic.
-
-## 2026-12-14 - HER3 is absent from the HB tumour cell, so the zenocutuzumab line closes
-
-- Finding id: hb-erbb3-her3-closed | verdict: Retired | line: Stromal NRG1-HER3 / zenocutuzumab (hypothesis 42635) | recorded 2026-12-14T02:57:34.399478-05:00
-
-- The kill criterion was given with the hold and adopted unchanged: under about 10% detection in the stromal compartment closes the line.
-- ERBB3 is 3.4% of the 261 genotype-defined tumour nuclei and 4.4% of the 182 marker-based stromal nuclei, so it fails on either compartment definition.
-- ERBB2 is present but modest at 15.3% and 19.2%, and GRB7, the gene co-amplified with ERBB2 in HER2-amplified disease, is at zero in 261 tumour nuclei, so there is no sign of an ERBB2 amplicon either.
-- Zenocutuzumab is a HER2:HER3 bispecific whose mechanism is docking on HER2 to block the NRG1-HER3 interaction, so with HER3 absent it has no target pair in this cell.
-
 ## 2026-12-14 - First serial OCT-angiography of a retinal HB on belzutifan: flow shrinks fast, but structure was never measured, so it neither supports nor refutes the structural-floor idea
 
 - Finding id: hb-retinal-octa-belzutifan-case | verdict: Caveat | line: Post-belzutifan remnant: is the non-shrinking residual a non-perfused structural floor? | recorded 2026-12-14T01:02:23.325469-05:00
@@ -1964,28 +1814,6 @@
 - It does NOT show a non-perfused residual scaffold: lesion thickness was never quantified, images were not registered, and the flow region was redrawn at every visit, so the stable 62-70% vessel density inside it cannot be read as a perfused core either (the authors say so explicitly).
 - Confounded by 12 prior aflibercept injections (last 52 days before) and laser 661 days before; belzutifan was started for kidney cancer.
 - Do not summarise this as support for the structural floor.
-
-## 2026-12-14 - GB2064 (PAT-1251), an oral LOXL2-selective inhibitor, has a measured substrate in HB tumour cells
-
-- Finding id: hb-gb2064-loxl2-remnant | verdict: New probe | line: Post-belzutifan remnant, matrix-directed | recorded 2026-12-14T00:59:08.756533-05:00
-
-- Red-team advance on hypothesis 34145.
-- LOXL2 transcript is in 49% of genotype-defined HB tumour nuclei (chr3-loss set) against 32% of endothelium, while LOX and LOXL1 are below floor in every compartment (row hb-sleeve-source-by-genotype).
-- THE TWO NUMBERS WE HOLD: the 67.6% in the approved hb-14-lox-qualified row is from the 12-13 MARKER-CALLED stromal compartment (182 nuclei), which was later shown to include pericytes (about half of one pericyte cluster was tumour and vice versa); the 49% is the GENOTYPE-DEFINED tumour set and is the better figure.
-- Both are transcript, not enzyme activity.
-- PAT-1251 is irreversible and selective over LOX (PMID 28471663), so it hits the family member that is present, unlike HB-14's LOX premise. [28471663]
-- It became GB2064 (Galecto) and reached a phase 2a in myelofibrosis (MYLOX-1, NCT04679870; also NCT04054245), so a human oral asset EXISTS; whether anyone is STILL developing it is UNVERIFIED. [NCT04679870, NCT04054245]
-- Caveats: the remnant sleeve is collagen IV/laminin while LOXL2's best substrates are collagen I and elastin, so scar-versus-sleeve is open; not a HIF-2 mechanism.
-
-## 2026-12-14 - PAR-1 is on HB lesion endothelium, but nothing in the lesion makes thrombin
-
-- Finding id: hb-par1-thrombin-axis | verdict: New probe | line: Non-VEGF leak candidates / cyst-fluid assay | recorded 2026-12-13T23:59:04.163215-05:00
-
-- Imported from the chronic subdural haematoma field, where leaky outer-membrane vessels stain for PAR-1, and tested on the genotype-defined compartments with a kill rule fixed in advance (F2R below 20% of lesion endothelium closes the line).
-- It did not fire: F2R is 47.4% of endothelial nuclei against 10.4% pericyte, 6.9% tumour and 4.2% myeloid, 4.6-fold over the next compartment, with PAR-4 (F2RL3) also endothelial at 24.9% and PAR-2 absent everywhere.
-- The receptor substrate exists and has never been looked for in HB.
-- But the premise it came from is half dead, and that is the more useful half: prothrombin (F2) is 0.4 to 0.8% in every compartment and tissue factor (F3) is below floor, so nothing in the lesion generates thrombin.
-- Any thrombin in an HB cyst is serum-derived, which means the axis can AMPLIFY an existing leak but cannot start one; the self-sustaining loop needs serum ingress first, and that ingress is the leak rather than a cause of it.
 
 ## 2026-12-14 - VHL pancreatic cystic lesions shrink on belzutifan; growth rate needs a late-slope test
 
@@ -2003,69 +1831,6 @@
 - Re-scored on target lesions from the per-patient swimmer plot (validated against every published count, CNS +/-1), CNS HB is 57%, mid-gradient.
 - Within the same patients HB responded more often than kidney (6 vs 2 discordant pairs, n=12); HB vs pNET is n=5 and unreadable.
 - Organ RECIST kinetics differ and drug access to CNS lesions cannot be separated from architecture, so the cohort cannot test the claim.
-
-## 2026-12-14 - Notch in HB is an ENDOTHELIAL programme, and neither published HB series has the compartments right
-
-- Finding id: hb-arterial-programme-present | verdict: New finding | line: Notch-directed entries / arterialised remnant vessel | recorded 2026-12-13T21:57:36.785532-05:00
-
-- Two parts, same read.
-- (1) Arterial programme: pre-registered test needed 4 of 9 arterial genes in >=20% of endothelial nuclei plus GJA5 or EFNB2 above 10%.
-- Observed 5 of 9 (NOTCH4 89%, NOTCH1 63%, JAG1 56%, EFNB2 52%, DLL4 40%), so present, but immature rather than arterial: GJA5 only 5%, SOX17 12%, HEY1 12%, HEY2 12%, venous EPHB4 32% in the same cells.
-- Notch-directed board entries therefore do have a substrate in HB; do not retire them on absence.
-- (2) The two human HB IHC series adjudicated on genotyped nuclei, thresholds fixed first (>=20% floor, >=2x next compartment).
-- NOTCH3 is 27.5% of clean pericytes, 14.6% of the genotype-defined tumour set and 1.3% of endothelium: pericyte-highest but under 2x, so SHARED mural/tumour, and essentially ABSENT from endothelium.
-- That refutes the NIH series reading of NOTCH3 as endothelial (PMID 21663414, NOTCH3 limited to vascular cells) unless vascular is read as mural, and it does not support the Kyoto stromal call either (PMID 29936560, NOTCH3 in stromal cells of all 10 cases). [21663414, 29936560]
-- Every other Kyoto stromal claim fails the floor in the tumour cell: JAG1 11.9% tumour vs 56.2% endothelial, EFNB2 14.2% vs 51.9%, HEY2 3.4% vs 12.4%.
-- NIH is supported on NOTCH2 as non-endothelial (22.2% tumour, 38.3% myeloid, 1.5% endothelial) and on HEY1/HEY2 being absent, but not on HES5 (below 1% everywhere) or on NOTCH1/NOTCH4 being prominent in stromal cells (17% and 6% of tumour nuclei against 63% and 89% endothelial).
-- Net: the Notch receptors, ligands and HES/HEY output in HB sit in the ENDOTHELIUM, with NOTCH3 mural, and the tumour cell itself does not meet our pre-registered bar for running a Notch output programme (only 1 of 3 gene classes above floor, RBPJ aside).
-
-## 2026-12-14 - HB carries real NK and T populations, missed by the earlier cell-type calls
-
-- Finding id: hb-nk-t-populations-exist | verdict: New finding | line: Checkpoint and immunotherapy hypotheses in HB | recorded 2026-12-13T21:57:25.469039-05:00
-
-- Two clusters our marker rule had filed as ambiguous are lymphoid: 37 nuclei that are NK (KLRD1 95%, KLRF1 92%, PRF1 87%, GNLY 81%, NCAM1 70%, no CD3) and 48 that are T (CD247 98%, SKAP1 94%, IL7R 90%, THEMIS 90%, CD3E 40%).
-- Both are concentrated in one tumour.
-- This is the first modern support for an orphaned 1993 report that NK-marker cells are enriched in cerebellar HB.
-- The CD200 axis does not hold up: CD200 is 35% endothelial but only 1% of tumour nuclei, and CD200R1 is 11% myeloid, so the tumour-cell side of that checkpoint is below floor.
-- PD-L1 (CD274) is under 4% everywhere; HAVCR2 (TIM-3) is 30% myeloid and 43% of the NK cluster, and CD47/SIRPA are broad.
-
-## 2026-12-14 - Redone on genotype sets: basement membrane is endothelial-led but tumour cells make it too
-
-- Finding id: hb-sleeve-source-by-genotype | verdict: Corrected | line: Ghost-sleeve R1/R3: which cell lays which matrix | recorded 2026-12-13T21:57:14.30544-05:00
-
-- The 12-13 read used marker-called compartments, and half of one pericyte cluster turned out to be tumour.
-- Redone with the genotype-defined tumour set: COL4A1/COL4A2 are 78% endothelial but also 42% of tumour nuclei and 40% of clean pericytes, so the sleeve is shared rather than endothelium-only as recorded.
-- Only LAMB1 is endothelial by the 2x rule.
-- Interstitial collagen I and III and PDGFRB are pericyte (COL1A1 18%, COL3A1 20%, PDGFRB 23%), and the tumour cell is low for all three.
-- FN1 is highest in tumour (73%).
-- LOXL2 is 49% tumour vs 32% endothelial; LOX and LOXL1 are below floor everywhere, which keeps the HB-14 gate as it was.
-
-## 2026-12-14 - HB endothelium does not show the CCM KLF2/KLF4 gain, and myeloid cells do not carry it
-
-- Finding id: hb-ccm-klf-programme | verdict: Caveat | line: CCM-imported entries (KLF2/4 lowering vs KLF4 stabilising; MEKK3) | recorded 2026-12-13T21:20:57.09973-05:00
-
-- Pre-registered: a CCM-like gain needed KLF2 or KLF4 in at least 30% of lesion endothelial nuclei.
-- Observed KLF2 18%, KLF4 8% (6-21% by tumour), MEKK3 (MAP3K3) broad at 57% endothelial and 49% myeloid.
-- Myeloid KLF2 9% and KLF4 2%, below endothelium.
-- Entries that aim to lower KLF2/4 in HB lack a demonstrated substrate; an entry to stabilise KLF4 is not contradicted.
-- No normal-vessel comparator exists in this dataset.
-
-## 2026-12-14 - GSE214906 is two patients, and one carries two HB clones with different second hits
-
-- Finding id: hb-two-patients-two-clones | verdict: New finding | line: GSE214906 sample structure / second hit | recorded 2026-12-13T20:38:16.799624-05:00
-
-- Germline SNP matching (opposite-homozygote rate 0-0.1% within pairs vs 2.9-7.3% between) shows S1423 and S1510 are one patient and S1285 and S1581 the other.
-- S1423's tumour cells lost chromosome 3; S1510's did not, and show no copy-neutral chr3 loss either.
-- So one person carries two independent tumour clones whose second VHL hit arose by different routes, while both share the TBX5/TWIST2/TFAP2C/DMBX1 identity, which argues that identity marks the cell type rather than one clone.
-
-## 2026-12-14 - Raw-read allele counts confirm chr3 loss in the HB stromal cell, not the vessels
-
-- Finding id: hb-chr3-loss-allelic-confirmed | verdict: New finding | line: HB cell of origin / which cell carries the VHL hit | recorded 2026-12-13T20:38:16.799624-05:00
-
-- From the public raw reads, heterozygous SNPs called in non-tumour nuclei show chromosome 3 as the most allele-imbalanced arm pair in S1423 stromal nuclei (3p 0.377, 3q 0.369 vs genome median 0.205), whether nuclei are picked by copy number or by marker, while endothelium and myeloid cells sit at their genome median.
-- That is an independent data type confirming the inferred copy-number call.
-- The strict pre-registered control rule was not met because single-nucleus allele counts are overdispersed; the positive reading is rank-based and post hoc.
-- The VHL coding variant cannot be read per nucleus (11-135 coding-exon reads per sample).
 
 ## 2026-12-14 - EPO is a poor architectural proxy for the HB stromal HIF programme, by a sharper argument than the one we had
 
@@ -2190,34 +1955,6 @@
 - The most sensitive HIF-1 outputs (VEGFA, ADM, ANKRD37) are not raised; CA9 and NDRG1 are, and CA9 is not a tumour-contamination gene here.
 - The 12-13 verdict should read: quieter than the nodule, not shown hypoxic against normal brain, one sample and CA9 pointing the other way.
 
-## 2026-12-14 - ETS1 is in HB tumour cells, but four times more in the vessels
-
-- Finding id: hb-ets1-tumour-vs-vessel | verdict: Caveat | line: ETS1-EPAS1 partner as remnant dependency | recorded 2026-12-13T20:01:56.999711-05:00
-
-- ETS1 cooperates with HIF-2 in VHL-null ccRCC and degrading it enhanced belzutifan.
-- In genotype-defined HB tumour nuclei ETS1 is 23% (73% in the third patient), and that is not endothelial contamination because ERG is only 7%.
-- But lesion endothelium carries ETS1 in 85% of nuclei, so an ETS1 degrader would act on the vessel at least as much as on the tumour cell.
-- The paper's compound, cc-885, is a cereblon molecular glue that also degrades GSPT1, so it is not a selective ETS1 tool.
-
-## 2026-12-13 - No baseline senescence signal in HB tumour cells, and the one apparent exception was a depth artefact
-
-- Finding id: hb-senescence-premise-split | verdict: Corrected | line: Therapy-induced senescence / senolytic hypotheses | recorded 2026-12-13T18:55:46.436996-05:00
-
-- Pre-registered rule: the premise dies if neither p16 (CDKN2A) nor p21 (CDKN1A) is at least 2x endothelium in tumour cells.
-- In the two chr3-loss tumours it died (CDKN2A 10% vs 8%, CDKN1A 6% vs 12%).
-- The third patient tumour cells appeared to be about 3x endothelium on both (24% and 37%) alongside the strongest hypoxia programme and SERPINE1 85%, and that exception was carried forward as the one open configuration.
-- CORRECTED 14 December: those were RAW detection rates, and that tumour sequences at 12,936 median UMI against 2,881 in the chr3-loss tumours.
-- After binomial downsampling to matched depth the apparent exception does not survive - CDKN2A 2.6% and CDKN1A 12.8%, both under the 20% floor, against 2.7% and 2.7% in the chr3-loss cells.
-- So there is no baseline senescence signal in either genotype configuration, and the split that this row originally reported was a sequencing-depth artefact rather than biology.
-
-## 2026-12-13 - The VEGF-C receptor sits on the HB lesion endothelium
-
-- Finding id: hb-lymphatic-boost-flt4-lesion | verdict: Caveat | line: Leak list: meningeal lymphatic drainage boost (incl. cilostazol rationale) | recorded 2026-12-13T18:55:46.436996-05:00
-
-- In the public HB single-nucleus data, FLT4 (VEGFR3) is in 56% of lesion endothelial nuclei and KDR in 72%, while the tumour cells already make VEGF-C (21%).
-- Any add-on that boosts the VEGF-C/VEGFR3 axis to drain fluid would also act on the leaky lesion vessel, so the drainage-boost assumption is unproven in HB and possibly backwards.
-- Classic lymphatic markers are scarce (PROX1+FLT4 co-detected in 16 of 466 endothelial nuclei, LYVE1 under 5%, CCL21 zero).
-
 ## 2026-12-13 - The fifty findings in VHL ranked by novelty to an expert clinician
 
 - Finding id: hb-novelty-ranking-50 | verdict: New finding | line: Cross-programme synthesis | recorded 2026-12-13T18:44:51.22691-05:00
@@ -2235,27 +1972,6 @@
 - Among measurable patients the response rate is bounded at 60-73% against 76% solid-only, a 3-16 point gap rather than 32.
 - The two scorings are also different patient sets.
 - The contrast is withdrawn as support for the structural-remnant claim; that claim now rests on the SRS histology case, the flat exposure-response and the non-cycling stromal cell.
-
-## 2026-12-13 - Stromal P4HA2 cannot be what holds the collagen sleeve
-
-- Finding id: hb-p4ha2-sleeve-fails | verdict: Caveat | line: Remnant ghost-sleeve / P4HA2 | recorded 2026-12-13T18:28:54.714692-05:00
-
-- P4HA2 is higher in stromal than endothelial nuclei (22.5% vs 7.3%), but prolyl hydroxylation happens inside the cell making the collagen, and the sleeve's collagen IV is 78% endothelial.
-- So the stromal-enzyme-maintains-sleeve framing fails even though the expression floor passes.
-
-## 2026-12-13 - HB-MYELOID-1 killed: no TREM2 in HB myeloid cells
-
-- Finding id: hb-myeloid-1-killed | verdict: Retired | line: HB-MYELOID-1 TREM2 macrophage matrix instruction | recorded 2026-12-13T18:28:54.714692-05:00
-
-- Under its pre-registered rule the idea dies: TREM2 is in 1.9% of 308 myeloid nuclei while TYROBP is 23.7%, so detection works.
-- The source was a mouse spinal-ligament paper.
-
-## 2026-12-13 - HB-23 neuregulin loop does not replicate
-
-- Finding id: hb-23-nrg1-demoted | verdict: Demoted | line: HB-23 NRG1/ERBB autocrine loop | recorded 2026-12-13T18:28:54.714692-05:00
-
-- NRG1 looked present in 90% of tumour nuclei with EGFR and ERBB4 in the same cells, but NRG1 is the biggest outlier of the long-gene bias in single-nucleus data and is flat between solid and cystic HB in bulk RNA-seq.
-- Treat HB-23 as unconfirmed.
 
 ## 2026-12-13 - One HB patient's tumour cells have no chr3 loss but the same identity
 
@@ -2281,14 +1997,6 @@
 - Earlier pericyte reads, including collagen I source and mural-state reads, were partly tumour reads.
 - Clean pericytes: PDGFRB 23%, COL1A1 18%; tumour cells COL1A1 3%.
 
-## 2026-12-13 - Chromosome 3 loss marks the HB stromal cell, not the vessels
-
-- Finding id: hb-chr3-loss-marks-stromal-cell | verdict: New finding | line: HB cell of origin / which cell carries the VHL hit | recorded 2026-12-13T18:28:54.714692-05:00
-
-- Inferred copy number on the public HB single-nucleus data (GSE214906) finds whole chromosome 3 loss in 92% and 91% of stromal nuclei in the two tumours that carry it, against 3-9% (noise) in endothelium and myeloid cells.
-- This defines the tumour cell by genotype rather than marker rules (222 nuclei) and extends the 1998 microdissection result.
-- Whole-chr3/3p loss is expected in about half of HB.
-
 ## 2026-12-13 - HB-21 tested the same session and NOT supported: keep it off the boards
 
 - Finding id: hb-21-test-no-support | verdict: Demoted | line: HB-21 BMAL1 and partner composition | recorded 2026-12-13T18:01:33.66524-05:00
@@ -2298,15 +2006,6 @@
 - The prediction that would have supported the proposition was that a BMAL1-low cell under-expresses the BMAL1-dependent programme.
 - It does not: in HB stroma that set is detected in 56.5% of its genes against 52.4% for the BMAL1-independent set, marginally higher rather than depleted.
 - The likelier reading is that in this cell those genes are driven by a different partner, ARNT, ARNT2 or NPAS2, rather than being BMAL1-gated at all, which undercuts the premise.
-
-## 2026-12-13 - HB endothelium is PLVAP-high and MFSD2A-low with junctions intact, and the efflux pumps are retained
-
-- Finding id: hb-plvap-mfsd2a-efflux | verdict: New finding | line: Leak mechanism and CNS penetration across the whole programme | recorded 2026-12-13T17:52:35.889028-05:00
-
-- Compartment-resolved in the clustered HB nuclei: PLVAP is in 77.9% of 466 endothelial nuclei against 8.8% stromal, while MFSD2A, the barrier-specific transporter that suppresses caveolar transcytosis, is only 9.4%.
-- PLVAP-high with MFSD2A-low is the canonical non-barrier, large-pore phenotype, and it sits alongside intact junction machinery, TJP1 88.2%, CDH5 67.6%, CLDN5 45.3%, plus caveolar genes CAV1, CAVIN1 and CAVIN2 at 28 to 39%.
-- So the lesion leaks through a structural and transcellular route while the junctions are still built, which makes junction-tightening agents additive rather than alternative.
-- The separate and more consequential read: the efflux transporters are RETAINED, ABCB1 72.1% and ABCG2 68.0% of endothelial nuclei.
 
 ## 2026-12-13 - Assembly-state escape KILLED for the HB programme, by a criterion fixed before the test was run
 
@@ -2457,18 +2156,6 @@
 - Does not inhibit CYP2C19, so it should not raise belzutifan exposure; halve to 50 mg BID in CYP2C19 poor metabolisers.
 - Against it: two 2-year RCTs show no effect on white matter hyperintensity progression, though neither measured barrier leak.
 
-## 2026-12-13 - A partner-composition explanation for respond-but-do-not-shrink: HB stroma looks BMAL1-low
-
-- Finding id: hb-21-bmal1-partner | verdict: Added | line: HB-21 BMAL1 and partner composition as the sensitivity setter (new line) | recorded 2026-12-13T17:43:40.750624-05:00
-
-- A Nature Communications paper absent from our record shows BMAL1, a close relative of ARNT, forms BMAL1-HIF2alpha heterodimers that regulate a subset of HIF-2 targets in ccRCC; BMAL1 depletion reprograms HIF-2alpha chromatin association; and crucially, patient-derived xenografts sensitive to HIF-2 antagonists carry HIGHER BMAL1, while raising BMAL1 sensitises A498 cells to PT2399.
-- So partner identity sets how well a pocket drug works.
-- In our clustered HB nuclei the stromal partners rank NPAS2 73.6%, ARNT2 52.7%, CLOCK 50.5%, ARNT 45.1% and BMAL1 only 17.6%, which is the insensitive configuration if that result transfers.
-- It would explain a shallow cell-autonomous response alongside, not instead of, the structural remnant.
-- STATED AS A HYPOTHESIS, NOT A READ: it compares a transcript percentage in HB single-nucleus data to a protein-level drug-sensitivity result in ccRCC, and BMAL1 is circadian so one biopsy samples an unknown phase.
-- Rank it no higher than a bottom entry until the free knockdown re-analysis promotes it.
-- NPAS2 being the most abundant bHLH-PAS partner transcript in the HB stromal cell is itself unexamined anywhere in VHL.
-
 ## 2026-12-13 - The assembly-state escape probably does NOT apply to the HB stromal programme, which walks back our own earlier report
 
 - Finding id: hb-has-box-scan | verdict: Caveat | line: Class-wide PAS-B liability, assembly-state escape | recorded 2026-12-13T17:40:52.740578-05:00
@@ -2515,15 +2202,6 @@
 - What survives is the descriptive half: at the strict threshold CA9, EGLN3, HILPDA and ANGPTL4 are bound at HREs with no adjacent element, while EPO has the highest proportion of it and no occupancy in 786-O at all.
 - Both results say the same thing from two directions - the field only pharmacodynamic markers are anchored on a gene that may not represent this cell.
 
-## 2026-12-13 - HB-18: PLVAP is the molecular identity of HB vascular leak
-
-- Finding id: hb-16-plvap-leak | verdict: Added | line: Leak-directed targets (non-VEGF) | recorded 2026-12-13T17:35:26.120939-05:00
-
-- Plasmalemma vesicle-associated protein, the structural protein of endothelial fenestral diaphragms and absent from competent blood-brain-barrier endothelium, is expressed at 420-1425 FPKM in HB nodule tissue against 1.3-6.6 in rim tissue, the largest compartment difference in the permeability panel, and is endothelium-restricted at single-nucleus resolution (77 percent of endothelial nuclei).
-- It sits alongside a full activated tip-cell signature: ESM1, ANGPTL4, APLN, CAV1, PGF and VEGFA all at very high absolute levels and all nodule-restricted.
-- PLVAP is a structural rather than a signalling description of the leak, it is downstream of the nodule HIF-2 programme, and it is outside the VEGF axis this programme retired as a leak-directed class on 12-13.
-- No PLVAP measurement in hemangioblastoma exists in the literature.
-
 ## 2026-12-13 - HB-16: the HIF1A:EPAS1 ratio is a compartment and purity metric for any bulk HB sample
 
 - Finding id: hb-14-hif1a-epas1-ratio | verdict: New finding | line: Data quality | recorded 2026-12-13T17:35:10.60073-05:00
@@ -2568,17 +2246,6 @@
 - So pocket engagement is assembly-state dependent, which is context-dependent resistance with no mutation and no phosphorylation required, and it applies to every asset in the class.
 - Our clustered HB data show the stromal cell co-expressing HIF1A, EPAS1, ARNT and ARNT2, so mixed complexes are possible in the very cell belzutifan must act in.
 
-## 2026-12-13 - The first agent anywhere reported to work in the belzutifan-resistant G323E gatekeeper background
-
-- Finding id: hb-14-lox-hif2 | verdict: Added | line: HB-14 LOX inhibition as an indirect HIF-2 destabiliser (new line) | recorded 2026-12-13T17:33:22.889197-05:00
-
-- A preprint found in a proper preprint sweep shows lysyl oxidase oxidises and stabilises HIF-2alpha by antagonising HUWE1-mediated ubiquitination, while separately remodelling matrix and driving angiogenesis.
-- LOX inhibition destabilises HIF-2alpha and, in the authors words, remains effective in belzutifan-resistant HIF-2alpha G323E-mutant tumours.
-- That matters because our class-wide finding was that all six clinical assets bind the same PAS-B cavity with no degrader anywhere, so one pocket mechanism retires the class with no fallback.
-- This acts upstream of the pocket, so pocket mutations do not apply.
-- Our own compartment-resolved HB data found LOXL2 in 67.6% of stromal and 32.0% of endothelial nuclei, higher than expected.
-- Named asset LXG6403.
-
 ## 2026-12-13 - The phospho-gate query is not free, but one peptide reads both escape mechanisms at once
 
 - Finding id: hb-pas-b-prm-assay | verdict: Corrected | line: PAS-B phospho-gate, class-wide HIF-2 inhibitor risk | recorded 2026-12-13T17:31:17.879863-05:00
@@ -2603,51 +2270,6 @@
 - But it narrows what the PGF result may be used for, and the narrower claim is the more interesting one: a clone-specific detection inside a selective output, not a clone running the hypoxic programme.) The stromal cell is the transmitter and the endothelium the responder, cleanly, in the same dataset.
 - Separately, COL4A1 and COL4A2 are 77.7% and LAMB1 58.6% in endothelium while COL1A1 is 1.3% endothelial against 19.7% pericyte, so the sleeve that would persist is laid by the endothelium that later disappears and any interstitial scar would come from the pericyte or stromal compartment.
 - ARNT2 also exceeds ARNT in the stromal cell, 52.7% against 45.1%, and nobody has looked at ARNT2 in HB.
-
-## 2026-12-13 - Cyclin D1 is transcribed in the HB stromal cell while nothing is cycling, so the kill criterion must be Ki-67
-
-- Finding id: hb-ccnd1-made-not-cycling | verdict: Caveat | line: Cyclin D1 / CDK4-6 as the HIF-2 cell-autonomous output | recorded 2026-12-13T17:27:19.065778-05:00
-
-- Stromal CCND1 41.2%, CDK6 39.6%, CDK4 9.9%, against MKI67 3.3% and TOP2A 10.4% of 182 stromal nuclei.
-- The HIF-2 cell-autonomous output is present transcriptionally in a cell that does not proliferate.
-- The structural-remnant argument only needs the cell not to cycle, and that holds.
-- But the Panel B kill criterion as written is wrong: nuclear cyclin D1 above 20% of stromal cells will not by itself resurrect a CDK4/6 lead, because the transcript is already there in a non-proliferating cell.
-
-## 2026-12-13 - The Ang-2/Tie-2 axis in HB is endothelial-autocrine, which strengthens it as a target
-
-- Finding id: hb-13-endothelial-autocrine | verdict: New finding | line: HB-13 Ang-2 / Tie-2 | recorded 2026-12-13T17:27:01.646402-05:00
-
-- Compartment-resolved: TEK 64.6% and ANGPT2 52.4% of endothelial nuclei against ANGPT1 1.1%, with stromal TEK only 3.3%.
-- The axis sits in the compartment a TIE2 intervention would have to act on, and the Ang-2 to Ang-1 ratio is extreme there.
-- This contradicts the 2006 report of a stromal Tie-2/Ang-1 autocrine loop: ANGPT1 is near-absent in every compartment in this dataset.
-- HB-13 is strengthened as an endothelial target and weakened as a stromal one.
-
-## 2026-12-13 - PAX2 is now a powered null in the HB stromal compartment
-
-- Finding id: hb-pax2-null-powered | verdict: Retired | line: HB cell of origin | recorded 2026-12-13T17:27:01.646402-05:00
-
-- PAX2 is detected in 0 of 182 stromal nuclei and 0.4% of endothelial nuclei in the clustered public HB single-nucleus data, which excludes a true rate above about 2%.
-- The haemangioblast retirement stands, but the PAX2-positive basket/stellate replacement model must not be adopted.
-- HB cell of origin is unresolved and no current model survives this dataset.
-- One caveat: the original claim was IHC protein and this is nuclear transcript, which can diverge.
-
-## 2026-12-13 - HB-12 survives with a changed cell of origin: the leukotriene producer is the macrophage, not the stromal cell
-
-- Finding id: hb-12-myeloid-producer | verdict: New finding | line: HB-12 leukotriene blockade | recorded 2026-12-13T17:27:01.646402-05:00
-
-- Per-compartment reads of GSE214906 confirm CysLT1 (CYSLTR1) on lesion endothelium, 15.0% of 466 endothelial nuclei against 4.9% stromal.
-- But the synthetic arm is not where we predicted: ALOX5 is 31.8% in myeloid nuclei against 4.9% stromal and 1.1% endothelial, and ALOX5AP is 4.5% myeloid, 0.2% endothelial.
-- The pathway is intact in the lesion as a paracrine axis with a macrophage producer and an endothelial receiver.
-- CYSLTR2 is under 7% everywhere, which removes the transcript support for a dual CysLT1/CysLT2 asset.
-
-## 2026-12-13 - The glucocorticoid receptor is in BOTH HB compartments, so the predicted discriminator fails
-
-- Finding id: hb-gr-both-compartments | verdict: Corrected | line: Dexamethasone / steroid leak-versus-ligand probe | recorded 2026-12-13T17:26:39.172852-05:00
-
-- Compartment-resolved reads of the public HB single-nucleus data (GSE214906, clustered here, thresholds pre-registered) detect NR3C1 in 53.3% of 182 stromal nuclei and 65.0% of 466 endothelial nuclei.
-- Our IHC panel recorded that GR had never been shown in HB and predicted a stromal-negative, endothelium-positive pattern as the strongest support for steroid acting on the junction rather than the ligand.
-- That prediction is wrong: GR is in both.
-- The dexamethasone line is not killed, but presence no longer adjudicates it.
 
 ## 2026-12-13 - The public HB single-nucleus data answer several of this maps propositions for free, and contradict two of the programme's own earlier positions
 
@@ -2729,17 +2351,6 @@
 - The Results of PMID 39284337 state that four patients received dexamethasone for 1 to 17 days, that two had a best overall response of partial response and one a complete response, and that one partial response preceded the dexamethasone while the others came months after it stopped. [39284337]
 - The auditability claim survives: no doses, no cumulative milligrams, no per-lesion timing, n of 4 out of 50.
 - The stronger no-data-anywhere phrasing must be dropped from our write-ups.
-
-## 2026-12-13 - A public GEO series holds human VHL hemangioblastoma single-nucleus RNA-seq, and it is real
-
-- Finding id: hb-public-snrnaseq-gse214906 | verdict: Corrected | line: Public data available for HB compartment questions | recorded 2026-12-13T17:11:51.007003-05:00
-
-- Our standing note that no HB single-cell or bulk transcriptomic dataset exists, so the compartment questions cannot be closed in silico, is wrong.
-- GEO GSE214906 has been public since 1 Oct 2025, titled Single nucleus RNAseq of VHL hemangioblastomas, four CellRanger matrices, contributors Asuzu and Chittiboina, matching PMID 37018064 whose own data-availability statement says the human data are not public. [37018064]
-- All four sample records contradictorily carry cell type vestibular schwannoma and are titled VS1 to VS4.
-- RESOLVED the same day by the post-belzutifan resistance thread, which downloaded and scored all four: it is hemangioblastoma.
-- SOX10 1.0 to 2.9 per cent of nuclei, MPZ 0.2 to 1.9, NGFR 0.1 to 1.3, all background, against EPAS1 8 to 58, FLT1 32 to 46, PECAM1 6 to 52, ERG 2 to 38, EGLN3 15 to 25.
-- The sample-level field is a metadata error and the 2027 outreach ask for this data is closed.
 
 ## 2026-12-13 - Chromatin-genotype selection for belzutifan has a mechanism but no clinical support; do not propose it
 

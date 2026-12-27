@@ -432,4 +432,19 @@ nums33 = [int(x) for x in _re33.findall(r"\| ([+-]?\d+) \|", out33.split("## How
 pub33 = int(_re33.search(r"\*\*published in this export\*\* \| \*\*(\d+)\*\*", out33).group(1))
 assert sum(nums33) == pub33, (nums33, pub33)
 
-print("ALL 33 TESTS PASSED")
+# 34 THE TISSUE GATE MUST ASK ABOUT A FIGURE THAT NEVER SAYS "OUR". The old detection needed the possessive, so a
+# bare percentage against a count of nuclei was never tested at all - 34 findings published that way, with an
+# accession in one of them and a depth in none. Pins the new detection AND that the house sentence still passes,
+# because a detection change that quietly withheld compliant records would be the same fault facing the other way.
+bare34 = ("POSTN passes the floor in both compartments that matter: 25.3 per cent of genotype-defined tumour "
+          "nuclei and 23.2 per cent of endothelial nuclei, with the highest mean counts in endothelium.")
+assert ex.TISSUE_CLAIM.search(bare34), "a figure stated against a count of nuclei is a tissue claim"
+assert ex.unsourced_tissue_claim(bare34, []), "and with no accession, derivation or depth it is withheld"
+house34 = ("GSE214906, each percentage being the share of nuclei in which the gene is detected after both sides "
+           "were binomially thinned to a common 2,000 UMI: CA12 29.4 per cent of tumour nuclei against CA9 5.0.")
+assert ex.TISSUE_CLAIM.search(house34) and not ex.unsourced_tissue_claim(house34, []), \
+    "the house derivation sentence must still publish"
+assert not ex.unsourced_tissue_claim("Anaemia was 86.4 per cent of 59 patients in the cited cohort.", []), \
+    "a literature figure about patients is not a claim about our nuclei"
+
+print("ALL 34 TESTS PASSED")

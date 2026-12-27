@@ -1981,3 +1981,27 @@ HB-22's local-IL-6 claim does not survive clone resolution - the ligand is not i
 
 ## 2026-12-23 | finding backbone-real-world-discontinuation-vs-trial | Corrected
 Real-world belzutifan stops for adverse events run about 3.6 times the trial rate, and the cohort anaemia is mostly low grade (ids: 42610708, 40228516; record number redacted in publication; logged in the export of 2026-12-27)
+
+## 2026-12-27 | B4 | Dexamethasone (chronic)
+sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:24:11.729702-05:00)
+
+## 2026-12-27 | B4 | Belzutifan + bevacizumab - RETIRED 2026-12-13: VEGF blockade retired as a leak add-on
+sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:24:11.729702-05:00)
+
+## 2026-12-27 | B4 | Everolimus, with or without hydroxychloroquine
+sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:24:11.729702-05:00)
+
+## 2026-12-27 | B4 | Ruxolitinib
+sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:24:11.729702-05:00)
+
+## 2026-12-27 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 10 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:24:11.729702-05:00)
+
+## 2026-12-27 | B4 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use
+sequence 11 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:24:11.729702-05:00)
+
+## 2026-12-27 | B4 | Pirfenidone
+sequence 12 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:24:11.729702-05:00)
+
+## 2026-12-27 | B4 | Dasatinib + quercetin
+sequence 13 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:24:11.729702-05:00)

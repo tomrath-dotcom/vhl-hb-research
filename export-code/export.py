@@ -128,7 +128,19 @@ WITHHOLD_CLASS_LABELS = {
 TISSUE_CLAIM = re.compile(
     r"\bour (own )?(genotyped )?(tumou?r )?(nuclei|dataset|tissue|samples?|specimens?|resections?|cohort)\b"
     r"|\bchr3-(loss|intact)\b[^.]{0,40}\b(clone|nuclei)\b|\bthe (banked|archived) (hb )?(block|tissue|specimen)\b"
-    r"|\bour (archived|banked) ", re.I)
+    r"|\bour (archived|banked) "
+    # 12-27: THE DETECTION HALF WAS THE HOLE, NOT THE ACCEPTANCE HALF. Every pattern above needs the possessive
+    # ("our nuclei", "our tissue"), so a sentence reading "POSTN passes the floor in 25.3% of genotype-defined
+    # tumour nuclei and 23.2% of endothelial nuclei" was NEVER TESTED - not passed on a compliant clause, not
+    # released by a key: never looked at. 34 such findings were published; of them the old pattern detected a
+    # claim in 1, an accession was present in 1 and a depth in none. A GATE'S VOCABULARY IS PART OF THE GATE, and
+    # here it was the vocabulary that decides WHETHER TO ASK, which fails open and silently. Any figure stated
+    # against a count of nuclei is now a tissue claim whoever writes it and however it is phrased. Measured both
+    # ways on live data before shipping, as a gate change must be: 6 more findings withheld, no board entry
+    # changed. That is the loud and cheap direction; the quiet direction is what we have been living with.
+    r"|\b\d+(?:[.,]\d+)?\s*(?:%|per cent)[^.]{0,90}?\b(?:nuclei|nucleus|nuclear)\b"
+    r"|\b(?:nuclei|nucleus)\b[^.]{0,90}?\b\d+(?:[.,]\d+)?\s*(?:%|per cent)"
+    r"|\b\d+\s+of\s+\d+\s+(?:genotyped\s+|endothelial\s+|tumou?r\s+|pericyte\s+|stromal\s+)?nuclei\b", re.I)
 PUBLIC_ACCESSION = re.compile(r"\b(GSE\d{4,}|E-MTAB-\d+|PXD\d{5,}|SRP\d{5,}|PRJNA\d+|EGAS\d+|phs\d{6})\b", re.I)
 # An accession pins the data, not the analysis: two depth-matched runs of one dataset can disagree. So a sourced
 # tissue figure must also say HOW IT WAS DERIVED, in words, and at what depth (coordinator, 12-23). A bare analysis

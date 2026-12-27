@@ -298,7 +298,7 @@ def fetch(cfg):
     boards = list(cfg["boards"].keys())
     axes = [cfg["boards"][b] for b in boards]
     snap = pick_snapshot(cfg, db)
-    ranks = psql_json(db, f"""
+    ranks = psql_json(db, rf"""
         with s as (select regexp_replace(detail, '\s*\[x[0-9]+, last [^]]*\]\s*$', '')::jsonb d
                    from pdo_ops_log where id = {int(snap['id'])}),
         a as (select x.key axis, (e->>'rank')::int rank, e->>'agent' agent, e->>'level' level

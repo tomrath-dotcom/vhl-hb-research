@@ -3,12 +3,12 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
 
-RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
+RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 0 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
 
 This repository is GENERATED nightly from a research database and is never edited by hand. Each file names the
 database record it came from. If you find an error, the fix goes into the source and shows up here as an
@@ -58,15 +58,15 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Exported 2026-12-24T03:30:06.728929-05:00.
+Exported 2026-12-27T12:01:20.060478-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
 # Index
 
-RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
+RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 0 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
 
 ## Boards
 - [B1: Overall VHL treatment and prevention](boards/b1.md)
@@ -90,11 +90,11 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
 
 # B1: Overall VHL treatment and prevention
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-22T17:26:11.472288-05:00. 14 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-27T07:42:10.770943-05:00. 14 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -669,11 +669,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-22T17:26:11.472288-05:00. 9 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-27T07:42:10.770943-05:00. 9 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -978,11 +978,11 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-22T17:26:11.472288-05:00. 11 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-27T07:42:10.770943-05:00. 11 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
@@ -995,10 +995,10 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 | 5 | Belzutifan + lenvatinib | human-other-disease | yes |
 | 6 | Bevacizumab | human-other-disease | yes |
 | 7 | Atorvastatin | human-other-disease (safety), mechanistic-only for HB - possible contraindication unresolved | yes |
-| 8 | Belzutifan + ruxolitinib | cells | yes |
-| 9 | ARNT2 as the operative beta-subunit | our own HB nuclei and bulk tissue (expression only) - never studied in HB | yes |
+| 8 | Belzutifan + ruxolitinib | mechanistic-only | yes |
+| 9 | ARNT2 as the operative beta-subunit | mechanistic-only | yes |
 | 10 | Belzutifan + verteporfin | mechanistic-only | yes |
-| 11 | Belzutifan + fingolimod | animal | yes |
+| 11 | Belzutifan + fingolimod | mechanistic-only | yes |
 
 ## Propranolol, with or without belzutifan (sequence 1, not a rank)
 
@@ -1373,27 +1373,27 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-22T17:26:11.472288-05:00. 12 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-27T07:42:10.770943-05:00. 12 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
 | Sequence | Agent | Evidence level | Row text in this export |
 |---|---|---|---|
-| 1 | Vorinostat (germline missense only) | human-VHL (target engagement only) | yes |
+| 1 | Vorinostat (germline missense only) | human-VHL | yes |
 | 2 | Dexamethasone challenge (diagnostic probe) | human-other-disease | yes |
 | 3 | Belzutifan + vorinostat (missense only) | mechanistic-only | yes |
-| 4 | Boswellia serrata (GRAS), gated on the CYP2C19/UGT2B17 interaction assay - acute-kidney-injury flag attached | human-other-disease (radiation brain oedema) | yes |
-| 5 | Tocilizumab (CRP-high stratum) | mechanistic-only | yes |
+| 4 | Boswellia serrata (GRAS), gated on the CYP2C19/UGT2B17 interaction assay - acute-kidney-injury flag attached | human-other-disease | yes |
+| 5 | Tocilizumab (CRP-high stratum) | human-other-disease | yes |
 | 6 | Dexamethasone (chronic) | human-other-disease | yes |
-| 7 | Everolimus +/- hydroxychloroquine | human-other-disease (vascular tumour) | yes |
-| 8 | Ruxolitinib | human-VHL cells | yes |
-| 9 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) | cells/animal (ccRCC CRISPR screen), our own HB nuclei (circuit present) | yes |
-| 10 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use | our own HB nuclei and bulk tissue (expression only) - never studied in HB | yes |
-| 11 | Pirfenidone | animal (mechanism) | yes |
+| 7 | Everolimus +/- hydroxychloroquine | human-other-disease | yes |
+| 8 | Ruxolitinib | mechanistic-only | yes |
+| 9 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit) | mechanistic-only | yes |
+| 10 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use | mechanistic-only | yes |
+| 11 | Pirfenidone | mechanistic-only | yes |
 | 12 | Dasatinib + quercetin | mechanistic-only | yes |
 
 ## Vorinostat (germline missense only) (sequence 1, not a rank)
@@ -1543,54 +1543,18 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 ## Tocilizumab (CRP-high stratum only), RETIRED 2026-12-22 on the condition this row set for itself (sequence 5, not a rank)
 
 - Evidence label: RETIRED 2026-12-22 - the row's own gate was read and failed: IL6 is 0.0 per cent of HB MYELOID nuclei at both matched depths. Prior evidence, kept as record: human-other-disease (a 108-patient randomised tocilizumab-vs-placebo stroke arm with serum occludin, plus the only direct barrier endpoint, intrathecal mouse)
-- Form: IV or subcutaneous
-- Cited ids for this row: 36624478, 43157602
-- Row last changed: 2026-12-21T17:42:41.911159-05:00
+- Form: IV infusion
+- Cited ids for this row: 43235012, 26351344
+- Row last changed: 2026-12-26T07:35:30.744219-05:00
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
-- VERDICT: DEMOTE AND GATE - BOUND: the decisive gap is on the data side, not in the literature - IL6 has NEVER been read in the HB MYELOID compartment, which is where this row says the ligand comes from.
-- Receptor without ligand retires it. || BOUND FIRST: DEMOTED AND GATED, NOT DEAD.
-- The row stands on 36624478, tocilizumab given intrathecally in mouse spinal cord crush injury raising claudin-5 and ZO-1 and reducing blood-spinal-cord-barrier leakage, which is the only direct barrier endpoint this drug has anywhere, plus 43157602, IL-6R blockade protecting the blood-brain barrier in mouse MCAO with a 108-patient tocilizumab-versus-placebo stroke arm measuring serum occludin. || THE MECHANISM THIS ROW RESTS ON: 36624478 (Fluids Barriers CNS 2023) gave tocilizumab intrathecally in mouse complete spinal cord crush injury and showed raised claudin-5 and ZO-1 between vascular endothelial cells with significantly reduced blood-spinal-cord-barrier leakage at 14 and 28 days, plus reduced CD68+ macrophage infiltration and reduced fibrotic scar - the source of IL-6 there is the MACROPHAGE, not the tumour cell. [36624478, 43157602]
-- That is the only direct barrier-integrity endpoint tocilizumab has anywhere.
-- 43157602 (Brain Commun 2026) adds IL-6R blockade protecting the blood-brain barrier in mouse MCAO (Evans blue, brain water, ZO-1/occludin/claudin-5) alongside 108 acute ischaemic stroke patients randomised to tocilizumab or placebo with serum occludin measured at 72 h. [43157602]
-- THE RECEPTOR ARM IS PRESENT IN HB, RE-READ AT MATCHED DEPTH 2026-12-23: in the endothelial compartment IL6ST is detected in 70.6 per cent of nuclei at 2,881 UMI and 80.7 at 4,937, JAK1 67.8 and 77.7, STAT3 55.6 and 71.5, OSMR 50.0 and 58.2 - BUT IL6R, THE SUBUNIT THE DRUG BINDS, IS ONLY 9.9 AND 13.3, so the signalling machinery is present on the endothelium while the drug target itself is sparse there.
-- DERIVED, IN WORDS AND AT BOTH DEPTHS: from the public deposited hemangioblastoma single-nucleus data GSE214906, the endothelial compartment is the 466 endothelial-cluster nuclei of the 2026-12-22 build, counted within the QC-filtered object of 2,176 nuclei, each percentage being the share of those 466 in which the gene is detected after every nucleus was binomially thinned to 2,881 UMI, seed 0, and again to 4,937 UMI; every figure in this paragraph is read from jak_stat_circuit_clone_resolved.csv, built 2026-12-22, which carries that same denominator.
-- THE FIGURES THIS ROW USED TO CARRY FOR THESE FIVE GENES MATCHED NO COLUMN OF THAT TABLE AND EACH SAT ABOUT A POINT BELOW THE RAW, UNTHINNED RATE - THE SIGNATURE OF A FIGURE RECALLED RATHER THAN READ - AND THEY ARE DELIBERATELY NOT RESTATED, in digits or rounded in words.
-- SO THE ROW IS NOT DEAD - IT IS DEMOTED AND GATED.
-- FOUR LIMITS THAT MUST TRAVEL: (1) intrathecal daily dosing in both animal models, not systemic, and no intrathecal route exists for this indication; (2) traumatic injury and ischaemic stroke, where macrophage IL-6 drives junction loss acutely - not a HIF-2-driven tumour with a decades-long horizon; (3) no cyst endpoint anywhere in the published literature for this drug, and cyst volume is not a tractable endpoint on routine clinical imaging; (4) AND THE DECISIVE GAP IS NOW CLOSED, IN THE DATA RATHER THAN THE LITERATURE, AND IT CLOSED AGAINST THIS ROW: IL6 in the HB MYELOID compartment, the well-powered compartment this row was gated on, reads 0.0 per cent at both matched depths.
-- THE IL6 READS NOW ON RECORD: myeloid 0.0 per cent, endothelium 1.7 and 1.9 per cent, and clone against clone 3.5 per cent of the chr3-loss clone against 23.8 of the chr3-intact at 2,881 UMI (p 2.11e-05) and 4.9 against 27.0 at 4,937 (p 1.78e-05) - every one from GSE214906, circuit table jak_stat_circuit_clone_resolved.csv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, nuclei binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0.
-- THE CHR3-INTACT SIDE IS A SINGLE SAMPLE AND NAMES A GROUP RATHER THAN A CLONE, so no row may say which population produces the ligand.
-- THE EARLIER STROMAL AND ENDOTHELIAL PAIR IS WITHDRAWN AND IS DELIBERATELY NOT RESTATED, in digits or rounded in words: it came from a marker-selected stromal population carrying no genotype filter, and the vessel gap that made it look locally produced does not survive depth matching.
-- SINGLE-NUCLEUS DATA IS AT ITS WORST ON SECRETED TRANSCRIPTS AND CANNOT SETTLE WHERE A LIGAND COMES FROM IN EITHER DIRECTION, so what has gone is our support for a local ligand rather than the question itself.
-- The earlier figure was a raw rate and is deliberately not restated.
-- If HB macrophages do not make IL-6, this row has receptor without ligand and it should come off.
-- That is one gene on the next GSE214906 rebuild and it is the cheapest decisive test on this board.
+- IL-6 blockade.
+- Now has a human fluid-endpoint result, but IL-6 has never been measured in hemangioblastoma tissue
 
 **Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
 
-- RETIRED 2026-12-22 ON THE CONDITION THIS ROW SET FOR ITSELF IN ADVANCE, with the row and its whole history KEPT AND NOT DELETED: the row required IL-6 to be present in the HB myeloid compartment, that compartment has now been read, and IL6 is 0.0 per cent of its nuclei at BOTH matched depths (GSE214906, circuit table jak_stat_circuit_clone_resolved.csv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, nuclei binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0).
-- Receptor without ligand retires it, exactly as this row said it would.
-- THE RETIREMENT IS REVERSIBLE AND WAS TAKEN ON THE MEASUREMENT.
-- DELETING THE ROW IS NOT REVERSIBLE, IS A MEMBERSHIP DECISION, AND HAS NOT BEEN ACTIONED HERE. || VERDICT: DEMOTE AND GATE - BOUND: the decisive gap is on the data side, not in the literature - IL6 has NEVER been read in the HB MYELOID compartment, which is where this row says the ligand comes from.
-- Receptor without ligand retires it. || DEMOTED AND GATED, NOT DEAD.
-- The row stands on 36624478, tocilizumab given intrathecally in mouse spinal cord crush injury raising claudin-5 and ZO-1 and reducing blood-spinal-cord-barrier leakage, which is the only direct barrier endpoint this drug has anywhere, plus 43157602, IL-6R blockade protecting the blood-brain barrier in mouse MCAO with a 108-patient tocilizumab-versus-placebo stroke arm measuring serum occludin. [36624478, 43157602]
-- The mechanism is MACROPHAGE IL-6 acting on ENDOTHELIUM, so the tumour-clone ligand figure does not answer it; the endothelial receptor arm in HB is present but UNEVEN, re-read at matched depth 2026-12-23: IL6ST 70.6 per cent of endothelial nuclei at 2,881 UMI and 80.7 at 4,937, JAK1 67.8 and 77.7, STAT3 55.6 and 71.5, while IL6R - the subunit this drug binds - is only 9.9 and 13.3.
-- The five figures this row used to carry matched no column of the table and each sat about a point below the raw, unthinned rate, the signature of a figure recalled rather than read; they are deliberately not restated.
-- LIMITS: intrathecal not systemic; trauma and ischaemia, not a HIF-2 tumour; no cyst endpoint. || THE GATE: read IL6 in the HB MYELOID compartment (207 nuclei, border/perivascular-macrophage dominant) on the next GSE214906 rebuild.
-- IT HAS NOW BEEN READ, AND THE ANSWER IS 0.0 PER CENT AT BOTH MATCHED DEPTHS.
-- The condition this row set itself - receptor without ligand retires it - is therefore MET, and the row is retired on it.
-- Any removal beyond that retirement is a MEMBERSHIP DECISION AND HAS NOT BEEN ACTIONED HERE.
-- Secondary: two-antibody stain for IL6R and phospho-STAT3 on archived blocks, endothelium and stromal cells scored separately. || THE DECISIVE GAP IS NOW CLOSED, IN THE DATA RATHER THAN THE LITERATURE, AND IT CLOSED AGAINST THIS ROW: IL6 in the HB MYELOID compartment - well powered at 207 nuclei after the lymphoid correction, border/perivascular-macrophage dominant - reads 0.0 per cent at both matched depths.
-- THE IL6 READS NOW ON RECORD: myeloid 0.0 per cent, endothelium 1.7 and 1.9 per cent, and clone against clone 3.5 per cent of the chr3-loss clone against 23.8 of the chr3-intact at 2,881 UMI (p 2.11e-05) and 4.9 against 27.0 at 4,937 (p 1.78e-05), from GSE214906, circuit table jak_stat_circuit_clone_resolved.csv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, nuclei binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0.
-- THE CHR3-INTACT SIDE IS A SINGLE SAMPLE AND NAMES A GROUP RATHER THAN A CLONE, so this row may NOT say which population produces the ligand, and the earlier stromal and endothelial pair is WITHDRAWN AND DELIBERATELY NOT RESTATED - it came from a marker-selected stromal population with no genotype filter and its vessel gap does not survive depth matching.
-- Single-nucleus data is at its worst on secreted transcripts and cannot settle a ligand source in either direction (GSE214906, clone table clone_table_symmetric_2881_4937.tsv (built 2026-12-22), chr3-loss n=143 against chr3-intact n=63, both sides binomially downsampled to 2,881 UMI and again to 4,937 UMI, seed 0).
-- The earlier figure was a raw rate and is deliberately not restated.
-- If HB macrophages do not make IL-6 this row has RECEPTOR WITHOUT LIGAND and should come off.
-- One gene on the next rebuild settles it. || OSMR completes that endothelial list at 50.0 per cent at 2,881 UMI and 58.2 at 4,937.
-- DERIVED, IN WORDS AND AT BOTH DEPTHS: from the public deposited hemangioblastoma single-nucleus data GSE214906, the endothelial compartment is the 466 endothelial-cluster nuclei of the 2026-12-22 build, counted within the QC-filtered object of 2,176 nuclei, each percentage being the share of those 466 in which the gene is detected after every nucleus was binomially thinned to 2,881 UMI, seed 0, and again to 4,937 UMI; every endothelial figure on this row is read from jak_stat_circuit_clone_resolved.csv, built 2026-12-22, which carries that same denominator.
-- Receptor present plus ligand unread is a GATE, not a refutation, which is why this is a demotion and not a kill. || DO NOT RE-ATTACH 43166656 TO THIS ROW: it is siltuximab in idiopathic multicentric Castleman disease, the wrong drug - a ligand antibody rather than a receptor antibody - and the wrong disease. [43166656]
-- Nor does the IL6-absent-from-the-tumour-clone argument belong here: it answers the AUTOCRINE claim on the JAK1/STAT3 row, since the ligand this row needs is macrophage IL-6.
+- IL-6 and IL6R immunohistochemistry on archived hemangioblastoma blocks against matched cerebellum
 
 ## Dexamethasone (chronic) (sequence 6, not a rank)
 
@@ -1824,31 +1788,31 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-22T17:26:11.472288-05:00. 15 entries carry row text here; 0 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-27T07:42:10.770943-05:00. 15 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
 | Sequence | Agent | Evidence level | Row text in this export |
 |---|---|---|---|
 | 1 | Belzutifan (cyst-inclusive scoring) | human-VHL | yes |
-| 2 | Cilostazol | animal | yes |
+| 2 | Cilostazol | human-other-disease | yes |
 | 3 | Propranolol | human-VHL | yes |
-| 4 | RZ402 (oral plasma kallikrein inhibitor) - GATED: metabolic route not public | human-other-disease (diabetic macular oedema, phase 2 complete) | yes |
-| 5 | Azeliragon (RAGE inhibitor) - no paper yet, registrations only | human-other-disease (phase 2 in high-grade glioma, not yet recruiting) | yes |
+| 4 | RZ402 (oral plasma kallikrein inhibitor) - GATED: metabolic route not public | human-other-disease | yes |
+| 5 | Azeliragon (RAGE inhibitor) - no paper yet, registrations only | mechanistic-only | yes |
 | 6 | Boswellia serrata (GRAS), gated on the CYP2C19/UGT2B17 interaction assay - acute-kidney-injury flag attached | human-other-disease | yes |
-| 7 | Celecoxib (COX-2 selective) | animal | yes |
-| 8 | Vorinostat | human-VHL (fluid result unknown) | yes |
+| 7 | Celecoxib (COX-2 selective) | mechanistic-only | yes |
+| 8 | Vorinostat | human-VHL | yes |
 | 9 | Melatonin (dietary) | animal | yes |
-| 10 | Tocilizumab | mechanistic-only | yes |
+| 10 | Tocilizumab | human-other-disease | yes |
 | 11 | Dexamethasone (bridging only) | human-other-disease | yes |
-| 12 | Acetazolamide | human-other-disease | yes |
+| 12 | Acetazolamide | mechanistic-only | yes |
 | 13 | Bevacizumab (acute rescue only - retired 2026-12-13 as a leak add-on) | human-other-disease | yes |
-| 14 | Famotidine | cells (direction reversed) | yes |
-| 15 | SAR247799 (G-protein-biased S1P1 agonist) | human-other-disease (phase 2, endothelial function) | yes |
+| 14 | Famotidine | mechanistic-only | yes |
+| 15 | SAR247799 (G-protein-biased S1P1 agonist) | mechanistic-only | yes |
 
 ## Belzutifan (cyst-inclusive scoring) (sequence 1, not a rank)
 
@@ -2157,7 +2121,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 - Evidence label: human-other-disease (craniopharyngioma cyst fluid), mechanistic in HB
 - Form: IV or subcutaneous
 - Cited ids for this row: 35854837, 15375575, 41212418, 24295403, 22451032, 36624478, 43157602
-- Row last changed: 2026-12-22T09:01:36.392197-05:00
+- Row last changed: 2026-12-26T07:35:39.265123-05:00
 
 **Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
 
@@ -2335,398 +2299,22 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
-SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-22T17:26:11.472288-05:00. 16 entries carry row text here; 76 are listed by name only.
+SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of 2026-12-27T07:42:10.770943-05:00. 0 entries carry row text here; 0 are listed by name only.
 
 ## Sequence
 
 | Sequence | Agent | Evidence level | Row text in this export |
 |---|---|---|---|
-| 1 | ferric derisomaltose (iron isomaltoside), IV |  | yes |
-| 2 | ferumoxytol (IV) |  | yes |
-| 3 | cholecalciferol (vitamin D3) |  | yes |
-| 4 | vitamin B12 (cyanocobalamin / hydroxocobalamin) |  | yes |
-| 5 | desloratadine (loratadine same claim) |  | yes |
-| 6 | ferric carboxymaltose, IV |  | yes |
-| 7 | folate / folic acid |  | yes |
-| 8 | ascorbic acid (vitamin C), ordinary oral doses |  | yes |
-| 9 | omega-3 fatty acids (EPA and DHA; fish oil, icosapent ethyl) |  | yes |
-| 10 | turkey tail / Coriolus versicolor / PSK |  | yes |
-| 11 | American ginseng (Panax quinquefolius) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 12 | black seed oil / Nigella sativa / thymoquinone |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 13 | dapagliflozin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 14 | evolocumab, alirocumab |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 15 | fenofibrate |  | yes |
-| 16 | ginger (Zingiber officinale) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 17 | magnesium |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 18 | dietary fibre and prebiotics |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 19 | melatonin |  | yes |
-| 20 | protein and amino-acid supplements, including leucine/HMB and glutamine |  | yes |
-| 21 | alternate-day (single morning) oral iron dosing |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 22 | dexamethasone |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 23 | alpha-lipoic acid |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 24 | ferrous bisglycinate (amino-acid chelate, oral) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 25 | ferrous sulfate / fumarate / gluconate (oral ferrous salts) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 26 | calcium |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 27 | cannabidiol and medical cannabis |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 28 | copper |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 29 | probiotics |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 30 | creatine monohydrate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 31 | ketotifen |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 32 | modified citrus pectin (PectaSol) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 33 | Panax ginseng (Asian / red) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 34 | ferric citrate (oral) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 35 | itraconazole |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 36 | vitamin E (alpha-tocopherol) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 37 | boswellia serrata (frankincense, AKBA) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 38 | epoetin alfa (class representative; darbepoetin, methoxy PEG-epoetin beta) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 39 | astragalus (Astragalus membranaceus) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 40 | AHCC (active hexose correlated compound) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 41 | lion's mane (Hericium erinaceus) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 42 | low-dose naltrexone (LDN) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 43 | milk thistle / silymarin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 44 | methazolamide |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 45 | reishi / Ganoderma lucidum |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 46 | sucrosomial iron (oral) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 47 | cat's claw (Uncaria tomentosa) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 48 | mistletoe / Viscum album |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 49 | coenzyme Q10 (ubiquinone) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 50 | dichloroacetate (DCA) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 51 | nobiletin / tangeretin (polymethoxyflavones) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 52 | sulforaphane / broccoli sprout extract |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 53 | vitamin K2 (menaquinone / menatetrenone) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 54 | zinc |  | yes |
-| 55 | berberine |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 56 | bromelain |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 57 | calcitriol and 1a-hydroxylated vitamin D analogues |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 58 | testosterone replacement (any route); also aromatase inhibitors, anti-androgens |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 59 | high-dose intravenous pharmacological ascorbate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 60 | graviola / soursop / Annona muricata |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 61 | apigenin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 62 | Essiac / Flor-Essence and similar proprietary blends |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 63 | grape seed extract / Pycnogenol (proanthocyanidins) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 64 | selenium (L-selenomethionine) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 65 | green tea extract / EGCG |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 66 | ashwagandha (Withania somnifera) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 67 | garlic supplements (concentrated extract, allicin) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 68 | Ginkgo biloba extract |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 69 | Hypericum perforatum extract |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 70 | iodine (supplemental, at supraphysiological doses) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 71 | ivermectin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 72 | pterostilbene |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 73 | chaga (Inonotus obliquus) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 74 | daprodustat (class representative for roxadustat, vadadustat, molidustat) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 75 | N-acetylcysteine |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 76 | resveratrol |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 77 | artemisinin and artesunate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 78 | curcumin, plain (unformulated turmeric extract) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 79 | fenbendazole (and the veterinary-antiparasitic protocols) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 80 | vitamin A, retinoids and beta-carotene |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 81 | ibuprofen; diclofenac |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 82 | quercetin |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 83 | NAD precursors (NR, NMN) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 84 | methylene blue |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 85 | imatinib mesylate |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 86 | dorzolamide (brinzolamide same claim) |  | yes |
-| 87 | cabozantinib |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 88 | vorinostat |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 89 | ruxolitinib |  | yes |
-| 90 | structured exercise (aerobic and resistance) |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 91 | UGT2B17 and CYP2C19 genotyping |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-| 92 | iron panel and MCV on belzutifan, plus a data request to Merck |  | no. NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety. |
-
-## ferric derisomaltose (iron isomaltoside), IV (sequence 1, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: 35887920, 37010731, 36343979
-- Row last changed: 2026-12-21T18:14:09.308514-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- THIS BOARD BUYS DOSE-TIME AND QUALITY OF LIFE, NOT TUMOUR CONTROL, and there is no evidence for the stronger claim: anaemia and fatigue interrupt belzutifan in 39 per cent of VHL patients but almost never end it (discontinuation 3.3 per cent, anaemia not among the reasons).
-- IV iron relieves that constraint by a route no lesion can gate, which no oral iron can claim: 8 RCTs, n=1,015, transfusion RR 0.72, NNT 20 (35887920). [35887920]
-- It reaches haemoglobin, not demonstrably fatigue.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Incident hypophosphataemia 8.3 per cent, against 0.4 for ferumoxytol and 38 to 75 for ferric carboxymaltose (37010731, 36343979). [37010731, 36343979]
-- Iron cannot restore tumour HIF-2a by the degradation route, which needs pVHL, but an IRP1 translational route exists and is unquantified against an occupied PAS-B pocket.
-- No belzutifan combination has ever been tested in VHL, so this board's top tier is empty.
-
-## ferumoxytol (IV) (sequence 2, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: 29417614, 40228516, 39284337
-- Row last changed: 2026-12-21T18:14:09.308514-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Preferred over ferric carboxymaltose on the one toxicity this backbone cannot absorb, not on efficacy, which is equivalent: FIRM, n=1997, change in haemoglobin +1.4 against +1.6 g/dL (29417614). [29417614]
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- THE TOXICITY YARDSTICK BELOW IS THE BELZUTIFAN BACKBONE'S, NOT FERUMOXYTOL'S, and it is carried on this row only because an add-on is judged against it.
-- It is two numbers and neither stands alone.
-- Treatment-related: 13 grade 3 events in 11 of 61 patients with no grade 4 or 5 treatment-related at 49.9 months, and one of the trial's four serious treatment-related events was an intracranial haemorrhage (40228516). [40228516]
-- All-cause: 38 per cent grade 3 and 46 per cent grade 3-5 in the 50-patient CNS subgroup at 38 months, whose two grade 4 events were a retinal vein occlusion and an embolism (39284337). [39284337]
-- Incident hypophosphataemia 0.4 per cent, lowest in class; in PHOSPHARE-IBD fatigue improved MORE SLOWLY on carboxymaltose, tracking the phosphate fall.
-- Two infusions rather than one.
-
-## cholecalciferol (vitamin D3) (sequence 3, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: 36698076, 42744242
-- Row last changed: 2026-12-21T18:14:09.308514-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Carries TWO H scores and the measurement that selects between them, because for a nutrient the sign is conditional on baseline status and the harm lives in the replete: H +1 where 25-OH-D is low, H -1 where it is already sufficient.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Haemoglobin and transferrin saturation FELL on supplementation in the replete (36698076), against correction of anaemia in the deficient (42744242). [36698076, 42744242]
-- This row may not be scored without a baseline 25-OH-D.
-- On a backbone whose dose-limiting toxicity is anaemia, supplementing patients who are already replete spends haemoglobin for nothing.
-
-## vitamin B12 (cyanocobalamin / hydroxocobalamin) (sequence 4, not a rank)
-
-- Evidence label: E4, deficiency only
-- Cited ids for this row: 10539780
-- Row last changed: 2026-12-21T18:18:08.187513-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Scores +5 ONLY where a deficiency is documented and 0 otherwise.
-- It removes a second, correctable cause of anaemia stacking on the on-target one, and does nothing whatever if there is no deficiency to correct.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Haematologic indices were MEASURED and improved within 2 weeks where B12 was genuinely low (10539780). [10539780]
-- This row may not be scored from a deficiency nobody measured.
-- On a backbone whose dose-limiting toxicity is anaemia, a treatable second cause is worth excluding before the dose is cut.
-
-## desloratadine (loratadine same claim) (sequence 5, not a rank)
-
-- Evidence label: E3 observational
-- Cited ids for this row: 33550204
-- Row last changed: 2026-12-21T18:18:08.187513-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- A near-zero-cost survival association, and the row exists as much to state its limit as its promise: the association is OBSERVATIONAL, from dispensed-drug exposure, and the authors' own hypothesis is immune checkpoint inhibition rather than any VHL mechanism.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Swedish nationwide cohort, n=429,198 across sixteen tumour types diagnosed 2006-2017: desloratadine use was associated with improved survival in all ten IMMUNOGENIC tumours, KIDNEY INCLUDED, and in none of the six non-immunogenic ones (33550204). [33550204]
-- THE QUALIFIER THAT MATTERS FOR VHL: brain and CNS tumours sit in the NON-immunogenic group where no association was found, so this evidence supports VHL renal lesions and points the other way for CNS hemangioblastoma.
-- Rank it for the kidney arm alone, and never cite it for a CNS endpoint.
-
-## ferric carboxymaltose, IV (sequence 6, not a rank)
-
-- Evidence label: E4 outside VHL
-- Cited ids for this row: 23963731
-- Row last changed: 2026-12-21T18:18:08.187513-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Separated from the other two parenteral irons on toxicity rather than efficacy.
-- Largest single-dose haemoglobin data in the class: REPAIR-IDA, n=2,584, +1.13 against +0.92 g/dL (23963731). [23963731]
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Incident hypophosphataemia is 38 to 75 per cent against 0.4 per cent for ferumoxytol and 8.3 per cent for ferric derisomaltose, and in PHOSPHARE-IBD fatigue improved MORE SLOWLY on carboxymaltose, tracking the phosphate fall.
-- That is why it carries H -1 where the others are clean: it produces the board's own binding constraint.
-- Transient hypertensive episodes are more frequent than with the other parenteral irons.
-- Choose it where the single-dose haemoglobin rise matters more than the phosphate.
-
-## folate / folic acid (sequence 7, not a rank)
-
-- Evidence label: E4, deficiency only
-- Cited ids for this row: (none)
-- Row last changed: 2026-12-21T18:18:08.187513-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Same conditional shape as B12: +5 where a deficiency is documented, 0 otherwise, and it carries a specific hazard B12 does not.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Folate repletion can MASK a B12 deficiency by correcting the anaemia while the neurological injury progresses, so this row and the B12 row must be read together and B12 measured first.
-- On a backbone whose dose-limiting toxicity is anaemia, correcting the wrong deficiency buys a normal blood count over a continuing lesion.
-
-## ascorbic acid (vitamin C), ordinary oral doses (sequence 8, not a rank)
-
-- Evidence label: E4 outside VHL
-- Cited ids for this row: 12832481
-- Row last changed: 2026-12-21T18:18:08.187513-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- The only supplement on the board pulling the RIGHT way on iron.
-- It enhances non-haem iron absorption, which on a backbone whose dose-limiting toxicity is anaemia is the useful direction.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- One argument against exemption from backbone concerns rests on vitamin C being a cofactor for FIH, which acts on the transactivation domain and needs no pVHL.
-- FIH turns out NOT to be an established HIF-2a regulator - the one published result says it has no effect on HIF-2a-mediated transcription (12832481), and that negative is itself confounded because HIF-2a was cytoplasmically trapped in those cells. [12832481]
-- THE STRENGTH OF THAT STEP MUST BE STATED WITH THE STEP: FIH is UNESTABLISHED as a HIF-2a regulator rather than excluded, on a single negative this row itself calls confounded, so what follows is the better reading of thin evidence and NOT a settled result.
-- On that reading ascorbate's remaining direct target is PHD, which acts on degradation, and degradation needs pVHL, so the direct route is closed in a VHL-null cell and ascorbate is MORE exempt by the direct route rather than less.
-- ONE UNCONFOUNDED FIH EXPERIMENT ON HIF-2a WOULD SETTLE IT EITHER WAY AND NONE EXISTS.
-- Its real route is indirect: it raises iron absorption, and iron de-represses EPAS1 translation through IRP1, which is unquantified against an occupied PAS-B pocket.
-- Ordinary oral doses only - high-dose intravenous pharmacological ascorbate is a separate row, and the two must never be conflated.
-
-## omega-3 fatty acids (EPA and DHA; fish oil, icosapent ethyl) (sequence 9, not a rank)
-
-- Evidence label: E4 outside VHL
-- Cited ids for this row: 36103100, 32114706, 24973042
-- Row last changed: 2026-12-22T09:44:25.802335-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- The bleeding caution is WITHDRAWN, atrial fibrillation is the real signal, and the row name pools fish oil with a prescription product that does carry a bleeding risk.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Bleeding is NOT the reason for this row's O score.
-- Omega-3 as a class shows NO bleeding signal across 86 randomised trials and 162,796 participants, with haemorrhage and pulmonary embolism both indexed (32114706), and no significant difference in bleeding-related disorders across 15 further trials (36103100) - while that same analysis finds PRESCRIPTION EPA ETHYL ESTER does carry a high bleeding risk, so this row's name pools a supplement with no signal and a prescription product with one and the two may not share a score. [32114706, 36103100]
-- WHAT SETS O AT -2 IS ATRIAL FIBRILLATION, RR 1.25, 95 per cent CI 1.10 to 1.41 (36103100). [36103100]
-- THE FOLLOWING INFERENCE IS NOT THE PAPER'S: the cost of atrial fibrillation in this disease is not the arrhythmia but that its standard management is anticoagulation, in patients carrying intracranial and intraspinal vascular tumours, which is why O is -2 rather than -1 and not -3.
-- SEPARATELY, and unaffected: icosapent ethyl 4 g/day LOWERED omeprazole exposure, AUC ratio 0.84, 90 per cent CI 0.760 to 0.919, excluding unity, Cmax unchanged at 1.01 (24973042, 28 of 30 completed, sponsor-authored). [24973042]
-- Belzutifan is not a CYP2C19 substrate to the same degree, so the magnitude does not transfer, but the direction is exposure-lowering and nobody has measured it on this backbone.
-
-## turkey tail / Coriolus versicolor / PSK (sequence 10, not a rank)
-
-- Evidence label: E4 outside VHL, TUMOUR-CONTROL endpoint
-- Cited ids for this row: 29179503
-- Row last changed: 2026-12-22T09:46:39.711962-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- The evidence tier HOLDS at E4, but the endpoint-relevance axis is 0: the endpoint is survival in gastrointestinal cancer, which is not what this board buys.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Polysaccharide K is supported by a network meta-analysis of 23 randomised trials, 10,684 patients and 13 intervention arms, reporting significantly increased 1-5 year overall survival, increased 1-7 year disease-free survival, and NO increase in side effects, strongest in colorectal and gastric cancer and in combination with chemotherapy, PROSPERO CRD42017065193 (29179503). [29179503]
-- That is why the evidence TIER stands.
-- BUT THE ENDPOINT IS OVERALL SURVIVAL IN GASTROINTESTINAL CANCER, which is tumour control in another disease, and this board explicitly buys DOSE-TIME AND QUALITY OF LIFE, NOT TUMOUR CONTROL - so endpoint relevance is 0, not 1, and it is the endpoint rather than any safety finding that places this row.
-- CAUTION ON THE SOURCE: it is in Oncotarget, and PubMed types it only as a Journal Article despite the authors describing a systematic review and network meta-analysis, so the design claim is the authors' and not the index's.
-- CAUTION: the PSK trial literature is almost entirely Japanese adjuvant immunochemotherapy, where the agent is approved, and NOTHING measures it against belzutifan, in von Hippel-Lindau disease, or on anaemia or fatigue.
-
-## fenofibrate (sequence 15, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: 23951092
-- Row last changed: 2026-12-21T18:07:00.162713-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Fenofibrate carries the strongest randomised microvascular endpoint of anything on this board - and it is a retinopathy-PROGRESSION endpoint rather than a direct permeability measurement - and it is scored down anyway on a mechanism that is INFERRED AND NEVER MEASURED: a PPAR-alpha agonist may help ocular lesions while feeding VHL renal lesions, and no fibrate has been tested in VHL in either direction.
-- Harm that may promote the disease being treated is a different class from harm of the same grade.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- LENS, n=1151, randomised, HR 0.73 for diabetic retinopathy PROGRESSION.
-- That is a progression endpoint and NOT a permeability measurement, so the leak claim transfers by mechanism and this row may not call it a measured leak result.
-- CAUTION: the recorded rejection of fibrates concerns the ANTI-TUMOUR direction, where PPAR-alpha agonism runs toward antagonism (23951092), and it does not touch the leak claim, so that blanket rejection was too broad. [23951092]
-- CAUTION: the mechanism by which this may feed VHL renal lesions is INFERRED, NOT MEASURED, and no one has tested a fibrate in VHL in either direction.
-- CAUTION: the retinopathy population is diabetic, not VHL, so the endpoint transfers by mechanism and not by population.
-- Scored O -3 with the mechanism named, and the row stands as the only place on the board where an add-on's own mechanism may promote the disease.
-
-## melatonin (sequence 19, not a rank)
-
-- Evidence label: E2 very low certainty
-- Cited ids for this row: 42192324, 42708337
-- Row last changed: 2026-12-21T18:51:08.600924-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- The fatigue meta-analysis is GRADE VERY LOW CERTAINTY with I-squared 78 per cent, and the sleep meta-analysis is OUTRIGHT NULL.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Fatigue: SMD -0.45 (95 per cent CI -0.69 to -0.20), 12 trials, 18 effect sizes, n=1,977, but certainty is very low and benefit appears only at 5 to 15 mg/day and only SHORT TERM at 4 weeks or less, with longer durations showing no consistent effect (42192324). [42192324]
-- Sleep: the overall effect is NOT significant, SMD -0.85 (95 per cent CI -2.46 to 0.76), I-squared 94.5 per cent, with significance only in a US subgroup and no improvement in any of the seven PSQI components (42708337). [42708337]
-- The durability problem is the one that matters here: belzutifan is taken for years and the evidence covers four weeks.
-- It is cheap and well tolerated, with no measured interaction with belzutifan's clearance routes; the case against ranking it higher is the evidence, not the safety.
-
-## protein and amino-acid supplements, including leucine/HMB and glutamine (sequence 20, not a rank)
-
-- Evidence label: E2, I-squared 90 per cent
-- Cited ids for this row: 39986175
-- Row last changed: 2026-12-22T09:46:39.711962-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- The top evidence tier does not hold on the available sourcing.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- The supporting evidence is a dose-response meta-analysis of randomised trials of ORAL NUTRITIONAL SUPPLEMENTS in cancer patients on chemotherapy or radiotherapy, giving fatigue SMD -1.45 (95 per cent CI -2.48 to -0.42) but I-SQUARED 90.1 PER CENT, quality of life I-squared 94.4 per cent, and NO significant effect on BMI, serum albumin, CRP or PG-SGA, with the authors themselves calling for better research (39986175). [39986175]
-- CAUTION, AND EITHER HALF ALONE IS SUFFICIENT: 90.1 per cent heterogeneity is WORSE than the 78 per cent for which this board already cut melatonin two tiers, so a softer standard here would contradict the melatonin row; and the trials study complete liquid nutrition formulas dosed in millilitres per day, NOT the leucine, HMB or glutamine this row is named for, so the row name pools agents with different evidence.
-- CAUTION: the population is other cancers on cytotoxic treatment, and no measurement exists on a belzutifan backbone.
-- Constraint-axis credit remains 0.
-
-## zinc (sequence 54, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: 42357854, 42048073, 41539972, 40786321, 40161151
-- Row last changed: 2026-12-21T18:07:00.162713-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Zinc is the board's worked case of harm that imitates the backbone's signature toxicity, where the cost is not the toxicity but the therapy.
-- Its own harm is mild and reversible; what it takes is belzutifan.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- Zinc excess causes copper-deficiency anaemia with neutropenia and it is repeatedly MISDIAGNOSED AS MDS in the published record (42357854, 42048073, 41539972, 40786321, 40161151). [42357854, 42048073, 41539972, 40786321, 40161151]
-- CAUTION: on belzutifan this READS AS THE DRUG, so grade 3 anaemia triggers interruption and patients lose the regimen to a reversible cause that was never the drug's.
-- CAUTION: the discriminating tests are serum copper and ceruloplasmin, both cheap, which is the whole point, because the misattribution is preventable.
-- CAUTION: zinc also cuts fractional iron absorption 28 to 40 per cent, so it presses the constraint axis twice by two independent routes.
-- The harm here is mild on the axis the backbone presses rather than severe on one it does not, and severity does not decide the axis.
-
-## dorzolamide (brinzolamide same claim) (sequence 86, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: (none)
-- Row last changed: 2026-12-21T18:07:00.162713-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Ranks within its own scope band, not against systemic agents.
-- It is topical and retinal-only, which largely sweeps the haemoglobin, exposure and systemic-toxicity axes on burden it never had the chance to incur.
-- That is a real advantage for a chronic regimen rather than a scoring artefact, which is why it does not fail the route test.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- CAUTION: scope is a field on this board and rows rank WITHIN scope, so a topical agent's score is not comparable with a systemic one's.
-- Carbonic-anhydrase ventilatory liability is acetazolamide-specific and does not transfer to the topical route.
-
-## ruxolitinib (sequence 89, not a rank)
-
-- Evidence label: (none)
-- Cited ids for this row: (none)
-- Row last changed: 2026-12-21T18:07:00.162713-05:00
-
-**Why it is on this board** (one claim per line; ids found on that line are repeated in brackets)
-
-- Carries the best hemangioblastoma-tissue mechanistic evidence of any candidate on this board, and the pathway argument runs FOR it rather than against: the absence of SOCS3 in the chr3-loss clone of GSE214906 (DERIVED, IN WORDS AND AT BOTH DEPTHS: in the public deposited hemangioblastoma single-nucleus data GSE214906, SOCS3 is detected in 0.7 per cent of the chr3-loss clone at both 2,881 and 4,937 UMI against 12.7 and 19.0 per cent of the chr3-intact comparator, where the clone is the 143 tumour and pericyte-cluster nuclei whose chr3 dosage z falls below -1.5 in samples S1285 and S1423, the comparator is the 63 non-loss-called tumour nuclei of S1510, and each percentage is the share of nuclei in which the gene is detected after both sides were binomially thinned to that depth, seed 0; analysis table clone_table_symmetric_2881_4937.tsv, rebuilt 2026-12-22) has been read as evidence the JAK-STAT circuit was quiet, when losing SOCS3 is what switches that circuit on.
-- COLLIDES WITH THE ANAEMIA CONSTRAINT: belzutifan suppresses erythropoietin production and ruxolitinib blocks erythropoietin signal transduction, because JAK2 is the kinase of the EPO receptor, so this is one axis hit at two consecutive points in the same pathway.
-
-**Test or verdict** (one claim per line; ids found on that line are repeated in brackets)
-
-- CAUTION: it is scored negative solely on the anaemia collision and not on its mechanism.
-- CAUTION: scored at 120 mg, and the headroom an add-on has on the anaemia axis is set by a backbone dose nobody has optimised.
-- CAUTION: scored as a successor for a failed or G323E backbone, against a failure state, not as an add-on to a working one.
 
 
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
@@ -7521,10 +7109,13 @@ sequence 12 -> 13 (sequence, not rank). Earlier text is in this repository's his
 ## 2026-12-22 | B1 | 177Lu-DOTATATE
 sequence 13 -> 14 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:44:41.273241-05:00)
 
+## 2026-12-27 | B4 | Tocilizumab (CRP-high stratum only), RETIRED 2026-12-22 on the condition this row set for itself
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:01:20.060478-05:00)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-24T03:30:06.728929-05:00 from a source snapshot taken 2026-12-22T17:26:11.472288-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
 
 # Not in this export
 

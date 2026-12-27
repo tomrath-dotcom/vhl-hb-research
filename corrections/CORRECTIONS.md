@@ -1930,3 +1930,6 @@ sequence 12 -> 13 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-22 | B1 | 177Lu-DOTATATE
 sequence 13 -> 14 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-22T21:44:41.273241-05:00)
+
+## 2026-12-27 | B4 | Tocilizumab (CRP-high stratum only), RETIRED 2026-12-22 on the condition this row set for itself
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:01:20.060478-05:00)

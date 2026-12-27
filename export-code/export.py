@@ -212,7 +212,8 @@ def fetch(cfg):
     if not snap:
         raise ExportRefused("no rank snapshot found")
     ranks = psql_json(db, f"""
-        with s as (select detail::jsonb d from pdo_ops_log where id = {int(snap['id'])}),
+        with s as (select regexp_replace(detail, '\s*\[x[0-9]+, last [^]]*\]\s*$', '')::jsonb d
+                   from pdo_ops_log where id = {int(snap['id'])}),
         a as (select x.key axis, (e->>'rank')::int rank, e->>'agent' agent, e->>'level' level
               from s, jsonb_each(s.d->'axes') x, jsonb_array_elements(x.value) e
               where jsonb_typeof(x.value) = 'array' and x.key = any(array{axes!r}::text[]))

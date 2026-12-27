@@ -612,7 +612,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
            "one, so the arithmetic closes on the number published.", "",
            "| Step | Records |", "|---|---|"]
     for label, n in steps:
-        lad.append(f"| {label} | {n:+d} |" if n <= 0 else f"| {label} | {n} |")
+        lad.append(f"| {label} | {n} |" if n >= 0 else f"| {label} | {n:+d} |")
     lad.append(f"| **published in this export** | **{len(findings)}** |")
 
     # withheld manifest: AGGREGATE COUNTS PER BOARD ONLY - never a rank, position, key or name

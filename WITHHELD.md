@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:19:29.648843-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:19:40.595256-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # Not in this export
 
@@ -42,8 +42,8 @@ Every gate below is applied in this order. A record removed by one is not counte
 | corrected by a later record, so the older text is never published | -11 |
 | source text could not be parsed | -3 |
 | withheld by a reader's review | -49 |
-| not yet reviewed, so withheld by default | +0 |
-| withheld as a personal reference | +0 |
+| not yet reviewed, so withheld by default | 0 |
+| withheld as a personal reference | 0 |
 | held back for revision | -15 |
 | rest on tissue data whose public source the record does not name | -6 |
 | **published in this export** | **275** |

@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:32:35.374422-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:37:20.521931-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # Not in this export
 
@@ -19,7 +19,7 @@ A clearance is recorded against the exact text a person read, so editing a recor
 
 The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei without naming a public accession, how the figure was derived and the depth it was derived at, it is withheld; that rule cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one such record and clear it, again against the exact text they read and withdrawn by any later edit. 0 entries are withheld here because such a reading has been withdrawn that way, and this run withdrew 0 of them. No release of either kind is ever granted by a pattern, and neither rule is relaxed for any record that has not been read.
 
-Findings not exported: 122 (superseded by a later correction 11, withheld at review 83, awaiting review 0, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 11, held back for revision 14, unparseable 3).
+Findings not exported: 126 (superseded by a later correction 19, withheld at review 79, awaiting review 0, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 11, held back for revision 14, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|
@@ -28,7 +28,7 @@ Findings not exported: 122 (superseded by a later correction 11, withheld at rev
 | data about an individual | 2 |
 | figure not reproducible from the dataset's own analysis table | 25 |
 | general on its own, but could identify an individual when read together with other findings | 5 |
-| other reason | 39 |
+| other reason | 35 |
 
 One board in the source is not included in this repository at all.
 
@@ -38,12 +38,12 @@ Every gate below is applied in this order. A record removed by one is not counte
 
 | Step | Records |
 |---|---|
-| records read from the source | 359 |
-| corrected by a later record, so the older text is never published | -11 |
+| records read from the source | 367 |
+| corrected by a later record, so the older text is never published | -19 |
 | source text could not be parsed | -3 |
-| withheld by a reader's review | -83 |
+| withheld by a reader's review | -79 |
 | not yet reviewed, so withheld by default | 0 |
 | withheld as a personal reference | 0 |
 | held back for revision | -14 |
 | rest on tissue data whose public source the record does not name | -11 |
-| **published in this export** | **237** |
+| **published in this export** | **241** |

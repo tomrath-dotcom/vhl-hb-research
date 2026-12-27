@@ -2029,3 +2029,15 @@ sequence 11 -> 12 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-27 | B4 | Dasatinib + quercetin
 sequence 12 -> 13 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:32:35.374422-05:00)
+
+## 2026-12-27 | finding hb-il8-axis-absent | Corrected
+The IL-8 axis is now sourced, not merely unsupported: three members were detected and filtered, two are absent at tissue level (ids: none; logged in the export of 2026-12-27)
+
+## 2026-12-27 | finding hb-agtr1-no-local-target | Corrected
+The renin-angiotensin kill is now sourced: one receptor is absent from the tissue, the rest were detected and filtered (ids: none; logged in the export of 2026-12-27)
+
+## 2026-12-27 | finding hb-myeloid-1-killed | Corrected
+TREM2 was detected and filtered, not absent, and the kill holds on the sourced figure (ids: none; logged in the export of 2026-12-27)
+
+## 2026-12-27 | finding hb-21-bmal1-partner | Corrected
+BMAL1 was in the clone table all along under its reference symbol, and the re-derived figure is lower than the one HB-21 was parked on (ids: none; logged in the export of 2026-12-27)

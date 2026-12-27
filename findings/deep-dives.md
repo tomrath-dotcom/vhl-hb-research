@@ -1,8 +1,52 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:32:35.374422-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:37:20.521931-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-237 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 11 superseded by a later correction, 83 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 11 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 14 held back for revision, 3 whose source record could not be parsed.
+241 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 19 superseded by a later correction, 79 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 11 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 14 held back for revision, 3 whose source record could not be parsed.
+
+## 2026-12-27 - BMAL1 was in the clone table all along under its reference symbol, and the re-derived figure is lower than the one HB-21 was parked on
+
+- Finding id: hb-21-bmal1-partner | verdict: Corrected | line: HB-21 BMAL1 as the HIF-2 partner | recorded 2026-12-27T13:35:20.668536-05:00
+
+- My caveat this morning said BMAL1 appeared in no table we could produce.
+- That was wrong, and the cause is worth more than the correction: the gene is held under its reference symbol ARNTL, and the search was made under the alias.
+- It is 422 transcripts in 245 nuclei of the 2,330 in the deposited matrices of the public dataset GSE214906.
+- Re-derived with both clone groups binomially thinned to the same depth, it is 6.3 per cent of the chr3-loss tumour clone at 2,881 UMI and 10.5 per cent at 4,937, against 6.3 and 11.1 per cent of the chr3-intact group, which is below the 20 per cent floor on either side and at either depth, so the partner reading is not supported in this lesion rather than refuted.
+- HB-21 stays parked, on a sourced figure now.
+- THE METHOD POINT: a coverage census must resolve every gene name against the deposited feature list BEFORE it runs, because an alias miss reports as an absence and an absence is the one result that buries a finding instead of inflating one.
+
+## 2026-12-27 - TREM2 was detected and filtered, not absent, and the kill holds on the sourced figure
+
+- Finding id: hb-myeloid-1-killed | verdict: Corrected | line: Myeloid targets in hemangioblastoma | recorded 2026-12-27T13:35:20.668536-05:00
+
+- Settled against the deposited matrices of the public dataset GSE214906, counted over its 2,330 nuclei: TREM2 is 21 transcripts in 15 nuclei.
+- It was therefore detected and then dropped by the clone table's own one per cent rule, so this morning's wording that it appeared in no table was describing a filter rather than the tissue.
+- On the re-derived compartments it is 1.0 per cent of myeloid nuclei with both clone groups thinned to 2,881 UMI, 2.9 per cent at 4,937 UMI and 5.3 per cent raw, and zero in the tumour clone, the endothelium and the pericytes at every depth.
+- That is far below the 20 per cent floor wherever it is read, so the kill verdict stands and is now sourced rather than resting on an absence.
+- The general point is worth more than this gene: a companion gene reading normally does not establish that a specific low-count gene survived a minimum-cells filter, and only the deposited matrices separate the two.
+
+## 2026-12-27 - The renin-angiotensin kill is now sourced: one receptor is absent from the tissue, the rest were detected and filtered
+
+- Finding id: hb-agtr1-no-local-target | verdict: Corrected | line: Renin-angiotensin blockade in hemangioblastoma | recorded 2026-12-27T13:35:20.668536-05:00
+
+- Settled against the deposited matrices of the public dataset GSE214906, counted over its 2,330 nuclei.
+- AGTR2 is zero transcripts in all 2,330, so it is absent at tissue level.
+- AGTR1 is 50 transcripts in 21 nuclei, REN 18 in 18 and ACE2 6 in 6; those three were detected and then dropped by the clone table's own one per cent rule, so the earlier wording that they appeared in no table was describing a filter and not the biology.
+- At matched depth AGTR1 reaches 3.5 per cent of pericyte nuclei with both clone groups thinned to 2,881 UMI and 0.7 per cent of the chr3-loss tumour clone, with REN at 1.4 per cent of myeloid nuclei; every figure is far below the 20 per cent floor in every compartment at both depths.
+- The verdict that there is no local target stands and is now sourced.
+- ONE BOUND, WHICH APPLIES TO EVERY ABSENCE WE TAKE FROM THIS DATASET: the deposit holds only barcode-filtered matrices, so a transcript in a barcode the depositors called empty is invisible to us and to any other reader.
+
+## 2026-12-27 - The IL-8 axis is now sourced, not merely unsupported: three members were detected and filtered, two are absent at tissue level
+
+- Finding id: hb-il8-axis-absent | verdict: Corrected | line: HB leak and myeloid recruitment, IL-8 axis | recorded 2026-12-27T13:35:20.668536-05:00
+
+- The caveat filed earlier today said these genes appeared in no table we could produce and that the absence could not be told from a filter.
+- That is now settled against the deposited matrices of the public dataset GSE214906, counted over its 2,330 nuclei.
+- CXCL8 is 15 transcripts in 13 nuclei, CXCR2 16 in 15 and ACKR1 77 in 53; all three were detected and then dropped by the clone table's own one per cent rule, so they were filtered rather than absent.
+- CXCR1 and CXCL5 are each one transcript in one nucleus of 2,330, which fails a minimum-cells threshold on the tissue itself and not on any choice of ours.
+- At matched depth every member stays far below the 20 per cent floor in every compartment, the highest being ACKR1 at 1.3 per cent of endothelial nuclei with both clone groups thinned to 2,881 UMI and 4.1 per cent raw.
+- The kill verdict stands and is now sourced.
+- ONE BOUND ON IT AND ON EVERY ABSENCE FROM THIS DATASET: the deposit holds only barcode-filtered matrices, so a transcript in a barcode called empty by the depositors is invisible to us and to any other reader.
 
 ## 2026-12-27 - A ban declared in machine-readable configuration publishes the value it bans
 

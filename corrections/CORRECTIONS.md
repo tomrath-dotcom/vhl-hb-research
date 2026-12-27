@@ -2047,3 +2047,6 @@ row text changed; evidence label was: RETIRED on the condition this row set for 
 
 ## 2026-12-27 | B1 | 177Lu-DOTATATE
 row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:40:30.206754-05:00)
+
+## 2026-12-27 | B3 | Atorvastatin
+row text changed; evidence label was: human-other-disease (safety), mechanistic-only for HB; possible contraindication unresolved; now: human-other-disease (safety), mechanistic-only for HB; possible KLF2/KLF4 contraindication STANDS, narrowed not closed - endothelial KLF2 7.3 pct and KLF4 3.2 pct at matched depth, both far under the 30 pct bar. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:46:54.327837-05:00)

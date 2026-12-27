@@ -3,7 +3,7 @@
 
 ===== FILE: README.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 # VHL and Hemangioblastoma Research Commons
 
 Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.
@@ -58,12 +58,12 @@ This is research material, not advice for any patient.
 ## License
 Content: CC BY 4.0. Export code: MIT.
 
-Exported 2026-12-27T13:40:30.206754-05:00.
+Exported 2026-12-27T13:46:54.327837-05:00.
 
 
 ===== FILE: INDEX.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -90,7 +90,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 
 ===== FILE: boards/b1.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # B1: Overall VHL treatment and prevention
 
@@ -674,7 +674,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b2.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # B2: Hemangioblastoma of the brain and spine
 
@@ -983,7 +983,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b3.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # B3: Solid hemangioblastoma that persists or grows on belzutifan
 
@@ -1197,7 +1197,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ## Atorvastatin (sequence 7, not a rank)
 
-- Evidence label: human-other-disease (safety), mechanistic-only for HB; possible contraindication unresolved
+- Evidence label: human-other-disease (safety), mechanistic-only for HB; possible KLF2/KLF4 contraindication STANDS, narrowed not closed - endothelial KLF2 7.3 pct and KLF4 3.2 pct at matched depth, both far under the 30 pct bar
 - Form: oral
 - Cited ids for this row: 34353313
 - Row last changed: 2026-12-22T17:23:15.700738-05:00
@@ -1378,7 +1378,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b4.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # B4: The remodelled hemangioblastoma after belzutifan
 
@@ -1840,7 +1840,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b5.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # B5: Cyst and oedema in belzutifan-naive lesions
 
@@ -2406,7 +2406,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: boards/b7.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # B7: Add-ons to belzutifan, risk against reward
 
@@ -2797,7 +2797,7 @@ SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the b
 
 ===== FILE: findings/deep-dives.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
@@ -7470,10 +7470,13 @@ row text changed; evidence label was: RETIRED on the condition this row set for 
 ## 2026-12-27 | B1 | 177Lu-DOTATATE
 row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:40:30.206754-05:00)
 
+## 2026-12-27 | B3 | Atorvastatin
+row text changed; evidence label was: human-other-disease (safety), mechanistic-only for HB; possible contraindication unresolved; now: human-other-disease (safety), mechanistic-only for HB; possible KLF2/KLF4 contraindication STANDS, narrowed not closed - endothelial KLF2 7.3 pct and KLF4 3.2 pct at matched depth, both far under the 30 pct bar. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:46:54.327837-05:00)
+
 
 ===== FILE: WITHHELD.md =====
 
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:40:30.206754-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:46:54.327837-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # Not in this export
 

@@ -3,7 +3,7 @@ import json, os, sys, tempfile
 sys.path.insert(0, sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import export as ex
 
-TERMS = "abort: Alicesecret\nabort: Zed Q\nwithhold: \\bhis\\b\nwithhold: \\bowner\\b\n"
+TERMS = "abort: Alicesecret\nabort: Zed Q\nwithhold: \\bhis\\b\nwithhold: \\bDuty Officer\\b\n"
 cfg = {"db": "x", "boards": {"b1": "B1", "b7": "B7"}, "board_titles": {"b1": "One"},
        "row_fields": ["board", "k", "name", "level_label", "form", "why", "test", "ids", "updated_at"],
        "finding_fields": ["id", "date", "verdict", "line", "title", "text"], "site_title": "T", "summary": "S"}
@@ -15,7 +15,7 @@ rows = [{"board": "b1", "k": "drug a", "name": "Drug A", "level_label": "human-V
          "why": "It lowered growth 0.35 to 0.08 per year (42610708). Second claim with no id.", "test": "Run X.",
          "ids": ["42610708"], "updated_at": "2026-12-22"},
         {"board": "b1", "k": "drug b", "name": "Drug B", "level_label": "animal", "form": "oral",
-         "why": "The owner approved this on his say.", "test": "", "ids": [], "updated_at": "2026-12-22"}]
+         "why": "Duty Officer R. Q. Placeholder of the Fictitious Example Institute approved this on their say.", "test": "", "ids": [], "updated_at": "2026-12-22"}]
 finds = [{"ops_id": 9, "at": "2026-12-21T00:00:00", "detail": json.dumps({"id": "f1", "date": "2026-12-21",
           "verdict": "Corrected", "line": "L", "title": "WITHDRAWN: x", "text": "A corrected claim (12345678).", "secret": "XQZUNLISTED"}) + " [trailing]", "review": "publish_unchanged"},
          {"ops_id": 10, "at": "2026-12-21T01:00:00", "detail": "not json", "review": "publish_unchanged"}]
@@ -37,7 +37,7 @@ assert c["abort_terms_checked"] == 2, c
 # 2 personal row withheld, its text absent everywhere
 files, st, w, s = run()
 assert any(x["board"] == "b1" and x["rank"] == 2 for x in w)
-assert not any("owner approved" in v for v in files.values())
+assert not any("approved this on their say" in v for v in files.values())
 # 2b no re-identification channel: withheld agent absent from order, no gap, WITHHELD.md counts only
 assert "Drug B" not in files["boards/b1.md"] and "Drug B" not in files["boards/sequence.csv"]
 assert "| 1 | Drug A |" in files["boards/b1.md"] and "| 2 |" not in files["boards/b1.md"].split("(sequence 1, not a rank)")[0]
@@ -105,7 +105,7 @@ def _fake(db, sql):
     if "cso_repurposing_2_0" in sql: return [dict(snap, axes_present=["B1", "B7"], row_counts={"B1": 2, "B7": 1})]
     if "jsonb_each" in sql: return ranks
     if "pdo_brief_board_rows" in sql:
-        return [dict(r, approval_provenance="PROVTOKENZQX approved by the owner", note="NOTETOKENZQX") for r in rows]
+        return [dict(r, approval_provenance="PROVTOKENZQX approved by Duty Officer R. Q. Placeholder", note="NOTETOKENZQX") for r in rows]
     return finds
 ex.psql_json = _fake
 try:
@@ -232,7 +232,7 @@ assert not any(x["board"] == "b1" and x["rank"] == 2 for x in w21)
 rows21 = [rows[0], dict(rows[1], test="Edited later.")]
 b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha}]), snap, ranks, rows21, [], withhold)
 assert any(x["board"] == "b1" and x["rank"] == 2 and x["kind"] == "clearance_stale" for x in w21)
-rows21 = [rows[0], dict(rows[1], why="The owner approved this on his say. Our own nuclei agree.")]
+rows21 = [rows[0], dict(rows[1], why="Duty Officer R. Q. Placeholder of the Fictitious Example Institute approved this on their say. Our own nuclei agree.")]
 rt2 = ex.record_text(rows21[1], cfg["row_fields"]); sha2 = ex.hashlib.sha256(rt2.encode()).hexdigest()
 b21, w21, *_ = ex.classify(dict(cfg, release_rows=[{"board": "b1", "k": "drug b", "sha256": sha2}]), snap, ranks, rows21, [], withhold)
 assert any(x["board"] == "b1" and x["rank"] == 2 and x["kind"] == "tissue_unsourced" for x in w21)
@@ -260,7 +260,7 @@ assert "This run re-locked 1 board entry and 0 findings this way." in o23["WITHH
 b23b, w23b, _, _, sk23b = ex.classify(cfg, snap, ranks, rows23, [], withhold)
 assert sum(x["kind"] == "row_text" for x in w23b) == 1 and sk23b["clearance_stale_rows"] == 0
 # a finding whose reviewed text changed is counted the same way
-f23 = fd(71, "The owner approved this on his say.", "publish_unchanged")
+f23 = fd(71, "Duty Officer R. Q. Placeholder of the Fictitious Example Institute approved this on their say.", "publish_unchanged")
 cfgf = dict(cfg, release_findings=[{"ops_id": 71, "sha256": "stale-hash"}])
 _, _, _, fi23c, sk23c = ex.classify(cfgf, snap, ranks, rows, [f23], withhold)
 assert sk23c["clearance_stale_findings"] == 1 and [x["ops_id"] for x in fi23c] == []

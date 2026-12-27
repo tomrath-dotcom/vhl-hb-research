@@ -129,6 +129,14 @@ TISSUE_CLAIM = re.compile(
     r"\bour (own )?(genotyped )?(tumou?r )?(nuclei|dataset|tissue|samples?|specimens?|resections?|cohort)\b"
     r"|\bchr3-(loss|intact)\b[^.]{0,40}\b(clone|nuclei)\b|\bthe (banked|archived) (hb )?(block|tissue|specimen)\b"
     r"|\bour (archived|banked) "
+    # *** A GATE HAS TWO HALVES AND THEY FAIL IN OPPOSITE DIRECTIONS. The ACCEPTANCE half's vocabulary, at worst,
+    # withholds too much, and it does so LOUDLY: a false hold is visible, cheap and complained about. The
+    # DETECTION half's vocabulary decides WHETHER TO ASK AT ALL, so it fails OPEN and in SILENCE - nothing is
+    # withheld, nothing is logged, and the record publishes looking exactly like a record that passed. ***
+    # *** AND A ZERO IS STILL A FIGURE STATED AGAINST A COUNT OF NUCLEI. An absence needs its depth as much as a
+    # presence does, because a gene can cross the detection floor between depths; the instinct to treat a zero as
+    # needing no provenance is how "IL6 in 0.0 per cent of HB myeloid nuclei at both matched depths" - a sentence
+    # naming no depth - sat in a published field unasked. ***
     # 12-27: THE DETECTION HALF WAS THE HOLE, NOT THE ACCEPTANCE HALF. Every pattern above needs the possessive
     # ("our nuclei", "our tissue"), so a sentence reading "POSTN passes the floor in 25.3% of genotype-defined
     # tumour nuclei and 23.2% of endothelial nuclei" was NEVER TESTED - not passed on a compliant clause, not

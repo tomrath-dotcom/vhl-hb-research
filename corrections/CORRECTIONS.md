@@ -2005,3 +2005,27 @@ sequence 12 -> 11 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-27 | B4 | Dasatinib + quercetin
 sequence 13 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:24:11.729702-05:00)
+
+## 2026-12-27 | B4 | Dexamethasone (chronic)
+sequence 5 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:32:35.374422-05:00)
+
+## 2026-12-27 | B4 | Belzutifan + bevacizumab - RETIRED 2026-12-13: VEGF blockade retired as a leak add-on
+sequence 6 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:32:35.374422-05:00)
+
+## 2026-12-27 | B4 | Everolimus, with or without hydroxychloroquine
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:32:35.374422-05:00)
+
+## 2026-12-27 | B4 | Ruxolitinib
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:32:35.374422-05:00)
+
+## 2026-12-27 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 9 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:32:35.374422-05:00)
+
+## 2026-12-27 | B4 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use
+sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:32:35.374422-05:00)
+
+## 2026-12-27 | B4 | Pirfenidone
+sequence 11 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:32:35.374422-05:00)
+
+## 2026-12-27 | B4 | Dasatinib + quercetin
+sequence 12 -> 13 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:32:35.374422-05:00)

@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:24:11.729702-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:32:35.374422-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # Not in this export
 
@@ -9,11 +9,11 @@ Some records exist in the source but are not exported: they reference a person, 
 | B1 | 3 |
 | B2 | 3 |
 | B3 | 5 |
-| B4 | 4 |
+| B4 | 3 |
 | B5 | 0 |
 | B7 | 0 |
 
-Of these board entries, 3 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 6 are held back for revision; 0 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
+Of these board entries, 2 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 6 are held back for revision; 0 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.
 
 A clearance is recorded against the exact text a person read, so editing a record withdraws it and the record is withheld again until someone reads the new text. That is why a board's count here can rise and fall between runs with nothing else having changed, and it is deliberate: a record is never published on a reading of an earlier version of itself. This run re-locked 0 board entries and 0 findings this way.
 

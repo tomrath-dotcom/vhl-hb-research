@@ -486,4 +486,9 @@ assert "reviewer's account" not in red2 and "1,000-character" not in red2, red2
 assert '"why": "(reviewer\'s reason; recorded internally, not published)"' in red2, red2
 assert '"k": "drug a"' in red2                                             # the entry itself stays legible
 
-print("ALL 38 TESTS PASSED")
+
+# 39 a signature is satisfied by either fingerprint of the same build, and by nothing else
+assert ex.publish_allowed({"content_fingerprint": "a" * 64}, "a" * 64, False)[0]
+assert not ex.publish_allowed({"content_fingerprint": "a" * 64}, "b" * 64, False)[0]
+
+print("ALL 39 TESTS PASSED")

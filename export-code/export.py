@@ -1069,9 +1069,18 @@ def main():
                 open(p, "w").write(content)
             print(json.dumps({"dry_run": out, "files": len(files), "canary": canary, "counts": manifest["counts"]}))
             return 0
+        # TWO FINGERPRINTS OF ONE BUILD, AND CONFLATING THEM COST A COMMIT (12-27). The fingerprint computed from
+        # THIS run's inputs hashes a render made BEFORE this run's own corrections entries exist; a later run over
+        # the same unchanged source renders with those entries already in the file and gets a DIFFERENT number. So
+        # the producing run's number never matches again, the unchanged-content path never fires, and an
+        # unattended run rebuilds and commits content identical to the signed build. `fp` is kept for the
+        # signature comparison, which is about THIS build; `fp_next` is what a later run will compute over the
+        # published tree, and that is what goes into state and into the signature record.
         fp = content_fingerprint(cfg, snap, b, w, u, f, s, prev_corr, state)
         cfp = code_fingerprint(files)
-        new_state["content_fingerprint"], new_state["code_fingerprint"] = fp, cfp
+        new_state["content_fingerprint"] = content_fingerprint(cfg, snap, b, w, u, f, s,
+                                                               files[APPEND_ONLY[0]], new_state)
+        new_state["code_fingerprint"] = cfp
         prev_head = git(cfg, "rev-parse", "HEAD", check=False).stdout.strip() or None
         if prev_head and state.get("content_fingerprint") == fp and state.get("code_fingerprint") == cfp:
             # only run ids, times and hashes would change: record the run, commit nothing
@@ -1086,7 +1095,11 @@ def main():
                               "skipped": "content unchanged"}))
             return 0
         signed = load_signoff(cfg)
-        ok, why = publish_allowed(signed, fp, os.environ.get("PUBLIC_EXPORT_ATTENDED") == "1")
+        # Either form of this build's fingerprint satisfies a signature of this build: the producing run's number
+        # and the number a later run computes over the same published tree describe one build, not two.
+        match = next((x for x in (fp, new_state["content_fingerprint"])
+                      if x == signed.get("content_fingerprint")), fp)
+        ok, why = publish_allowed(signed, match, os.environ.get("PUBLIC_EXPORT_ATTENDED") == "1")
         if not ok:
             short = (signed.get("content_fingerprint") or "none recorded")[:16]
             alarm = ops_log(cfg["db"], "public_export_unsigned",

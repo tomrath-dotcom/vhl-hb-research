@@ -652,7 +652,7 @@ def corrections_entries(run, snap, boards, findings, state):
             continue
         ids = ids_in(f.get("text"))
         entries.append(f"\n## {f.get('date') or f['at'][:10]} | finding {f.get('id')} | {f.get('verdict')}\n"
-                       f"{f.get('title')} (ids: {', '.join(ids) or 'none'}; record {f['ops_id']}; "
+                       f"{f.get('title')} (ids: {', '.join(ids) or 'none'}; "
                        f"logged in the export of {run['at'][:10]})\n")
         logged.add(f.get("id"))
     for board, es0 in boards.items():

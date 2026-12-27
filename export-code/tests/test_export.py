@@ -447,4 +447,28 @@ assert ex.TISSUE_CLAIM.search(house34) and not ex.unsourced_tissue_claim(house34
 assert not ex.unsourced_tissue_claim("Anaemia was 86.4 per cent of 59 patients in the cited cohort.", []), \
     "a literature figure about patients is not a claim about our nuclei"
 
-print("ALL 34 TESTS PASSED")
+
+# 35 the signature gate fails closed, and it is proved on a deliberately wrong fingerprint first
+SIGNED = {"commit": "abc1234", "content_fingerprint": "f" * 64, "signed_at": "2026-12-27T18:50:00Z"}
+ok, why = ex.publish_allowed(SIGNED, "f" * 64, False)
+assert ok and "matches" in why, why
+ok, why = ex.publish_allowed(SIGNED, "e" * 64, False)          # known-bad: one byte of the build differs
+assert not ok and "nothing was written, committed or pushed" in why, why
+ok, why = ex.publish_allowed({}, "e" * 64, False)              # no signature recorded is NOT a pass
+assert not ok, "an absent signature must refuse, not publish"
+ok, why = ex.publish_allowed({"content_fingerprint": None}, "e" * 64, False)
+assert not ok, "an unreadable signature must refuse, not publish"
+# 36 an attended candidate build still goes through, and only an attended one
+ok, why = ex.publish_allowed(SIGNED, "e" * 64, True)
+assert ok and "attended" in why, why
+# 37 the signature is read from outside the repository, and a missing file is not an error
+import tempfile as _tf
+assert ex.load_signoff({}) == {} and ex.load_signoff({"signoff_path": "/nonexistent/none.json"}) == {}
+with _tf.NamedTemporaryFile("w", delete=False, suffix=".json") as _f:
+    json.dump(SIGNED, _f)
+assert ex.load_signoff({"signoff_path": _f.name})["content_fingerprint"] == "f" * 64
+with _tf.NamedTemporaryFile("w", delete=False, suffix=".json") as _g:
+    _g.write("not json")
+assert ex.load_signoff({"signoff_path": _g.name}) == {}      # unreadable reads as unsigned, never as signed
+
+print("ALL 37 TESTS PASSED")

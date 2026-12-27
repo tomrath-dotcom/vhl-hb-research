@@ -1,266 +1,267 @@
 {
-  "db": "pdo",
-  "boards": {
-    "b1": "B1",
-    "b2": "B2",
-    "b3": "B3",
-    "b4": "B4",
-    "b5": "B5",
-    "b7": "B7"
+ "db": "pdo",
+ "boards": {
+  "b1": "B1",
+  "b2": "B2",
+  "b3": "B3",
+  "b4": "B4",
+  "b5": "B5",
+  "b7": "B7"
+ },
+ "excluded_boards_note": "b6 is excluded by design: it is scoped to a single lesion type and is not public material.",
+ "board_titles": {
+  "b1": "Overall VHL treatment and prevention",
+  "b2": "Hemangioblastoma of the brain and spine",
+  "b3": "Solid hemangioblastoma that persists or grows on belzutifan",
+  "b4": "The remodelled hemangioblastoma after belzutifan",
+  "b5": "Cyst and oedema in belzutifan-naive lesions",
+  "b7": "Add-ons to belzutifan, risk against reward"
+ },
+ "row_fields": [
+  "board",
+  "k",
+  "name",
+  "level_label",
+  "form",
+  "why",
+  "test",
+  "ids",
+  "updated_at"
+ ],
+ "finding_fields": [
+  "id",
+  "date",
+  "verdict",
+  "line",
+  "title",
+  "text"
+ ],
+ "private_terms_path": "~/DrVon/private/public_export_terms.txt",
+ "repo_dir": "~/DrVon/public-export/repo",
+ "state_dir": "~/DrVon/public-export/state",
+ "backup_dir": "~/DrVon/backups/public-export",
+ "site_title": "VHL and Hemangioblastoma Research Commons",
+ "summary": "Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.",
+ "push": true,
+ "release_findings": [
+  {
+   "ops_id": 320278,
+   "sha256": "b7e3cc622c6bf82236a0cdff37638e9542e3e74fca8f2d3534180700c8cced4a",
+   "why": "pronoun refers to a published research group; signed clean by review and coordinator 12-22"
   },
-  "excluded_boards_note": "b6 is excluded by design: it is scoped to a single lesion type and is not public material.",
-  "board_titles": {
-    "b1": "Overall VHL treatment and prevention",
-    "b2": "Hemangioblastoma of the brain and spine",
-    "b3": "Solid hemangioblastoma that persists or grows on belzutifan",
-    "b4": "The remodelled hemangioblastoma after belzutifan",
-    "b5": "Cyst and oedema in belzutifan-naive lesions",
-    "b7": "Add-ons to belzutifan, risk against reward"
+  {
+   "ops_id": 320668,
+   "sha256": "37a7458ca10fc2755c47e3e46497720276eb271f074af6e471a1e425996be0ec",
+   "why": "each patient own repeatability coefficient in a trial design; signed clean 12-22"
+  }
+ ],
+ "hold_rows": [
+  {
+   "board": "b3",
+   "k": "belzutifan + tocilizumab",
+   "why": "an archived HB cyst-fluid sample - specific sample, provenance unestablished"
   },
-  "row_fields": [
-    "board",
-    "k",
-    "name",
-    "level_label",
-    "form",
-    "why",
-    "test",
-    "ids",
-    "updated_at"
-  ],
-  "finding_fields": [
-    "id",
-    "date",
-    "verdict",
-    "line",
-    "title",
-    "text"
-  ],
-  "private_terms_path": "~/DrVon/private/public_export_terms.txt",
-  "repo_dir": "~/DrVon/public-export/repo",
-  "state_dir": "~/DrVon/public-export/state",
-  "backup_dir": "~/DrVon/backups/public-export",
-  "site_title": "VHL and Hemangioblastoma Research Commons",
-  "summary": "Candidate treatment ideas for research, ordered board by board, with dated findings and an append-only corrections log, for von Hippel-Lindau disease and hemangioblastoma of the brain and spine.",
-  "push": true,
-  "release_findings": [
-    {
-      "ops_id": 320278,
-      "sha256": "b7e3cc622c6bf82236a0cdff37638e9542e3e74fca8f2d3534180700c8cced4a",
-      "why": "pronoun refers to a published research group; signed clean by review and coordinator 12-22"
-    },
-    {
-      "ops_id": 320668,
-      "sha256": "37a7458ca10fc2755c47e3e46497720276eb271f074af6e471a1e425996be0ec",
-      "why": "each patient own repeatability coefficient in a trial design; signed clean 12-22"
-    }
-  ],
-  "hold_rows": [
-    {
-      "board": "b3",
-      "k": "belzutifan + tocilizumab",
-      "why": "an archived HB cyst-fluid sample - specific sample, provenance unestablished"
-    },
-    {
-      "board": "b2",
-      "k": "cabozantinib",
-      "why": "why states authors do not rest it on temporal correlation; 42111285 contradicts (B1-B3 thread)"
-    },
-    {
-      "board": "b3",
-      "k": "belzutifan + pembrolizumab",
-      "why": "the archived HB panel - a specific holding, provenance unestablished"
-    },
-    {
-      "board": "b3",
-      "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
-    },
-    {
-      "board": "b4",
-      "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
-    },
-    {
-      "board": "b5",
-      "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
-    },
-    {
-      "board": "b2",
-      "k": "belzutifan + bevacizumab",
-      "why": "six figures in the row name no analysis table; one of them we could not place in any table we hold - held, not called wrong (coordinator 12-22)"
-    },
-    {
-      "board": "b4",
-      "k": "acetazolamide",
-      "why": "cites lymph_senesc_pct.tsv, a table this project does not hold, so the figure beside it cannot be checked; held until the table is in hand or the row states its derivation without naming it (found 2026-12-23 after fixing a blind spot in the figure check)"
-    }
-  ],
-  "unpinned_tables": [
-    "two_clone_de_depthmatched.tsv"
-  ],
-  "release_rows": [
-    {
-      "board": "b1",
-      "k": "vorinostat",
-      "sha256": "070bd2c89de599d1e2b71f1e5b164d7a97954669856699a9d845f352d15c0226",
-      "why": "re-read 2026-12-23 after the disclaimer rewrite: the flagged sentences describe the 7 subjects of a published trial (37018064), each against their own baseline, plus 'regimen' in a dosing limit. No person of ours."
-    },
-    {
-      "board": "b2",
-      "k": "177lu-dotatate",
-      "sha256": "35ae5ae89caed9e4df591f4fda0024212de782f62a5a7723a255f8cea4fc9d1c",
-      "why": "re-read 2026-12-23 (fifth reading tonight; the row is being edited repeatedly): the one flagged sentence describes a published case report's patient (35319492) with that report's own authors' conclusion."
-    },
-    {
-      "board": "b1",
-      "k": "belzutifan + lenvatinib",
-      "sha256": "0be35b02543c3981361a11f9b98264ca77cbc5bacebe4ba7a09eb93109766ad5",
-      "why": "re-read 2026-12-23: the one flagged sentence is 'regimen' in a statement about LITESPARK-012."
-    },
-    {
-      "board": "b1",
-      "k": "everolimus",
-      "sha256": "f3e9c8b5445b95bbd4e99dde64de0d9b40560db4c22762738cf144c8a2386e59",
-      "why": "re-read 2026-12-23: the one flagged sentence is 'regimen' in a CYP3A4 and P-gp pharmacokinetic statement."
-    },
-    {
-      "board": "b3",
-      "k": "belzutifan + lenvatinib",
-      "sha256": "7ed31d60b678ffb2c28a1b40403ec4c72fb6ae7f36e10e8251969a2f9239316f",
-      "why": "re-read 2026-12-23: the one flagged sentence is 'regimen' describing what participants continue in a registered roll-over extension (NCT07405164). No person is described."
-    },
-    {
-      "board": "b5",
-      "k": "belzutifan",
-      "sha256": "aecf069575b172c048a7a7ec00ddad00c80f0d22ebe530f4a4a976b4e3e82fb5",
-      "why": "re-read sentence by sentence 2026-12-23 (third reading, the row is being edited tonight): both flagged sentences are the word 'regimen' in statements about a published cohort (42610708, n=59). No person of ours is described."
-    },
-    {
-      "board": "b7",
-      "k": "zinc",
-      "sha256": "75567e17e1fc3349bd0d1cb0eef714438eb7fd9f00a7e8e82752d57bf15ed2ae",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); re-reviewed and re-keyed after the third text pass, ops 321854"
-    },
-    {
-      "board": "b7",
-      "k": "dorzolamide",
-      "sha256": "9027b30e15b574ea3f0bbdb050503d140823e629cc30035e61d19dbcbde0d2a2",
-      "why": "private-term hit is generic (regimen / him / patient's own in a published study); re-reviewed and re-keyed after the third text pass, ops 321854"
-    }
-  ],
-  "hold_findings": [
-    {
-      "ops_id": 321556,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 321038,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 342051,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 320880,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 320806,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 320704,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 336257,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 320446,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 319960,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 319908,
-      "why": "failed by-eye read 12-22"
-    },
-    {
-      "ops_id": 321558,
-      "why": "names internal tables; held until rewritten (coordinator 12-22)"
-    },
-    {
-      "ops_id": 320326,
-      "why": "cites MEMORY.md as its analysis source (coordinator 12-22)"
-    },
-    {
-      "ops_id": 320262,
-      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
-    },
-    {
-      "ops_id": 320500,
-      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
-    },
-    {
-      "ops_id": 320752,
-      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
-    },
-    {
-      "ops_id": 320818,
-      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
-    },
-    {
-      "ops_id": 342049,
-      "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
-    },
-    {
-      "ops_id": 320278,
-      "why": "cold read 2026-12-23 slug sweep: the slug carries a bare surname and slugs are published. The person is an author of the work cited, which the rule permits in prose that shows the reader who they are; the name appears in no sentence in the corpus, so an identifier is all a reader gets."
-    },
-    {
-      "ops_id": 319946,
-      "why": "census 12-27: publishes the struck wording 'grade not stated in the source' for the 86.4 per cent anaemia figure; the grade is in that paper's Discussion"
-    },
-    {
-      "ops_id": 319964,
-      "why": "census 12-27: same struck wording"
-    },
-    {
-      "ops_id": 319984,
-      "why": "census 12-27: same struck wording, beside a correctly categorised label figure"
-    },
-    {
-      "ops_id": 320598,
-      "why": "census 12-27: same struck wording"
-    },
-    {
-      "ops_id": 320076,
-      "why": "census 12-27: publishes the superseded 12-13 155-nucleus build figure AIFM2 13.2 against 0.9, the figure repaired on b1 on 12-23 and never swept out of the findings half"
-    }
-  ],
-  "release_tissue": [
-    {
-      "board": "b4",
-      "k": "everolimus +- hydroxychloroquine",
-      "sha256": "d95e8f39fc915ab217da34c416b760536b2aa30bcb3bbd52f1216836ac3b3cdb",
-      "why": "read in full 2026-12-22 by the export thread: the clone sentence is a PROPOSAL of a future read, the row states it makes no tissue claim of its own, and every figure on it comes from published work cited by PMID - no figure comes from this project's own tissue or nuclei"
-    },
-    {
-      "board": "b4",
-      "k": "ruxolitinib",
-      "sha256": "da70ce81763ce2f04d0311801b5e72fa468c75a2c598b132bc1ac0ab9680997e",
-      "why": "read in full 2026-12-22 by the export thread: the clone sentence is a PROPOSAL of a future read, the row states it makes no tissue claim of its own, and every figure on it comes from published work cited by PMID - no figure comes from this project's own tissue or nuclei"
-    },
-    {
-      "board": "b4",
-      "k": "yap/tead inhibition (vt3989 class)",
-      "sha256": "0e686f85883e47fc06468893f81587125f6251d0cd36e82424b9fda6a633a104",
-      "why": "re-read in full 2026-12-27 after the citation repair (+460 in `why`, PMID 41343191 and its byline correction 41712223 added, both verified at PubMed; `test` byte-identical) by the export thread, sentence by sentence. The hold was NOT what either thread thought: not the archived-blocks proposal and not the absence claim, but DERIVATION returning false on one glued blob that the clause splitter never split, where accession and depth both matched. The record's own-data figures (19.6/24.5, 50.3/60.1, 39.2/55.9, 0.61) all sit inside one parenthesis naming GSE214906, clone_table_symmetric_2881_4937.tsv, both arms with their n, both depths, the binomial thinning and the seed - fuller provenance than the house sentence, worded differently. The IHC is a PROPOSED test and 'no Hippo-pathway target has ever been measured in HB tissue' is an absence claim about the literature; read together they deny holding tissue rather than claim it. Released by a reader rather than by widening DERIVATION, because teaching the matcher this wording would also pass a sentence stating only a floor-crossing."
-    }
-  ],
-  "allow_snapshot_axis_gap": false,
-  "publication_redactions_path": "~/DrVon/private/public_export_redactions.json"
+  {
+   "board": "b2",
+   "k": "cabozantinib",
+   "why": "why states authors do not rest it on temporal correlation; 42111285 contradicts (B1-B3 thread)"
+  },
+  {
+   "board": "b3",
+   "k": "belzutifan + pembrolizumab",
+   "why": "the archived HB panel - a specific holding, provenance unestablished"
+  },
+  {
+   "board": "b3",
+   "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
+  },
+  {
+   "board": "b4",
+   "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
+  },
+  {
+   "board": "b5",
+   "k": "lox / loxl2 inhibition as an indirect hif-2 destabiliser - gated"
+  },
+  {
+   "board": "b2",
+   "k": "belzutifan + bevacizumab",
+   "why": "six figures in the row name no analysis table; one of them we could not place in any table we hold - held, not called wrong (coordinator 12-22)"
+  },
+  {
+   "board": "b4",
+   "k": "acetazolamide",
+   "why": "cites lymph_senesc_pct.tsv, a table this project does not hold, so the figure beside it cannot be checked; held until the table is in hand or the row states its derivation without naming it (found 2026-12-23 after fixing a blind spot in the figure check)"
+  }
+ ],
+ "unpinned_tables": [
+  "two_clone_de_depthmatched.tsv"
+ ],
+ "release_rows": [
+  {
+   "board": "b1",
+   "k": "vorinostat",
+   "sha256": "070bd2c89de599d1e2b71f1e5b164d7a97954669856699a9d845f352d15c0226",
+   "why": "re-read 2026-12-23 after the disclaimer rewrite: the flagged sentences describe the 7 subjects of a published trial (37018064), each against their own baseline, plus 'regimen' in a dosing limit. No person of ours."
+  },
+  {
+   "board": "b2",
+   "k": "177lu-dotatate",
+   "sha256": "35ae5ae89caed9e4df591f4fda0024212de782f62a5a7723a255f8cea4fc9d1c",
+   "why": "re-read 2026-12-23 (fifth reading tonight; the row is being edited repeatedly): the one flagged sentence describes a published case report's patient (35319492) with that report's own authors' conclusion."
+  },
+  {
+   "board": "b1",
+   "k": "belzutifan + lenvatinib",
+   "sha256": "0be35b02543c3981361a11f9b98264ca77cbc5bacebe4ba7a09eb93109766ad5",
+   "why": "re-read 2026-12-23: the one flagged sentence is 'regimen' in a statement about LITESPARK-012."
+  },
+  {
+   "board": "b1",
+   "k": "everolimus",
+   "sha256": "f3e9c8b5445b95bbd4e99dde64de0d9b40560db4c22762738cf144c8a2386e59",
+   "why": "re-read 2026-12-23: the one flagged sentence is 'regimen' in a CYP3A4 and P-gp pharmacokinetic statement."
+  },
+  {
+   "board": "b3",
+   "k": "belzutifan + lenvatinib",
+   "sha256": "7ed31d60b678ffb2c28a1b40403ec4c72fb6ae7f36e10e8251969a2f9239316f",
+   "why": "re-read 2026-12-23: the one flagged sentence is 'regimen' describing what participants continue in a registered roll-over extension (NCT07405164). No person is described."
+  },
+  {
+   "board": "b5",
+   "k": "belzutifan",
+   "sha256": "aecf069575b172c048a7a7ec00ddad00c80f0d22ebe530f4a4a976b4e3e82fb5",
+   "why": "re-read sentence by sentence 2026-12-23 (third reading, the row is being edited tonight): both flagged sentences are the word 'regimen' in statements about a published cohort (42610708, n=59). No person of ours is described."
+  },
+  {
+   "board": "b7",
+   "k": "zinc",
+   "sha256": "75567e17e1fc3349bd0d1cb0eef714438eb7fd9f00a7e8e82752d57bf15ed2ae",
+   "why": "private-term hit is generic (regimen / him / patient's own in a published study); re-reviewed and re-keyed after the third text pass, ops 321854"
+  },
+  {
+   "board": "b7",
+   "k": "dorzolamide",
+   "sha256": "9027b30e15b574ea3f0bbdb050503d140823e629cc30035e61d19dbcbde0d2a2",
+   "why": "private-term hit is generic (regimen / him / patient's own in a published study); re-reviewed and re-keyed after the third text pass, ops 321854"
+  }
+ ],
+ "hold_findings": [
+  {
+   "ops_id": 321556,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 321038,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 342051,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 320880,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 320806,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 320704,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 336257,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 320446,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 319960,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 319908,
+   "why": "failed by-eye read 12-22"
+  },
+  {
+   "ops_id": 321558,
+   "why": "names internal tables; held until rewritten (coordinator 12-22)"
+  },
+  {
+   "ops_id": 320326,
+   "why": "cites MEMORY.md as its analysis source (coordinator 12-22)"
+  },
+  {
+   "ops_id": 320262,
+   "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+  },
+  {
+   "ops_id": 320500,
+   "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+  },
+  {
+   "ops_id": 320752,
+   "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+  },
+  {
+   "ops_id": 320818,
+   "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+  },
+  {
+   "ops_id": 342049,
+   "why": "names an internal database object, function or log id in its published text (inventory 2026-12-23); held until a superseding row states the point without the internal name"
+  },
+  {
+   "ops_id": 320278,
+   "why": "cold read 2026-12-23 slug sweep: the slug carries a bare surname and slugs are published. The person is an author of the work cited, which the rule permits in prose that shows the reader who they are; the name appears in no sentence in the corpus, so an identifier is all a reader gets."
+  },
+  {
+   "ops_id": 319946,
+   "why": "census 12-27: publishes the struck wording 'grade not stated in the source' for the 86.4 per cent anaemia figure; the grade is in that paper's Discussion"
+  },
+  {
+   "ops_id": 319964,
+   "why": "census 12-27: same struck wording"
+  },
+  {
+   "ops_id": 319984,
+   "why": "census 12-27: same struck wording, beside a correctly categorised label figure"
+  },
+  {
+   "ops_id": 320598,
+   "why": "census 12-27: same struck wording"
+  },
+  {
+   "ops_id": 320076,
+   "why": "census 12-27: publishes the superseded 12-13 155-nucleus build figure AIFM2 13.2 against 0.9, the figure repaired on b1 on 12-23 and never swept out of the findings half"
+  }
+ ],
+ "release_tissue": [
+  {
+   "board": "b4",
+   "k": "everolimus +- hydroxychloroquine",
+   "sha256": "d95e8f39fc915ab217da34c416b760536b2aa30bcb3bbd52f1216836ac3b3cdb",
+   "why": "read in full 2026-12-22 by the export thread: the clone sentence is a PROPOSAL of a future read, the row states it makes no tissue claim of its own, and every figure on it comes from published work cited by PMID - no figure comes from this project's own tissue or nuclei"
+  },
+  {
+   "board": "b4",
+   "k": "ruxolitinib",
+   "sha256": "da70ce81763ce2f04d0311801b5e72fa468c75a2c598b132bc1ac0ab9680997e",
+   "why": "read in full 2026-12-22 by the export thread: the clone sentence is a PROPOSAL of a future read, the row states it makes no tissue claim of its own, and every figure on it comes from published work cited by PMID - no figure comes from this project's own tissue or nuclei"
+  },
+  {
+   "board": "b4",
+   "k": "yap/tead inhibition (vt3989 class)",
+   "sha256": "0e686f85883e47fc06468893f81587125f6251d0cd36e82424b9fda6a633a104",
+   "why": "re-read in full 2026-12-27 after the citation repair (+460 in `why`, PMID 41343191 and its byline correction 41712223 added, both verified at PubMed; `test` byte-identical) by the export thread, sentence by sentence. The hold was NOT what either thread thought: not the archived-blocks proposal and not the absence claim, but DERIVATION returning false on one glued blob that the clause splitter never split, where accession and depth both matched. The record's own-data figures (19.6/24.5, 50.3/60.1, 39.2/55.9, 0.61) all sit inside one parenthesis naming GSE214906, clone_table_symmetric_2881_4937.tsv, both arms with their n, both depths, the binomial thinning and the seed - fuller provenance than the house sentence, worded differently. The IHC is a PROPOSED test and 'no Hippo-pathway target has ever been measured in HB tissue' is an absence claim about the literature; read together they deny holding tissue rather than claim it. Released by a reader rather than by widening DERIVATION, because teaching the matcher this wording would also pass a sentence stating only a floor-crossing."
+  }
+ ],
+ "allow_snapshot_axis_gap": false,
+ "publication_redactions_path": "~/DrVon/private/public_export_redactions.json",
+ "signoff_path": "~/DrVon/private/public_export_signoff.json"
 }

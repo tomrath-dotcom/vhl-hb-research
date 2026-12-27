@@ -913,6 +913,34 @@ def ops_log(db, kind, detail):
     return psql_json(db, sql)
 
 
+def load_signoff(cfg):
+    """The signed build, recorded OUTSIDE the repository: the config names the path only, because config/ ships
+    under export-code/, and a signature file in the tree would change the very fingerprint it attests."""
+    p = os.path.expanduser(cfg.get("signoff_path", "") or "")
+    if not p or not os.path.isfile(p):
+        return {}
+    try:
+        d = json.load(open(p))
+    except Exception:
+        return {}
+    return d if isinstance(d, dict) else {}
+
+
+def publish_allowed(signed, fp, attended):
+    """Fail closed on the signature. A build whose content fingerprint does not match the signed one does not
+    reach the public tree from an unattended run - it refuses and says so, rather than publishing quietly.
+    NO SIGNATURE IS NOT A PASS: an absent or unreadable record is a mismatch, because the quiet direction is
+    exactly the one that moved a build out from under a signature on 2026-12-27.
+    `attended` is a person-run candidate build (PUBLIC_EXPORT_ATTENDED=1), which run_nightly.sh never sets."""
+    have = signed.get("content_fingerprint")
+    if have == fp:
+        return True, "fingerprint matches the signed build"
+    if attended:
+        return True, "attended candidate build; signature not required"
+    return False, ("build does not match the signed content fingerprint, so nothing was written, committed or "
+                   "pushed; the repository still serves the signed build")
+
+
 def content_fingerprint(cfg, snap, b, w, u, f, s, prev_corr, state):
     """Hash of the export rendered with a fixed placeholder run, so run ids, run times and the hashes
     that follow from them do not count as a change. Equal fingerprints = nothing a reader would see changed."""
@@ -1024,6 +1052,19 @@ def main():
                                                       "tissue_rows": s["tissue_clearance_stale_rows"]},
                               "skipped": "content unchanged"}))
             return 0
+        signed = load_signoff(cfg)
+        ok, why = publish_allowed(signed, fp, os.environ.get("PUBLIC_EXPORT_ATTENDED") == "1")
+        if not ok:
+            short = (signed.get("content_fingerprint") or "none recorded")[:16]
+            alarm = ops_log(cfg["db"], "public_export_unsigned",
+                            {"run": run["id"], "snapshot": snap["id"], "reason": why,
+                             "signed_commit": signed.get("commit"), "signed_at": signed.get("signed_at"),
+                             "signed_fingerprint": short, "build_fingerprint": fp[:16],
+                             "serving_commit": prev_head, "counts": manifest["counts"]})
+            print(json.dumps({"run": run, "refused": "unsigned build", "reason": why, "alarm": alarm,
+                              "commit": prev_head, "changed": False, "pushed": False,
+                              "signed_fingerprint": short, "build_fingerprint": fp[:16]}))
+            return 3
         bk = backup(cfg, run["id"])
         write_repo(cfg, files)
         os.makedirs(cfg["state_dir"], exist_ok=True)

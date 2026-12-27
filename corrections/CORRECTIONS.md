@@ -1972,3 +1972,12 @@ sequence 14 -> 16 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-27 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
 sequence 15 -> 17 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:59:48.867536-05:00)
+
+## 2026-12-22 | finding hb-exposure-vs-anemia-fda-review | Corrected
+The FDA multi-discipline review is the only public source that puts CNS HB response and grade 3 anaemia on the same exposure axis (ids: 39284337, 39481413; record 321798; logged in the export of 2026-12-27)
+
+## 2026-12-22 | finding hb-22-jak-stat3-fuelled | Corrected
+HB-22's local-IL-6 claim does not survive clone resolution - the ligand is not in the tumour clone, and the gloss was ours (ids: 41874563, 42741946; record 321816; logged in the export of 2026-12-27)
+
+## 2026-12-23 | finding backbone-real-world-discontinuation-vs-trial | Corrected
+Real-world belzutifan stops for adverse events run about 3.6 times the trial rate, and the cohort anaemia is mostly low grade (ids: 42610708, 40228516; record 322578; logged in the export of 2026-12-27)

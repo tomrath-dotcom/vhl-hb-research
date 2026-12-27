@@ -709,7 +709,7 @@ entry in the corrections log; nothing here is silently replaced.
 - Boards order candidate treatments for one question each. SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Each row's evidence label states the tier and its sign.
 - Claims are one per line. Ids (PubMed ids, NCT numbers, DOIs) found on a line are repeated in brackets on that line.
   Ids are extracted mechanically by the export; they are not re-verified by it.
-- [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace. Entries cite internal record numbers (written "record N", or "pdo_ops_log N" in older entries); these point into the project's own operations log, which is not public, and are published so that a reader can ask about a specific correction.
+- [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md) is append-only. Corrections are often worth more than the claims they replace. Entries cite internal record numbers (written "record N"; older entries carry a longer form of the same number that also names an internal table); these point into the project's own operations log, which is not public, and are published so that a reader can ask about a specific correction.
 - WHAT THE EXPORT CHECKS, AND WHAT IT DOES NOT. A record making a claim about the project's own tissue or nuclei
   data is exported only if it names a public accession, HOW THE FIGURE WAS DERIVED, in words, and the depth it
   was derived at, with the derivation and the depth in one sentence. A FILENAME IS NEITHER SUFFICIENT NOR

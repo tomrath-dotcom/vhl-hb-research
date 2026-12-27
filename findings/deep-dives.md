@@ -1,8 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:09:15.588178-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:16:26.477691-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-263 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 11 superseded by a later correction, 44 withheld at review, 8 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 26 held back for revision, 3 whose source record could not be parsed.
+269 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 11 superseded by a later correction, 44 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 6 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 26 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-27 - A ban declared in machine-readable configuration publishes the value it bans
 
@@ -12,6 +12,72 @@
 - The rule therefore published the exact phrase it existed to remove, in the file a reader would open to check that the redaction is done honestly, and every check run against the corrections log came back clean because the log itself was clean.
 - This is the third time one of our prohibitions has published the value it bans, and the first two were sentences a person wrote, while this one was a machine-readable rule, which is the form we had been treating as the fix for the other two.
 - The match strings now sit in a private file the export reads and does not ship, and the test fixture uses an invented phrase, because a shipped test file is published text as well.
+
+## 2026-12-27 - A check that cannot fail informatively is not a check
+
+- Finding id: checks-that-cannot-fail-informatively | verdict: None | line: Prove a check against known-bad input before trusting its pass, and scope it to the field it judges. | recorded 2026-12-27T13:04:21.792553-05:00
+
+- Two verifications passed on 2026-12-27 while being incapable of failing, and both were caught only because someone said so.
+- FIRST: a check for whether a phrase still appeared in a stored record tested the whole record, while the explanatory note written into that same record quoted the phrase three times in order to say what had been removed.
+- It could not have returned clean whatever the data held.
+- SECOND: a listing of pattern matches returned empty because the command flag it used does not exist on the operating system it ran on, and an empty result from a command that never ran is indistinguishable from a true zero.
+- THE SHARED SHAPE: a check whose pass and whose breakage look identical from outside, so both read as evidence of cleanliness.
+- THE RULE: before trusting a check that can return empty or negative, run it against a known-positive and confirm it returns the hit, and scope it to the field being judged rather than to the whole record that also describes the judgement.
+- Applied here: the replacement tested the ranked agent strings only, across every board, was proved against the prior state where it must return exactly one, and then returned zero on the new state.
+- THE SAME FAULT GENERALISES TO ALARMS: a guard proved only on good input is indistinguishable from a guard that does nothing, so prove that it fires on the known-bad case rather than only that it stays quiet on the good one.
+
+## 2026-12-23 - Real-world belzutifan stops for adverse events run about 3.6 times the trial rate, and the cohort anaemia is mostly low grade
+
+- Finding id: backbone-real-world-discontinuation-vs-trial | verdict: Corrected | line: Belzutifan backbone tolerability outside a trial | recorded 2026-12-23T18:03:59.717891-05:00
+
+- In the Mayo Clinic multicentre real-world cohort (PMID 42610708; 59 patients with VHL disease, median follow-up 29 months), 7 of 59 patients stopped belzutifan because of an adverse event, against 2 of 61 (3%) in LITESPARK-004 at a median follow-up of 49.9 months (PMID 40228516); the ratio of about 3.6-fold is our own arithmetic from those counts. [42610708, 40228516]
+- The cohort's 12 of 59 (20.3%) is all-cause discontinuation, including 3 for disease progression, 1 for patient preference and 1 for logistics, so it must not be set beside the trial's adverse-event figure.
+- Anaemia in the same cohort was 86.4% at any grade (51 of 59); grade 3 anaemia occurred in five patients, a count the paper states in its Discussion without a percentage, and grade 3 or worse adverse events of any type occurred in 10 of 59 (16.9%).
+- Earlier entries under this heading disagreed on whether the 86.4% figure was graded, and one said the source gave no grade; the full text settles it as above, though the per-grade anaemia breakdown in the paper's supplementary table has not been read.
+- Real-world figures are retrospective and are quoted with their cohort, never blended into trial figures.
+
+## 2026-12-22 - The panel authority file is 47 KB and its two binding constraints sit at ~75 per cent depth, so a surfaced copy cuts before them
+
+- Finding id: hb-authority-file-past-surface-truncation | verdict: Caveat | line: Project method - where a caveat stops travelling | recorded 2026-12-22T15:17:24.818231-05:00
+
+- This project's single authority document for every planned stain runs to more than twice the size at which an automatically surfaced copy is truncated, and its two real constraints, that no tissue source is secured and that a negative phospho result in archival blocks is uninterpretable, sit roughly three quarters of the way down.
+- A session handed the document rather than reading it deliberately never reaches either one.
+- That is how three write-ups came to speak of the planned panel as though blocks already exist, and the JAK/STAT lane did it again the same day by specifying an experiment on archived blocks.
+- It is this project's familiar fault one level up: not a caveat living only in the analysis it came from, but a caveat living in the authority document and still not arriving.
+- The fix needs no new discipline from any reader, because both constraints were restated at the top, which is the only part that always loads.
+
+## 2026-12-22 - Two JAK inhibitors are dual P-gp and BCRP substrates on their own labels, and the class has never been tested in VHL
+
+- Finding id: hb-jak-inhibitor-cns-exposure | verdict: Caveat | line: Any JAK or STAT3 agent ranked for CNS hemangioblastoma | recorded 2026-12-22T14:48:44.098706-05:00
+
+- Hemangioblastoma lesion endothelium retains both efflux pumps (ABCB1 72.1 and ABCG2 68.0 per cent of endothelial nuclei, row hb-plvap-mfsd2a-efflux), so exposure is this lane's binding constraint and a leaky enhancing lesion is not evidence a drug gets in.
+- DEUCRAVACITINIB AND BARICITINIB ARE STATED SUBSTRATES OF BOTH P-GLYCOPROTEIN AND BCRP ON THEIR OWN US LABELS - precisely the two pumps retained here - which makes them the least likely of the class to reach lesion tissue, not options; for baricitinib this is corroborated in vitro by PMID 28749581.
+- Tofacitinib, upadacitinib and itacitinib have NO established substrate status: their labels characterise what the drug INHIBITS, a different question that is routinely misread as answering it, so citing those labels to call them non-substrates is over-reading them.
+- Ruxolitinib is the only member its label clears of P-gp, and its BCRP substrate status is an unfilled gap answerable by a standard vesicular or Caco-2 assay.
+- The only human CNS number for any JAK inhibitor is a single retrospective study of 10 patients in secondary HLH, a population with likely barrier disruption and a report with internal arithmetic inconsistencies, so it is a permissive upper bound and is not quoted as a figure here.
+- No JAK or STAT3 agent has ever entered a von Hippel-Lindau or hemangioblastoma trial.
+
+## 2026-12-22 - HB-22's local-IL-6 claim does not survive clone resolution - the ligand is not in the tumour clone, and the gloss was ours
+
+- Finding id: hb-22-jak-stat3-fuelled | verdict: Corrected | line: HB-22 JAK1/STAT3 inhibition with belzutifan | recorded 2026-12-22T14:48:44.098706-05:00
+
+- HB-22's own addition to the published circuit was that the circuit's input is made on site in hemangioblastoma, the stromal cell being the local IL-6 source, taken from a clustered stromal IL6 detection rate.
+- Clone-resolved (GSE214906, JAK/STAT circuit table 2026-12-22, 2,881 and 4,937 UMI), the IL-6-bearing nuclei are in the chr3-intact group - a single sample selected on markers with NO genotype filter - while the genotype-confirmed chr3-loss tumour clone has IL6 at 3.5/4.9 per cent, below the 20 per cent floor at both depths, against 23.8/27.0 in the intact group.
+- Both receptor chains run the same way: IL6R 7.7/9.1 against 31.7/42.9 and IL6ST 21.0/25.2 against 49.2/50.8.
+- So the autocrine reading was OUR gloss, not the authors', and the tumour clone has neither ligand nor receptor above floor.
+- Secreted-protein transcripts are depleted in nuclei, so snRNA-seq is the wrong instrument for a ligand-source claim in either direction.
+- The paper is untouched and was verified live: PMID 41874563 (J Clin Invest 2026;136(10):e201639), whose own first sentence names belzutifan resistance, so THAT framing is the authors' and not ours. [41874563]
+- Its corrigendum PMID 42741946 corrects a duplicated qPCR panel isolated to the A498 dataset in Supplementary Figure 2G plus a Figure 1 legend typo; it carries NO explicit statement that the conclusions are unaffected, so our reading that it does not touch the SOCS3/JAK1-STAT3/EPAS1 conclusions is an inference from scope and must be worded as one. [42741946]
+
+## 2026-12-22 - The FDA multi-discipline review is the only public source that puts CNS HB response and grade 3 anaemia on the same exposure axis
+
+- Finding id: hb-exposure-vs-anemia-fda-review | verdict: Corrected | line: Can belzutifan be dosed below 120 mg and keep CNS HB activity | recorded 2026-12-22T14:33:54.327414-05:00
+
+- This row replaces the earlier rows filed under this heading, which disagreed over which grade 3 event was the most common.
+- The NDA 215383 multi-discipline review contains Figure 5 (grade 3+ anaemia versus exposure, studies 001 and 004 separately), Figures 6, 7 and 21 (predicted grade 3 anaemia versus AUCavg by baseline haemoglobin), Table 54 (the anaemia logistic model), Figure 4 (ORR versus exposure by quartile), Table 15 (efficacy in the CNS HB subgroup), Figure 12 (a per-patient waterfall of CNS HB target lesions), and Tables 48 and 49 (final population PK, enough to re-simulate 80 mg and 40 mg).
+- In the CNS haemangioblastoma subgroup of LITESPARK-004 (n=50, median follow-up 38.0 months, PMID 39284337), anaemia was the most common grade 3 adverse event, in 6 of 50 patients (12%), ahead of hypertension at grade 3 in 5 (10%), per the paper's adverse-event table (Table 3); hypotension does not appear in that table. [39284337]
+- The published erratum (PMID 39481413) corrected a wrong event name in the abstract; the safety table was not changed. [39481413]
+- No published analysis puts the response and anaemia exposure curves on one axis for the CNS compartment.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 

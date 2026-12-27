@@ -286,10 +286,5 @@
     }
   ],
   "allow_snapshot_axis_gap": false,
-  "publication_redactions": [
-    {
-      "text": "I told the programme lead it was",
-      "as": "I told [a role reference, redacted in publication] it was"
-    }
-  ]
+  "publication_redactions_path": "~/DrVon/private/public_export_redactions.json"
 }

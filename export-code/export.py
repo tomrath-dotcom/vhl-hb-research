@@ -288,7 +288,11 @@ def redact(cfg, text):
     the day moving off published text - but SILENTLY REMOVING A CORRECTION FROM A PUBLIC CORRECTIONS LOG IS WORSE
     THAN PUBLISHING THE ROLE, because a corrections log that quietly loses entries is not a corrections log.
     Redacted and labelled is the only version that is both."""
-    for r in cfg.get("publication_redactions", []):
+    rules = list(cfg.get("publication_redactions", []))
+    p = cfg.get("publication_redactions_path")
+    if p:
+        rules += json.load(open(os.path.expanduser(p)))
+    for r in rules:
         text = text.replace(r["text"], r["as"])
     return text
 

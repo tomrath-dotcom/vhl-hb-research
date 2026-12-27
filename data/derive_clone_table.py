@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Derivation of the clone tables in this folder, from GSE214906 alone.
 # Run top to bottom in one interpreter. scanpy 1.13.1, numpy, pandas, scipy.
-# Set WORKDIR to a scratch directory (default ~/gse214906); step 1 downloads the
+# Set WORKDIR to a scratch directory (default: a gse214906 folder in the working directory); step 1 downloads the
 # GEO series and the NCBI gene_info table into WORKDIR/.cache/geo.
 #
 # What the steps do:

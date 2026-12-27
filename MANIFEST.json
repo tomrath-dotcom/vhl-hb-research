@@ -1,7 +1,7 @@
 {
  "export_run": {
-  "id": 350109,
-  "at": "2026-12-27T12:13:04.356378-05:00"
+  "id": 350113,
+  "at": "2026-12-27T12:13:51.990373-05:00"
  },
  "source_snapshot": {
   "id": 323820,
@@ -9,7 +9,7 @@
   "gap_note": "The newest source snapshot, taken 2026-12-27 07:42:10.770943-05, carried no order for B7 (axis B7, which the same payload's row_counts puts at 92 rows), so the order here is taken from the last snapshot that covered every board in this repository. The row text is current; only the ordering is older."
  },
  "canary": {
-  "token_sha256": "ad43c1641018df28",
+  "token_sha256": "65f50f12984ff51f",
   "abort_terms_checked": 18
  },
  "sources": {
@@ -42,7 +42,7 @@
  },
  "files": {
   "INDEX.md": {
-   "sha256": "fb2b42c02746239ac56dfed071aa1bbd90c063d5c7f118d5e4cfc1db7c820113",
+   "sha256": "9289e66704da7688d5432b71fc29e66d8c097cb98eccf2694cc0a8d39b8e11b7",
    "bytes": 1714
   },
   "LICENSE.md": {
@@ -50,43 +50,43 @@
    "bytes": 889
   },
   "README.md": {
-   "sha256": "7203f2cd677de84b099351650a11baec2e05e54c5d9a2ff1d23b80f9deabf48b",
+   "sha256": "be0e37be6d256986a69dc61b6e4eef3e9b4e6bd8679ab8d5d8c9925b55398df7",
    "bytes": 5976
   },
   "WITHHELD.md": {
-   "sha256": "8a9bd64fdb5fc08545f4cda89f607b1bd39a9a1d3c359f98a7c998ad5abf38ea",
+   "sha256": "e5de56079656a894c55370b74a61956b9bc884697ad8b6b94c273e1c1617046c",
    "bytes": 2984
   },
   "boards/b1.md": {
-   "sha256": "dee33dada6a0f6a68b168f04232fa127bb187f95df98a2596141e3919342ab07",
+   "sha256": "c2a532f6f3766aebde485079c0bb0c6194a7d3d8c424a4b48c377f760ab868d8",
    "bytes": 89209
   },
   "boards/b2.md": {
-   "sha256": "4712f80f73189f8232229007fa1ed36b1e9a8c1907bea28dc23a3c904b76b348",
+   "sha256": "dbf4e93d0209bce6f04883b04149e6560ff55c457c9eb736e674784ec12048a8",
    "bytes": 46973
   },
   "boards/b3.md": {
-   "sha256": "efc730e7c419d029c17a58a5a06274f33af814b2c4511c7a756c1a9dde62ddcd",
+   "sha256": "7d7ba783ce7d20e3e17ffcac6deffd48f5cf4cf2c59f628ad1d9b7599901c662",
    "bytes": 57443
   },
   "boards/b4.md": {
-   "sha256": "8e5efd36e76f242ec675efb892b035e6c96c9848b4eea10f902276045b64c9cb",
+   "sha256": "22e4d3e0fc9414f624ba330c1e37c63d9cf8df1c7b1a8b272370d2393362a740",
    "bytes": 74678
   },
   "boards/b5.md": {
-   "sha256": "26a0040a4ab900034738ebfb8310f7ef32e004aa37cbc7203b5704c9a29249c5",
+   "sha256": "bb5a0cb074460332be71ebc9b9a4005f3579521296fb3d550c2a85ed923dd7d1",
    "bytes": 69028
   },
   "boards/b7.md": {
-   "sha256": "2001b9c623f066e93dba851719779d3a72818abf218255e0f48f2cc35d54f15b",
+   "sha256": "fcf87c78c75aded676826b541d87e0a168d6fd3f50eaaf9942de013cee201665",
    "bytes": 40725
   },
   "boards/claims.csv": {
-   "sha256": "a180fba87648ee9c7b11c3ea6ed5db1d372d90a208a6c9e792b1e9001013ea67",
+   "sha256": "3d3c181b5cf18b48706f637535e537aa809c6179a0612128a541aec553876c1f",
    "bytes": 484053
   },
   "boards/sequence.csv": {
-   "sha256": "f6869df55181bcaab208973e632ffe7ab66802088c108a71b6bb8cfcdf9082a0",
+   "sha256": "0f15d9e5c86980915e59e507b447aeec0286e73f57053c173e8d30390dfe5b54",
    "bytes": 23265
   },
   "corrections/CORRECTIONS.md": {
@@ -106,15 +106,15 @@
    "bytes": 28438
   },
   "findings/deep-dives.csv": {
-   "sha256": "ab5b4c7e7568a2c91109e68507d0b9bc0138d317365a6bfb1e9b1ee99eaba59f",
+   "sha256": "5f70e5c87ea4422da6c187c5761302e56d8f0709b67816265cfb46c0b2301bab",
    "bytes": 55002
   },
   "findings/deep-dives.md": {
-   "sha256": "9f315c758e7ed62b344c20bd71cc7816c31402648cdfb11593d25f870e4807d5",
+   "sha256": "b8a472d0088e2dfe46b85dbdddef3cc7e42c8d96128409d146354d5a16ccecfb",
    "bytes": 339212
   },
   "llms-full.txt": {
-   "sha256": "2896fc1cc415e245c5b5b775cd68fc1d204eb0aa1877f511b441d61d0210bfaa",
+   "sha256": "150d378c6b24f2e7f0610f55e2ef6d61e672cf2bdfb43b780cd4ce44a3030602",
    "bytes": 871203
   },
   "llms.txt": {

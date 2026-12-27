@@ -258,5 +258,6 @@
       "sha256": "da70ce81763ce2f04d0311801b5e72fa468c75a2c598b132bc1ac0ab9680997e",
       "why": "read in full 2026-12-22 by the export thread: the clone sentence is a PROPOSAL of a future read, the row states it makes no tissue claim of its own, and every figure on it comes from published work cited by PMID - no figure comes from this project's own tissue or nuclei"
     }
-  ]
+  ],
+  "allow_snapshot_axis_gap": true
 }

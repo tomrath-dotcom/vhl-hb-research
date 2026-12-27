@@ -102,7 +102,7 @@ seen_sql = []
 _orig = ex.psql_json
 def _fake(db, sql):
     seen_sql.append(sql)
-    if "cso_repurposing_2_0" in sql and "limit 1" in sql: return snap
+    if "cso_repurposing_2_0" in sql: return [dict(snap, axes_present=["B1", "B7"], row_counts={"B1": 2, "B7": 1})]
     if "jsonb_each" in sql: return ranks
     if "pdo_brief_board_rows" in sql:
         return [dict(r, approval_provenance="PROVTOKENZQX approved by the owner", note="NOTETOKENZQX") for r in rows]
@@ -332,4 +332,41 @@ for name, body in o27.items():
     assert "record 9" not in body and "record 1" not in body, name
     assert "are withheld from this export" not in body or name == "WITHHELD.md", name
 
-print("ALL 27 TESTS PASSED")
+# 28 A SNAPSHOT MISSING A CONFIGURED BOARD'S AXIS REFUSES THE WHOLE EXPORT, and says what it saw.
+# 2026-12-27: payload 324000 declared axes_full true and row_counts B7 92 while carrying no B7 axis, and the
+# export published a B7 page reading "0 entries carry row text here" for a board holding 16 assessed rows.
+# An empty board page is FALSE PROVENANCE, not a missing record, so this fails closed like every other gate.
+cands28 = [{"id": 99, "at": "2026-12-27T07:42:10", "axes_present": ["B1"], "row_counts": {"B1": 2, "B7": 92}},
+           {"id": 98, "at": "2026-12-26T07:35:24", "axes_present": ["B1", "B7"], "row_counts": {"B1": 2, "B7": 1}}]
+gap28 = ex.snapshot_axis_gap(cfg, cands28[0])
+assert [g["board"] for g in gap28] == ["b7"] and gap28[0]["declared"] == 92, gap28
+assert ex.snapshot_axis_gap(cfg, cands28[1]) == [], "a complete snapshot must read as complete"
+_o28 = ex.psql_json
+ex.psql_json = lambda db, sql: cands28
+try:
+    try:
+        ex.pick_snapshot(cfg, "x")
+        raise SystemExit("28 FAILED: an axis gap must refuse")
+    except ex.ExportRefused as e:
+        assert "B7" in str(e) and "92" in str(e) and "99" in str(e), str(e)
+    # 29 THE LEVER IS A PERSON'S DECISION AND IT PUBLISHES ITS REASON. It falls back to the newest COMPLETE
+    # snapshot - never to publishing the gap - and the fallback is written into the board pages and WITHHELD.md,
+    # because a reader cannot tell a carried-forward order from a current one unless the file says so.
+    cfg29 = dict(cfg, allow_snapshot_axis_gap=True)
+    s29 = ex.pick_snapshot(cfg29, "x")
+    assert s29["id"] == 98 and "B7" in s29["gap_note"] and "92" in s29["gap_note"], s29
+    assert "row text is current" in s29["gap_note"], s29
+    b29, w29, u29, fi29, sk29 = ex.classify(cfg29, s29, ranks, rows, finds, withhold)
+    out29, _ = ex.render(cfg29, {"id": 29, "at": "2026-12-27T12:00:00"}, s29, b29, w29, u29, fi29, sk29, None, {})
+    assert s29["gap_note"] in out29["boards/b1.md"] and s29["gap_note"] in out29["WITHHELD.md"]
+    # and with no complete snapshot in reach it refuses even with the lever on
+    ex.psql_json = lambda db, sql: [cands28[0]]
+    try:
+        ex.pick_snapshot(cfg29, "x")
+        raise SystemExit("29 FAILED: no complete snapshot must still refuse")
+    except ex.ExportRefused as e:
+        assert "covers every configured board" in str(e), str(e)
+finally:
+    ex.psql_json = _o28
+
+print("ALL 29 TESTS PASSED")

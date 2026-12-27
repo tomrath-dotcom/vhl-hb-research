@@ -1933,3 +1933,6 @@ sequence 13 -> 14 (sequence, not rank). Earlier text is in this repository's his
 
 ## 2026-12-27 | B4 | Tocilizumab (CRP-high stratum only), RETIRED 2026-12-22 on the condition this row set for itself
 row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:01:20.060478-05:00)
+
+## 2026-12-27 | B4 | Tocilizumab (CRP-high stratum only), RETIRED 2026-12-22 on the condition this row set for itself
+row text changed; evidence label was: RETIRED 2026-12-22 - the row's own gate was read and failed: IL6 is 0.0 per cent of HB MYELOID nuclei at both matched depths. Prior evidence, kept as record: human-other-disease (a 108-patient randomised tocilizumab-vs-placebo stroke arm with serum occludin, plus the only direct barrier endpoint, intrathecal mouse); now: RETIRED on the condition this row set for itself: IL6 is detected in 0.0 per cent of HB myeloid nuclei in the public dataset GSE214906 at both matched depths. Prior evidence, kept as record: human-other-disease (a 108-patient randomised tocilizumab-vs-placebo stroke arm with serum occludin, plus the only direct barrier endpoint, intrathecal mouse). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:06:50.614894-05:00)

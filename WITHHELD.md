@@ -1,6 +1,8 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:01:20.060478-05:00 from a source snapshot taken 2026-12-27T07:42:10.770943-05:00 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:06:50.614894-05:00 from a source snapshot taken 2026-12-26 07:35:24.121041-05 -->
 
 # Not in this export
+
+The newest source snapshot, taken 2026-12-27 07:42:10.770943-05, carried no order for B7 (axis B7, which the same payload's row_counts puts at 92 rows), so the order here is taken from the last snapshot that covered every board in this repository. The row text is current; only the ordering is older.
 
 Some records exist in the source but are not exported: they reference a person, they rest on tissue or nuclei data whose public source the record does not name, or they are held back for revision. This file gives counts only; it never says which records.
 

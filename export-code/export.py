@@ -202,15 +202,61 @@ def lenient_json(text):
         return None
 
 
+SNAP_SQL = """select coalesce(json_agg(json_build_object('id', id, 'at', at::text,
+          'axes_present', coalesce((select jsonb_agg(k order by k) from jsonb_object_keys(d->'axes') k), '[]'::jsonb),
+          'row_counts', coalesce(d->'row_counts', '{}'::jsonb)) order by at desc, id desc), '[]')
+        from (select id, at, regexp_replace(detail, '\\s*\\[x[0-9]+, last [^]]*\\]\\s*$', '')::jsonb d
+              from pdo_ops_log where kind = 'cso_repurposing_2_0' order by at desc, id desc limit %d) t"""
+
+
+def snapshot_axis_gap(cfg, cand):
+    """Which configured boards the snapshot leaves out of its axes. A board whose axis is absent renders as
+    an EMPTY BOARD PAGE stating that nothing carries row text, which is false provenance, not a quiet loss.
+    Worked case 2026-12-27: payload 324000 carried axes_full true and row_counts B7 92, and no B7 axis."""
+    present = set(cand.get("axes_present") or [])
+    counts = cand.get("row_counts") or {}
+    gap = []
+    for board, axis in cfg["boards"].items():
+        if axis not in present:
+            gap.append({"board": board, "axis": axis, "declared": counts.get(axis)})
+    return gap
+
+
+def pick_snapshot(cfg, db):
+    """Newest snapshot, refused if it omits a configured board's axis. The config lever
+    allow_snapshot_axis_gap is the ONLY way past it, it falls back to the newest COMPLETE snapshot rather
+    than publishing the gap, and it writes the reason into the published files. A person sets it, never a run."""
+    cands = psql_json(db, SNAP_SQL % 8) or []
+    if not cands:
+        raise ExportRefused("no rank snapshot found")
+    newest = cands[0]
+    gap = snapshot_axis_gap(cfg, newest)
+    if not gap:
+        return {"id": newest["id"], "at": newest["at"], "gap_note": ""}
+    named = "; ".join(
+        f"{g['board'].upper()} (axis {g['axis']}"
+        + (f", which the same payload's row_counts puts at {g['declared']} rows)" if g["declared"] else ")")
+        for g in gap)
+    if not cfg.get("allow_snapshot_axis_gap"):
+        raise ExportRefused(
+            f"rank snapshot {newest['id']} of {newest['at']} carries no axis for {named}. A configured board "
+            "with no axis renders as an empty board page, so the export refuses rather than publish one. "
+            "Fix the snapshot at source, drop the board from config, or set allow_snapshot_axis_gap.")
+    for c in cands[1:]:
+        if not snapshot_axis_gap(cfg, c):
+            return {"id": c["id"], "at": c["at"],
+                    "gap_note": f"The newest source snapshot, taken {newest['at']}, carried no order for {named}, "
+                                f"so the order here is taken from the last snapshot that covered every board in "
+                                f"this repository. The row text is current; only the ordering is older."}
+    raise ExportRefused(f"rank snapshot {newest['id']} carries no axis for {named}, and no snapshot in the last "
+                        f"{len(cands)} covers every configured board")
+
+
 def fetch(cfg):
     db = cfg["db"]
     boards = list(cfg["boards"].keys())
     axes = [cfg["boards"][b] for b in boards]
-    snap = psql_json(db, """
-        select json_build_object('id', id, 'at', at) from pdo_ops_log
-        where kind = 'cso_repurposing_2_0' order by at desc, id desc limit 1""")
-    if not snap:
-        raise ExportRefused("no rank snapshot found")
+    snap = pick_snapshot(cfg, db)
     ranks = psql_json(db, f"""
         with s as (select regexp_replace(detail, '\s*\[x[0-9]+, last [^]]*\]\s*$', '')::jsonb d
                    from pdo_ops_log where id = {int(snap['id'])}),
@@ -430,6 +476,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
               f"# {board.upper()}: {title}\n",
               f"SEQUENCE NUMBERS ARE NOT RANKS. The sequence gives each entry its place in the board's relative order and nothing more, so sequence N is not the board's Nth-ranked entry; never cite it as a rank. Order taken from the source snapshot of {snap['at']}. {sum(e['row'] is not None for e in es)} entries carry row "
               f"text here; {sum(e['row'] is None for e in es)} are listed by name only.\n",
+              *([snap["gap_note"] + "\n"] if snap.get("gap_note") else []),
               "## Sequence\n", "| Sequence | Agent | Evidence level | Row text in this export |", "|---|---|---|---|"]
         for e in es:
             md.append(f"| {e['pos']} | {md_escape_cell(e['agent'])} | {md_escape_cell(e['level'])} | "
@@ -498,6 +545,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
 
     # withheld manifest: AGGREGATE COUNTS PER BOARD ONLY - never a rank, position, key or name
     wl = [provenance(run, snap), "# Not in this export\n",
+          *([snap["gap_note"] + "\n"] if snap.get("gap_note") else []),
           "Some records exist in the source but are not exported: they reference a person, they rest on tissue "
           "or nuclei data whose public source the record does not name, or they are held back for revision. This file gives counts only; it never says "
           "which records.\n", "| Board | Entries not exported |", "|---|---|"]

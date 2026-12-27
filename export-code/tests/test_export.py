@@ -369,4 +369,12 @@ try:
 finally:
     ex.psql_json = _o28
 
-print("ALL 29 TESTS PASSED")
+# 30 NO FINDING CARRIES ITS INTERNAL RECORD ID. Lines about a finding speak to a reader; CORRECTIONS.md is the
+# audit trail and keeps its own ids by ruling. Fixture ops_id 9 must not reach any output outside export-code/.
+f30, _, _, _ = run()
+assert "Finding id: f1" in f30["findings/deep-dives.md"], "the public slug must stay"
+for k, v in f30.items():
+    assert "record: 9" not in v and "record: 10" not in v, k
+assert "recorded 2026-12-21T00:00:00" in f30["findings/deep-dives.md"]
+
+print("ALL 30 TESTS PASSED")

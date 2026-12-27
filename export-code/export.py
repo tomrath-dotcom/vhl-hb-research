@@ -526,7 +526,10 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
     for f in sorted(findings, key=lambda x: (x["at"], x["ops_id"]), reverse=True):
         fmd.append(f"## {f.get('date') or f['at'][:10]} - {f.get('title') or f.get('id')}\n")
         fmd.append(f"- Finding id: {f.get('id')} | verdict: {f.get('verdict')} | line: {f.get('line')} "
-                   f"| record: {f['ops_id']} ({f['at']})\n")
+                   f"| recorded {f['at']}\n")   # NEVER the ops id: it is an internal record id tied to one
+        # finding, in text that speaks to a reader, which the repository's own bound forbids. The corrections log
+        # keys every entry on the finding's SLUG, so nothing downstream needs the number. (2026-12-27: all 267
+        # published findings carried it, in deep-dives.md and in llms-full.txt, and two sweeps read past it.)
         for s in split_sentences(f.get("text")):
             found = ids_in(s)
             fmd.append(f"- {s}" + (f" [{', '.join(found)}]" if found else ""))

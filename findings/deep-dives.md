@@ -1,12 +1,12 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:06:50.614894-05:00 from a source snapshot taken 2026-12-26 07:35:24.121041-05 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:10:55.489782-05:00 from a source snapshot taken 2026-12-26 07:35:24.121041-05 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-267 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 11 superseded by a later correction, 44 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 21 held back for revision, 3 whose source record could not be parsed.
+262 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 11 superseded by a later correction, 44 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 26 held back for revision, 3 whose source record could not be parsed.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 
-- Finding id: b7-protein-supplements-evidence-tier | verdict: Corrected | line: B7 risk vs reward - evidence tiers | record: 321580 (2026-12-22T09:44:52.206449-05:00)
+- Finding id: b7-protein-supplements-evidence-tier | verdict: Corrected | line: B7 risk vs reward - evidence tiers | recorded 2026-12-22T09:44:52.206449-05:00
 
 - FOUND BY TRYING TO WRITE THE ROW, NOT BY AUDITING IT.
 - The row carried the top evidence tier with ZERO citations in any B7 file.
@@ -19,7 +19,7 @@
 
 ## 2026-12-22 - WITHDRAWN: omega-3 carries no bleeding signal. Atrial fibrillation is the real cost, and the row name pools two different agents
 
-- Finding id: b7-omega3-bleeding-and-atrial-fibrillation | verdict: Corrected | line: B7 risk vs reward - omega-3, and the haemostasis weighting | record: 321578 (2026-12-22T09:44:52.206449-05:00)
+- Finding id: b7-omega3-bleeding-and-atrial-fibrillation | verdict: Corrected | line: B7 risk vs reward - omega-3, and the haemostasis weighting | recorded 2026-12-22T09:44:52.206449-05:00
 
 - THE WITHDRAWN CLAIM WAS THE ROW'S OWN CLOSING SENTENCE, 'bleeding risk is the standard caution and is the reason for O -1'.
 - Omega-3 as a class shows NO bleeding signal across 86 randomised trials and 162,796 participants with haemorrhage and pulmonary embolism both indexed (32114706), and no significant difference in bleeding-related disorders across 15 further trials (36103100). [32114706, 36103100]
@@ -31,7 +31,7 @@
 
 ## 2026-12-22 - The reasoning-field cap is not a character count, and one probe method manufactured both a false pass and a false defect
 
-- Finding id: hb-b6-why-cut-is-rank-not-length | verdict: Corrected | line: Board render rules, measured live on B6 | record: 321544 (2026-12-22T09:07:13.299043-05:00)
+- Finding id: hb-b6-why-cut-is-rank-not-length | verdict: Corrected | line: Board render rules, measured live on B6 | recorded 2026-12-22T09:07:13.299043-05:00
 
 - Re-verified B6 against the settled board at level 2, p_limit 25.
 - The rule in force said the reasoning field is capped at roughly 400 to 460 characters on ranks one to five and that the verdict field renders whole at every rank.
@@ -42,7 +42,7 @@
 
 ## 2026-12-22 - Normalising notation surfaces more orphans than it suppresses - and the matcher is wrong before it is right
 
-- Finding id: normalise-notation-before-calling-a-figure-orphaned | verdict: Caveat | line: Board text method: the orphan-figure check | record: 321542 (2026-12-22T09:06:59.066098-05:00)
+- Finding id: normalise-notation-before-calling-a-figure-orphaned | verdict: Caveat | line: Board text method: the orphan-figure check | recorded 2026-12-22T09:06:59.066098-05:00
 
 - An orphan-figure check compares the figures in a row''s reasoning field against those in its test field.
 - Run on raw strings it misses most of them, because the same number is written differently in the two fields.
@@ -53,7 +53,7 @@
 
 ## 2026-12-22 - The hardening pass carried the verdicts and left the numbers behind
 
-- Finding id: b5-vet-hardening-orphaned-its-own-numbers | verdict: Corrected | line: B5 leak board, every hardened row | record: 321036 (2026-12-21T19:11:07.614634-05:00)
+- Finding id: b5-vet-hardening-orphaned-its-own-numbers | verdict: Corrected | line: B5 leak board, every hardened row | recorded 2026-12-21T19:11:07.614634-05:00
 
 - Moving each row's decisive clause into the field that always renders leaves its supporting figures in the field that goes dark.
 - Measured on B5 by extracting every p-value, percentage and n-of-m from the reasoning field and testing for its presence in the test field: eight rows orphan at least one figure.
@@ -65,7 +65,7 @@
 
 ## 2026-12-22 - One class-wide absence claim was hiding a result for the drug itself, and it strengthens the row
 
-- Finding id: b3-absence-claims-scope-matched | verdict: Corrected | line: B3 absence claims, which is what its kill verdicts rest on | record: 321030 (2026-12-21T19:02:31.472979-05:00)
+- Finding id: b3-absence-claims-scope-matched | verdict: Corrected | line: B3 absence claims, which is what its kill verdicts rest on | recorded 2026-12-21T19:02:31.472979-05:00
 
 - B3 carries more kill verdicts than any other board, so an absence claim here is load-bearing.
 - Checking each one at the scope the claim itself makes, rather than at the scope of whatever search was run: the carbonic anhydrase rows asserted that no CA inhibitor has ever been tested in a hemangioblastoma in a patient or an animal.
@@ -78,7 +78,7 @@
 
 ## 2026-12-21 - A correction of a correction: the vorinostat kidney-injury figure was deleted on 2026-12-16 and the paper carries it
 
-- Finding id: b2-vorinostat-aki-restored | verdict: Corrected | line: B2 rank 2, vorinostat | record: 321024 (2026-12-21T18:57:38.227651-05:00)
+- Finding id: b2-vorinostat-aki-restored | verdict: Corrected | line: B2 rank 2, vorinostat | recorded 2026-12-21T18:57:38.227651-05:00
 
 - The 12-16 citation sweep repudiated three figures on vorinostat - 2 of 7 kidney injury, 7 days of dosing, and no volume change - as absent from 37018064.
 - All three are in the paper.
@@ -94,7 +94,7 @@
 
 ## 2026-12-21 - The row rested on an absence of evidence, and the absence was not real
 
-- Finding id: b4-pirfenidone-absence-of-evidence-was-false | verdict: Corrected | line: B4 rank 15, pirfenidone | record: 321016 (2026-12-21T18:52:31.086963-05:00)
+- Finding id: b4-pirfenidone-absence-of-evidence-was-false | verdict: Corrected | line: B4 rank 15, pirfenidone | recorded 2026-12-21T18:52:31.086963-05:00
 
 - The row claimed zero PubMed records for pirfenidone in hemangioblastoma or any brain tumour, four times across its two rendering fields, and added that the only CNS work was a rodent seizure model.
 - Both are false.
@@ -107,7 +107,7 @@
 
 ## 2026-12-21 - The board's top row recommended a non-selective beta-blocker with no phaeochromocytoma caution on it
 
-- Finding id: propranolol-beta-before-alpha-vhl-phaeo | verdict: Caveat | line: Propranolol, B3 rank 1 and every other board carrying it | record: 321012 (2026-12-21T18:52:10.691877-05:00)
+- Finding id: propranolol-beta-before-alpha-vhl-phaeo | verdict: Caveat | line: Propranolol, B3 rank 1 and every other board carrying it | recorded 2026-12-21T18:52:10.691877-05:00
 
 - B3 rank 1 proposes propranolol with or without belzutifan and carried no safety clause of any kind until tonight.
 - Propranolol is non-selective, and phaeochromocytoma or paraganglioma is a core VHL tumour, so the population this row is written for is the population in which unopposed alpha stimulation is a real hazard.
@@ -118,7 +118,7 @@
 
 ## 2026-12-21 - Celecoxib has its own randomised oedema trial and the row denied it
 
-- Finding id: b5-vet-celecoxib-own-randomised-trial | verdict: Corrected | line: B5 leak board, celecoxib | record: 321010 (2026-12-21T18:52:03.400155-05:00)
+- Finding id: b5-vet-celecoxib-own-randomised-trial | verdict: Corrected | line: B5 leak board, celecoxib | recorded 2026-12-21T18:52:03.400155-05:00
 
 - The row said celecoxib itself has no brain-oedema evidence and the class signal rests on rofecoxib, which was withdrawn.
 - That is wrong.
@@ -133,7 +133,7 @@
 
 ## 2026-12-21 - A relayed interaction claim was wrong in direction, not magnitude: melatonin is the substrate
 
-- Finding id: b7-melatonin-interaction-claim-was-backwards | verdict: Corrected | line: Interaction claims arriving by relay, all boards | record: 321008 (2026-12-21T18:51:51.531799-05:00)
+- Finding id: b7-melatonin-interaction-claim-was-backwards | verdict: Corrected | line: Interaction claims arriving by relay, all boards | recorded 2026-12-21T18:51:51.531799-05:00
 
 - A re-vet relayed that melatonin inhibits belzutifan clearance routes in vitro, implying higher exposure and more anaemia, and a board row was about to carry that warning.
 - It is backwards.
@@ -145,7 +145,7 @@
 
 ## 2026-12-21 - Quercetin inhibits belzutifan dominant clearance enzyme in the gut lumen, and the warning cannot be seen on the board
 
-- Finding id: b7-quercetin-raises-belzutifan-luminally | verdict: Caveat | line: B7 risk versus reward, and it reaches no board row | record: 321006 (2026-12-21T18:51:51.531799-05:00)
+- Finding id: b7-quercetin-raises-belzutifan-luminally | verdict: Caveat | line: B7 risk versus reward, and it reaches no board row | recorded 2026-12-21T18:51:51.531799-05:00
 
 - Quercetin inhibits UGT2B17, which is belzutifan primary clearance route, at 72 per cent inhibition at a 1 to 2.5 phenolic-to-testosterone ratio with 20 per cent still retained at 2 micromolar against a tenfold testosterone excess (PMID 22958586, Kingston supersome assay). [22958586]
 - Free plasma quercetin fails to reach that by orders of magnitude, but the intestinal lumen does not, which is the same mechanism the curcumin work describes and depends on the compound NOT being absorbed.
@@ -156,7 +156,7 @@
 
 ## 2026-12-21 - We deleted a real kidney-injury figure as unsourced, and the deletion is what was wrong
 
-- Finding id: vorinostat-aki-figure-wrongly-deleted | verdict: Corrected | line: B1 rank 2 vorinostat, and the 2026-12-16 board-wide citation sweep | record: 321004 (2026-12-21T18:51:49.544526-05:00)
+- Finding id: vorinostat-aki-figure-wrongly-deleted | verdict: Corrected | line: B1 rank 2 vorinostat, and the 2026-12-16 board-wide citation sweep | recorded 2026-12-21T18:51:49.544526-05:00
 
 - Our 12-16 sweep repudiated three figures on the vorinostat row as being in no cited source: the 7-day schedule, the absence of volume change, and 2 of 7 patients with kidney injury.
 - Re-read from the PMC full text of 37018064 (PMC10330138), ALL THREE ARE IN THE PAPER. [37018064, 10330138]
@@ -168,7 +168,7 @@
 
 ## 2026-12-21 - A label that recites its own counter-evidence, and the affinity data that settles it
 
-- Finding id: label-said-mismatched-while-proving-match | verdict: CORRECTED | line: Three acetazolamide evidence labels asserted a drug-target MISMATCH while reciting the facts that make it a MATCH | record: 321002 (2026-12-21T18:51:08.600924-05:00)
+- Finding id: label-said-mismatched-while-proving-match | verdict: CORRECTED | line: Three acetazolamide evidence labels asserted a drug-target MISMATCH while reciting the facts that make it a MATCH | recorded 2026-12-21T18:51:08.600924-05:00
 
 - The labels on b1, b2 and b4 acetazolamide read 'target confirmed; affinity MISMATCHED - CA1/CA2 near-absent, CA12 is the HB transcript'.
 - Read as a sentence rather than a field, that is self-refuting: it names CA12 as the tumour's transcript and calls the pairing mismatched.
@@ -180,7 +180,7 @@
 
 ## 2026-12-21 - Facts and sources survived three renderer changes in one evening; every placement decision was thrown away
 
-- Finding id: b7-facts-survive-placement-does-not | verdict: New finding | line: How board row text should be written, all seven boards | record: 320998 (2026-12-21T18:17:31.965441-05:00)
+- Finding id: b7-facts-survive-placement-does-not | verdict: New finding | line: How board row text should be written, all seven boards | recorded 2026-12-21T18:17:31.965441-05:00
 
 - The board render rule changed three times in about ninety minutes on 12-21: a caution-survives-anywhere rule, then a first-sentence rule with verified character depths, then whole rows under a competitive byte allowance.
 - Each of the seven boards rewrote its rows against each version, and two of the three changes reached a given board only because another thread relayed them.
@@ -191,7 +191,7 @@
 
 ## 2026-12-21 - One of the four serious treatment-related events was an intracranial haemorrhage
 
-- Finding id: litespark004-yardstick-intracranial-haemorrhage | verdict: Caveat | line: Toxicity yardstick, every board that quotes it | record: 320994 (2026-12-21T18:06:25.544044-05:00)
+- Finding id: litespark004-yardstick-intracranial-haemorrhage | verdict: Caveat | line: Toxicity yardstick, every board that quotes it | recorded 2026-12-21T18:06:25.544044-05:00
 
 - The yardstick had been carried in a compressed form that named neither the serious event nor the two grade 4 events specifically.
 - One of the four serious treatment-related events in LITESPARK-004 was an intracranial haemorrhage, which matters more in this population than anywhere else given their vascular CNS lesions and frequent repeat neurosurgery, and the CNS subgroup's two grade 4 events were a retinal vein occlusion and an embolism.
@@ -200,7 +200,7 @@
 
 ## 2026-12-21 - I reported that the board renders one reasoning field or the other and never both. It was wrong.
 
-- Finding id: b4-level2-xor-finding-withdrawn | verdict: Corrected | line: B4 end-to-end vet, my own withdrawn finding | record: 320992 (2026-12-21T18:06:25.544044-05:00)
+- Finding id: b4-level2-xor-finding-withdrawn | verdict: Corrected | line: B4 end-to-end vet, my own withdrawn finding | recorded 2026-12-21T18:06:25.544044-05:00
 
 - I measured a row whose head, middle and tail probes all failed in the same field and read three failures as corroboration, when they shared one cause: the field had been rewritten minutes earlier so the renderer's synced copy had not caught up, and middle and tail probes fail on text that is rendering because they straddle escaped characters and collapsed whitespace.
 - Re-measured with head probes alone, both fields render at level 2.
@@ -210,7 +210,7 @@
 
 ## 2026-12-21 - A tier set too low hides as well as one set too high, and a sign check passes both
 
-- Finding id: scan-labels-for-understatement | verdict: Corrected | line: B4 end-to-end vet, evidence labels | record: 320990 (2026-12-21T18:06:25.544044-05:00)
+- Finding id: scan-labels-for-understatement | verdict: Corrected | line: B4 end-to-end vet, evidence labels | recorded 2026-12-21T18:06:25.544044-05:00
 
 - The 12-21 label sweep added a sign where one was missing, which catches an overstated tier.
 - It cannot catch an understated one.
@@ -225,7 +225,7 @@
 
 ## 2026-12-21 - A dated verdict opener put every bound in the part of the row that gets dropped
 
-- Finding id: b4-sentence-one-is-the-only-safe-placement | verdict: Corrected | line: B4 end-to-end vet, row text placement | record: 320988 (2026-12-21T18:06:25.544044-05:00)
+- Finding id: b4-sentence-one-is-the-only-safe-placement | verdict: Corrected | line: B4 end-to-end vet, row text placement | recorded 2026-12-21T18:06:25.544044-05:00
 
 - B2 measured the abbreviated render sentence by sentence and found that sentence one is the only placement that survives, so a caution being its own sentence is necessary but not sufficient.
 - Checked against B4 and all seventeen rows failed: the dated VERDICT token added that morning as the front-loading fix was itself a complete sentence, which pushed every bound and every safety caution into sentence two.
@@ -235,7 +235,7 @@
 
 ## 2026-12-21 - The belzutifan toxicity yardstick was overstated and needs two figures, not one
 
-- Finding id: hb-belzutifan-toxicity-yardstick-corrected | verdict: Corrected | line: The tolerability argument for lifelong belzutifan dosing in a benign tumour | record: 320986 (2026-12-21T18:06:11.989879-05:00)
+- Finding id: hb-belzutifan-toxicity-yardstick-corrected | verdict: Corrected | line: The tolerability argument for lifelong belzutifan dosing in a benign tumour | recorded 2026-12-21T18:06:11.989879-05:00
 
 - The reassuring figure, 18 per cent grade 3, is TREATMENT-RELATED, in the full VHL cohort of 61 at 49.9 months, with no grade 4 or 5 treatment-related events (40228516). [40228516]
 - The CNS-hemangioblastoma subgroup of 50 at 38 months is 46 per cent grade 3 to 5 ALL-CAUSE, 38 per cent grade 3, 4 per cent grade 4 being a retinal vein occlusion and an embolism, with two deaths not attributed to treatment (39284337). [39284337]
@@ -246,7 +246,7 @@
 
 ## 2026-12-21 - Every LITESPARK-004 figure is provisional: three published corrections, none retrievable
 
-- Finding id: hb-litespark004-every-figure-provisional | verdict: Caveat | line: Response and toxicity figures quoted from the pivotal VHL belzutifan trial | record: 320984 (2026-12-21T18:06:11.989879-05:00)
+- Finding id: hb-litespark004-every-figure-provisional | verdict: Caveat | line: Response and toxicity figures quoted from the pivotal VHL belzutifan trial | recorded 2026-12-21T18:06:11.989879-05:00
 
 - LITESPARK-004 carries three published corrections and none of them could be retrieved, so what they changed is unknown rather than immaterial.
 - Only one has even a known PMID (39481413, Lancet Oncol 2024;25(11):e542, one page, paywalled). [39481413]
@@ -255,7 +255,7 @@
 
 ## 2026-12-21 - An evidence tier set too low hides as well as one set too high
 
-- Finding id: b5-vet-evidence-tiers-understated | verdict: Corrected | line: B5 leak board, evidence tier labels | record: 320982 (2026-12-21T18:05:37.172729-05:00)
+- Finding id: b5-vet-evidence-tiers-understated | verdict: Corrected | line: B5 leak board, evidence tier labels | recorded 2026-12-21T18:05:37.172729-05:00
 
 - Seven B5 evidence-tier labels were unsigned magnitudes in the board row table, which overrides the rank payload wherever it is non-null, so a board signed only in the payload is not signed at all.
 - All seven now carry direction.
@@ -265,7 +265,7 @@
 
 ## 2026-12-21 - The pazopanib retirement had no reason attached where a reader could see it
 
-- Finding id: b5-vet-pazopanib-retirement-reason | verdict: Retired | line: B5 leak board, pazopanib | record: 320980 (2026-12-21T18:05:37.172729-05:00)
+- Finding id: b5-vet-pazopanib-retirement-reason | verdict: Retired | line: B5 leak board, pazopanib | recorded 2026-12-21T18:05:37.172729-05:00
 
 - The row was labelled retired since 2026-12-13 but the numbers that settle it lived only in the reasoning field, so at the render level the daily email uses it read as a bare retirement with nothing behind it.
 - Verified 2026-12-21 and now in the row's first sentence: objective response was 31 of 59 renal lesions and 9 of 17 pancreatic, but only 2 OF 49 CNS HAEMANGIOBLASTOMAS, 4 per cent, and the paper's own treatment-related serious adverse events include, verbatim, one patient had a fatal CNS bleed, with 4 of 31 withdrawing for grade 3-4 transaminitis.
@@ -274,7 +274,7 @@
 
 ## 2026-12-21 - Famotidine's own citation argues against it, and the row never said so
 
-- Finding id: b5-vet-famotidine-polarity-backwards | verdict: Retired | line: B5 leak board, famotidine | record: 320978 (2026-12-21T18:05:37.172729-05:00)
+- Finding id: b5-vet-famotidine-polarity-backwards | verdict: Retired | line: B5 leak board, famotidine | recorded 2026-12-21T18:05:37.172729-05:00
 
 - The row held one mechanistic paper and nobody had read it against the row's claim.
 - PMID 1326566 (J Cell Sci 1992) shows histamine DECREASES human endothelial monolayer permeability through the H2 receptor via cAMP, and famotidine, an H2 blocker, PREVENTED that decrease. [1326566]
@@ -287,7 +287,7 @@
 
 ## 2026-12-21 - A correction from another board was right there and wrong here, because the two rows cite different papers
 
-- Finding id: b3-evidence-labels-and-the-travelling-correction | verdict: Corrected | line: B3 evidence labels, and how a correction travels between boards | record: 320976 (2026-12-21T18:05:13.526347-05:00)
+- Finding id: b3-evidence-labels-and-the-travelling-correction | verdict: Corrected | line: B3 evidence labels, and how a correction travels between boards | recorded 2026-12-21T18:05:13.526347-05:00
 
 - B4 reported that its ruxolitinib row was mislabelled cells when the evidence is human VHL tissue: five patients, symptomatic lesions against matched quiescent lesions in the same patient.
 - That is PMID 27748427, and B3's ruxolitinib row does not cite it. [27748427]
@@ -300,7 +300,7 @@
 
 ## 2026-12-21 - The one VHL radioligand case does NOT support a safety signal, and it does NOT retire our standing line - correcting my own framing
 
-- Finding id: prrt-vhl-case-does-not-support-a-safety-signal | verdict: Corrected | line: Radioligand and theranostic rows, and the standing line that no PRRT has ever been given to a hemangioblastoma | record: 320974 (2026-12-21T18:03:46.571774-05:00)
+- Finding id: prrt-vhl-case-does-not-support-a-safety-signal | verdict: Corrected | line: Radioligand and theranostic rows, and the standing line that no PRRT has ever been given to a hemangioblastoma | recorded 2026-12-21T18:03:46.571774-05:00
 
 - PMID 35319492 was circulated by this thread as a safety datum that must travel with any radioligand: the only VHL patient on record to receive PRRT died of acute haemorrhage into a hemangioblastoma. [35319492]
 - Read live, that INVERTS the source.
@@ -312,7 +312,7 @@
 
 ## 2026-12-21 - The belzutifan safety yardstick has TWO figures, and compressing it to one hid a treatment-related intracranial haemorrhage
 
-- Finding id: belzutifan-yardstick-two-figures | verdict: Corrected | line: The added-toxicity yardstick used by every board judging a belzutifan combination | record: 320972 (2026-12-21T18:03:32.690542-05:00)
+- Finding id: belzutifan-yardstick-two-figures | verdict: Corrected | line: The added-toxicity yardstick used by every board judging a belzutifan combination | recorded 2026-12-21T18:03:32.690542-05:00
 
 - Every board was judging added toxicity against a single figure, 18 per cent grade 3 with no grade 4 or 5.
 - That is the FULL VHL COHORT at 49.9 months median follow-up, treatment-related only: 13 grade 3 events in 11 of 61 participants (PMID 40228516). [40228516]
@@ -322,7 +322,7 @@
 
 ## 2026-12-21 - The obvious curcumin and VHL-null renal cancer paper is retracted
 
-- Finding id: b7-curcumin-786o-retracted-35399832 | verdict: Caveat | line: Citation hygiene, curcumin and VHL-null renal cells | record: 320966 (2026-12-21T17:56:29.670164-05:00)
+- Finding id: b7-curcumin-786o-retracted-35399832 | verdict: Caveat | line: Citation hygiene, curcumin and VHL-null renal cells | recorded 2026-12-21T17:56:29.670164-05:00
 
 - PMID 35399832, curcumin inhibiting proliferation of renal cancer 786-O cells through mTOR signalling, is retracted, notice PMID 37476781, confirmed live. [35399832, 37476781]
 - 786-O is a VHL-null line, so this is the first hit anyone gets searching curcumin with renal cancer or VHL.
@@ -331,7 +331,7 @@
 
 ## 2026-12-21 - FIH is not an established HIF-2a regulator, and our ascorbate inference loses its mechanism
 
-- Finding id: b7-fih-not-an-established-hif2a-regulator | verdict: Corrected | line: The FIH exception to the pVHL rule | record: 320964 (2026-12-21T17:56:29.670164-05:00)
+- Finding id: b7-fih-not-an-established-hif2a-regulator | verdict: Corrected | line: The FIH exception to the pVHL rule | recorded 2026-12-21T17:56:29.670164-05:00
 
 - We had recorded FIH as the live exception to the pVHL rule, on the grounds that it hydroxylates the C-terminal transactivation domain and needs no pVHL.
 - PMID 12832481 reports that factor inhibiting HIF-1 selectively inhibits HIF-1a transcriptional activity but has no effect on HIF-2a-mediated transcription in mouse embryo fibroblasts. [12832481]
@@ -340,7 +340,7 @@
 
 ## 2026-12-21 - pVHL governs HIF-2a stability and says nothing about its synthesis or activity
 
-- Finding id: b7-three-routes-to-hif2a-pvhl-closes-one | verdict: Corrected | line: pVHL rule, and two of our own claims rested on it | record: 320962 (2026-12-21T17:56:29.670164-05:00)
+- Finding id: b7-three-routes-to-hif2a-pvhl-closes-one | verdict: Corrected | line: pVHL rule, and two of our own claims rested on it | recorded 2026-12-21T17:56:29.670164-05:00
 
 - This project twice treated the closed degradation route in a VHL-null cell as if it closed the pathway.
 - There are three routes with a sourced exemplar each: degradation via PHD and pVHL, which is closed; translation via IRP1 and the EPAS1 5-prime iron-responsive element, which is open; and transactivation on the CTAD and p300/CBP surface, also open, exemplified by p300/CBP blockade degrading HIF-2a off the CTAD/CH1 surface rather than the PAS-B pocket.
@@ -349,7 +349,7 @@
 
 ## 2026-12-21 - The minimum effective dose of belzutifan has never been studied
 
-- Finding id: b7-minimum-effective-dose-never-studied | verdict: New finding | line: B7 risk versus reward, and it bears on every board | record: 320960 (2026-12-21T17:56:02.298542-05:00)
+- Finding id: b7-minimum-effective-dose-never-studied | verdict: New finding | line: B7 risk versus reward, and it bears on every board | recorded 2026-12-21T17:56:02.298542-05:00
 
 - LITESPARK-013 randomised 154 patients to belzutifan 120 or 200 mg, prespecified to show 200 mg superior, and found nothing: ORR 23.7 vs 23.1 per cent, difference -0.5 (95% CI -14.0 to +12.9), PFS HR 0.94, OS HR 1.11.
 - Measured exposure did rise 1.6-fold in both Cmax and Ctrough, so this is a randomised test of exposure itself and not merely of a dose number, and it corroborates the sponsor popPK analysis 38752556 by randomisation. [38752556]
@@ -358,7 +358,7 @@
 
 ## 2026-12-21 - Anaemia and hypoxia on belzutifan do not behave alike and should not be scored as one axis
 
-- Finding id: anaemia-and-hypoxia-are-not-one-axis | verdict: Caveat | line: Iron and hepcidin lane, opened 12-21 | record: 320948 (2026-12-21T17:47:41.032859-05:00)
+- Finding id: anaemia-and-hypoxia-are-not-one-axis | verdict: Caveat | line: Iron and hepcidin lane, opened 12-21 | recorded 2026-12-21T17:47:41.032859-05:00
 
 - We score anaemia, fatigue and hypoxia as a single toxicity axis, on the strength of 11 of 13 treatment-related grade 3 events sitting there.
 - The exposure-response analysis splits them.
@@ -372,7 +372,7 @@
 
 ## 2026-12-21 - Ascorbate substitutes chemically for the duodenal step HIF-2 blockade breaks hardest
 
-- Finding id: ascorbate-ferrireductase-duodenal-rescue | verdict: Added | line: Iron and hepcidin lane, opened 12-21 | record: 320946 (2026-12-21T17:47:41.032859-05:00)
+- Finding id: ascorbate-ferrireductase-duodenal-rescue | verdict: Added | line: Iron and hepcidin lane, opened 12-21 | recorded 2026-12-21T17:47:41.032859-05:00
 
 - The cheapest and lowest-toxicity item this lane produced.
 - PMID 16286504 states that Fe(III) must first be reduced by ascorbic acid and surface ferrireductases, among which is duodenal cytochrome B (DCYTB/CYBRD1). [16286504]
@@ -387,7 +387,7 @@
 
 ## 2026-12-21 - Confirming a fact appears in a paper is not the same as agreeing with the paper, and three B4 rows changed when we asked what the authors concluded
 
-- Finding id: ask-what-the-authors-concluded | verdict: Caveat | line: Board sourcing method, all six boards | record: 320944 (2026-12-21T17:43:07.007199-05:00)
+- Finding id: ask-what-the-authors-concluded | verdict: Caveat | line: Board sourcing method, all six boards | recorded 2026-12-21T17:43:07.007199-05:00
 
 - Tonight's checks all confirmed that cited papers exist and that each row's facts appear in them.
 - None asked what the authors themselves concluded, and that question changed three B4 rows.
@@ -398,7 +398,7 @@
 
 ## 2026-12-21 - A check nobody ran: what did the authors conclude?
 
-- Finding id: b5-vet-authors-conclusion-check | verdict: Corrected | line: B5 leak board, every ranked row | record: 320932 (2026-12-21T17:38:39.445912-05:00)
+- Finding id: b5-vet-authors-conclusion-check | verdict: Corrected | line: B5 leak board, every ranked row | recorded 2026-12-21T17:38:39.445912-05:00
 
 - Every B5 check this evening confirmed that cited papers exist and that their numbers appear in them.
 - None asked what the authors themselves concluded.
@@ -411,7 +411,7 @@
 
 ## 2026-12-21 - Dexamethasone rows never mentioned adrenal nodules, and the short diagnostic probe is the most exposed position rather than the safest
 
-- Finding id: glucocorticoid-catecholamine-crisis-adrenal-mass | verdict: Caveat | line: B4 dexamethasone rows; dexamethasone holds three ranked positions across B4 and B5 | record: 320930 (2026-12-21T17:37:10.881042-05:00)
+- Finding id: glucocorticoid-catecholamine-crisis-adrenal-mass | verdict: Caveat | line: B4 dexamethasone rows; dexamethasone holds three ranked positions across B4 and B5 | recorded 2026-12-21T17:37:10.881042-05:00
 
 - Glucocorticoid-triggered catecholamine crisis in a patient with an adrenal mass is published and dose-dependent, which is directly on-point because adrenal phaeochromocytoma is a core von Hippel-Lindau manifestation.
 - Four cases with one death are reported, two of them during high-dose dexamethasone suppression testing; a review of twenty-five cases found no crisis after a low-dose one-milligram test but three after high-dose testing with one death, three deaths among sixteen patients given therapeutic glucocorticoids, four among six after cosyntropin, and no biochemical phenotype that predicted who crashed; and one crisis began two hours after a two-milligram dose in a woman whose catecholamines and urinary vanillylmandelic acid were all normal beforehand, so a clean screen is necessary but not sufficient.
@@ -420,7 +420,7 @@
 
 ## 2026-12-21 - HIF-2 runs duodenal iron absorption in mice; in humans it has never been measured
 
-- Finding id: hif2-duodenal-iron-mouse-strong-human-empty | verdict: Caveat | line: Iron and hepcidin lane, opened 12-21 | record: 320926 (2026-12-21T17:35:21.695171-05:00)
+- Finding id: hif2-duodenal-iron-mouse-strong-human-empty | verdict: Caveat | line: Iron and hepcidin lane, opened 12-21 | recorded 2026-12-21T17:35:21.695171-05:00
 
 - The mechanism we have been citing is real and it is a MOUSE mechanism.
 - Intestine-specific Hif2a knockout gives duodenal DMT1 down about 80 per cent, Dcytb down about 85 per cent and ferroportin down about 50 per cent on normal chow, with HIF-1a doing nothing (PMID 19352007; n per group is not in the retrievable text, so do not invent one). [19352007]
@@ -437,7 +437,7 @@
 
 ## 2026-12-21 - A per-patient monitoring panel that separates iron restriction from EPO suppression on belzutifan
 
-- Finding id: iron-anaemia-separating-panel | verdict: New probe | line: Iron and hepcidin lane, opened 12-21 | record: 320924 (2026-12-21T17:35:21.695171-05:00)
+- Finding id: iron-anaemia-separating-panel | verdict: New probe | line: Iron and hepcidin lane, opened 12-21 | recorded 2026-12-21T17:35:21.695171-05:00
 
 - Because EPO returns to baseline by week 12 while the anaemia persists, week 12 is an index visit at which the two mechanisms give different answers.
 - Timepoints: T0 before the first dose and before any ESA or transfusion (non-negotiable), day 14, day 28-35, WEEK 12, week 24, read as change from T0.
@@ -449,7 +449,7 @@
 
 ## 2026-12-21 - The SGLT2-inhibitor medullary hypoxia worry rests on one study and does not replicate
 
-- Finding id: sglt2-medullary-hypoxia-does-not-replicate | verdict: Corrected | line: Iron and hepcidin lane, opened 12-21 | record: 320922 (2026-12-21T17:35:21.695171-05:00)
+- Finding id: sglt2-medullary-hypoxia-does-not-replicate | verdict: Corrected | line: Iron and hepcidin lane, opened 12-21 | recorded 2026-12-21T17:35:21.695171-05:00
 
 - We recorded that empagliflozin LOWERS medullary oxygenation on randomised MRI (R2* 25.4 vs 24.5 Hz, p=0.016).
 - The source is one study, PMID 36746803, n=20 per arm at 32 weeks. [36746803]
@@ -460,7 +460,7 @@
 
 ## 2026-12-21 - The HIF-2-independent hepcidin arm of SGLT2 inhibition does not survive verification
 
-- Finding id: sglt2-hepcidin-arm-not-hif2-independent | verdict: Corrected | line: Iron and hepcidin lane, opened 12-21 | record: 320920 (2026-12-21T17:35:21.695171-05:00)
+- Finding id: sglt2-hepcidin-arm-not-hif2-independent | verdict: Corrected | line: Iron and hepcidin lane, opened 12-21 | recorded 2026-12-21T17:35:21.695171-05:00
 
 - Our own 12-21 B7 sprint recorded that dapagliflozin's anaemia benefit splits into an EPO arm that belzutifan should blunt and an iron/hepcidin arm that is HIF-2-independent and would survive.
 - That split rested on Empire HF reporting erythroferrone UNCHANGED (PMID 36377106, verified exact: EPO +2.6 IU/L p=0.0046, hepcidin ratio 0.76, 0.59-0.97, ERFE 1.17, 0.86-1.60, n=190). [36377106]
@@ -476,7 +476,7 @@
 
 ## 2026-12-21 - Belzutifan EPO suppression is transient; the anaemia is not, by years
 
-- Finding id: belzutifan-anaemia-outlives-epo | verdict: New finding | line: Iron and hepcidin lane, opened 12-21 | record: 320918 (2026-12-21T17:35:21.695171-05:00)
+- Finding id: belzutifan-anaemia-outlives-epo | verdict: New finding | line: Iron and hepcidin lane, opened 12-21 | recorded 2026-12-21T17:35:21.695171-05:00
 
 - EPO on belzutifan is not an unmeasured assumption.
 - The Welireg US PI section 12.2 reports plasma EPO falling dose- and exposure-dependently to about 60 per cent below baseline at 2 weeks and RETURNING TO BASELINE BY 12 WEEKS (supporting PMID 38752556; phase 1 PMID 33888901, itself corrected by 34453144). [38752556, 33888901, 34453144]
@@ -494,7 +494,7 @@
 
 ## 2026-12-21 - HIF-2 inhibitor trials collected iron panels and never reported a single value
 
-- Finding id: iron-panels-collected-never-reported | verdict: New finding | line: Iron and hepcidin lane, opened 12-21 | record: 320912 (2026-12-21T17:34:13.157467-05:00)
+- Finding id: iron-panels-collected-never-reported | verdict: New finding | line: Iron and hepcidin lane, opened 12-21 | recorded 2026-12-21T17:34:13.157467-05:00
 
 - Our standing line was that no belzutifan study reports an iron index.
 - The accurate and more actionable finding is that the data were COLLECTED and never published.
@@ -508,7 +508,7 @@
 
 ## 2026-12-21 - A mis-citation I suspected and briefed two reviewers to find does not exist
 
-- Finding id: vet-my-own-wrong-suspicion-34638286 | verdict: Corrected | line: B3 rank 9 belzutifan plus pembrolizumab and B3 rank 16 belzutifan plus fingolimod | record: 342067 (2026-12-21T17:31:56.968191-05:00)
+- Finding id: vet-my-own-wrong-suspicion-34638286 | verdict: Corrected | line: B3 rank 9 belzutifan plus pembrolizumab and B3 rank 16 belzutifan plus fingolimod | recorded 2026-12-21T17:31:56.968191-05:00
 
 - I flagged PMID 34638286 as a probable mis-citation because it sits on both a fingolimod row and a pembrolizumab row, and I briefed two reviewers independently to check it. [34638286]
 - It is not an error.
@@ -520,7 +520,7 @@
 
 ## 2026-12-21 - Two rows carry penalties that are the inverse of the truth, and both are upgrades rather than repairs
 
-- Finding id: vet-two-upgrades-penalties-were-inverted | verdict: Corrected | line: B5 rank 7 celecoxib and B2 rank 4 acetazolamide/methazolamide | record: 342063 (2026-12-21T17:31:56.931311-05:00)
+- Finding id: vet-two-upgrades-penalties-were-inverted | verdict: Corrected | line: B5 rank 7 celecoxib and B2 rank 4 acetazolamide/methazolamide | recorded 2026-12-21T17:31:56.931311-05:00
 
 - CELECOXIB, B5 rank 7, is labelled animal and states it has no brain-oedema evidence of its own.
 - It has a human randomised trial with oedema VOLUME as the primary endpoint: 23551657, 44 patients, celecoxib 400 mg twice daily, significant shift to reduced perihaematomal oedema expansion at p=0.005, with reduced haematoma expansion at p=0.046. [23551657]
@@ -533,7 +533,7 @@
 
 ## 2026-12-21 - The board's most interesting unproven idea is half-refuted by work it does not cite, and carries no citations at all
 
-- Finding id: vet-arnt2-half-refuted | verdict: Corrected | line: B3 rank 13 and B4 rank 14, the ARNT2 lead | record: 342061 (2026-12-21T17:31:56.913038-05:00)
+- Finding id: vet-arnt2-half-refuted | verdict: Corrected | line: B3 rank 13 and B4 rank 14, the ARNT2 lead | recorded 2026-12-21T17:31:56.913038-05:00
 
 - 12239177 shows EMSA with the human EPO enhancer HRE giving accumulation and binding of HIF-1 complexes containing both ARNT1 and ARNT2, against the row's premise that ARNT2 dimers do not transactivate the EPO HRE. [12239177]
 - 9787178 found EPO mRNA in all 11 hemangioblastomas examined, with in-situ hybridisation localising EPO production to the neoplastic stromal cells, the compartment the row calls EPO-blind. [9787178]
@@ -544,7 +544,7 @@
 
 ## 2026-12-21 - IL-6/JAK/STAT3 holds six ranked slots across three boards and two of them are the same paper twice
 
-- Finding id: vet-one-bet-counted-many-times | verdict: New finding | line: B3 ranks 4 and 12, B4 ranks 6, 12 and 13, B5 rank 10; and the nine VEGF positions | record: 342057 (2026-12-21T17:31:56.877016-05:00)
+- Finding id: vet-one-bet-counted-many-times | verdict: New finding | line: B3 ranks 4 and 12, B4 ranks 6, 12 and 13, B5 rank 10; and the nine VEGF positions | recorded 2026-12-21T17:31:56.877016-05:00
 
 - IL-6 signals through JAK1/2 to STAT3, so the kinase rows are the same node one step down and strictly broader than the receptor rows.
 - B3 rank 12 and B4 rank 13 are the same single paper, the same claim, the same corrigendum and the same gate under two names, and B4 rank 13's stored citation list is EMPTY while its prose asserts two PMIDs by number.
@@ -555,7 +555,7 @@
 
 ## 2026-12-21 - The only non-clinical support under both lanreotide rows ran 125 to 4000-fold above attainable plasma
 
-- Finding id: vet-octreotide-unit-error | verdict: Corrected | line: B1 rank 11 and B2 rank 8, the somatostatin analogue rows | record: 342055 (2026-12-21T17:31:56.857092-05:00)
+- Finding id: vet-octreotide-unit-error | verdict: Corrected | line: B1 rank 11 and B2 rank 8, the somatostatin analogue rows | recorded 2026-12-21T17:31:56.857092-05:00
 
 - The paper behind both rows ran its stromal-cell kill at 0.5 to 8 micrograms per millilitre and states those are serum-attainable concentrations in patients, citing its own reference 24.
 - That reference is 8287633, Clinical pharmacokinetics of octreotide, which states mean peak plasma concentrations of 2 to 4 micrograms per LITRE at 50 to 100 micrograms. [8287633]
@@ -568,7 +568,7 @@
 
 ## 2026-12-21 - Esomeprazole 40 mg interacts with the belzutifan backbone and with the top-ranked TKI, and no row records either
 
-- Finding id: vet-esomeprazole-two-interactions | verdict: New finding | line: The belzutifan backbone itself, and B1 rank 7 / B3 rank 5 / B6 rank 3 pazopanib | record: 342047 (2026-12-21T17:31:56.770342-05:00)
+- Finding id: vet-esomeprazole-two-interactions | verdict: New finding | line: The belzutifan backbone itself, and B1 rank 7 / B3 rank 5 / B6 rank 3 pazopanib | recorded 2026-12-21T17:31:56.770342-05:00
 
 - Found twice, independently, by two reviewers on unrelated packets.
 - FIRST, against the backbone: esomeprazole is a CYP2C19 inhibitor and belzutifan is cleared by CYP2C19 and UGT2B17.
@@ -582,7 +582,7 @@
 
 ## 2026-12-21 - Three ranked dexamethasone positions and none mentions the crisis risk in patients with an adrenal mass
 
-- Finding id: vet-dexamethasone-pheo-contraindication | verdict: Caveat | line: B4 ranks 3 and 8, B5 rank 11 - every dexamethasone row on the board | record: 342045 (2026-12-21T17:31:56.740333-05:00)
+- Finding id: vet-dexamethasone-pheo-contraindication | verdict: Caveat | line: B4 ranks 3 and 8, B5 rank 11 - every dexamethasone row on the board | recorded 2026-12-21T17:31:56.740333-05:00
 
 - Glucocorticoid-precipitated catecholamine crisis in patients with an adrenal mass is published, reviewed and dose-stratified, and no dexamethasone row on either board carries it.
 - 18299478 reports four cases with one death, two of them incidentaloma patients undergoing dexamethasone suppression testing. [18299478]
@@ -594,7 +594,7 @@
 
 ## 2026-12-21 - The cAMP/VEGF-C sign risk against cilostazol is resolved and not supported
 
-- Finding id: b5-vet-cilostazol-camp-vegfc-sign | verdict: Corrected | line: B5 leak board, cilostazol (rank 2) | record: 320904 (2026-12-21T17:24:44.096834-05:00)
+- Finding id: b5-vet-cilostazol-camp-vegfc-sign | verdict: Corrected | line: B5 leak board, cilostazol (rank 2) | recorded 2026-12-21T17:24:44.096834-05:00
 
 - Earlier on 2026-12-21 this row was written to carry an open sign risk: cilostazol raises cAMP, and a cAMP-driven mechanism could raise VEGF-C and worsen leak.
 - RESOLVED AND NOT SUPPORTED.
@@ -606,7 +606,7 @@
 
 ## 2026-12-21 - THE SINGLE ELISA WE PROPOSED CANNOT ANSWER THE QUESTION - no VEGF-C immunoassay resolves the mature form
 
-- Finding id: vegfc-elisa-cannot-resolve-forms | verdict: Caveat | line: Cilostazol VEGF-C sign risk (B5 leak board) | record: 320896 (2026-12-21T17:19:40.760062-05:00)
+- Finding id: vegfc-elisa-cannot-resolve-forms | verdict: Caveat | line: Cilostazol VEGF-C sign risk (B5 leak board) | recorded 2026-12-21T17:19:40.760062-05:00
 
 - The 12-21 afternoon dive concluded one ELISA would settle whether cilostazol raises VEGF-C.
 - It would not.
@@ -618,7 +618,7 @@
 
 ## 2026-12-21 - In a very large, well-ascertained human exposure the VEGF-C leak phenotype is absent, and ascertainment demonstrably worked
 
-- Finding id: cilostazol-human-fluid-absence-informative | verdict: New finding | line: Cilostazol VEGF-C sign risk (B5 leak board) | record: 320894 (2026-12-21T17:19:40.760062-05:00)
+- Finding id: cilostazol-human-fluid-absence-informative | verdict: New finding | line: Cilostazol VEGF-C sign risk (B5 leak board) | recorded 2026-12-21T17:19:40.760062-05:00
 
 - Label (8 placebo-controlled trials, n=1301 vs 973): peripheral oedema 4 / 9 / 7 per cent for placebo / 50 mg bd / 100 mg bd, NOT dose-monotonic, with no effusion, ascites, lymphoedema or weight-gain term anywhere in section 6 and no fluid warning in section 5.
 - FAERS 6,230 reports: peripheral oedema ROR 0.92-0.96 vs clopidogrel and aspirin and ZERO lymphoedema, chylothorax, chylous ascites or lymphangioma, fewer than comparators (expected 7.2, observed 0, p 0.001).
@@ -629,7 +629,7 @@
 
 ## 2026-12-21 - cAMP has never been shown to raise the VEGF-C convertase, and in brain EC it cuts the plasmin route
 
-- Finding id: camp-processing-machinery-not-raised | verdict: New finding | line: Cilostazol VEGF-C sign risk (B5 leak board) | record: 320892 (2026-12-21T17:19:40.760062-05:00)
+- Finding id: camp-processing-machinery-not-raised | verdict: New finding | line: Cilostazol VEGF-C sign risk (B5 leak board) | recorded 2026-12-21T17:19:40.760062-05:00
 
 - Only fully processed VEGF-C binds VEGFR-2 at an affinity that matters, so the processing step can decide the sign even if transcript does not move.
 - PubMed returns zero relevant hits for CCBE1, ADAMTS3 or ADAMTS14 crossed with any cAMP term; where measured, CCBE1 is flat to down and ADAMTS3 absent, unmoved, or down 27 per cent.
@@ -639,7 +639,7 @@
 
 ## 2026-12-21 - The VEGFC promoter carries no consensus CRE; its mapped elements are Sp1, AP-2, NF-kB and AP-1
 
-- Finding id: vegfc-promoter-has-no-cre | verdict: New finding | line: Cilostazol VEGF-C sign risk (B5 leak board) | record: 320890 (2026-12-21T17:19:40.760062-05:00)
+- Finding id: vegfc-promoter-has-no-cre | verdict: New finding | line: Cilostazol VEGF-C sign risk (B5 leak board) | recorded 2026-12-21T17:19:40.760062-05:00
 
 - Four independent promoter-mapping and reporter-deletion studies of the human VEGFC promoter across 22 years (PMIDs 9312130, 12471041, 23242251, 31545498) map Sp1, AP-2, NF-kB and AP-1 and not one maps a CRE. [9312130, 12471041, 23242251, 31545498]
 - A scan of GRCh38 chr4:176,791,922-176,795,922 finds zero consensus CRE in 4 kb and exactly one weak half-CRE at about -8 from the TSS; CREB1, ATF1, CREM, ATF2 and ATF3 are all absent from the ENCODE clustered-TF track at this locus, and no CREB1 ChIP-seq exists in any blood or lymphatic endothelium.
@@ -648,7 +648,7 @@
 
 ## 2026-12-21 - Four public human cAMP transcriptomes put VEGFC down or flat; forskolin gives 0.52x, verified in-session
 
-- Finding id: vegfc-down-four-camp-transcriptomes | verdict: New finding | line: Cilostazol VEGF-C sign risk (B5 leak board) | record: 320888 (2026-12-21T17:19:40.760062-05:00)
+- Finding id: vegfc-down-four-camp-transcriptomes | verdict: New finding | line: Cilostazol VEGF-C sign risk (B5 leak board) | recorded 2026-12-21T17:19:40.760062-05:00
 
 - GSE84541 re-analysed here: forskolin 10 uM 24 h in human KGN cells gives VEGFC log2FC -0.956 (0.52x), negative in 4 of 4 replicates across both dye orientations, p 0.028, 0.84th percentile of 34,184 probes, with positive controls CYP19A1 +3.995 and STAR +3.254 confirming the stimulus fired; ADAMTS3, the VEGF-C convertase, also fell (-0.461, p 0.020).
 - GSE297400 roflumilast n=5 gives VEGFC -0.37 (p 0.005) and CCBE1 -0.58 (p 0.027); GSE202436 forskolin/formoterol in 5 donors is flat; GSE301373 PGE2 in retinal microvascular endothelium is -0.16 (padj 0.004).
@@ -657,7 +657,7 @@
 
 ## 2026-12-21 - VEGF-C HAS been measured under a cAMP analogue in human cells, and it went DOWN
 
-- Finding id: camp-lowers-vegfc-measured-human | verdict: Corrected | line: Cilostazol VEGF-C sign risk (B5 leak board) | record: 320886 (2026-12-21T17:19:40.760062-05:00)
+- Finding id: camp-lowers-vegfc-measured-human | verdict: Corrected | line: Cilostazol VEGF-C sign risk (B5 leak board) | recorded 2026-12-21T17:19:40.760062-05:00
 
 - Our 12-21 afternoon record stated as verified that no study anywhere measures VEGF-C after any cAMP-raising drug.
 - That is false.
@@ -667,7 +667,7 @@
 
 ## 2026-12-21 - The belzutifan toxicity yardstick was overstated, and every LITESPARK-004 figure is provisional
 
-- Finding id: belzutifan-vhl-toxicity-yardstick-corrected | verdict: Corrected | line: Toxicity yardstick for every combination board | record: 320872 (2026-12-21T17:06:16.163286-05:00)
+- Finding id: belzutifan-vhl-toxicity-yardstick-corrected | verdict: Corrected | line: Toxicity yardstick for every combination board | recorded 2026-12-21T17:06:16.163286-05:00
 
 - The single figure our boards used for belzutifan alone in VHL - 18 per cent grade 3, no grade 4 or 5 - was overstated.
 - Two figures are real and have to be quoted together with attribution, denominator and cutoff named: the full VHL cohort at 49.9 months is 18 per cent TREATMENT-RELATED grade 3 with no treatment-related grade 4 or 5, while the CNS-HB subgroup at 38 months is 46 per cent grade 3 to 5 ALL-CAUSE, that is 38 per cent grade 3, 4 per cent grade 4 and two deaths not attributed to treatment.
@@ -677,7 +677,7 @@
 
 ## 2026-12-21 - A row can carry a real paper about the right drug that answers a different question, and a wrong citation is not evidence that none exists
 
-- Finding id: a-displaced-citation-is-not-a-missing-one | verdict: Caveat | line: Board sourcing method, all six boards | record: 320860 (2026-12-21T16:58:53.728845-05:00)
+- Finding id: a-displaced-citation-is-not-a-missing-one | verdict: Caveat | line: Board sourcing method, all six boards | recorded 2026-12-21T16:58:53.728845-05:00
 
 - The daily briefing attaches the newest PubMed hit on the drug name, so a row can end up with a real paper about the right drug that answers a different question, or with a newer paper in place of an older one.
 - Both look like an absence of evidence and both invite stripping the citation, which loses more than it fixes.
@@ -688,7 +688,7 @@
 
 ## 2026-12-21 - Tocilizumab's only direct barrier endpoint is a spinal cord study, and it was never on the board
 
-- Finding id: b5-vet-tocilizumab-barrier-citation-restored | verdict: New finding | line: None | record: 320856 (2026-12-21T16:52:25.031898-05:00)
+- Finding id: b5-vet-tocilizumab-barrier-citation-restored | verdict: New finding | line: None | recorded 2026-12-21T16:52:25.031898-05:00
 
 - The B5 tocilizumab row had no direct barrier or permeability endpoint of any kind.
 - 36624478 (Fluids Barriers CNS 2023) gave tocilizumab intrathecally in mouse spinal cord crush injury and raised claudin-5 and ZO-1 between vascular endothelial cells while reducing blood-spinal-cord barrier leakage. [36624478]
@@ -699,7 +699,7 @@
 
 ## 2026-12-21 - The reasoning column is hidden at render level 2, and the fix has to be rank-independent
 
-- Finding id: b3-level-2-reasoning-column-hidden | verdict: New finding | line: Board rendering | record: 320840 (2026-12-21T16:47:20.879931-05:00)
+- Finding id: b3-level-2-reasoning-column-hidden | verdict: New finding | line: Board rendering | recorded 2026-12-21T16:47:20.879931-05:00
 
 - At level 2 a row shows its reasoning only if it is in the top five, was moved up that day, or has no test field; everything else renders the test line and citations alone.
 - The daily email renders at level 2, so on B3 the reasoning of fourteen of nineteen ranked rows had been invisible there every day, and those were almost exactly the rows this vetting pass had corrected: the cereblon/chromosome-3 kill on thalidomide, the checkpoint contraindication on pembrolizumab, the healthy-volunteer DDI study behind metformin, the powered S1P negative on fingolimod, the published corrigendum on ruxolitinib, the overall-survival caveat on lenvatinib, the 2-of-49 CNS figure on pazopanib and the closed unsourced flag on tocilizumab.
@@ -709,7 +709,7 @@
 
 ## 2026-12-21 - The three unsourced B5 rows are now sourced, and one of them had its own stated reason backwards
 
-- Finding id: b5-vet-three-unsourced-rows-resolved | verdict: Corrected | line: B5 ranks 10, 12 and 13 - melatonin, escin, dexamethasone | record: 320814 (2026-12-21T16:25:39.089187-05:00)
+- Finding id: b5-vet-three-unsourced-rows-resolved | verdict: Corrected | line: B5 ranks 10, 12 and 13 - melatonin, escin, dexamethasone | recorded 2026-12-21T16:25:39.089187-05:00
 
 - Melatonin: real animal evidence exists and is entirely acute injury - brain water 86.2 to 80.8 per cent in rat cold injury, Evans blue and intracranial pressure reductions after traumatic brain injury, MMP-9 and ZO-1 mechanism.
 - None of it transfers to a chronic non-inflammatory HIF-2-driven lesion, and the only VHL bridge in the literature is a review about HIF-1 whose route runs through the VHL ligase complex that is absent here.
@@ -721,7 +721,7 @@
 
 ## 2026-12-21 - A PLVAP blocker would be predicted to worsen leak, and no serum PV-1 assay exists
 
-- Finding id: b5-vet-plvap-polarity | verdict: Caveat | line: B5 rank 21, the PLVAP lead | record: 320812 (2026-12-21T16:25:09.593962-05:00)
+- Finding id: b5-vet-plvap-polarity | verdict: Caveat | line: B5 rank 21, the PLVAP lead | recorded 2026-12-21T16:25:09.593962-05:00
 
 - Every citation on the PLVAP lead resolves and every direction checks out, and it is the only row at the foot of this board whose evidence is actually about leak.
 - But the polarity was never stated: in lung, HIF-2alpha directly occupies the PLVAP promoter to REPRESS it, and it is PLVAP RESTORATION that rescues transendothelial resistance and hyperpermeability (42727837). [42727837]
@@ -733,7 +733,7 @@
 
 ## 2026-12-21 - Two ranked positions on the leak board have no permeability measurement in any cited source
 
-- Finding id: b5-vet-two-rows-no-leak-endpoint | verdict: New finding | line: B5 ranks 19 and 20 | record: 320810 (2026-12-21T16:25:09.593962-05:00)
+- Finding id: b5-vet-two-rows-no-leak-endpoint | verdict: New finding | line: B5 ranks 19 and 20 | recorded 2026-12-21T16:25:09.593962-05:00
 
 - The JAK1/STAT3 row cites a genome-wide CRISPR screen whose complete full text contains the words permeability, oedema, leak, cyst, fluid and extravasation ZERO times, against SOCS3 112 times.
 - Every readout is HIF-2alpha level, enhancer-promoter looping, colony formation or xenograft volume.
@@ -744,7 +744,7 @@
 
 ## 2026-12-21 - GB2064 is unobtainable and unadvanced, not discontinued - and it is the wrong enzyme either way
 
-- Finding id: b5-vet-gb2064-dead-and-mismatched | verdict: Corrected | line: B5 leak board, LOX/LOXL2 line | record: 320808 (2026-12-21T16:25:09.593962-05:00)
+- Finding id: b5-vet-gb2064-dead-and-mismatched | verdict: Corrected | line: B5 leak board, LOX/LOXL2 line | recorded 2026-12-21T16:25:09.593962-05:00
 
 - CORRECTED 2026-12-21: this row said GB2064 was dead and discontinued.
 - That was our overstatement.
@@ -756,7 +756,7 @@
 
 ## 2026-12-21 - SAR247799 was cited to a paper with no permeability measurement, and its sign in brain is contradictory
 
-- Finding id: b5-vet-sar247799-sign-not-established | verdict: Caveat | line: B5 rank 6, SAR247799 | record: 320804 (2026-12-21T16:24:42.536101-05:00)
+- Finding id: b5-vet-sar247799-sign-not-established | verdict: Caveat | line: B5 rank 6, SAR247799 | recorded 2026-12-21T16:24:42.536101-05:00
 
 - PMID 35030174 is a rat metabolic-syndrome study of left ventricular hypertrophy and diastolic function containing no permeability, junction-protein or extravasation endpoint of any kind. [35030174]
 - It cannot carry stabilises endothelial junctions and has been removed.
@@ -768,7 +768,7 @@
 
 ## 2026-12-21 - Azeliragon is not paperless, is not Cantex-sponsored, and its oedema trial does not start until March 2027
 
-- Finding id: b5-vet-azeliragon-has-papers | verdict: Corrected | line: B5 rank 5, azeliragon | record: 320802 (2026-12-21T16:24:42.536101-05:00)
+- Finding id: b5-vet-azeliragon-has-papers | verdict: Corrected | line: B5 rank 5, azeliragon | recorded 2026-12-21T16:24:42.536101-05:00
 
 - The row headline NO PAPER, REGISTRATIONS ONLY is false.
 - Azeliragon (TTP488/PF-04494700) has a published randomised double-blind placebo-controlled phase 2 in Alzheimer disease, n=399, 18 months of oral dosing, with safety, tolerability and concentration-effect data including dose-dependent reversible cognitive worsening at 20 mg/day (24423155). [04494700, 24423155]
@@ -779,7 +779,7 @@
 
 ## 2026-12-21 - RZ402 did not meet its phase 2 primary, our effect size was 37 per cent too large, and Rezolute has paused the programme
 
-- Finding id: b5-vet-rz402-endpoint-not-met | verdict: Corrected | line: B5 rank 4, RZ402 | record: 320800 (2026-12-21T16:24:42.536101-05:00)
+- Finding id: b5-vet-rz402-endpoint-not-met | verdict: Corrected | line: B5 rank 4, RZ402 | recorded 2026-12-21T16:24:42.536101-05:00
 
 - NCT05712720 now has results posted, 2026-09-01. [NCT05712720]
 - The largest effect anywhere in the record is minus 36.5 micrometres against placebo (95 per cent CI minus 68.2 to minus 4.9, p=0.0239, 200 mg).
@@ -791,7 +791,7 @@
 
 ## 2026-12-21 - Our own 12-16 correction on vorinostat was wrong: the paper does report a fluid reading, and it is null
 
-- Finding id: b5-vet-vorinostat-null-not-absent | verdict: Corrected | line: B5 rank 9, vorinostat | record: 320798 (2026-12-21T16:24:12.565819-05:00)
+- Finding id: b5-vet-vorinostat-null-not-absent | verdict: Corrected | line: B5 rank 9, vorinostat | recorded 2026-12-21T16:24:12.565819-05:00
 
 - The row said PMID 37018064 contains no cyst, oedema, fluid or imaging measurement of any kind. [37018064]
 - It does.
@@ -802,7 +802,7 @@
 
 ## 2026-12-21 - We had LITESPARK-004 backwards: the cyst-inclusive analysis is the prespecified one, and the authors state the cyst caveat themselves
 
-- Finding id: b5-vet-belzutifan-prespecification-inverted | verdict: Corrected | line: B5 rank 1, the cyst-inclusive scoring row | record: 320796 (2026-12-21T16:24:12.565819-05:00)
+- Finding id: b5-vet-belzutifan-prespecification-inverted | verdict: Corrected | line: B5 rank 1, the cyst-inclusive scoring row | recorded 2026-12-21T16:24:12.565819-05:00
 
 - Our record held three things about PMID 39284337 and two were inverted. [39284337]
 - The paper says, verbatim, that approach 1, which assesses both solid and CYSTIC components, was PRESPECIFIED, and that approach 2, solid lesion only, was POST HOC at the request of regulatory agencies.
@@ -813,7 +813,7 @@
 
 ## 2026-12-21 - B3 holds, on its own board, a citation that argues against its rank-14 row
 
-- Finding id: b3-pembrolizumab-argued-against-by-own-board | verdict: New finding | line: B3 end-to-end vetting | record: 320790 (2026-12-21T16:22:47.713111-05:00)
+- Finding id: b3-pembrolizumab-argued-against-by-own-board | verdict: New finding | line: B3 end-to-end vetting | recorded 2026-12-21T16:22:47.713111-05:00
 
 - Belzutifan plus pembrolizumab sat at B3 rank 14 unsourced.
 - Verified live: 14 registered belzutifan-plus-pembrolizumab studies exist and every one is in renal cell carcinoma or unselected solid tumours, with none listing VHL disease or hemangioblastoma, and no belzutifan-in-VHL study involves pembrolizumab.
@@ -822,7 +822,7 @@
 
 ## 2026-12-21 - Five B3 rows were flagged DO NOT CITE while their sourcing sat in our own files or on the same board
 
-- Finding id: b3-five-rows-flagged-unsourced-were-not | verdict: Corrected | line: B3 end-to-end vetting | record: 320786 (2026-12-21T16:22:47.713111-05:00)
+- Finding id: b3-five-rows-flagged-unsourced-were-not | verdict: Corrected | line: B3 end-to-end vetting | recorded 2026-12-21T16:22:47.713111-05:00
 
 - The 16 December sweep flagged six ranked B3 rows as carrying no citation of any kind.
 - Five of them had sourcing all along and nobody had looked.
@@ -836,7 +836,7 @@
 
 ## 2026-12-21 - Cereblon is on chromosome 3, so the HB tumour cell is the worst host for any IMiD
 
-- Finding id: b3-crbn-chr3-imid-rule | verdict: New finding | line: B3 end-to-end vetting | record: 320780 (2026-12-21T16:22:20.228912-05:00)
+- Finding id: b3-crbn-chr3-imid-rule | verdict: New finding | line: B3 end-to-end vetting | recorded 2026-12-21T16:22:20.228912-05:00
 
 - Thalidomide sat at B3 rank 12 on a pericyte-recruitment rationale with no citation.
 - An IMiD works only by binding cereblon and redirecting the CRL4 ligase, and CRBN sits on chromosome 3 at 3p26.2 - the chromosome the HB tumour cell is defined by losing.
@@ -846,7 +846,7 @@
 
 ## 2026-12-21 - 'Not an immunologically active tumour' is not supportable and the one datum points the other way
 
-- Finding id: b1-pembrolizumab-immune-claim-false | verdict: Corrected | line: B1 rank 11 - belzutifan plus pembrolizumab | record: 320772 (2026-12-21T16:19:40.176032-05:00)
+- Finding id: b1-pembrolizumab-immune-claim-false | verdict: Corrected | line: B1 rank 11 - belzutifan plus pembrolizumab | recorded 2026-12-21T16:19:40.176032-05:00
 
 - This row carried no citation at all and justified itself with that claim.
 - The only HB immune-infiltrate observation in the literature, a 1993 survey of 185 brain tumours, found NK-marker-positive lymphocytes comparatively MORE numerous in cerebellar hemangioblastomas than in other brain tumours and called it an enigmatic finding deserving attention.
@@ -855,7 +855,7 @@
 
 ## 2026-12-21 - Three numbers moved favourably between abstract and paper, not one
 
-- Finding id: b1-propranolol-three-numbers | verdict: Caveat | line: B1 rank 3 - propranolol | record: 320770 (2026-12-21T16:19:40.176032-05:00)
+- Finding id: b1-propranolol-three-numbers | verdict: Caveat | line: B1 rank 3 - propranolol | recorded 2026-12-21T16:19:40.176032-05:00
 
 - Verified first-hand in PMC5692407 today. [5692407]
 - The SNO 2017 abstract and the 2019 paper report the same cohort: between them the cohort shrank from 4 patients and 76 tumours to 3 patients and 25, while the effect size grew from a 32 to a 51 percent reduction, the significance went from p=0.4 to p<0.0004, and the HB IC50 improved from 100 to 50 micromolar.
@@ -865,7 +865,7 @@
 
 ## 2026-12-21 - The SSTR2A discordance now has a mechanism, and the one HB uptake measurement is invalid
 
-- Finding id: b1-sstr-three-way-discordance | verdict: Corrected | line: B1 ranks 14 and 15 - the somatostatin block | record: 320768 (2026-12-21T16:19:15.787914-05:00)
+- Finding id: b1-sstr-three-way-discordance | verdict: Corrected | line: B1 ranks 14 and 15 - the somatostatin block | recorded 2026-12-21T16:19:15.787914-05:00
 
 - Three series disagree head-on: SSTR2a in 8 of 9 tumours (NIH), SSTR2A in 40 of 43 samples but colocalised with ENDOTHELIUM and not stromal cells (Utrecht), and no HB expressing SSTR2A at all in the largest series at 112 tumours.
 - The reconciliation is not that one is wrong - the 112-tumour study is a tissue-microarray differential-diagnosis paper using SSTR2A as a negative discriminator at a diagnostic threshold, which misses sparse staining.
@@ -875,7 +875,7 @@
 
 ## 2026-12-21 - The asset is discontinued and has no hemangioblastoma bearing at all
 
-- Finding id: b1-iobenguane-discontinued | verdict: Retired | line: B1 rank 12 - iobenguane I-131 | record: 320766 (2026-12-21T16:19:15.787914-05:00)
+- Finding id: b1-iobenguane-discontinued | verdict: Retired | line: B1 rank 12 - iobenguane I-131 | recorded 2026-12-21T16:19:15.787914-05:00
 
 - Therapeutic iobenguane I-131 is Azedra, NDA 209607, and its Drugs@FDA marketing status read live on 12-21 is DISCONTINUED, so there is no marketed product.
 - The only iobenguane product with a live label is AdreView, iobenguane I-123, a diagnostic agent with a different isotope.
@@ -885,7 +885,7 @@
 
 ## 2026-12-21 - Two of B1's top six are eye injections on a board defined as systemic
 
-- Finding id: b1-ocular-rows-wrong-board | verdict: Caveat | line: B1 ranks 5 and 6 - intravitreal anti-VEGF and faricimab | record: 320764 (2026-12-21T16:19:15.787914-05:00)
+- Finding id: b1-ocular-rows-wrong-board | verdict: Caveat | line: B1 ranks 5 and 6 - intravitreal anti-VEGF and faricimab | recorded 2026-12-21T16:19:15.787914-05:00
 
 - B1's endpoint is overall VHL treatment and prevention, systemic, across lesion types, and both of these rows render with the form 'eye injection'.
 - Rank 5 carried a visible DO-NOT-CITE flag while ranked above pazopanib, which has human-VHL CNS data; it is now sourced, and the anchor is negative - an NEI prospective series of 5 VHL patients on monthly ranibizumab lost 9 letters of acuity on average with variable exudation.
@@ -894,7 +894,7 @@
 
 ## 2026-12-21 - An ESA is an agonist at the receptor this tumour uses as a growth switch
 
-- Finding id: b1-epoetin-wrong-direction | verdict: Retired | line: B1 rank 19 - epoetin / darbepoetin as a dose-protective add-on | record: 320762 (2026-12-21T16:18:50.91335-05:00)
+- Finding id: b1-epoetin-wrong-direction | verdict: Retired | line: B1 rank 19 - epoetin / darbepoetin as a dose-protective add-on | recorded 2026-12-21T16:18:50.91335-05:00
 
 - Hemangioblastoma produces erythropoietin and also carries its receptor.
 - EPO and EPOR are co-expressed at protein and messenger level in microdissected VHL ocular HB cells, and in five matched pairs from the same patients EPO, phospho-EPOR and phospho-STAT5 are all higher in symptomatic than in quiescent lesions.
@@ -904,7 +904,7 @@
 
 ## 2026-12-21 - The CA dependency experiment we said did not exist, does
 
-- Finding id: b1-acetazolamide-dependency-exists | verdict: Corrected | line: B1 rank 9 - carbonic anhydrase | record: 320760 (2026-12-21T16:18:50.91335-05:00)
+- Finding id: b1-acetazolamide-dependency-exists | verdict: Corrected | line: B1 rank 9 - carbonic anhydrase | recorded 2026-12-21T16:18:50.91335-05:00
 
 - Our carbonic-anhydrase file states that no experiment anywhere shows CA IX or CA XII inhibition alone reduces growth of a VHL-null tumour.
 - PMID 20519553 is that experiment: acetazolamide itself cut proliferation and induced apoptosis in CA IX-positive VHL-null 786-O cells by lowering intracellular pH and raising ceramide, with no activity at all in VHL-restored CA IX-negative cells. [20519553]
@@ -913,7 +913,7 @@
 
 ## 2026-12-21 - The class verdict on VEGFR-TKIs in HB existed all along and was cited nowhere
 
-- Finding id: b1-sunitinib-class-verdict | verdict: New finding | line: B1 end-to-end vetting - the VEGFR-TKI class in hemangioblastoma | record: 320758 (2026-12-21T16:18:50.91335-05:00)
+- Finding id: b1-sunitinib-class-verdict | verdict: New finding | line: B1 end-to-end vetting - the VEGFR-TKI class in hemangioblastoma | recorded 2026-12-21T16:18:50.91335-05:00
 
 - Four of B1's rows are the same pharmacological bet - lenvatinib at 7, pazopanib at 8, vandetanib at 18, sunitinib at 20.
 - All three with VHL data show the same organ gradient: kidney and pancreas respond, hemangioblastoma does not.
@@ -922,7 +922,7 @@
 
 ## 2026-12-21 - Propranolol has no beta-adrenoceptor on the hemangioblastoma tumour cell
 
-- Finding id: b2-propranolol-no-tumour-receptor | verdict: Caveat | line: B2 rank 2, propranolol | record: 320754 (2026-12-21T16:14:53.533698-05:00)
+- Finding id: b2-propranolol-no-tumour-receptor | verdict: Caveat | line: B2 rank 2, propranolol | recorded 2026-12-21T16:14:53.533698-05:00
 
 - Propranolol sits at B2 rank 2 on direct human growth-rate data.
 - This pass adds a mechanism caveat to the sourcing caveat already on the row.
@@ -933,7 +933,7 @@
 
 ## 2026-12-21 - No row on B2 carries a toxicity figure, on a board whose combinations are judged on added toxicity
 
-- Finding id: b2-toxicity-yardstick-missing | verdict: Caveat | line: B2 as a whole, and belzutifan plus lenvatinib at rank 12 | record: 320750 (2026-12-21T16:14:53.533698-05:00)
+- Finding id: b2-toxicity-yardstick-missing | verdict: Caveat | line: B2 as a whole, and belzutifan plus lenvatinib at rank 12 | recorded 2026-12-21T16:14:53.533698-05:00
 
 - B2 ranks belzutifan combinations and the stated selection criterion is minimal added toxicity, yet not one of its sixteen rows carried a toxicity number before this pass.
 - The yardstick is belzutifan alone in VHL at 50 months follow-up: 13 grade 3 treatment-related events in 11 of 61 patients, 18 per cent, and no grade 4 or 5 treatment-related event of any kind.
@@ -944,7 +944,7 @@
 
 ## 2026-12-21 - UGT2B17 is shared by belzutifan and vorinostat, but it is a genotype test and not an exposure interaction
 
-- Finding id: b2-ugt2b17-shared-genotype | verdict: New finding | line: B2 rank 10, belzutifan plus vorinostat | record: 320748 (2026-12-21T16:14:53.533698-05:00)
+- Finding id: b2-ugt2b17-shared-genotype | verdict: New finding | line: B2 rank 10, belzutifan plus vorinostat | recorded 2026-12-21T16:14:53.533698-05:00
 
 - The row's only stated reason was that the shared clearance enzyme makes exposure the first thing to measure.
 - The premise is true and the inference is wrong.
@@ -956,7 +956,7 @@
 
 ## 2026-12-21 - A carbonic anhydrase inhibitor could depress the pulse-oximetry number that gates belzutifan dosing
 
-- Finding id: b2-belz-acetazolamide-spo2-gate | verdict: New finding | line: B2 rank 11, belzutifan plus acetazolamide | record: 320746 (2026-12-21T16:14:15.845747-05:00)
+- Finding id: b2-belz-acetazolamide-spo2-gate | verdict: New finding | line: B2 rank 11, belzutifan plus acetazolamide | recorded 2026-12-21T16:14:15.845747-05:00
 
 - The pair's implied premise, that acetazolamide-induced acidosis worsens belzutifan hypoxia, is backwards: acetazolamide stimulates ventilation and improves oxygenation under hypoxic stress by its own label, which is why it is an altitude-sickness prophylactic.
 - Three label-anchored reasons disqualify the pair instead.
@@ -968,7 +968,7 @@
 
 ## 2026-12-21 - Belzutifan plus propranolol has no pharmacokinetic premise and no receptor to act on
 
-- Finding id: b2-belz-propranolol-no-premise | verdict: Retired | line: B2 rank 6, belzutifan plus propranolol | record: 320744 (2026-12-21T16:14:15.845747-05:00)
+- Finding id: b2-belz-propranolol-no-premise | verdict: Retired | line: B2 rank 6, belzutifan plus propranolol | recorded 2026-12-21T16:14:15.845747-05:00
 
 - The row carried no citation and no stated mechanism.
 - Established live from both labels: there is no interaction by any route either names.
@@ -980,7 +980,7 @@
 
 ## 2026-12-21 - Carvedilol has no receptor on the hemangioblastoma tumour cell and no evidence in any vascular tumour but angiosarcoma
 
-- Finding id: b2-carvedilol-collapse | verdict: Retired | line: B2 rank 5, carvedilol | record: 320742 (2026-12-21T16:14:15.845747-05:00)
+- Finding id: b2-carvedilol-collapse | verdict: Retired | line: B2 rank 5, carvedilol | recorded 2026-12-21T16:14:15.845747-05:00
 
 - The row carried no citation and existed only as the non-selective alternative to propranolol.
 - Sourced and failed this pass.
@@ -993,7 +993,7 @@
 
 ## 2026-12-21 - No peptide receptor radionuclide therapy has ever been given to a hemangioblastoma
 
-- Finding id: b2-no-prrt-ever-in-hb | verdict: Caveat | line: B2 rank 15, Lu-177 DOTATATE | record: 320740 (2026-12-21T16:14:15.845747-05:00)
+- Finding id: b2-no-prrt-ever-in-hb | verdict: Caveat | line: B2 rank 15, Lu-177 DOTATATE | recorded 2026-12-21T16:14:15.845747-05:00
 
 - Checked live across ClinicalTrials.gov and the literature this pass.
 - No PRRT, Lu-177 or Y-90, has ever been administered to a hemangioblastoma in a trial or a case report.
@@ -1004,12 +1004,12 @@
 
 ## 2026-12-21 - Raising cAMP through PKA STABILISES HIF-1a - an open sign risk against the belzutifan backbone, verified live
 
-- Finding id: camp-pka-stabilises-hif1a-backbone-risk | verdict: Caveat | line: None | record: 320734 (2026-12-21T16:12:21.214103-05:00)
+- Finding id: camp-pka-stabilises-hif1a-backbone-risk | verdict: Caveat | line: None | recorded 2026-12-21T16:12:21.214103-05:00
 
 
 ## 2026-12-21 - A correction applied to one rendering field leaves the same false claim standing in the other
 
-- Finding id: a-correction-must-sweep-every-rendering-field | verdict: Caveat | line: Board hygiene, found on B4 rank 9 metformin and B4 rank 4 | record: 320714 (2026-12-21T16:02:09.843618-05:00)
+- Finding id: a-correction-must-sweep-every-rendering-field | verdict: Caveat | line: Board hygiene, found on B4 rank 9 metformin and B4 rank 4 | recorded 2026-12-21T16:02:09.843618-05:00
 
 - The metformin anaemia signal was struck from the why field on 2026-12-16 as absent from both citations, and it was still sitting in the test field five days later, which also renders on b1-b6.
 - Separately, the belzutifan plus vorinostat row carried a 12-16 UNSOURCED flag while the two citations that support both halves of it sat on the vorinostat row immediately above, so the row was unsourced by clerical omission rather than unsupportable, and its one real claim ran the wrong way: competition at the shared UGT2B17 enzyme raises expected belzutifan exposure, which lands on this board hard anaemia filter rather than supporting the pair.
@@ -1018,7 +1018,7 @@
 
 ## 2026-12-21 - The VEGFR retirement is better evidenced than we had written, and the old sentence misreported a positive trial as near-null
 
-- Finding id: vegfr-compartment-dissociation-in-vhl | verdict: Corrected | line: B4 rank 13, the retirement of VEGF blockade as a leak add-on | record: 320712 (2026-12-21T16:01:58.482016-05:00)
+- Finding id: vegfr-compartment-dissociation-in-vhl | verdict: Corrected | line: B4 rank 13, the retirement of VEGF blockade as a leak add-on | recorded 2026-12-21T16:01:58.482016-05:00
 
 - The row said the class read out near-null in VHL.
 - That is wrong at the source: the pazopanib trial it cites reported an overall objective response of 42 percent and its own interpretation is encouraging preliminary activity in VHL.
@@ -1028,7 +1028,7 @@
 
 ## 2026-12-21 - The best hemangioblastoma-sourced row on B4 has rendered with no justification text since it was seeded
 
-- Finding id: b4-ruxolitinib-best-sourced-row-was-blank | verdict: New finding | line: B4 rank 16, ruxolitinib | record: 320710 (2026-12-21T16:01:46.273808-05:00)
+- Finding id: b4-ruxolitinib-best-sourced-row-was-blank | verdict: New finding | line: B4 rank 16, ruxolitinib | recorded 2026-12-21T16:01:46.273808-05:00
 
 - Ruxolitinib sits at B4 rank 16 with an empty why field, below three rows whose citations collapsed or never existed.
 - Its two citations are the strongest human hemangioblastoma tissue evidence on the board and both verify exactly: in five VHL patients, symptomatic hemangioblastomas compared with matched quiescent ones from the same patient showed a two-fold rise in EPO expression in every case, raised phosphorylated EPO receptor and phosphorylated STAT5 in all, and raised phosphorylated JAK2 largely confined to stromal cells in clusters within the tumour; independently, JAK2 and STAT3 are expressed in hemangioblastoma tissue and VHL re-expression ubiquitinates JAK2.
@@ -1037,7 +1037,7 @@
 
 ## 2026-12-21 - Hemangioblastoma matrix is basement membrane, not type-I collagen fibrosis, so anti-fibrotics have little to act on
 
-- Finding id: b4-pirfenidone-wrong-matrix | verdict: New finding | line: B4 rank 5, pirfenidone, and every anti-fibrotic aimed at objective (b) | record: 320706 (2026-12-21T16:01:24.006033-05:00)
+- Finding id: b4-pirfenidone-wrong-matrix | verdict: New finding | line: B4 rank 5, pirfenidone, and every anti-fibrotic aimed at objective (b) | recorded 2026-12-21T16:01:24.006033-05:00
 
 - Pirfenidone has stood at B4 rank 5 since 2026-11-25 with no citation of any kind, and a live search confirms there are zero PubMed records for it in hemangioblastoma or in any brain tumour, so nothing in the literature can source it.
 - Its own stated test was answerable in data already held and has now been run clone by clone at matched depth in the chr3-loss tumour clone: the fibrillar collagen output this agent targets is absent at COL1A1 2.1 per cent, COL1A2 5.6 and COL3A1 3.5, while the basement-membrane and fibronectin programme the lesion does make is retained at COL4A2 29.4 and FN1 83.2, and TGFB1 itself is below the 20 per cent detection floor at 17.5 per cent, so the driver is not demonstrably present either - every figure here from public dataset GSE214906, detection in 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, binomially downsampled with seed 0 to 2,881 UMI, the 63 chr3-intact nuclei downsampled to the same depth.
@@ -1046,7 +1046,7 @@
 
 ## 2026-12-21 - The tocilizumab kill is withdrawn, and the load-bearing error was ours rather than the sourcing path's
 
-- Finding id: b4-tocilizumab-wrong-drug | verdict: Corrected | line: B4 remnant board, tocilizumab | record: 320702 (2026-12-21T16:01:04.878948-05:00)
+- Finding id: b4-tocilizumab-wrong-drug | verdict: Corrected | line: B4 remnant board, tocilizumab | recorded 2026-12-21T16:01:04.878948-05:00
 
 - This board retired the row on two facts.
 - The first, that its only attached PMID was a siltuximab paper in Castleman disease, is true and stands; the automated path displaced 43157602 to put it there, and that id is restored. [43157602]
@@ -1058,47 +1058,47 @@
 
 ## 2026-12-21 - The board row note field NEVER renders - 96 rows carry invisible text and 23 of them are UNSOURCED warnings
 
-- Finding id: board-note-field-never-renders | verdict: New finding | line: None | record: 320696 (2026-12-21T14:38:49.178434-05:00)
+- Finding id: board-note-field-never-renders | verdict: New finding | line: None | recorded 2026-12-21T14:38:49.178434-05:00
 
 
 ## 2026-12-21 - Propranolol stays on B5 at rank 3, and the 12-15 reason for it is withdrawn as wrong in both halves
 
-- Finding id: propranolol-stays-b5-rank3-reason-replaced | verdict: Corrected | line: None | record: 320692 (2026-12-21T14:31:58.650725-05:00)
+- Finding id: propranolol-stays-b5-rank3-reason-replaced | verdict: Corrected | line: None | recorded 2026-12-21T14:31:58.650725-05:00
 
 
 ## 2026-12-21 - PRO-HEB rechecked: every field we hold is right, the record is untouched for 3 years, and it is still the only randomised leak endpoint in CNS HB
 
-- Finding id: proheb-probably-dead-and-still-the-only-one | verdict: Caveat | line: None | record: 320690 (2026-12-21T14:31:58.650725-05:00)
+- Finding id: proheb-probably-dead-and-still-the-only-one | verdict: Caveat | line: None | recorded 2026-12-21T14:31:58.650725-05:00
 
 
 ## 2026-12-21 - The only human fluid data in the propranolol-VHL record is ocular, and three independent observations agree
 
-- Finding id: propranolol-ocular-fluid-only-human-signal | verdict: New finding | line: None | record: 320688 (2026-12-21T14:31:58.650725-05:00)
+- Finding id: propranolol-ocular-fluid-only-human-signal | verdict: New finding | line: None | recorded 2026-12-21T14:31:58.650725-05:00
 
 
 ## 2026-12-21 - Propranolol lowers HIF reproducibly and at concentrations 130-4300x above anything oral dosing reaches
 
-- Finding id: propranolol-hif-dose-unreachable | verdict: Caveat | line: None | record: 320686 (2026-12-21T14:31:25.87798-05:00)
+- Finding id: propranolol-hif-dose-unreachable | verdict: Caveat | line: None | recorded 2026-12-21T14:31:25.87798-05:00
 
 
 ## 2026-12-21 - The infantile haemangioma mechanism does not transfer to HB, and what survives is a leak mechanism
 
-- Finding id: propranolol-ih-mechanism-does-not-transfer | verdict: Caveat | line: None | record: 320684 (2026-12-21T14:31:25.87798-05:00)
+- Finding id: propranolol-ih-mechanism-does-not-transfer | verdict: Caveat | line: None | recorded 2026-12-21T14:31:25.87798-05:00
 
 
 ## 2026-12-21 - Beta-blockade DOES have direct CNS permeability evidence, and the sign is net anti-leak but split
 
-- Finding id: propranolol-leak-evidence-exists-split | verdict: New finding | line: None | record: 320682 (2026-12-21T14:31:25.87798-05:00)
+- Finding id: propranolol-leak-evidence-exists-split | verdict: New finding | line: None | recorded 2026-12-21T14:31:25.87798-05:00
 
 
 ## 2026-12-21 - Propranolol's CNS HB growth claim has a published null twin on a larger set
 
-- Finding id: propranolol-growth-claim-null-twin | verdict: Corrected | line: None | record: 320680 (2026-12-21T14:30:59.119468-05:00)
+- Finding id: propranolol-growth-claim-null-twin | verdict: Corrected | line: None | recorded 2026-12-21T14:30:59.119468-05:00
 
 
 ## 2026-12-21 - The cheapest real brain permeability endpoint is DCE-MRI Ktrans in the HB nodule, and HB is a gross-leak lesion
 
-- Finding id: cilostazol-dce-ktrans-endpoint | verdict: New probe | line: B5 cilostazol test line: no drug-specific brain permeability endpoint | record: 320668 (2026-12-21T12:56:57.831426-05:00)
+- Finding id: cilostazol-dce-ktrans-endpoint | verdict: New probe | line: B5 cilostazol test line: no drug-specific brain permeability endpoint | recorded 2026-12-21T12:56:57.831426-05:00
 
 - Every repeatability caveat in the DCE literature exists because small-vessel-disease leak sits at the detection floor.
 - HB is the opposite: rCBV max 9.37 plus or minus 2.37 versus 1.19 for pilocytic astrocytoma, with the first-pass curve crossing baseline - gross focal permeability with contralateral normal brain as a built-in internal control.
@@ -1114,7 +1114,7 @@
 
 ## 2026-12-21 - The cAMP-right-arm rule is now bounded by a mechanism, and it protects PDE inhibitors specifically
 
-- Finding id: camp-rule-refined-pde-pool | verdict: New finding | line: Standing rule: cAMP is the right arm, cGMP contraindicated | record: 320666 (2026-12-21T12:56:34.50071-05:00)
+- Finding id: camp-rule-refined-pde-pool | verdict: New finding | line: Standing rule: cAMP is the right arm, cGMP contraindicated | recorded 2026-12-21T12:56:34.50071-05:00
 
 - The barrier-enhancement case is independently closed - Epac1 to Rap1 to cortical actin to VE-cadherin from two labs in 2005, confirmed genetically in Epac1-knockout endothelium whose TER is low and cAMP-insensitive, and shown to REVERSE already-established hyperpermeability in vivo Rap1-dependently.
 - The real counterexamples are compartment effects, not direction reversals: Pseudomonas ExoY raises CYTOSOLIC cAMP 800-fold and causes endothelial gap formation, and a modest cytosolic pool from soluble adenylyl cyclase overwhelms simultaneous plasmalemmal protection - while retargeting the identical enzyme to the plasma membrane restores protection.
@@ -1126,7 +1126,7 @@
 
 ## 2026-12-21 - Cilostazol's barrier half is better evidenced than the board records
 
-- Finding id: cilostazol-barrier-half-stronger | verdict: New finding | line: B5 cilostazol, barrier-sealing rationale | record: 320664 (2026-12-21T12:56:34.50071-05:00)
+- Finding id: cilostazol-barrier-half-stronger | verdict: New finding | line: B5 cilostazol, barrier-sealing rationale | recorded 2026-12-21T12:56:34.50071-05:00
 
 - The 12-13 correction narrowed the entry to human in-vitro plus rat in-vivo.
 - That understated it.
@@ -1138,7 +1138,7 @@
 
 ## 2026-12-21 - The cilostazol drainage mechanism was our inference, not the paper's finding
 
-- Finding id: cilostazol-vegfc-premise-dissolved | verdict: Corrected | line: B5 cilostazol open question: sign of the VEGF-C/FLT4 effect | record: 320662 (2026-12-21T12:56:13.187486-05:00)
+- Finding id: cilostazol-vegfc-premise-dissolved | verdict: Corrected | line: B5 cilostazol open question: sign of the VEGF-C/FLT4 effect | recorded 2026-12-21T12:56:13.187486-05:00
 
 - SUPERSEDED IN PART 12-21 EVENING - see camp-lowers-vegfc-measured-human: the claim below that no study measures VEGF-C after any cAMP-raising drug is FALSE (PMID 9348202, 8-bromo-cAMP LOWERED VEGF-C in human primary cells), and the sign weight has flipped from UP to DOWN. [9348202]
 - The B5 row asked us to settle the SIGN of a VEGF-C/FLT4 effect before any drainage reasoning is reused.
@@ -1152,7 +1152,7 @@
 
 ## 2026-12-21 - A HIF-2a PET tracer is already in a recruiting trial with a CNS hemangioblastoma arm
 
-- Finding id: hif2a-pet-hb-readout | verdict: New finding | line: Imaging readouts in hemangioblastoma / post-belzutifan remnant | record: 320646 (2026-12-21T12:16:02.484936-05:00)
+- Finding id: hif2a-pet-hb-readout | verdict: New finding | line: Imaging readouts in hemangioblastoma / post-belzutifan remnant | recorded 2026-12-21T12:16:02.484936-05:00
 
 - We have recorded more than once that there is no imaging readout in HB that reports on the drug target rather than on perfusion, and that enhancement is dominated by blood volume and flow (PMIDs 9413283, 24880233, 42352460). [9413283, 24880233, 42352460]
 - That is now out of date.
@@ -1162,7 +1162,7 @@
 
 ## 2026-12-19 - The lactylation-to-HIF axis has never been tested on HIF-2a
 
-- Finding id: hb-26-epas1-lactylation-gap | verdict: New finding | line: HIF isoform / epigenetic regulation of HIF | record: 320602 (2026-12-19T15:39:29.853417-05:00)
+- Finding id: hb-26-epas1-lactylation-gap | verdict: New finding | line: HIF isoform / epigenetic regulation of HIF | recorded 2026-12-19T15:39:29.853417-05:00
 
 - The lactate-to-histone-lactylation-to-HIF literature is about fifteen papers deep and every one of them runs through HIF-1a.
 - Verified three ways on 2026-12-19: PubMed lactylation AND EPAS1 returns exactly one record and it is lactylation of HDAC1, an eraser enzyme, upstream of EPAS1 in glioblastoma, not histone marks at the EPAS1 locus and not in VHL; PubMed lactylation AND HIF-2alpha returns six records and none tests lactylation to EPAS1 transcription; Europe PMC full text returns two unrelated reviews.
@@ -1170,19 +1170,9 @@
 - HB and VHL-null ccRCC are the HIF-2a lesions, so the axis is untested in exactly the biology where it would matter most.
 - Separately, the only lactylation work in VHL-null cells reports an H4K12la-PGK1 loop that glucocorticoids suppress, with greater HIF-2 inhibitor sensitivity when the mark is down, which converges independently on our own steroid-potentiates-belzutifan line.
 
-## 2026-12-19 - p300/CBP degrades HIF-2a through a surface G323E does not touch
-
-- Finding id: hb-25-p300-hif2a-degradation | verdict: New probe | line: Post-belzutifan resistance / HIF-2 target space | record: 320598 (2026-12-19T15:39:05.082242-05:00)
-
-- A Cancer Letters paper published 2 Oct 2026 shows that blocking p300/CBP lowers HIF-2a PROTEIN in three VHL-null renal lines while its mRNA rises, by accelerated proteasomal degradation after loss of HIF-2a acetylation; with cabozantinib it produced complete regression in a VHL-deficient patient-derived xenograft.
-- The p300/CBP contact is the CTAD/CH1 interface, a different domain from the PAS-B pocket that every HIF-2 asset binds and where the only documented human resistance mutation, EPAS1 G323E, sits.
-- This is the first mechanistically distinct attack on HIF-2 we have found rather than another molecule in the same pocket.
-- PubMed carries no abstract for the paper, which is probably why our sweeps missed it.
-- Not a board row: no CNS data of any kind, and inobrodib causes grade 3-4 myelosuppression that is additive with belzutifan anaemia of 86.4% (grade not stated in the source), all-cause grade 3+ 16.9% in the same cohort (PMID 42610708, n=59). [42610708]
-
 ## 2026-12-19 - Approved proteasome inhibitors stabilise the commonest hereditary VHL point mutant and restore HIF2a downregulation
 
-- Finding id: pvhl-refolding-probe | verdict: New probe | line: Personalised therapy routes for VHL | record: 320596 (2026-12-19T14:59:32.730975-05:00)
+- Finding id: pvhl-refolding-probe | verdict: New probe | line: Personalised therapy routes for VHL | recorded 2026-12-19T14:59:32.730975-05:00
 
 - VHL-R167Q, the commonest VHL point mutation in hereditary VHL disease, binds elongin C and elongin B with much less avidity than wild type but retains residual capacity to form the complex, downregulate HIF2a and suppress tumorigenesis, and its protein LEVELS dictate that ability.
 - The proteasome inhibitors bortezomib and carfilzomib, both already in clinical use, stabilise VHL-R167Q and increase its ability to downregulate HIF2a.
@@ -1193,7 +1183,7 @@
 
 ## 2026-12-19 - A VHL-derived frameshift neoantigen was immunogenic in resected ccRCC, so low mutation burden is not disqualifying
 
-- Finding id: vhl-neoantigen-is-immunogenic | verdict: New finding | line: Personalised therapy routes for VHL | record: 320594 (2026-12-19T14:59:24.156062-05:00)
+- Finding id: vhl-neoantigen-is-immunogenic | verdict: New finding | line: Personalised therapy routes for VHL | recorded 2026-12-19T14:59:24.156062-05:00
 
 - In a phase 1 of a personalised long-peptide vaccine in nine patients with fully resected high-risk ccRCC, there were no recurrences at median 40.2 months and T-cell responses in all nine, including responses against peptides derived from VHL, PBRM1, BAP1, KDM5C and PIK3CA, with VHL-, PBRM1- and BAP1-derived peptides expanding T cells that recognised autologous tumour.
 - The tumours carried a median of only 45 high-quality coding mutations, and one patient's VHL-derived peptide contained a frameshift.
@@ -1202,7 +1192,7 @@
 
 ## 2026-12-19 - No radioligand therapy has ever been given to a hemangioblastoma, and the SSTR target may be endothelial
 
-- Finding id: no-prrt-ever-given-to-an-hb | verdict: Caveat | line: Theranostic targets in hemangioblastoma | record: 320592 (2026-12-19T14:59:14.278-05:00)
+- Finding id: no-prrt-ever-given-to-an-hb | verdict: Caveat | line: Theranostic targets in hemangioblastoma | recorded 2026-12-19T14:59:14.278-05:00
 
 - The expression-to-PET-to-treat loop that worked in a publicly reported sarcoma case closes in HB only up to the PET step.
 - SSTR has the most HB imaging data, about 16 patients across 10 reports plus two VHL series, but the tissue evidence is conflicting and points away from the tumour cell: SSTR2A colocalises with endothelium rather than stromal cells in 43 samples from 26 VHL patients, and a 112-case series found no SSTR2A expression at all.
@@ -1215,7 +1205,7 @@
 
 ## 2026-12-19 - CAIX protein is present in essentially every HB, even though the tumour-cell transcript is CA12
 
-- Finding id: caix-protein-in-hb | verdict: New finding | line: Theranostic targets in hemangioblastoma | record: 320590 (2026-12-19T14:59:04.043434-05:00)
+- Finding id: caix-protein-in-hb | verdict: New finding | line: Theranostic targets in hemangioblastoma | recorded 2026-12-19T14:59:04.043434-05:00
 
 - Our single-nucleus reading that the HB tumour cell's carbonic anhydrase transcript is CA12 rather than CA9 stands at the transcript level, but CAIX PROTEIN is diffusely and membranously positive in effectively every HB ever stained: 112 of 112 in one series, 18 of 20 strong and diffuse in another, 10 of 10 in a third, with no difference between sporadic and VHL HB.
 - Transcript is not protein here.
@@ -1223,7 +1213,7 @@
 
 ## 2026-12-19 - Boswellia is under-sourced on the boards, not unsupported
 
-- Finding id: hb-8-boswellia-under-sourced | verdict: Caveat | line: B4 and B5 Boswellia rows | record: 320588 (2026-12-19T14:56:55.46027-05:00)
+- Finding id: hb-8-boswellia-under-sourced | verdict: Caveat | line: B4 and B5 Boswellia rows | recorded 2026-12-19T14:56:55.46027-05:00
 
 - A side finding from checking the montelukast novelty claim, and it points the other way from everything else today.
 - The 12-16 board sweep recorded that Boswellia has no randomised oedema-volume data anywhere.
@@ -1233,7 +1223,7 @@
 
 ## 2026-12-19 - Our zero-records claim was wrong, and so was the first correction of it
 
-- Finding id: hb-leak-lt-pathway-already-randomised | verdict: Corrected | line: B5 leak board, novelty argument for the leukotriene lane | record: 320582 (2026-12-19T14:00:11.671596-05:00)
+- Finding id: hb-leak-lt-pathway-already-randomised | verdict: Corrected | line: B5 leak board, novelty argument for the leukotriene lane | recorded 2026-12-19T14:00:11.671596-05:00
 
 - The record carried: in 33 years no leukotriene-pathway drug has ever been tested against brain-tumour oedema in any species, zero records.
 - That is wrong.
@@ -1246,7 +1236,7 @@
 
 ## 2026-12-19 - The one leukotriene receptor hemangioblastoma clearly carries is CysLT2, and it is mural
 
-- Finding id: hb-cyslt2-mural-receptor | verdict: New finding | line: B5 leak board, leukotriene receptors in HB | record: 320580 (2026-12-19T14:00:11.671596-05:00)
+- Finding id: hb-cyslt2-mural-receptor | verdict: New finding | line: B5 leak board, leukotriene receptors in HB | recorded 2026-12-19T14:00:11.671596-05:00
 
 - CYSLTR2 is 37.0 per cent of pericyte and mural nuclei raw and 23.4 per cent at matched depth, against 0.5 per cent endothelial, n=64 against 417.
 - It survives the depth check that withdrew the CysLT1 reading, and it reverses the 12-13 statement that CYSLTR2 is below 7 per cent everywhere, which was made before the mural compartment was read separately.
@@ -1257,7 +1247,7 @@
 
 ## 2026-12-19 - Endothelial CysLT1 at 15 per cent does not survive depth matching
 
-- Finding id: hb-cysltr1-depth-withdrawn | verdict: Corrected | line: B5 leak board, HB-12 montelukast | record: 320578 (2026-12-19T14:00:11.671596-05:00)
+- Finding id: hb-cysltr1-depth-withdrawn | verdict: Corrected | line: B5 leak board, HB-12 montelukast | recorded 2026-12-19T14:00:11.671596-05:00
 
 - We have cited CYSLTR1 at 15.0 to 15.3 per cent of hemangioblastoma lesion endothelium as the predicted-and-confirmed receiver for HB-12.
 - With every nucleus downsampled to 2,000 UMI it is 4.3 per cent endothelial, and the highest value in any compartment is myeloid at 7.8 per cent.
@@ -1267,7 +1257,7 @@
 
 ## 2026-12-19 - LTC4 synthase is a powered null in every hemangioblastoma compartment
 
-- Finding id: hb-12-ltc4s-powered-null | verdict: New finding | line: B5 leak board, HB-12 montelukast | record: 320576 (2026-12-19T14:00:11.671596-05:00)
+- Finding id: hb-12-ltc4s-powered-null | verdict: New finding | line: B5 leak board, HB-12 montelukast | recorded 2026-12-19T14:00:11.671596-05:00
 
 - Montelukast blocks CysLT1, the receptor for LTC4, LTD4 and LTE4.
 - LTC4 synthase is the committed, non-redundant enzyme that makes those ligands; in the LTC4S-null mouse that activity is absent from brain and the glutathione-S-transferases do not substitute (PMID 11319240). [11319240]
@@ -1279,7 +1269,7 @@
 
 ## 2026-12-18 - Nobody has ever reported iron status in a belzutifan-treated patient
 
-- Finding id: belzutifan-iron-absorption-gap | verdict: New probe | line: belzutifan tolerability - is the anaemia partly an iron-absorption defect | record: 320546 (2026-12-18T09:31:00.110706-05:00)
+- Finding id: belzutifan-iron-absorption-gap | verdict: New probe | line: belzutifan tolerability - is the anaemia partly an iron-absorption defect | recorded 2026-12-18T09:31:00.110706-05:00
 
 - Found by reading the dietary-HMF paper in reverse.
 - HIF-2a is the master transcriptional regulator of duodenal iron absorption - Dcytb, DMT1, ferroportin and hephaestin are its targets.
@@ -1291,7 +1281,7 @@
 
 ## 2026-12-18 - Dietary HMF cannot blunt belzutifan, and there is no food to avoid
 
-- Finding id: hmf-dietary-phd-no-effect | verdict: Retired | line: belz_resistance - dietary 5-HMF as a PHD inhibitor blunting belzutifan | record: 320544 (2026-12-18T09:30:46.009386-05:00)
+- Finding id: hmf-dietary-phd-no-effect | verdict: Retired | line: belz_resistance - dietary 5-HMF as a PHD inhibitor blunting belzutifan | recorded 2026-12-18T09:30:46.009386-05:00
 
 - The briefing item is a real paper (PMID 43125283): food-browning 5-HMF is oxidised presystemically to 5-HMFA, which stabilises HIF-2a in rat duodenum, liver and kidney and acts as a mixed-type PHD3 inhibitor. [43125283]
 - It cannot blunt belzutifan, for two independent reasons.
@@ -1311,12 +1301,12 @@
 
 ## 2026-12-17 - Half the back-catalogue sweep was being spent on 370 topics measured dead over 866,543 papers, because the bandit's smoothing floor ignores sample size
 
-- Finding id: sweep-dead-arms-take-half-the-capacity | verdict: New finding | line: Material supply / sweep yield | record: 336259 (2026-12-17T15:36:15.850678-05:00)
+- Finding id: sweep-dead-arms-take-half-the-capacity | verdict: New finding | line: Material supply / sweep yield | recorded 2026-12-17T15:36:15.850678-05:00
 
 
 ## 2026-12-17 - Dataset metadata is abstract-shaped, 200k records, and we hold none of it
 
-- Finding id: supply-dataset-metadata-lane | verdict: New probe | line: Material supply / screening | record: 320498 (2026-12-17T15:12:16.787485-05:00)
+- Finding id: supply-dataset-metadata-lane | verdict: New probe | line: Material supply / screening | recorded 2026-12-17T15:12:16.787485-05:00
 
 - Our lanes eat abstracts, and a GEO series record is abstract-shaped too: title, summary, overall design.
 - There is no dataset-metadata table anywhere in the schema, so this corpus has zero overlap with the exhausted 2M-paper pool.
@@ -1326,7 +1316,7 @@
 
 ## 2026-12-17 - The combo partner pool is the approved-drug set, and ChEMBL holds 12,559 more human-tested molecules
 
-- Finding id: supply-chembl-clinical-stage-partners | verdict: New finding | line: Material supply / combo lanes | record: 320496 (2026-12-17T15:11:57.487554-05:00)
+- Finding id: supply-chembl-clinical-stage-partners | verdict: New finding | line: Material supply / combo lanes | recorded 2026-12-17T15:11:57.487554-05:00
 
 - combo_screen finished because it screened 3,932 belzutifan-partner pairs, which is essentially our whole compound table (4,278 rows).
 - Measured against ChEMBL live: 4,225 molecules at max_phase 4, so our partner pool IS the approved-drug set.
@@ -1336,7 +1326,7 @@
 
 ## 2026-12-17 - The two carbonic anhydrase rows on B3 are now adjacent, same tier, separated by ordering alone
 
-- Finding id: hb-b3-ca-rows-not-separated | verdict: Caveat | line: B3 belzutifan + zonisamide (rank 2), belzutifan + acetazolamide (rank 3) | record: 320494 (2026-12-17T09:05:29.813184-05:00)
+- Finding id: hb-b3-ca-rows-not-separated | verdict: Caveat | line: B3 belzutifan + zonisamide (rank 2), belzutifan + acetazolamide (rank 3) | recorded 2026-12-17T09:05:29.813184-05:00
 
 - After the 12-16 relabel both rows read mechanistic-only, and zonisamide sits directly above acetazolamide.
 - Zonisamide reached rank 2 by VACANCY (pralsetinib left B3 on 12-16), the same mechanism that put it at rank 3 and prompted the original flag.
@@ -1349,7 +1339,7 @@
 
 ## 2026-12-17 - Zonisamide evidence tier corrected to mechanistic-only on both stores
 
-- Finding id: hb-b3-zonisamide-cloud-label | verdict: Corrected | line: B3 carbonic anhydrase line | record: 320492 (2026-12-17T08:58:04.501994-05:00)
+- Finding id: hb-b3-zonisamide-cloud-label | verdict: Corrected | line: B3 carbonic anhydrase line | recorded 2026-12-17T08:58:04.501994-05:00
 
 - The B3 row belzutifan + zonisamide carried evidence level animal.
 - There is no animal study of zonisamide in any tumour.
@@ -1358,7 +1348,7 @@
 
 ## 2026-12-16 - GATED TO 2027: the carbonic anhydrase function question needs a registry, so it is not a runnable experiment now
 
-- Finding id: hb-ca-function-registry-2027 | verdict: New probe | line: Carbonic anhydrase line (B3 zonisamide, B3 acetazolamide) | record: 320448 (2026-12-16T10:21:45.515721-05:00)
+- Finding id: hb-ca-function-registry-2027 | verdict: New probe | line: Carbonic anhydrase line (B3 zonisamide, B3 acetazolamide) | recorded 2026-12-16T10:21:45.515721-05:00
 
 - Presence is settled and needs no further work: CA IX and CA XII protein are both high in VHL hemangioblastoma (16212811, 120 specimens by IHC, Western and in situ hybridisation; 41762700, CA IX in 100% of 112 HB). [16212811, 41762700]
 - What has NEVER been answered anywhere is whether blocking carbonic anhydrase does anything in a hemangioblastoma - it has never been tested in a patient or in an animal, and no trial anywhere combines a CA inhibitor with a HIF inhibitor.
@@ -1366,7 +1356,7 @@
 
 ## 2026-12-16 - Claudin-5 is halved in hemangioblastoma endothelium, and it replicates across platform, patient and pipeline
 
-- Finding id: hb-cldn5-halved-in-hb-endothelium | verdict: New finding | line: Non-VEGF leak: why does the hemangioblastoma vessel leak, and what is the stain that shows it? | record: 320408 (2026-12-16T01:49:20.426172-05:00)
+- Finding id: hb-cldn5-halved-in-hb-endothelium | verdict: New finding | line: Non-VEGF leak: why does the hemangioblastoma vessel leak, and what is the stain that shows it? | recorded 2026-12-16T01:49:20.426172-05:00
 
 - In a CD31-sorted hemangioblastoma library rebuilt from raw reads, claudin-5 is detected in 47.9 per cent of endothelial cells against 99.5 in a same-lab glioblastoma, 91.1 in a brain metastasis, 99.4 in a low-grade glioma sorted the same day, 99.7 in a cavernoma and 99.9 in normal temporal lobe.
 - It is the only gene in the whole comparison that separates the hemangioblastoma from every comparator in one direction, enhancing and non-enhancing alike.
@@ -1381,22 +1371,22 @@
 
 ## 2026-12-15 - Non-statin LDL agents on a belzutifan backbone: the PCSK9 agents are the only ones with nothing to interact through, and bempedoic acid is the one to argue against
 
-- Finding id: nonstatin-ldl-agents-on-a-belzutifan-backbone | verdict: None | line: None | record: 320396 (2026-12-15T17:50:05.293274-05:00)
+- Finding id: nonstatin-ldl-agents-on-a-belzutifan-backbone | verdict: None | line: None | recorded 2026-12-15T17:50:05.293274-05:00
 
 
 ## 2026-12-15 - HMGCR rs17244841 is not an actionable statin-response variant, and consumer reports overstate it
 
-- Finding id: hmgcr-statin-response-variant-is-not-actionable | verdict: None | line: None | record: 320394 (2026-12-15T17:49:22.697543-05:00)
+- Finding id: hmgcr-statin-response-variant-is-not-actionable | verdict: None | line: None | recorded 2026-12-15T17:49:22.697543-05:00
 
 
 ## 2026-12-15 - Fluvastatin and CYP2C9: the agent that is cleanest on the pharmacogenes is the weakest agent in the class
 
-- Finding id: statin-fluvastatin-cyp2c9-cap-vs-ldl-efficacy | verdict: None | line: None | record: 320392 (2026-12-15T17:48:54.480521-05:00)
+- Finding id: statin-fluvastatin-cyp2c9-cap-vs-ldl-efficacy | verdict: None | line: None | recorded 2026-12-15T17:48:54.480521-05:00
 
 
 ## 2026-12-15 - Chromosome 3 loss CANNOT stand in for the unrecorded germline VHL status in this dataset, and the unsorted library is ambient-dominated
 
-- Finding id: hb-sra-chr3-genotype-unmeasurable | verdict: Caveat | line: Genotype-defined HB tumour cell / data sources | record: 320384 (2026-12-15T17:10:02.930432-05:00)
+- Finding id: hb-sra-chr3-genotype-unmeasurable | verdict: Caveat | line: Genotype-defined HB tumour cell / data sources | recorded 2026-12-15T17:10:02.930432-05:00
 
 - The pre-registered kill criterion for question 1 fired.
 - Per-cell 100-gene-window dosage against an immune/fibroblast/lymphoid reference from the same library returned absolute scores of 0.02 or less for EVERY chromosome in EVERY cluster.
@@ -1417,7 +1407,7 @@
 
 ## 2026-12-16 - PLVAP replicated in a second patient on cells, and stronger than the first pass suggested
 
-- Finding id: hb-18-plvap-replicated-second-patient | verdict: New finding | line: HB-18: is hemangioblastoma endothelium formally fenestrated (PLVAP-positive)? | record: 320382 (2026-12-15T17:10:02.930432-05:00)
+- Finding id: hb-18-plvap-replicated-second-patient | verdict: New finding | line: HB-18: is hemangioblastoma endothelium formally fenestrated (PLVAP-positive)? | recorded 2026-12-15T17:10:02.930432-05:00
 
 - On the corrected rebuild of all six libraries, PLVAP is detected in 86.8 per cent of hemangioblastoma endothelial cells at matched depth, against 25.4 per cent in a same-lab glioblastoma, 52.1 in a brain metastasis, and 0.1 to 0.2 per cent in a low-grade glioma, a cavernoma and normal temporal lobe.
 - That is 2.2 times the median of the two enhancing tumours and several hundred times the non-enhancing vessels.
@@ -1428,7 +1418,7 @@
 
 ## 2026-12-16 - Nidogen-1 withdrawn and reversed; the remnant lane cannot rest on a broad matrix signature
 
-- Finding id: hb-sleeve-survives-falsification | verdict: Corrected | line: Post-belzutifan remnant: is the non-shrinking remnant a retained basement-membrane sleeve? | record: 320380 (2026-12-15T17:09:38.955156-05:00)
+- Finding id: hb-sleeve-survives-falsification | verdict: Corrected | line: Post-belzutifan remnant: is the non-shrinking remnant a retained basement-membrane sleeve? | recorded 2026-12-15T17:09:38.955156-05:00
 
 - The 12-15 finding that nidogen-1 is the hemangioblastoma-specific sleeve molecule is withdrawn in full, and so is the retraction of collagen IV that came with it.
 - The pipeline split each library into six kallisto runs, merged the outputs and decoded the merged file with one chunk equivalence-class map, which mis-assigns genes for five sixths of reads.
@@ -1444,7 +1434,7 @@
 
 ## 2026-12-16 - The hidden SRA hemangioblastoma gives about 15,800 endothelial cells, and the first pass of it had to be redone
 
-- Finding id: hb-sra-endothelium-16403-cells | verdict: Corrected | line: Data supply: how many hemangioblastoma endothelial cells do we actually have? | record: 320378 (2026-12-15T17:09:26.028003-05:00)
+- Finding id: hb-sra-endothelium-16403-cells | verdict: Corrected | line: Data supply: how many hemangioblastoma endothelial cells do we actually have? | recorded 2026-12-15T17:09:26.028003-05:00
 
 - A CD31-sorted hemangioblastoma library that was left out of its own paper deposit and exists only in the raw sequence archive yields 15,804 endothelial cells after quality control, against the 466 endothelial nuclei every previous compartment claim rested on.
 - That part holds.
@@ -1455,7 +1445,7 @@
 
 ## 2026-12-15 - Read in full, the paper is thinner than its abstract and its mechanism argues against high-bioavailability formulations
 
-- Finding id: curcumin-ugt2b17-paper-full-read | verdict: Caveat | line: The curcumin UGT2B17 paper that names belzutifan as a target | record: 320376 (2026-12-15T16:55:06.877023-05:00)
+- Finding id: curcumin-ugt2b17-paper-full-read | verdict: Caveat | line: The curcumin UGT2B17 paper that names belzutifan as a target | recorded 2026-12-15T16:55:06.877023-05:00
 
 - PMID 40911949 (Bachhav, Drug Metab Dispos 2025) is the source of the UGT2B17-inhibition strategy and names belzutifan by name, twice, as a target alongside losartan and vorinostat, framed on the Paxlovid ritonavir analogy. [40911949]
 - Read in full rather than at abstract level, four things change.
@@ -1477,7 +1467,7 @@
 
 ## 2026-12-15 - No natural UGT2B17 booster clears the HIF gate, and the reason is structural
 
-- Finding id: ugt2b17-natural-boosters-no | verdict: New finding | line: Natural UGT2B17 inhibitors as belzutifan exposure boosters | record: 320374 (2026-12-15T16:45:04.756243-05:00)
+- Finding id: ugt2b17-natural-boosters-no | verdict: New finding | line: Natural UGT2B17 inhibitors as belzutifan exposure boosters | recorded 2026-12-15T16:45:04.756243-05:00
 
 - Four parallel lanes screened every natural compound with documented UGT2B17 or UGT2B inhibition against five gates, iron chelation and prolyl-hydroxylase inhibition first.
 - Nothing clears all five, and not because of a gap in the search: the compounds with measured UGT2B17 activity are polyphenols, and polyphenols inhibit prolyl hydroxylases by chelating iron, which is the same mechanism that rules a compound out under germline VHL loss.
@@ -1491,7 +1481,7 @@
 
 ## 2026-12-15 - Protein binding, not lipophilicity, sets statin exposure in the eye - and the measured ranking is inverted
 
-- Finding id: statin-ocular-not-lipophilicity | verdict: New finding | line: Does the ocular signal track lipophilicity | record: 320372 (2026-12-15T14:59:35.253399-05:00)
+- Finding id: statin-ocular-not-lipophilicity | verdict: New finding | line: Does the ocular signal track lipophilicity | recorded 2026-12-15T14:59:35.253399-05:00
 
 - The one human measurement of statin in ocular tissue is vitreous from 20 vitrectomy patients, 15-16 on oral statins (PMID 33441813): simvastatin 27-73 pg/mL, atorvastatin 53-217, ROSUVASTATIN 52-316. [33441813]
 - The LEAST lipophilic agent had the highest measured vitreous concentration, because it has the highest unbound fraction (0.12 versus 0.02 for atorvastatin), and measured vitreous matched calculated unbound plasma almost exactly.
@@ -1502,7 +1492,7 @@
 
 ## 2026-12-15 - Rosuvastatin was dropped for being hydrophilic, not for an ocular reason - and the ocular reason is the better one
 
-- Finding id: statin-rosuvastatin-why-set-aside | verdict: Corrected | line: Why rosuvastatin was set aside in our own records | record: 320370 (2026-12-15T14:59:16.583703-05:00)
+- Finding id: statin-rosuvastatin-why-set-aside | verdict: Corrected | line: Why rosuvastatin was set aside in our own records | recorded 2026-12-15T14:59:16.583703-05:00
 
 - Card 1042 was set publishable=false on 2026-09-27 because its sole anchor, PMID 41423587 (verified, Lipophilic Statins Deplete GPX4 to Promote Ferroptosis, Mol Cancer Ther 2026), restricts its finding to LIPOPHILIC statins; rosuvastatin is hydrophilic, so the paper did not support the claim and the supports_claim flag was corrected from yes to no. [41423587]
 - It was then downscored in the cyst lane three times: 24 to 22 on 11-20 (the AT CASH EPOC trial is atorvastatin), 22 to 18 on 11-28 on a verified same-agent null (PMID 23538316, rosuvastatin in rat brain trauma improved capillary patency but had NO effect on oedema or cerebral blood flow), and 18 to 12 on 12-15. [23538316]
@@ -1512,7 +1502,7 @@
 
 ## 2026-12-15 - The only randomised ocular signal in the statin class is cataract surgery with rosuvastatin
 
-- Finding id: statin-rosuvastatin-ocular-signal | verdict: New finding | line: Ocular safety across the statin class | record: 320368 (2026-12-15T14:58:59.11723-05:00)
+- Finding id: statin-rosuvastatin-ocular-signal | verdict: New finding | line: Ocular safety across the statin class | recorded 2026-12-15T14:58:59.11723-05:00
 
 - HOPE-3, rosuvastatin 10 mg versus placebo, n=12,705 over 5.6 years: excess cataract surgery 3.8 versus 3.1 percent, P=0.02.
 - LODESTAR, the only randomised head-to-head of two statins with cataract surgery as a pre-specified safety endpoint, n=4,400 over 3 years: 2.5 versus 1.5 percent against atorvastatin, HR 1.66 (1.07-2.58), P=0.02, alongside more new-onset diabetes.
@@ -1523,7 +1513,7 @@
 
 ## 2026-12-15 - Two population-scale VHL questions are answerable with no new patients, and one needs no counterparty at all
 
-- Finding id: hb-population-scale-reads-available | verdict: New probe | line: Did belzutifan change outcomes at population scale | record: 320366 (2026-12-15T14:41:24.879159-05:00)
+- Finding id: hb-population-scale-reads-available | verdict: New probe | line: Did belzutifan change outcomes at population scale | recorded 2026-12-15T14:41:24.879159-05:00
 
 - Hemangioblastoma has its own ICD-O-3 morphology code, 9161, and US registries have reported non-malignant CNS tumours since 2004, but every published figure lumps 9161 with haemangioma.
 - A 9161-only SEER query appears never to have been published and would give site, age, surgery code and survival for every reported US hemangioblastoma over roughly two decades, including whether operative rates fell after the 2021 belzutifan approval - a population readout of what HIF-2 inhibition did to the need for surgery.
@@ -1535,7 +1525,7 @@
 
 ## 2026-12-15 - Germline-VHL human tumours of non-renal organs are public, deposited under the organ rather than the syndrome, and never compared with hemangioblastoma
 
-- Finding id: hb-vhl-tumours-under-organ-labels | verdict: New finding | line: Public data sources / what the VHL-null programme is | record: 320364 (2026-12-15T14:41:24.879159-05:00)
+- Finding id: hb-vhl-tumours-under-organ-labels | verdict: New finding | line: Public data sources / what the VHL-null programme is | recorded 2026-12-15T14:41:24.879159-05:00
 
 - Verified live this session.
 - GSE39716 (53 samples, HuGene 1.0-ST) groups pheochromocytoma and paraganglioma by genotype with an explicit VHL subgroup of 13 beside SDHB 18, SDHD 14 and 8 normal adrenal medulla - the largest clean public set of germline-VHL human tumours outside the kidney, and the SDHx arms are a within-pseudohypoxia control that separates true HIF output from pseudohypoxia generally.
@@ -1548,7 +1538,7 @@
 
 ## 2026-12-15 - A non-shrinking remnant could be metastatic RCC inside the hemangioblastoma, not residual HB - and our lane has never raised it
 
-- Finding id: hb-remnant-could-be-metastasis-into-hb | verdict: Caveat | line: Post-belzutifan remnant | record: 320362 (2026-12-15T14:40:55.473622-05:00)
+- Finding id: hb-remnant-could-be-metastasis-into-hb | verdict: Caveat | line: Post-belzutifan remnant | recorded 2026-12-15T14:40:55.473622-05:00
 
 - PMID 17219831 (J Neurosurg 2006, NINDS) reports renal cell carcinoma and pancreatic neuroendocrine tumour metastases INTO hemangioblastomas: 6 resected tumours, 8% of all VHL HBs resected at NINDS 2002-2005, plus two autopsy cases with metastases exclusively to spinal HBs. [17219831]
 - Tumour-to-tumour metastasis at an 8% base rate is a competing explanation for a lesion that responds and then stops shrinking, and it is not the structural floor our remnant lane argues for.
@@ -1556,7 +1546,7 @@
 
 ## 2026-12-15 - GSE197378 already tested cystic vs non-cystic methylation and found nothing - do not propose it as a new analysis
 
-- Finding id: hb-methylation-cyst-null-is-published | verdict: Corrected | line: Methylation / cystic compartment | record: 320360 (2026-12-15T14:40:55.473622-05:00)
+- Finding id: hb-methylation-cyst-null-is-published | verdict: Corrected | line: Methylation / cystic compartment | recorded 2026-12-15T14:40:55.473622-05:00
 
 - Read directly from PMID 35637626 (Woltering et al., Brain Pathol 2022, 47 HBs from 42 patients): No relevant methylation differences between sporadic and VHL-related HBs or cystic and non-cystic HBs could be detected. [35637626]
 - The cyst axis in that series is a published null, not virgin ground.
@@ -1566,7 +1556,7 @@
 
 ## 2026-12-15 - The cyst-is-serum claim rests on one 2006 2D gel that could not have detected anything else
 
-- Finding id: hb-cyst-serum-claim-rests-on-2d-gel | verdict: Caveat | line: Cystic compartment / cyst fluid is serum | record: 320358 (2026-12-15T14:40:34.648114-05:00)
+- Finding id: hb-cyst-serum-claim-rests-on-2d-gel | verdict: Caveat | line: Cystic compartment / cyst fluid is serum | recorded 2026-12-15T14:40:34.648114-05:00
 
 - PMID 16627978 (Glasker, Vortmeyer, Lonser, Zhuang et al., Cancer Biol Ther 2006) is the only proteomic analysis of hemangioblastoma cyst fluid in existence, and its conclusion that the fluid is serum by vascular leakage has been cited as settled since. [16627978]
 - It is a silver-stained 2D gel with sequencing of several spots, which sees roughly the top 1-2% of the dynamic range - exactly the albumin and immunoglobulin layer that dominates any transudate - and is structurally incapable of detecting ECM fragments, collagen-IV chains, laminin, VEGF, ANGPT2, cytokines or vesicle cargo underneath it.
@@ -1575,7 +1565,7 @@
 
 ## 2026-12-15 - The Japanese regulator states on the record that HIF-2a expression has never been reported in the cystic and serous VHL lesion classes
 
-- Finding id: hb-pmda-cyst-hif2-unreported | verdict: New finding | line: Cystic compartment / HIF-2 dependence | record: 320356 (2026-12-15T14:40:34.648114-05:00)
+- Finding id: hb-pmda-cyst-hif2-unreported | verdict: New finding | line: Cystic compartment / HIF-2 dependence | recorded 2026-12-15T14:40:34.648114-05:00
 
 - PMDA review report for Welireg 40 mg (MSD K.K., review report 28 May 2025, approval 24 Jun 2025), section 3.R.1, read directly in this session: HIF-2a expression reports were not found for VHL-associated endolymphatic sac tumour, pancreatic serous cystadenoma, epididymal cystadenoma or broad-ligament cystadenoma.
 - That is the mechanistic form of our cyst-inclusive response gap, from a regulator, and appears uncited.
@@ -1584,7 +1574,7 @@
 
 ## 2026-12-15 - A human hemangioblastoma scRNA-seq sits in SRA and was left out of its own paper's GEO deposit
 
-- Finding id: hb-sra-hidden-hemangioblastoma | verdict: New finding | line: Public data sources / remnant and vessel lane | record: 320354 (2026-12-15T14:40:14.448962-05:00)
+- Finding id: hb-sra-hidden-hemangioblastoma | verdict: New finding | line: Public data sources / remnant and vessel lane | recorded 2026-12-15T14:40:14.448962-05:00
 
 - SRA runs SRR17720178 (CD31-sorted endothelium, 771.6M spots) and SRR17720203 (unsorted, 532.7M spots) are titled HEMANGIOBLASTOMA_04-03-2020 under BioProject PRJNA800024, the Nature 2024 human brain vasculature atlas (PMID 38987604). [17720178, 17720203, 38987604]
 - Verified in this session: neither GEO series from that paper contains them - all 71 sample titles in GSE256490 and all 16 in GSE256491 are FETAL, TL, GBM, LGG, MEN, MET or AVM, with zero hemangioblastoma.
@@ -1593,7 +1583,7 @@
 
 ## 2026-12-15 - No human evidence justifies preferring any statin on cancer grounds, and the lipophilicity hypothesis has been tested and is null
 
-- Finding id: statin-no-human-evidence-any-agent | verdict: New finding | line: Human evidence for choosing a statin on cancer grounds | record: 320352 (2026-12-15T14:37:04.754456-05:00)
+- Finding id: statin-no-human-evidence-any-agent | verdict: New finding | line: Human evidence for choosing a statin on cancer grounds | recorded 2026-12-15T14:37:04.754456-05:00
 
 - Across 28 randomised trials and 186,854 participants the Cholesterol Treatment Trialists found no effect on cancer incidence or cancer death at any site, any age or any achieved LDL.
 - The 26-trial 86,936-participant JAMA analysis is the only direct randomised test of the lipophilicity hypothesis in humans and states the null persisted when hydrophilic, lipophilic, naturally derived and synthetically derived statins were evaluated separately.
@@ -1605,7 +1595,7 @@
 
 ## 2026-12-15 - The fluvastatin card 17 to 19 raise was earned by papers about other statins
 
-- Finding id: statin-cyst-lane-class-transfer-error | verdict: Corrected | line: Cyst-lane scoring of the fluvastatin card | record: 320350 (2026-12-15T14:37:04.432253-05:00)
+- Finding id: statin-cyst-lane-class-transfer-error | verdict: Corrected | line: Cyst-lane scoring of the fluvastatin card | recorded 2026-12-15T14:37:04.432253-05:00
 
 - The cyst lane raised the card on 2026-11-29 citing statin-class in vivo blood-brain-barrier and oedema reduction.
 - All three papers are verified and all three are about other agents: 20722611 is atorvastatin and simvastatin after intracerebral haemorrhage, 20167207 is atorvastatin in middle cerebral artery occlusion, 33423214 is atorvastatin and pericyte tight-junction maturation. [20722611, 20167207, 33423214]
@@ -1614,7 +1604,7 @@
 
 ## 2026-12-15 - The VHL-statin synthetic lethality is genuinely contested, three ways
 
-- Finding id: statin-vhl-synthetic-lethality-contested | verdict: Caveat | line: Statin x VHL synthetic lethality | record: 320348 (2026-12-15T14:36:44.920598-05:00)
+- Finding id: statin-vhl-synthetic-lethality-contested | verdict: Caveat | line: Statin x VHL synthetic lethality | recorded 2026-12-15T14:36:44.920598-05:00
 
 - Thompson and Razorenova report VHL-null CC-RCC lines are more statin-sensitive with clonogenic IC50 shifts of 5 to 15-fold, rescued by mevalonate and geranylgeranyl pyrophosphate but not squalene, and requiring HIF overactivation (29720560). [29720560]
 - Arnaiz and Harris report the opposite dependence - HIF-2a confers resistance, knocking it down sensitised 786-O, and adding PT2385 to a statin did nothing (34353313). [34353313]
@@ -1624,7 +1614,7 @@
 
 ## 2026-12-15 - Belzutifan has no labelled dyslipidaemia and the label names no statin
 
-- Finding id: belzutifan-no-labelled-dyslipidaemia | verdict: Corrected | line: What the Welireg label actually says about lipids | record: 320346 (2026-12-15T14:36:31.267301-05:00)
+- Finding id: belzutifan-no-labelled-dyslipidaemia | verdict: Corrected | line: What the Welireg label actually says about lipids | recorded 2026-12-15T14:36:31.267301-05:00
 
 - Checked across two renderings of the current USPI and all three published LITESPARK-004 reports.
 - No lipid, cholesterol or triglyceride row appears in any adverse-reaction or laboratory-abnormality table, and the 49.9-month report carries no lipid term at any grade among treatment-related events at 10 percent or more.
@@ -1633,7 +1623,7 @@
 
 ## 2026-12-15 - Backbone compatibility ranks the statins, and it is the only part of the question with a real answer
 
-- Finding id: statin-belzutifan-backbone-rank | verdict: New finding | line: Which statin perturbs the belzutifan backbone | record: 320344 (2026-12-15T14:36:30.910481-05:00)
+- Finding id: statin-belzutifan-backbone-rank | verdict: New finding | line: Which statin perturbs the belzutifan backbone | recorded 2026-12-15T14:36:30.910481-05:00
 
 - Belzutifan is cleared by UGT2B17 and CYP2C19 and is a substrate of P-gp, OATP1B1 and OATP1B3 but not BCRP (Welireg USPI 12.3).
 - No statin has ever been tested against UGT2B17 - a PubMed join returns zero records - so no statin can be called UGT2B17-clean on measured data; the isoforms that are established for statins are UGT1A1, 1A3 and 2B7.
@@ -1645,7 +1635,7 @@
 
 ## 2026-12-15 - Fluvastatin ranked top on citations, not on lipophilicity
 
-- Finding id: statin-fluvastatin-rank-basis-corrected | verdict: Corrected | line: Why fluvastatin ranked first among statins | record: 320342 (2026-12-15T14:36:09.675389-05:00)
+- Finding id: statin-fluvastatin-rank-basis-corrected | verdict: Corrected | line: Why fluvastatin ranked first among statins | recorded 2026-12-15T14:36:09.675389-05:00
 
 - Card 2 was the only human-reviewed, anchored, publishable statin card in the table, scoring 55.
 - Its own subtitle says fluvastatin crosses the blood-brain barrier poorly and its rationale says that if the mechanism matters for CNS disease fluvastatin is probably the wrong statin to be testing.
@@ -1655,7 +1645,7 @@
 
 ## 2026-12-15 - No statin reaches an anti-tumour concentration outside the liver
 
-- Finding id: statin-no-reachable-concentration | verdict: New finding | line: Statin class, judged on VHL mechanism rather than lipids | record: 320340 (2026-12-15T14:36:09.360144-05:00)
+- Finding id: statin-no-reachable-concentration | verdict: New finding | line: Statin class, judged on VHL mechanism rather than lipids | recorded 2026-12-15T14:36:09.360144-05:00
 
 - Free plasma Cmax across the whole class runs 0.4 to 62 nM at ordinary doses, driven by protein binding rather than dose or potency.
 - Every concentration at which a statin measurably acts on a VHL-null or HIF-driven cell is 0.6 to 5 uM nominal total in 10 percent serum, and fluvastatin own published anti-HIF-1a mechanism needs 1 uM or more.
@@ -1664,7 +1654,7 @@
 
 ## 2026-12-15 - AGTR1 is absent from the HB tumour clone and endothelium, and the matrix losartan reduces is not the matrix HB makes
 
-- Finding id: hb-agtr1-absent-nuclei | verdict: New finding | line: The expression gate both losartan rows carried, now run | record: 320334 (2026-12-15T14:26:15.91881-05:00)
+- Finding id: hb-agtr1-absent-nuclei | verdict: New finding | line: The expression gate both losartan rows carried, now run | recorded 2026-12-15T14:26:15.91881-05:00
 
 - Both losartan board rows carried an unrun gate (AGTR1, plus COL1A1 for the matrix half).
 - Run today on the rebuilt GSE214906 nuclei.
@@ -1679,7 +1669,7 @@
 
 ## 2026-12-15 - Losartan comes off B4 and B5: its citations are two negative trials and a paper that never measured what the row claims
 
-- Finding id: hb-losartan-off-boards | verdict: Retired | line: B4 #3 and B5 #2 losartan | record: 320332 (2026-12-15T14:26:15.91881-05:00)
+- Finding id: hb-losartan-off-boards | verdict: Retired | line: B4 #3 and B5 #2 losartan | recorded 2026-12-15T14:26:15.91881-05:00
 
 - The B5 row says losartan lowers interstitial pressure and cites 24084631.
 - That paper (Chauhan/Jain, Nat Commun 2013) does not report interstitial fluid pressure anywhere; its mechanical readout is solid stress plus perfused-vessel fraction (23 percent E0771 breast, 21 percent AK4.4 pancreatic), in desmoplastic mouse breast and pancreatic models, and its demonstrated mechanism is reduced collagen-I and hyaluronan PRODUCTION via TGF-beta1 and CCN2.
@@ -1691,7 +1681,7 @@
 
 ## 2026-12-15 - CA XII is high in the HB tumour cell alongside CA IX - presence is settled, function is not
 
-- Finding id: hb-ca12-tumour-cell-probe | verdict: New probe | line: Carbonic anhydrase in the HB tumour cell | record: 320324 (2026-12-15T11:11:05.332207-05:00)
+- Finding id: hb-ca12-tumour-cell-probe | verdict: New probe | line: Carbonic anhydrase in the HB tumour cell | recorded 2026-12-15T11:11:05.332207-05:00
 
 - CORRECTED 12-16: this row previously said CA XII needs protein confirmation and that this is why it stays a probe.
 - That was wrong and is withdrawn - presence is already settled at protein level.
@@ -1702,7 +1692,7 @@
 
 ## 2026-12-14 - PLVAP lead (B5 #26) fails vetting: wrong direction for a leak drug, no agent, stain-dependent
 
-- Finding id: vet-1214-plvap-b5-lead | verdict: Demoted | line: B5 leak-directed add-ons: today's only new board entrant | record: 320268 (2026-12-14T11:32:45.688636-05:00)
+- Finding id: vet-1214-plvap-b5-lead | verdict: Demoted | line: B5 leak-directed add-ons: today's only new board entrant | recorded 2026-12-14T11:32:45.688636-05:00
 
 - PLVAP joined B5 at 26 today.
 - CORRECTED 17:40 UTC: its citation 33446752 is the right source, since that paper deposited the GSE148216 RNA-seq the PLVAP numbers come from; the paper itself never discusses PLVAP (full text read; supplementary DEG table not checked), so the PLVAP figures are our reanalysis, not the authors' finding. [33446752]
@@ -1711,37 +1701,37 @@
 
 ## 2026-12-14 - ARF6 is present in HB but its activation machinery is endothelial, and the PSD3 tumour-cell lead does not replicate
 
-- Finding id: hb-arf6-endothelial-not-tumour | verdict: Caveat | line: None | record: 320250 (2026-12-14T08:59:06.830636-05:00)
+- Finding id: hb-arf6-endothelial-not-tumour | verdict: Caveat | line: None | recorded 2026-12-14T08:59:06.830636-05:00
 
 
 ## 2026-12-14 - ENT1 is not on the HB lesion vessel, but the compartment its mechanism acts on is not in our data - and the corpus holds both signs of dipyridamole
 
-- Finding id: hb-ent1-adenosine-wrong-compartment | verdict: Caveat | line: None | record: 320242 (2026-12-14T08:01:37.362288-05:00)
+- Finding id: hb-ent1-adenosine-wrong-compartment | verdict: Caveat | line: None | recorded 2026-12-14T08:01:37.362288-05:00
 
 
 ## 2026-12-14 - The HB border macrophages carry the endocytic sleeve-clearance machinery, so 614 CSF1R rows gain a sleeve-thickening liability
 
-- Finding id: hb-pvm-sleeve-clearance-liability | verdict: Caveat | line: None | record: 320240 (2026-12-14T08:00:56.323012-05:00)
+- Finding id: hb-pvm-sleeve-clearance-liability | verdict: Caveat | line: None | recorded 2026-12-14T08:00:56.323012-05:00
 
 
 ## 2026-12-14 - p-p38 over p-ERK added to the IHC panel as a matrix-held dormancy readout, and it inverts 90 p38 rows
 
-- Finding id: hb-matrix-held-dormancy-readout | verdict: New finding | line: None | record: 320228 (2026-12-14T07:03:21.49499-05:00)
+- Finding id: hb-matrix-held-dormancy-readout | verdict: New finding | line: None | recorded 2026-12-14T07:03:21.49499-05:00
 
 
 ## 2026-12-14 - The calcium machinery and the digoxin target are both present in the HB tumour cell, so the waking risk cannot be dismissed
 
-- Finding id: hb-mcu-calcium-digoxin | verdict: Caveat | line: None | record: 320226 (2026-12-14T07:03:11.581567-05:00)
+- Finding id: hb-mcu-calcium-digoxin | verdict: Caveat | line: None | recorded 2026-12-14T07:03:11.581567-05:00
 
 
 ## 2026-12-14 - Chk1 does not phosphorylate HIF-2alpha in HB because the kinase is not there
 
-- Finding id: hb-chek1-phospho-gate | verdict: Caveat | line: None | record: 320220 (2026-12-14T06:59:54.114289-05:00)
+- Finding id: hb-chek1-phospho-gate | verdict: Caveat | line: None | recorded 2026-12-14T06:59:54.114289-05:00
 
 
 ## 2026-12-14 - A recruited-looking monocyte population DOES exist in HB, but CCR2 itself is unreadable, so the rows neither open nor close
 
-- Finding id: hb-myeloid-resident-vs-recruited | verdict: New finding | line: 19 CCR2 rows, including the cenicriviroc remnant row | record: 320210 (2026-12-14T06:01:46.59794-05:00)
+- Finding id: hb-myeloid-resident-vs-recruited | verdict: New finding | line: 19 CCR2 rows, including the cenicriviroc remnant row | recorded 2026-12-14T06:01:46.59794-05:00
 
 - Asked as resident versus recruited; declared in advance as a THREE-way question, because CNS border/perivascular macrophages are resident but are not microglia and a two-way split would mislabel them as recruited.
 - Subclustering the 308 myeloid nuclei rather than averaging them (which is the whole point, since an average hides a minority population) gives four groups.
@@ -1753,7 +1743,7 @@
 
 ## 2026-12-14 - No local renin-angiotensin target in HB, so the ARB row closes as a local-mechanism line
 
-- Finding id: hb-agtr1-no-local-target | verdict: Retired | line: ARB / angiotensin leak candidate | record: 320206 (2026-12-14T05:57:45.172071-05:00)
+- Finding id: hb-agtr1-no-local-target | verdict: Retired | line: ARB / angiotensin leak candidate | recorded 2026-12-14T05:57:45.172071-05:00
 
 - The compartment to watch was named in advance, because AGTR1 in brain sits on vascular smooth muscle and pericytes rather than on tumour cells.
 - It fails there: AGTR1 is 4.7% of 193 genotype-clean pericytes, 0.8% of tumour nuclei, 0.2% of 466 endothelial nuclei and 0.0% of myeloid.
@@ -1764,7 +1754,7 @@
 
 ## 2026-12-14 - The entire IL-8 axis is absent from HB, ligand and both receptors
 
-- Finding id: hb-il8-axis-absent | verdict: Retired | line: Both IL-8 rows | record: 320202 (2026-12-14T05:57:45.172071-05:00)
+- Finding id: hb-il8-axis-absent | verdict: Retired | line: Both IL-8 rows | recorded 2026-12-14T05:57:45.172071-05:00
 
 - Rule fixed in advance: the axis needs CXCL8 above the 20% floor in some compartment AND at least one receptor above floor.
 - Both legs fail, and not marginally.
@@ -1777,7 +1767,7 @@
 
 ## 2026-12-14 - Periostin passes as a candidate readout in HB, and its source paper reverses the MMP9 argument
 
-- Finding id: hb-postn-readout-not-target | verdict: New probe | line: Cyst burden readouts / matrix programme | record: 320174 (2026-12-14T02:58:51.801868-05:00)
+- Finding id: hb-postn-readout-not-target | verdict: New probe | line: Cyst burden readouts / matrix programme | recorded 2026-12-14T02:58:51.801868-05:00
 
 - Framed before looking as a READOUT not a target, because the corpus holds 20 hypotheses proposing to block periostin and none proposing to measure it.
 - POSTN passes the floor in both compartments that matter: 25.3% of genotype-defined tumour nuclei and 23.2% of endothelial nuclei, with the highest mean counts in endothelium (4.2 per nucleus against 1.1 tumour), and only 4.7% in clean pericytes and 1.3% myeloid.
@@ -1788,7 +1778,7 @@
 
 ## 2026-12-14 - The tPA-LRP1-ERK-MMP9 membrane analogy fails at both ends, and MMP9 has no resident source in HB
 
-- Finding id: hb-tpa-lrp1-mmp9-fails | verdict: Retired | line: Chronic intracranial membrane maintenance (burst C row 111, cSDH analogy) | record: 320172 (2026-12-14T02:58:18.110165-05:00)
+- Finding id: hb-tpa-lrp1-mmp9-fails | verdict: Retired | line: Chronic intracranial membrane maintenance (burst C row 111, cSDH analogy) | recorded 2026-12-14T02:58:18.110165-05:00
 
 - Rule fixed in advance: the axis needs a ligand (PLAT or PLAU) above the 20% floor somewhere AND LRP1 above floor, with MMP9 alone insufficient because it is a shared end-effector.
 - The ligand leg fails.
@@ -1800,7 +1790,7 @@
 
 ## 2026-12-14 - HER3 is absent from the HB tumour cell, so the zenocutuzumab line closes
 
-- Finding id: hb-erbb3-her3-closed | verdict: Retired | line: Stromal NRG1-HER3 / zenocutuzumab (hypothesis 42635) | record: 320170 (2026-12-14T02:57:34.399478-05:00)
+- Finding id: hb-erbb3-her3-closed | verdict: Retired | line: Stromal NRG1-HER3 / zenocutuzumab (hypothesis 42635) | recorded 2026-12-14T02:57:34.399478-05:00
 
 - The kill criterion was given with the hold and adopted unchanged: under about 10% detection in the stromal compartment closes the line.
 - ERBB3 is 3.4% of the 261 genotype-defined tumour nuclei and 4.4% of the 182 marker-based stromal nuclei, so it fails on either compartment definition.
@@ -1809,7 +1799,7 @@
 
 ## 2026-12-14 - First serial OCT-angiography of a retinal HB on belzutifan: flow shrinks fast, but structure was never measured, so it neither supports nor refutes the structural-floor idea
 
-- Finding id: hb-retinal-octa-belzutifan-case | verdict: Caveat | line: Post-belzutifan remnant: is the non-shrinking residual a non-perfused structural floor? | record: 320148 (2026-12-14T01:02:23.325469-05:00)
+- Finding id: hb-retinal-octa-belzutifan-case | verdict: Caveat | line: Post-belzutifan remnant: is the non-shrinking residual a non-perfused structural floor? | recorded 2026-12-14T01:02:23.325469-05:00
 
 - One case (n=1): the area of a juxtapapillary retinal HB with detectable blood flow fell 33.7% within 4 days of starting belzutifan and 69% by 7 months, while at day 4 the authors saw no marked structural change on fundus photos or B-scan OCT.
 - That is weakly consistent with flow retreating ahead of tissue, at one time point only.
@@ -1819,7 +1809,7 @@
 
 ## 2026-12-14 - GB2064 (PAT-1251), an oral LOXL2-selective inhibitor, has a measured substrate in HB tumour cells
 
-- Finding id: hb-gb2064-loxl2-remnant | verdict: New probe | line: Post-belzutifan remnant, matrix-directed | record: 320142 (2026-12-14T00:59:08.756533-05:00)
+- Finding id: hb-gb2064-loxl2-remnant | verdict: New probe | line: Post-belzutifan remnant, matrix-directed | recorded 2026-12-14T00:59:08.756533-05:00
 
 - Red-team advance on hypothesis 34145.
 - LOXL2 transcript is in 49% of genotype-defined HB tumour nuclei (chr3-loss set) against 32% of endothelium, while LOX and LOXL1 are below floor in every compartment (row hb-sleeve-source-by-genotype).
@@ -1831,7 +1821,7 @@
 
 ## 2026-12-14 - PAR-1 is on HB lesion endothelium, but nothing in the lesion makes thrombin
 
-- Finding id: hb-par1-thrombin-axis | verdict: New probe | line: Non-VEGF leak candidates / cyst-fluid assay | record: 320118 (2026-12-13T23:59:04.163215-05:00)
+- Finding id: hb-par1-thrombin-axis | verdict: New probe | line: Non-VEGF leak candidates / cyst-fluid assay | recorded 2026-12-13T23:59:04.163215-05:00
 
 - Imported from the chronic subdural haematoma field, where leaky outer-membrane vessels stain for PAR-1, and tested on the genotype-defined compartments with a kill rule fixed in advance (F2R below 20% of lesion endothelium closes the line).
 - It did not fire: F2R is 47.4% of endothelial nuclei against 10.4% pericyte, 6.9% tumour and 4.2% myeloid, 4.6-fold over the next compartment, with PAR-4 (F2RL3) also endothelial at 24.9% and PAR-2 absent everywhere.
@@ -1841,7 +1831,7 @@
 
 ## 2026-12-14 - VHL pancreatic cystic lesions shrink on belzutifan; growth rate needs a late-slope test
 
-- Finding id: hb-pancreatic-cysts-respond | verdict: Caveat | line: Post-belzutifan remnant: is the non-shrinking remnant structural? | record: 320106 (2026-12-13T23:03:48.894798-05:00)
+- Finding id: hb-pancreatic-cysts-respond | verdict: Caveat | line: Post-belzutifan remnant: is the non-shrinking remnant structural? | recorded 2026-12-13T23:03:48.894798-05:00
 
 - In LITESPARK-004's pancreatic analysis, 29-31 of the 39 patients without a measurable neuroendocrine tumour still responded (74-79%), so serous cystadenomas shrink about as well as solid lesions (lesion-level -4.5 vs -4.2 mm/yr).
 - Those cysts are lined by VHL-null tumour epithelium, unlike the non-neoplastic gliotic wall of an HB cyst, so this refutes any blanket 'cysts do not respond' claim but not the narrower HB claim.
@@ -1849,7 +1839,7 @@
 
 ## 2026-12-14 - Organ-discordant response (RCC 28%, CNS HB 40%, pNET 86%) does not test the structural-floor claim
 
-- Finding id: hb-organ-discordance-not-a-test | verdict: Caveat | line: Post-belzutifan remnant: is the non-shrinking remnant structural? | record: 320100 (2026-12-13T22:58:59.256074-05:00)
+- Finding id: hb-organ-discordance-not-a-test | verdict: Caveat | line: Post-belzutifan remnant: is the non-shrinking remnant structural? | recorded 2026-12-13T22:58:59.256074-05:00
 
 - In the 59-patient Mayo cohort the CNS HB rate uses all patients with CNS disease, including those with only sub-1-cm lesions, while RCC and pNET use measurable patients only.
 - Re-scored on target lesions from the per-patient swimmer plot (validated against every published count, CNS +/-1), CNS HB is 57%, mid-gradient.
@@ -1858,7 +1848,7 @@
 
 ## 2026-12-14 - Notch in HB is an ENDOTHELIAL programme, and neither published HB series has the compartments right
 
-- Finding id: hb-arterial-programme-present | verdict: New finding | line: Notch-directed entries / arterialised remnant vessel | record: 320088 (2026-12-13T21:57:36.785532-05:00)
+- Finding id: hb-arterial-programme-present | verdict: New finding | line: Notch-directed entries / arterialised remnant vessel | recorded 2026-12-13T21:57:36.785532-05:00
 
 - Two parts, same read.
 - (1) Arterial programme: pre-registered test needed 4 of 9 arterial genes in >=20% of endothelial nuclei plus GJA5 or EFNB2 above 10%.
@@ -1873,7 +1863,7 @@
 
 ## 2026-12-14 - HB carries real NK and T populations, missed by the earlier cell-type calls
 
-- Finding id: hb-nk-t-populations-exist | verdict: New finding | line: Checkpoint and immunotherapy hypotheses in HB | record: 320086 (2026-12-13T21:57:25.469039-05:00)
+- Finding id: hb-nk-t-populations-exist | verdict: New finding | line: Checkpoint and immunotherapy hypotheses in HB | recorded 2026-12-13T21:57:25.469039-05:00
 
 - Two clusters our marker rule had filed as ambiguous are lymphoid: 37 nuclei that are NK (KLRD1 95%, KLRF1 92%, PRF1 87%, GNLY 81%, NCAM1 70%, no CD3) and 48 that are T (CD247 98%, SKAP1 94%, IL7R 90%, THEMIS 90%, CD3E 40%).
 - Both are concentrated in one tumour.
@@ -1883,7 +1873,7 @@
 
 ## 2026-12-14 - Redone on genotype sets: basement membrane is endothelial-led but tumour cells make it too
 
-- Finding id: hb-sleeve-source-by-genotype | verdict: Corrected | line: Ghost-sleeve R1/R3: which cell lays which matrix | record: 320084 (2026-12-13T21:57:14.30544-05:00)
+- Finding id: hb-sleeve-source-by-genotype | verdict: Corrected | line: Ghost-sleeve R1/R3: which cell lays which matrix | recorded 2026-12-13T21:57:14.30544-05:00
 
 - The 12-13 read used marker-called compartments, and half of one pericyte cluster turned out to be tumour.
 - Redone with the genotype-defined tumour set: COL4A1/COL4A2 are 78% endothelial but also 42% of tumour nuclei and 40% of clean pericytes, so the sleeve is shared rather than endothelium-only as recorded.
@@ -1892,17 +1882,9 @@
 - FN1 is highest in tumour (73%).
 - LOXL2 is 49% tumour vs 32% endothelial; LOX and LOXL1 are below floor everywhere, which keeps the HB-14 gate as it was.
 
-## 2026-12-13 - Ferroptosis genes by compartment: FSP1 is a tumour-cell gene, SLC7A11 a vessel gene
-
-- Finding id: hb-ferroptosis-by-compartment | verdict: New finding | line: Ferroptosis / HDAC-inhibitor combination in HB | record: 320076 (2026-12-13T21:22:08.252755-05:00)
-
-- Read in the clustered HB nuclei because HB is the one tumour where an HDAC inhibitor has already been dosed in patients, on this same material.
-- AIFM2 (FSP1, the GPX4-independent defence) is 13.2% of stromal/tumour nuclei against 0.9% endothelial; SLC7A11 is 29.2% endothelial and low in tumour; GPX4 is 4-9% everywhere, so GPX4 transcript does not discriminate; HILPDA, the lipid-droplet HIF output, is 44% stromal.
-- Descriptive by pre-registration, but it says an FSP1 inhibitor would be the tumour-compartment-selective arm and a cystine-uptake approach would hit the vessel.
-
 ## 2026-12-14 - HB endothelium does not show the CCM KLF2/KLF4 gain, and myeloid cells do not carry it
 
-- Finding id: hb-ccm-klf-programme | verdict: Caveat | line: CCM-imported entries (KLF2/4 lowering vs KLF4 stabilising; MEKK3) | record: 320072 (2026-12-13T21:20:57.09973-05:00)
+- Finding id: hb-ccm-klf-programme | verdict: Caveat | line: CCM-imported entries (KLF2/4 lowering vs KLF4 stabilising; MEKK3) | recorded 2026-12-13T21:20:57.09973-05:00
 
 - Pre-registered: a CCM-like gain needed KLF2 or KLF4 in at least 30% of lesion endothelial nuclei.
 - Observed KLF2 18%, KLF4 8% (6-21% by tumour), MEKK3 (MAP3K3) broad at 57% endothelial and 49% myeloid.
@@ -1912,7 +1894,7 @@
 
 ## 2026-12-14 - GSE214906 is two patients, and one carries two HB clones with different second hits
 
-- Finding id: hb-two-patients-two-clones | verdict: New finding | line: GSE214906 sample structure / second hit | record: 320064 (2026-12-13T20:38:16.799624-05:00)
+- Finding id: hb-two-patients-two-clones | verdict: New finding | line: GSE214906 sample structure / second hit | recorded 2026-12-13T20:38:16.799624-05:00
 
 - Germline SNP matching (opposite-homozygote rate 0-0.1% within pairs vs 2.9-7.3% between) shows S1423 and S1510 are one patient and S1285 and S1581 the other.
 - S1423's tumour cells lost chromosome 3; S1510's did not, and show no copy-neutral chr3 loss either.
@@ -1920,7 +1902,7 @@
 
 ## 2026-12-14 - Raw-read allele counts confirm chr3 loss in the HB stromal cell, not the vessels
 
-- Finding id: hb-chr3-loss-allelic-confirmed | verdict: New finding | line: HB cell of origin / which cell carries the VHL hit | record: 320062 (2026-12-13T20:38:16.799624-05:00)
+- Finding id: hb-chr3-loss-allelic-confirmed | verdict: New finding | line: HB cell of origin / which cell carries the VHL hit | recorded 2026-12-13T20:38:16.799624-05:00
 
 - From the public raw reads, heterozygous SNPs called in non-tumour nuclei show chromosome 3 as the most allele-imbalanced arm pair in S1423 stromal nuclei (3p 0.377, 3q 0.369 vs genome median 0.205), whether nuclei are picked by copy number or by marker, while endothelium and myeloid cells sit at their genome median.
 - That is an independent data type confirming the inferred copy-number call.
@@ -1929,7 +1911,7 @@
 
 ## 2026-12-14 - EPO is a poor architectural proxy for the HB stromal HIF programme, by a sharper argument than the one we had
 
-- Finding id: vhl-ag-epo-marker-architecture | verdict: New finding | line: HIF-2 pharmacodynamic markers | record: 320060 (2026-12-13T20:11:55.066973-05:00)
+- Finding id: vhl-ag-epo-marker-architecture | verdict: New finding | line: HIF-2 pharmacodynamic markers | recorded 2026-12-13T20:11:55.066973-05:00
 
 - The reframed architecture question was whether CA9, EGLN3, HILPDA and ANGPTL4 differ from EPO in predicted regulatory architecture.
 - They do, but not along the promoter-versus-distal axis - the four do not share one architecture with each other (CA9 and HILPDA promoter-proximal, ANGPTL4 promoter-proximal plus a 3'-end element, EGLN3 intronic at +12 kb).
@@ -1946,7 +1928,7 @@
 
 ## 2026-12-14 - VHL burden variation is structurally unanswerable by any germline sequence model, and two pre-registered tests returned nulls
 
-- Finding id: vhl-ag-burden-untestable | verdict: Caveat | line: VHL genotype-phenotype | record: 320058 (2026-12-13T20:11:55.066973-05:00)
+- Finding id: vhl-ag-burden-untestable | verdict: Caveat | line: VHL genotype-phenotype | recorded 2026-12-13T20:11:55.066973-05:00
 
 - Both pre-registered genotype-phenotype tests failed.
 - The splicing-confound hypothesis for the type 1 / type 2 split (type 2 missense should carry LOWER predicted splice disruption) gave median 0.0195 vs 0.0234 for other P/LP missense, one-sided p=0.300 at n=7 - direction as predicted, nowhere near significance, reported as a null.
@@ -1957,7 +1939,7 @@
 
 ## 2026-12-14 - 86 non-coding and synonymous VHL variants carry predicted splice effects above the known-functional controls
 
-- Finding id: vhl-ag-flagged-86 | verdict: New probe | line: VHL non-coding variation | record: 320056 (2026-12-13T20:11:55.066973-05:00)
+- Finding id: vhl-ag-flagged-86 | verdict: New probe | line: VHL non-coding variation | recorded 2026-12-13T20:11:55.066973-05:00
 
 - All 1,001 scorable non-coding and synonymous VHL variants in ClinVar were scored.
 - Using the pre-registered threshold - exceeding both the 95th percentile of the >=2-star benign set and the lowest-scoring known-functional control - 86 variants are flagged: 49 deep intronic, 19 splice-region, 18 synonymous.
@@ -1969,7 +1951,7 @@
 
 ## 2026-12-14 - Never trust a single filler sequence in an in-silico perturbation scan
 
-- Finding id: vhl-ag-filler-artefact | verdict: Caveat | line: Method discipline | record: 320054 (2026-12-13T20:11:27.838972-05:00)
+- Finding id: vhl-ag-filler-artefact | verdict: Caveat | line: Method discipline | recorded 2026-12-13T20:11:27.838972-05:00
 
 - 480 re-scores of the top and matched-control windows with two further perturbation types showed the first neutral filler sequence produced sign-flipped, unreplicable results.
 - Its correlation with the other two perturbations was 0.245 and 0.415 (Pearson), while the second filler and a dinucleotide shuffle of the local reference agreed at 0.710.
@@ -1979,7 +1961,7 @@
 
 ## 2026-12-14 - The atlas aggregate variant score is AlphaMissense in disguise for coding variants - do not quote it as a regulatory result
 
-- Finding id: vhl-alphagenome-circularity | verdict: Caveat | line: Method discipline | record: 320052 (2026-12-13T20:11:27.838972-05:00)
+- Finding id: vhl-alphagenome-circularity | verdict: Caveat | line: Method discipline | recorded 2026-12-13T20:11:27.838972-05:00
 
 - AlphaGenome's precomputed atlas carries an aggregate variant-impact score that separates pathogenic from uncertain VHL missense variants emphatically: median 1.394 vs 0.466, p=2.4e-46, rank-biserial +0.759.
 - Querying the score's own feature importances shows why this is not a regulatory finding.
@@ -1991,7 +1973,7 @@
 
 ## 2026-12-14 - The cryptic exon E1' is the dominant splicing-sensitive region of VHL intron 1, but only once ascertainment bias is removed
 
-- Finding id: vhl-ag-e1prime-hotspot | verdict: New finding | line: VHL non-coding variation | record: 320050 (2026-12-13T20:11:27.838972-05:00)
+- Finding id: vhl-ag-e1prime-hotspot | verdict: New finding | line: VHL non-coding variation | recorded 2026-12-13T20:11:27.838972-05:00
 
 - On ClinVar's 368 scored intron-1 variants the E1' window (c.340+700 to +900) looked only modestly enriched for predicted splice disruption: median 0.342 vs 0.224, p=2.6e-6, rank-biserial +0.275 - and the apparent visual clustering was largely base rate, since 51% of ClinVar's intron-1 variants already sit in that window.
 - On the saturation map, where every position carries exactly three variants and ascertainment is eliminated, the result is decisive: median 0.0879 vs 0.0117, p~1e-273, rank-biserial +0.839 (603 vs 12,375 variants); aggregate impact +0.541 and VHL expression +0.682 in the same direction.
@@ -2000,7 +1982,7 @@
 
 ## 2026-12-14 - VHL has no predicted distal enhancer; three candidate elements belong to the neighbours
 
-- Finding id: vhl-ag-no-distal-enhancer | verdict: New finding | line: VHL non-coding variation | record: 320048 (2026-12-13T20:11:07.305706-05:00)
+- Finding id: vhl-ag-no-distal-enhancer | verdict: New finding | line: VHL non-coding variation | recorded 2026-12-13T20:11:07.305706-05:00
 
 - Three clusters of adjacent positions with top-1% predicted accessibility effects looked like candidate VHL enhancers: a 43-position block at -4,469 to -4,317, a block at -3,134 to -3,119, and several in intron 2.
 - Each was then tested by gene-linked perturbation and NONE acts on VHL.
@@ -2012,7 +1994,7 @@
 
 ## 2026-12-14 - A complete saturation map of the VHL locus now exists: all 53,667 possible single-base changes
 
-- Finding id: vhl-ag-saturation-map | verdict: New finding | line: VHL non-coding variation | record: 320046 (2026-12-13T20:11:07.305706-05:00)
+- Finding id: vhl-ag-saturation-map | verdict: New finding | line: VHL non-coding variation | recorded 2026-12-13T20:11:07.305706-05:00
 
 - Using AlphaGenome's precomputed atlas, every possible single-nucleotide change across chr3:10,136,778-10,154,667 (5 kb upstream of the TSS to 1 kb past the gene end) was scored for aggregate impact, splicing, VHL expression, CAGE, DNase, ATAC and polyadenylation.
 - 53,667 variants, built in 149 seconds, no new access needed.
@@ -2022,7 +2004,7 @@
 
 ## 2026-12-14 - The ARNT2 marker-invisibility argument is withdrawn; only the descriptive half survives
 
-- Finding id: vhl-ag-arnt2-premise-corrected | verdict: Corrected | line: ARNT2 proposition (HB-18 in this log, HB-20 in the isoform file - numbering collision) | record: 320044 (2026-12-13T20:10:51.962508-05:00)
+- Finding id: vhl-ag-arnt2-premise-corrected | verdict: Corrected | line: ARNT2 proposition (HB-18 in this log, HB-20 in the isoform file - numbering collision) | recorded 2026-12-13T20:10:51.962508-05:00
 
 - Our record said HIF-alpha/ARNT2 dimers do not transactivate the EPO enhancer, so an ARNT2-routed component would be invisible to erythropoietin and haemoglobin, the field's only PD markers.
 - Live verification shows the source (PMID 11029639) is narrower on three counts: it reports DNA RECOGNITION not transactivation, it concerns two brain HIF-1alpha SPLICE VARIANTS in rat brain and PC12 cells rather than canonical HIF-1alpha, and it says nothing about HIF-2alpha. [11029639]
@@ -2033,7 +2015,7 @@
 
 ## 2026-12-14 - AlphaGenome reproduces three published hypoxia-response elements, including cell-type specificity
 
-- Finding id: vhl-ag-reproduction-passed | verdict: New finding | line: AlphaGenome regulatory lane | record: 320042 (2026-12-13T20:10:41.687934-05:00)
+- Finding id: vhl-ag-reproduction-passed | verdict: New finding | line: AlphaGenome regulatory lane | recorded 2026-12-13T20:10:41.687934-05:00
 
 - A pre-registered reproduction test perturbed 50 bp blocks at 3,765 positions across CA9, EGLN3, HILPDA, ANGPTL4 and EPO, scoring each gene's own predicted expression.
 - All three pre-specified controls passed.
@@ -2043,7 +2025,7 @@
 
 ## 2026-12-14 - Peritumoral HB brain vs normal cerebellum: inconclusive, not refuted
 
-- Finding id: hb-cyst-wall-hif-quiet-qualified | verdict: Caveat | line: HIF isoform verdict: cyst wall HIF-competent but HIF-quiet | record: 320040 (2026-12-13T20:01:56.999711-05:00)
+- Finding id: hb-cyst-wall-hif-quiet-qualified | verdict: Caveat | line: HIF isoform verdict: cyst wall HIF-competent but HIF-quiet | recorded 2026-12-13T20:01:56.999711-05:00
 
 - Prompted by a meningioma study measuring real hypoxia beside leaking tumours, the three peritumoral (cyst-labelled) HB samples were scored against 535 GTEx normal cerebellum samples.
 - On a HIF-1 core score they sit at the 37th, 73rd and 96th percentile, so the pre-registered test is inconclusive.
@@ -2052,7 +2034,7 @@
 
 ## 2026-12-14 - ETS1 is in HB tumour cells, but four times more in the vessels
 
-- Finding id: hb-ets1-tumour-vs-vessel | verdict: Caveat | line: ETS1-EPAS1 partner as remnant dependency | record: 320038 (2026-12-13T20:01:56.999711-05:00)
+- Finding id: hb-ets1-tumour-vs-vessel | verdict: Caveat | line: ETS1-EPAS1 partner as remnant dependency | recorded 2026-12-13T20:01:56.999711-05:00
 
 - ETS1 cooperates with HIF-2 in VHL-null ccRCC and degrading it enhanced belzutifan.
 - In genotype-defined HB tumour nuclei ETS1 is 23% (73% in the third patient), and that is not endothelial contamination because ERG is only 7%.
@@ -2061,7 +2043,7 @@
 
 ## 2026-12-13 - No baseline senescence signal in HB tumour cells, and the one apparent exception was a depth artefact
 
-- Finding id: hb-senescence-premise-split | verdict: Corrected | line: Therapy-induced senescence / senolytic hypotheses | record: 320028 (2026-12-13T18:55:46.436996-05:00)
+- Finding id: hb-senescence-premise-split | verdict: Corrected | line: Therapy-induced senescence / senolytic hypotheses | recorded 2026-12-13T18:55:46.436996-05:00
 
 - Pre-registered rule: the premise dies if neither p16 (CDKN2A) nor p21 (CDKN1A) is at least 2x endothelium in tumour cells.
 - In the two chr3-loss tumours it died (CDKN2A 10% vs 8%, CDKN1A 6% vs 12%).
@@ -2072,7 +2054,7 @@
 
 ## 2026-12-13 - The VEGF-C receptor sits on the HB lesion endothelium
 
-- Finding id: hb-lymphatic-boost-flt4-lesion | verdict: Caveat | line: Leak list: meningeal lymphatic drainage boost (incl. cilostazol rationale) | record: 320026 (2026-12-13T18:55:46.436996-05:00)
+- Finding id: hb-lymphatic-boost-flt4-lesion | verdict: Caveat | line: Leak list: meningeal lymphatic drainage boost (incl. cilostazol rationale) | recorded 2026-12-13T18:55:46.436996-05:00
 
 - In the public HB single-nucleus data, FLT4 (VEGFR3) is in 56% of lesion endothelial nuclei and KDR in 72%, while the tumour cells already make VEGF-C (21%).
 - Any add-on that boosts the VEGF-C/VEGFR3 axis to drain fluid would also act on the leaky lesion vessel, so the drainage-boost assumption is unproven in HB and possibly backwards.
@@ -2080,7 +2062,7 @@
 
 ## 2026-12-13 - The fifty findings in VHL ranked by novelty to an expert clinician
 
-- Finding id: hb-novelty-ranking-50 | verdict: New finding | line: Cross-programme synthesis | record: 320018 (2026-12-13T18:44:51.22691-05:00)
+- Finding id: hb-novelty-ranking-50 | verdict: New finding | line: Cross-programme synthesis | recorded 2026-12-13T18:44:51.22691-05:00
 
 - Every What-we-learned item, the 76 deep-dive rows and the research-line files were ranked on one criterion: how unlikely a knowledgeable VHL clinician is to already know the finding.
 - Top of the list are items that contradict the field (HB is not HIF-2-only; the 44-vs-76 gap is a measurability artefact; the published stromal Tie-2/Ang-1 loop), resources the field does not know exist (GSE214906 mislabelled as vestibular schwannoma; GSE148216; purchasable HB FFPE), numbers never measured (stromal Ki-67 3.3 percent against cyclin D1 41 percent; montelukast CSF:plasma 0.23 percent), and items a care team could act on now (belzutifan induces CYP3A so a steroid-refractory patient may be under-exposed to dexamethasone; PDE5 inhibitors open the blood-brain-tumour barrier; three agents converging on CYP2C19).
@@ -2089,7 +2071,7 @@
 
 ## 2026-12-13 - LITESPARK-004's 44% vs 76% gap is mostly a measurability artefact, not cyst evidence
 
-- Finding id: hb-litespark-gap-is-measurability | verdict: Corrected | line: Post-belzutifan remnant: is the non-shrinking remnant structural? | record: 320014 (2026-12-13T18:32:21.471049-05:00)
+- Finding id: hb-litespark-gap-is-measurability | verdict: Corrected | line: Post-belzutifan remnant: is the non-shrinking remnant structural? | recorded 2026-12-13T18:32:21.471049-05:00
 
 - In the cyst-inclusive scoring only 30 of 50 patients had measurable disease; under RECIST a patient with only sub-1-cm lesions cannot record a partial response, so at least 16 of the 28 non-responders (57%+) could not have responded by definition.
 - Among measurable patients the response rate is bounded at 60-73% against 76% solid-only, a 3-16 point gap rather than 32.
@@ -2098,35 +2080,35 @@
 
 ## 2026-12-13 - Stromal P4HA2 cannot be what holds the collagen sleeve
 
-- Finding id: hb-p4ha2-sleeve-fails | verdict: Caveat | line: Remnant ghost-sleeve / P4HA2 | record: 320012 (2026-12-13T18:28:54.714692-05:00)
+- Finding id: hb-p4ha2-sleeve-fails | verdict: Caveat | line: Remnant ghost-sleeve / P4HA2 | recorded 2026-12-13T18:28:54.714692-05:00
 
 - P4HA2 is higher in stromal than endothelial nuclei (22.5% vs 7.3%), but prolyl hydroxylation happens inside the cell making the collagen, and the sleeve's collagen IV is 78% endothelial.
 - So the stromal-enzyme-maintains-sleeve framing fails even though the expression floor passes.
 
 ## 2026-12-13 - HB-MYELOID-1 killed: no TREM2 in HB myeloid cells
 
-- Finding id: hb-myeloid-1-killed | verdict: Retired | line: HB-MYELOID-1 TREM2 macrophage matrix instruction | record: 320010 (2026-12-13T18:28:54.714692-05:00)
+- Finding id: hb-myeloid-1-killed | verdict: Retired | line: HB-MYELOID-1 TREM2 macrophage matrix instruction | recorded 2026-12-13T18:28:54.714692-05:00
 
 - Under its pre-registered rule the idea dies: TREM2 is in 1.9% of 308 myeloid nuclei while TYROBP is 23.7%, so detection works.
 - The source was a mouse spinal-ligament paper.
 
 ## 2026-12-13 - HB-23 neuregulin loop does not replicate
 
-- Finding id: hb-23-nrg1-demoted | verdict: Demoted | line: HB-23 NRG1/ERBB autocrine loop | record: 320008 (2026-12-13T18:28:54.714692-05:00)
+- Finding id: hb-23-nrg1-demoted | verdict: Demoted | line: HB-23 NRG1/ERBB autocrine loop | recorded 2026-12-13T18:28:54.714692-05:00
 
 - NRG1 looked present in 90% of tumour nuclei with EGFR and ERBB4 in the same cells, but NRG1 is the biggest outlier of the long-gene bias in single-nucleus data and is flat between solid and cystic HB in bulk RNA-seq.
 - Treat HB-23 as unconfirmed.
 
 ## 2026-12-13 - One HB patient's tumour cells have no chr3 loss but the same identity
 
-- Finding id: hb-s1510-no-chr3-loss | verdict: New finding | line: HB cell of origin | record: 320006 (2026-12-13T18:28:54.714692-05:00)
+- Finding id: hb-s1510-no-chr3-loss | verdict: New finding | line: HB cell of origin | recorded 2026-12-13T18:28:54.714692-05:00
 
 - S1510's stromal nuclei show no chromosome 3 loss yet share the TBX5/TWIST2 identity and run the strongest hypoxia programme in the dataset, so the second VHL hit happened another way.
 - It also argues the chr3 signal elsewhere is not an expression artefact.
 
 ## 2026-12-13 - Genotyped HB tumour cells carry a TBX5/TWIST2/TFAP2C/DMBX1 identity
 
-- Finding id: hb-tumour-identity-tbx5-twist2 | verdict: New probe | line: HB cell of origin | record: 320004 (2026-12-13T18:28:54.714692-05:00)
+- Finding id: hb-tumour-identity-tbx5-twist2 | verdict: New probe | line: HB cell of origin | recorded 2026-12-13T18:28:54.714692-05:00
 
 - The chr3-loss cells express TBX5 (57%), TWIST2 (56%), TFAP2C (31%) and DMBX1 (27%), near zero in every other compartment, and all four are solid-only in the independent bulk dataset (GSE148216).
 - They are not astrocytic (GFAP 3%, PAX2 under 1%) and not neural crest (SOX10 1%, FOXD3 0), which contradicts the 2026 PAX2+ astrocyte mouse model.
@@ -2135,7 +2117,7 @@
 
 ## 2026-12-13 - Half of one sample's 'pericyte' cluster is tumour
 
-- Finding id: hb-pericyte-reclassified | verdict: Corrected | line: GSE214906 compartment reads | record: 320002 (2026-12-13T18:28:54.714692-05:00)
+- Finding id: hb-pericyte-reclassified | verdict: Corrected | line: GSE214906 compartment reads | recorded 2026-12-13T18:28:54.714692-05:00
 
 - 90 of 284 marker-called pericytes (mostly one S1423 cluster) carry the tumour's chr3 loss.
 - Earlier pericyte reads, including collagen I source and mural-state reads, were partly tumour reads.
@@ -2143,7 +2125,7 @@
 
 ## 2026-12-13 - Chromosome 3 loss marks the HB stromal cell, not the vessels
 
-- Finding id: hb-chr3-loss-marks-stromal-cell | verdict: New finding | line: HB cell of origin / which cell carries the VHL hit | record: 320000 (2026-12-13T18:28:54.714692-05:00)
+- Finding id: hb-chr3-loss-marks-stromal-cell | verdict: New finding | line: HB cell of origin / which cell carries the VHL hit | recorded 2026-12-13T18:28:54.714692-05:00
 
 - Inferred copy number on the public HB single-nucleus data (GSE214906) finds whole chromosome 3 loss in 92% and 91% of stromal nuclei in the two tumours that carry it, against 3-9% (noise) in endothelium and myeloid cells.
 - This defines the tumour cell by genotype rather than marker rules (222 nuclei) and extends the 1998 microdissection result.
@@ -2151,7 +2133,7 @@
 
 ## 2026-12-13 - HB-21 tested the same session and NOT supported: keep it off the boards
 
-- Finding id: hb-21-test-no-support | verdict: Demoted | line: HB-21 BMAL1 and partner composition | record: 319998 (2026-12-13T18:01:33.66524-05:00)
+- Finding id: hb-21-test-no-support | verdict: Demoted | line: HB-21 BMAL1 and partner composition | recorded 2026-12-13T18:01:33.66524-05:00
 
 - The free test promised for HB-21 was run on the published peak files, which GSE290669 ships directly.
 - Of 2,361 HIF-2 peaks in control cells, 1,043 have no overlapping peak after BMAL1 knockdown; assigning peaks to the nearest protein-coding TSS within 50 kb gives 483 genes near BMAL1-dependent peaks and 653 near retained peaks.
@@ -2161,7 +2143,7 @@
 
 ## 2026-12-13 - HB endothelium is PLVAP-high and MFSD2A-low with junctions intact, and the efflux pumps are retained
 
-- Finding id: hb-plvap-mfsd2a-efflux | verdict: New finding | line: Leak mechanism and CNS penetration across the whole programme | record: 319990 (2026-12-13T17:52:35.889028-05:00)
+- Finding id: hb-plvap-mfsd2a-efflux | verdict: New finding | line: Leak mechanism and CNS penetration across the whole programme | recorded 2026-12-13T17:52:35.889028-05:00
 
 - Compartment-resolved in the clustered HB nuclei: PLVAP is in 77.9% of 466 endothelial nuclei against 8.8% stromal, while MFSD2A, the barrier-specific transporter that suppresses caveolar transcytosis, is only 9.4%.
 - PLVAP-high with MFSD2A-low is the canonical non-barrier, large-pore phenotype, and it sits alongside intact junction machinery, TJP1 88.2%, CDH5 67.6%, CLDN5 45.3%, plus caveolar genes CAV1, CAVIN1 and CAVIN2 at 28 to 39%.
@@ -2170,7 +2152,7 @@
 
 ## 2026-12-13 - Assembly-state escape KILLED for the HB programme, by a criterion fixed before the test was run
 
-- Finding id: hb-dohd-killed | verdict: Retired | line: Class-wide PAS-B liability, assembly-state escape | record: 319988 (2026-12-13T17:48:19.29244-05:00)
+- Finding id: hb-dohd-killed | verdict: Retired | line: Class-wide PAS-B liability, assembly-state escape | recorded 2026-12-13T17:48:19.29244-05:00
 
 - The criterion was that if HIF-2 occupancy in a VHL-null system shows the HB-core targets bound at HREs with no HRE-adjacent sequence nearby, the escape does not apply here.
 - It was then run on public ARNT CUT&Tag in 786-O, which is the correct system because those cells are VHL-null and carry HIF-2alpha without HIF-1alpha, so ARNT occupancy reads as HIF-2 occupancy, and the track is GRCh38 so no liftover was needed.
@@ -2185,7 +2167,7 @@
 
 ## 2026-12-13 - PRO-HEB, the randomised propranolol trial, has flipped to Unknown status
 
-- Finding id: nct05424016-status-unknown | verdict: Caveat | line: Trials we are watching on the leak line | record: 319986 (2026-12-13T17:45:47.772194-05:00)
+- Finding id: nct05424016-status-unknown | verdict: Caveat | line: Trials we are watching on the leak line | recorded 2026-12-13T17:45:47.772194-05:00
 
 - NCT05424016 (randomised propranolol, Bicetre, n=85) now shows an overall status of Unknown, while the single site still reads recruiting, which is the signature of a record whose sponsor has stopped verifying it. [NCT05424016]
 - Primary and overall completion are still listed as 1 November 2026.
@@ -2194,20 +2176,9 @@
 - The same group has registered NCT07705529, a paediatric VHL natural-history study, so the Paris group is alive and PRO-HEB specifically may be the problem. [NCT07705529]
 - Also recorded as a null result: there is no active or recruiting trial anywhere aimed at brain tumour cysts specifically, and none aimed at CNS vascular permeability.
 
-## 2026-12-13 - In the VHL indication hypoxia is 1.6 percent and anemia is the binding constraint; no newer HIF-2a inhibitor loosens this
-
-- Finding id: hb-toxicity-gate-vhl-recalibrated | verdict: Corrected | line: Toxicity gate for belzutifan add-ons | record: 319984 (2026-12-13T17:45:47.772194-05:00)
-
-- Our gate was calibrated to the oncology combinations and over-penalises on hypoxia.
-- In LITESPARK-004, the VHL indication, hypoxia was 1.6 percent against 7 to 16 percent in ccRCC and PPGL, while decreased haemoglobin as a laboratory abnormality was 93 percent, grade 3-4 7 percent (WELIREG label, LITESPARK-004, n=61); separately, a real-world cohort reports anaemia 86.4% (grade not stated in the source), all-cause grade 3+ 16.9% in the same cohort (PMID 42610708, n=59), and a 106-patient meta-analysis 73.6 percent. [42610708]
-- So weight anemia and myelosuppression heavily and hypoxia lightly, with one exception: a pulmonary vasodilator abolishes hypoxic pulmonary vasoconstriction on-mechanism, which is different from a rare labelled risk, and RISE-IIP is the precedent.
-- A better backbone does not loosen this.
-- Casdatifan's phase 1/2 shows greater maximal serum EPO suppression tracked with better outcomes, so the anemia mechanism IS the efficacy mechanism and cannot be engineered away; NKT2152 carries the same anemia-plus-hypoxia signature.
-- Practical consequence already applied in this dive: the pericyte hypothesis is not being killed, every drug that tests it (imatinib) is myelosuppressive; peginterferon is killed on cytopenias despite having the best cyst-abolition data in existence; and fumarates are discounted for lymphopenia.
-
 ## 2026-12-13 - Our anti-VEGF retirement cites papers that measured growth, not leak, and the only positive human cyst-compartment data are anti-VEGF
 
-- Finding id: hb-anti-vegf-retirement-restated | verdict: Corrected | line: Anti-VEGF in CNS HB | record: 319982 (2026-12-13T17:45:47.772194-05:00)
+- Finding id: hb-anti-vegf-retirement-restated | verdict: Corrected | line: Anti-VEGF in CNS HB | recorded 2026-12-13T17:45:47.772194-05:00
 
 - Two corrections to how yesterday's retirement is recorded.
 - The 89Zr-bevacizumab PET paper is not a negative efficacy trial: it is imaging in 22 VHL patients whose actual finding is that VEGF is available and accessible in one third of lesions and that the scan might select VHL patients for anti-VEGF therapy, i.e. a patient-selection paper.
@@ -2220,7 +2191,7 @@
 
 ## 2026-12-13 - One archived cyst aspirate, four assays, three open questions closed (PLVAP already answered the fourth)
 
-- Finding id: hb-cyst-aspirate-four-assays | verdict: New probe | line: What rate-limits the HB peritumoral cyst | record: 319980 (2026-12-13T17:45:47.772194-05:00)
+- Finding id: hb-cyst-aspirate-four-assays | verdict: New probe | line: What rate-limits the HB peritumoral cyst | recorded 2026-12-13T17:45:47.772194-05:00
 
 - The highest-information-per-dollar measurement available to this programme is a single archived HB cyst aspirate assayed against paired serum.
 - One, a molecular-weight sieving ladder (total protein, albumin 67 kDa, IgG 150 kDa, alpha-2-macroglobulin 720 kDa, IgM 970 kDa) reported as cyst-to-serum ratios across size: flat and near unity means unsieved plasma and clearance is rate-limiting; falling steeply with size means a restricted permeability-driven leak and the leak-drug thesis stands; albumin ratio above 1 means an oncotic trap, where protein rather than water must be removed.
@@ -2233,7 +2204,7 @@
 
 ## 2026-12-13 - Failed clearance becomes a named third hypothesis alongside leak and secretion
 
-- Finding id: hb-cyst-clearance-third-hypothesis | verdict: New finding | line: What rate-limits the HB peritumoral cyst | record: 319978 (2026-12-13T17:45:47.772194-05:00)
+- Finding id: hb-cyst-clearance-third-hypothesis | verdict: New finding | line: What rate-limits the HB peritumoral cyst | recorded 2026-12-13T17:45:47.772194-05:00
 
 - We have been quoting half of Lonser's model.
 - The verified sentence is that cyst formation occurs when the delivery of plasma from the tumor exceeds the capacity of the surrounding tissue to ABSORB the extravasated fluid.
@@ -2243,7 +2214,7 @@
 
 ## 2026-12-13 - SAR247799 falls from #2; razuprotafib's human data needs requalifying
 
-- Finding id: hb-leak-sar247799-demoted | verdict: Demoted | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | record: 319976 (2026-12-13T17:45:05.960011-05:00)
+- Finding id: hb-leak-sar247799-demoted | verdict: Demoted | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | recorded 2026-12-13T17:45:05.960011-05:00
 
 - SAR247799 is a discontinued asset: AdisInsight lists it stopped at phase 1 on 31 December 2018 per Sanofi's February 2019 pipeline, contemporaneous with completion of the diabetes trial it is ranked on.
 - Its only human endpoint is flow-mediated dilation, plus 1.07 percent at 5 mg (95 percent CI 0.13 to 2.01, p=0.026) in 54 patients, in an assay where the sildenafil active comparator did not reach significance.
@@ -2254,7 +2225,7 @@
 
 ## 2026-12-13 - Glibenclamide park resolved as a kill
 
-- Finding id: hb-leak-glibenclamide-killed | verdict: Retired | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | record: 319974 (2026-12-13T17:45:05.960011-05:00)
+- Finding id: hb-leak-glibenclamide-killed | verdict: Retired | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | recorded 2026-12-13T17:45:05.960011-05:00
 
 - The 2025 Cochrane review pooling GAMES-RP and the 535-patient CHARM phase 3, n=621, found no difference in modified Rankin at 90 days (RR 1.08, 95 percent CI 0.89 to 1.32), none in death, and a large increase in hypoglycaemia (RR 4.66, 1.59 to 13.67).
 - It had already failed on focal perilesional edema specifically: glibenclamide eliminated contralateral diffuse edema but failed to decrease ipsilateral pericontusional edema in either TBI model, and focal perilesional edema is the compartment of interest in CNS HB.
@@ -2263,7 +2234,7 @@
 
 ## 2026-12-13 - AQP4 blockade is not merely unavailable, it is contraindicated; and the HB aquaporin is stromal AQP1
 
-- Finding id: hb-leak-aqp4-contraindicated | verdict: Corrected | line: Aquaporins in the HB cyst compartment | record: 319972 (2026-12-13T17:45:05.960011-05:00)
+- Finding id: hb-leak-aqp4-contraindicated | verdict: Corrected | line: Aquaporins in the HB cyst compartment | recorded 2026-12-13T17:45:05.960011-05:00
 
 - In a stereotactic brain tumour edema model, AQP4-null mice had higher intracranial pressure (39 plus or minus 4 versus 19 plus or minus 5 cmH2O at seven days) and accelerated neurological deterioration with comparable tumour growth, with the same direction in freeze injury, continuous fluid infusion and hydrocephalus.
 - AQP4 is a clearance route for exactly the HB cyst/peritumoral compartment, so our kill should be restated from no validated inhibitors to mechanistically contraindicated, and AQP4 should become a safety screen applied to other candidates.
@@ -2274,7 +2245,7 @@
 
 ## 2026-12-13 - Tie2 AGONISM and Ang2 blockade are retired; this does not touch HB-13, which proposes the opposite direction
 
-- Finding id: hb-leak-tie2-ang-retired | verdict: Retired | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | record: 319970 (2026-12-13T17:44:37.668561-05:00)
+- Finding id: hb-leak-tie2-ang-retired | verdict: Retired | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | recorded 2026-12-13T17:44:37.668561-05:00
 
 - Read alongside hb-13-tie2-ang2, which opened the same axis in the OPPOSITE direction.
 - This row retires Tie2 AGONISTS and Ang1 mimetics (vasculotide, COMP-Ang1, ABTAA) and Ang2 BLOCKERS.
@@ -2287,7 +2258,7 @@
 
 ## 2026-12-13 - Hippo pharmacology has no safe direction for barrier, and TEAD inhibitors cause human proteinuria and edema
 
-- Finding id: hb-leak-hippo-tead-retired | verdict: Retired | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | record: 319968 (2026-12-13T17:44:37.668561-05:00)
+- Finding id: hb-leak-hippo-tead-retired | verdict: Retired | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | recorded 2026-12-13T17:44:37.668561-05:00
 
 - The endothelial barrier response to YAP/TAZ is biphasic.
 - Loss is barrier-bad: EC-specific Yap/Taz deletion disarranges tight and adherens junctions and causes haemorrhage in growing retina and brain vessels.
@@ -2298,27 +2269,16 @@
 
 ## 2026-12-13 - cGMP is a barrier-OPENING axis in brain tumour endothelium; cAMP is the right arm
 
-- Finding id: hb-leak-cgmp-contraindicated | verdict: Caveat | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | record: 319966 (2026-12-13T17:44:37.668561-05:00)
+- Finding id: hb-leak-cgmp-contraindicated | verdict: Caveat | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | recorded 2026-12-13T17:44:37.668561-05:00
 
 - Oral sildenafil and vardenafil selectively INCREASED tumour capillary permeability with no increase in normal brain capillaries, mediated by raised tumour cGMP and explicitly by increased vesicular transport, and were developed as blood-brain-tumour-barrier openers.
 - So PDE5 inhibitors, nitrates and sGC stimulators should be assumed to raise Ktrans in a contrast-enhancing lesion until proven otherwise.
 - Riociguat was separately terminated by its data monitoring committee for excess serious adverse events (37 vs 23 percent) and deaths in a population with impaired gas exchange, which is the on-mechanism hazard for any pulmonary vasodilator.
 - Prostacyclins fall under the same rule and failed independently: iloprost was stopped for futility in 279 septic shock patients, and in a second trial produced a 96-hour withdrawal REBOUND with higher soluble thrombomodulin, syndecan-1 and VE-cadherin and worse 180-day mortality.
 
-## 2026-12-13 - Tocilizumab is the only drug class with human brain-cyst-shrinking data, and the only one whose anemia effect runs with belzutifan
-
-- Finding id: hb-leak-tocilizumab-il6 | verdict: Added | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | record: 319964 (2026-12-13T17:44:13.388493-05:00)
-
-- IL-6 trans-signalling raises endothelial permeability without VEGF, and IL-6 is the dominant cytokine of the only well-characterised human brain tumour cyst: craniopharyngioma cyst fluid IL-6 is over 50,000 times CSF while IL-1 alpha and TNF alpha are up less than tenfold, which is also why IL-1 blockade beyond anakinra is the wrong node.
-- A phase 0 study put tocilizumab into brain tumour tissue or cyst fluid in every one of three children after a single IV dose, so a 148 kDa IgG reaches a brain tumour cyst from the bloodstream and the BBB objection does not hold for cystic hemangioblastoma, whose cyst fluid is serum and into which gadolinium demonstrably convects.
-- Case series show decreased cyst burden in recurrent cystic craniopharyngioma.
-- Uniquely on this backbone, tocilizumab lowers hepcidin and RAISES haemoglobin, where anemia is the binding constraint: 86.4% (grade not stated in the source), all-cause grade 3+ 16.9% in the same cohort (PMID 42610708, n=59). [42610708]
-- Against it: prospective INTRAcystic tocilizumab controlled only 3 of 9 cysts; and blocking IL-6 de-represses CYP, reducing omeprazole (a CYP2C19 substrate) bioavailability, so it could LOWER belzutifan exposure.
-- Immunosuppression is the real cost in a chronic young-patient indication.
-
 ## 2026-12-13 - Someone else has already registered our endpoint: azeliragon against volumetric peritumoral edema
 
-- Finding id: hb-leak-azeliragon-rage | verdict: Added | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | record: 319962 (2026-12-13T17:44:13.388493-05:00)
+- Finding id: hb-leak-azeliragon-rage | verdict: Added | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | recorded 2026-12-13T17:44:13.388493-05:00
 
 - Azeliragon is an oral small-molecule RAGE antagonist; RAGE ligands S100B and HMGB1 are the DAMP axis of vasogenic peritumoral edema, so it is barrier-directed rather than growth-directed.
 - NCT07694089 is a phase 2, n=80, three-arm trial (standard dexamethasone, no routine steroid, azeliragon) whose primary endpoint is the ratio of postoperative to preoperative peritumoral edema VOLUME on MRI, adjusted for extent of enhancing tumour removed. [NCT07694089]
@@ -2330,7 +2290,7 @@
 
 ## 2026-12-13 - Cilostazol enters at the top of the actionable non-VEGF leak list
 
-- Finding id: hb-leak-cilostazol | verdict: Added | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | record: 319958 (2026-12-13T17:43:42.0364-05:00)
+- Finding id: hb-leak-cilostazol | verdict: Added | line: Non-VEGF leak-directed add-ons for CNS HB cyst/edema | recorded 2026-12-13T17:43:42.0364-05:00
 
 - Oral generic PDE3 inhibitor.
 - In human brain microvascular endothelium it raised claudin-5 118 percent, cut albumin permeability 21 percent and raised TEER 111 percent, abolished by PKA inhibition; rolipram (PDE4) and dipyridamole did none of this in the same head-to-head, so the cAMP barrier effect in brain endothelium is PDE3-specific.
@@ -2341,7 +2301,7 @@
 
 ## 2026-12-13 - A partner-composition explanation for respond-but-do-not-shrink: HB stroma looks BMAL1-low
 
-- Finding id: hb-21-bmal1-partner | verdict: Added | line: HB-21 BMAL1 and partner composition as the sensitivity setter (new line) | record: 319954 (2026-12-13T17:43:40.750624-05:00)
+- Finding id: hb-21-bmal1-partner | verdict: Added | line: HB-21 BMAL1 and partner composition as the sensitivity setter (new line) | recorded 2026-12-13T17:43:40.750624-05:00
 
 - A Nature Communications paper absent from our record shows BMAL1, a close relative of ARNT, forms BMAL1-HIF2alpha heterodimers that regulate a subset of HIF-2 targets in ccRCC; BMAL1 depletion reprograms HIF-2alpha chromatin association; and crucially, patient-derived xenografts sensitive to HIF-2 antagonists carry HIGHER BMAL1, while raising BMAL1 sensitises A498 cells to PT2399.
 - So partner identity sets how well a pocket drug works.
@@ -2353,7 +2313,7 @@
 
 ## 2026-12-13 - The assembly-state escape probably does NOT apply to the HB stromal programme, which walks back our own earlier report
 
-- Finding id: hb-has-box-scan | verdict: Caveat | line: Class-wide PAS-B liability, assembly-state escape | record: 319952 (2026-12-13T17:40:52.740578-05:00)
+- Finding id: hb-has-box-scan | verdict: Caveat | line: Class-wide PAS-B liability, assembly-state escape | recorded 2026-12-13T17:40:52.740578-05:00
 
 - The dimer-of-heterodimers escape needs an HRE-adjacent sequence to recruit the second heterodimer, and the paper itself says many HIF genes lack one.
 - Geometry was calibrated from the paper own constructs rather than its prose, after the prose definition failed its positive control: the HAS begins 6 bp after the RCGTG core in both fragments, and the control then passes, recovering the element 3.3 kb downstream of EPO.
@@ -2368,7 +2328,7 @@
 
 ## 2026-12-13 - The 5-LOX pathway in HB is a macrophage programme, not a stromal or glial one
 
-- Finding id: hb-12-alox5-is-myeloid | verdict: Corrected | line: HB-12 leukotriene blockade | record: 319948 (2026-12-13T17:35:47.015813-05:00)
+- Finding id: hb-12-alox5-is-myeloid | verdict: Corrected | line: HB-12 leukotriene blockade | recorded 2026-12-13T17:35:47.015813-05:00
 
 - HB-12 predicted 5-LOX and FLAP on the stromal and reactive glial compartments and absent from endothelium.
 - Bulk GSE148216 appeared to confirm the rim half (ALOX5 9.6 nodule vs 35.6 rim FPKM, complete separation), but single-nucleus GSE214906 localises ALOX5 to microglia (42 percent of nuclei) and perivascular macrophages (31-35 percent), at 1-3 percent in every other cell type.
@@ -2377,21 +2337,9 @@
 - But it does kill ALOX5AP as a HIF-discriminating readout in the tumour compartment: FLAP is barely expressed there, so the HIF-to-leukotriene link cannot be tested that way in HB.
 - Separately and against HB-8: PTGES (mPGES-1), the principal boswellic-acid target, is 0.00 FPKM in all three nodule samples and 0-2 percent of nuclei in every cell type, so the target is not expressed in this tissue at all.
 
-## 2026-12-13 - No HIF-1 drug can reach patients soon, but the dual HIF-1/HIF-2 class is a watch item, not a retirement
-
-- Finding id: hb-no-hif1-drug-exists | verdict: Caveat | line: Belzutifan combination partners | record: 319946 (2026-12-13T17:35:47.015813-05:00)
-
-- The therapeutic branch of the isoform question closes independently of the biology.
-- The only genuinely isoform-selective agent ever dosed in humans, the LNA antisense EZN-2968/RO7070179, showed human proof of mechanism and is dead with no sponsor, intravenous, with no CNS delivery route. [7070179]
-- Every orally available HIF-1 inhibitor (topotecan, digoxin, 2-methoxyestradiol, HSP90 inhibitors, bortezomib, PX-478) is indirect and non-selective, a by-product of hitting topoisomerase I, Na/K-ATPase, tubulin, HSP90 or the proteasome; most fail the corrected toxicity gate on additive myelosuppression against belzutifan anaemia of 86.4% (grade not stated in the source), all-cause grade 3+ 16.9% in the same cohort (PMID 42610708, n=59), and cardiac glycosides additionally suppress HIF-2-alpha and compound the on-target anaemia. [42610708]
-- The three direct HIF-1 binders are a DNA-intercalating antiseptic, a fungal epidithiodiketopiperazine and a DNA-intercalating antibiotic.
-- Of 35 active belzutifan trials, none combines it with any HIF-1-directed or pan-HIF agent.
-- Watch but do not act on the 2026 Hopkins/Maryland direct dual HIF-1/HIF-2 class (lead 1.21S9N), which notably did NOT reproduce the breathing abnormalities PT2385 caused in mice, but is mouse-stage, university-owned under a pending patent with no licensee and no CNS data.
-- Nearest practical substitute is vorinostat, not a HIF-1 inhibitor but reaching the same node by rescuing missense pVHL, with a completed VHL CNS HB trial, measured human CSF penetration above 10 nM and a marketed supply; its DLTs (thrombocytopenia, anaemia, fatigue) are all additive with belzutifan, so it is a dose-exploration question.
-
 ## 2026-12-13 - HB-20: ARNT2 may be the operative beta-subunit in the HB stromal cell, and it is invisible to every PD marker in use
 
-- Finding id: hb-18-arnt2 | verdict: Added | line: HIF-1 vs HIF-2 isoform gap | record: 319944 (2026-12-13T17:35:26.120939-05:00)
+- Finding id: hb-18-arnt2 | verdict: Added | line: HIF-1 vs HIF-2 isoform gap | recorded 2026-12-13T17:35:26.120939-05:00
 
 - HB stromal cells express ARNT2 at or above ARNT (53-54 percent of stromal nuclei vs ARNT 45 percent), the reverse of the ordering in the lesion endothelium (ARNT2 26 percent vs ARNT 44).
 - In bulk tissue ARNT2 is also the only HIF-pathway transcript besides HIF1A that is higher in the rim, with complete separation.
@@ -2411,7 +2359,7 @@
 
 ## 2026-12-13 - HB-18: PLVAP is the molecular identity of HB vascular leak
 
-- Finding id: hb-16-plvap-leak | verdict: Added | line: Leak-directed targets (non-VEGF) | record: 319942 (2026-12-13T17:35:26.120939-05:00)
+- Finding id: hb-16-plvap-leak | verdict: Added | line: Leak-directed targets (non-VEGF) | recorded 2026-12-13T17:35:26.120939-05:00
 
 - Plasmalemma vesicle-associated protein, the structural protein of endothelial fenestral diaphragms and absent from competent blood-brain-barrier endothelium, is expressed at 420-1425 FPKM in HB nodule tissue against 1.3-6.6 in rim tissue, the largest compartment difference in the permeability panel, and is endothelium-restricted at single-nucleus resolution (77 percent of endothelial nuclei).
 - It sits alongside a full activated tip-cell signature: ESM1, ANGPTL4, APLN, CAV1, PGF and VEGFA all at very high absolute levels and all nodule-restricted.
@@ -2420,7 +2368,7 @@
 
 ## 2026-12-13 - HB-16: the HIF1A:EPAS1 ratio is a compartment and purity metric for any bulk HB sample
 
-- Finding id: hb-14-hif1a-epas1-ratio | verdict: New finding | line: Data quality | record: 319940 (2026-12-13T17:35:10.60073-05:00)
+- Finding id: hb-14-hif1a-epas1-ratio | verdict: New finding | line: Data quality | recorded 2026-12-13T17:35:10.60073-05:00
 
 - EPAS1 is the HB tumour cell dominant transcript and HIF1A is compartment-invariant, so their ratio reads tumour content without a reference panel.
 - It separates annotated nodule from annotated rim with no overlap in GSE148216.
@@ -2430,7 +2378,7 @@
 
 ## 2026-12-13 - HB-15: the cyst is not HIF-1 driven. HB has exactly one HIF-driven compartment
 
-- Finding id: hb-13-one-hif-compartment | verdict: Retired | line: Cystic compartment | record: 319938 (2026-12-13T17:35:10.60073-05:00)
+- Finding id: hb-13-one-hif-compartment | verdict: Retired | line: Cystic compartment | recorded 2026-12-13T17:35:10.60073-05:00
 
 - The proposition that the cystic compartment is HIF-1-alpha driven is refuted, not merely unsupported.
 - Reanalysis of GSE148216 (3 solid vs 3 cystic human CNS HB, 20308 genes) shows the HIF1A:EPAS1 ratio separates the compartments completely with no overlap (0.005-0.083 solid, 0.996-1.950 cystic), but the cystic compartment carries NO active hypoxic programme of either isoform: ADM, ANGPTL4, VEGFA, EGLN3, NDRG1 and HILPDA all collapse with EPAS1 while housekeeping glycolytic genes stay flat.
@@ -2445,7 +2393,7 @@
 
 ## 2026-12-13 - HB is not HIF-2-only: HIF-1-alpha is present and active in the stromal cell
 
-- Finding id: hb-hif1-present-in-hb | verdict: Corrected | line: HIF-1 vs HIF-2 isoform gap | record: 319936 (2026-12-13T17:34:53.280008-05:00)
+- Finding id: hb-hif1-present-in-hb | verdict: Corrected | line: HIF-1 vs HIF-2 isoform gap | recorded 2026-12-13T17:34:53.280008-05:00
 
 - Our record held that hemangioblastoma is HIF-2-alpha driven and therefore that any HIF-1-alpha mechanism is a category error.
 - That is wrong.
@@ -2455,7 +2403,7 @@
 
 ## 2026-12-13 - PAS-B ligand binding depends on assembly state, a second escape needing no mutation at all
 
-- Finding id: hb-dohd-assembly-escape | verdict: New finding | line: Class-wide PAS-B liability | record: 319934 (2026-12-13T17:33:22.889197-05:00)
+- Finding id: hb-dohd-assembly-escape | verdict: New finding | line: Class-wide PAS-B liability | recorded 2026-12-13T17:33:22.889197-05:00
 
 - Cryo-EM shows HIF-1 and HIF-2 form dimer-of-heterodimer complexes on extended enhancer DNA, with the second heterodimer bound inverted to an HRE-adjacent sequence 8 bp away, ARNT PAS-B domains dominating the interface, and mixed HIF-1/HIF-2 complexes assembling on the same DNA.
 - Ligands for isolated PAS-B domains bound the simple HIF-2 heterodimer but engaged the larger complex differently.
@@ -2464,7 +2412,7 @@
 
 ## 2026-12-13 - The first agent anywhere reported to work in the belzutifan-resistant G323E gatekeeper background
 
-- Finding id: hb-14-lox-hif2 | verdict: Added | line: HB-14 LOX inhibition as an indirect HIF-2 destabiliser (new line) | record: 319932 (2026-12-13T17:33:22.889197-05:00)
+- Finding id: hb-14-lox-hif2 | verdict: Added | line: HB-14 LOX inhibition as an indirect HIF-2 destabiliser (new line) | recorded 2026-12-13T17:33:22.889197-05:00
 
 - A preprint found in a proper preprint sweep shows lysyl oxidase oxidises and stabilises HIF-2alpha by antagonising HUWE1-mediated ubiquitination, while separately remodelling matrix and driving angiogenesis.
 - LOX inhibition destabilises HIF-2alpha and, in the authors words, remains effective in belzutifan-resistant HIF-2alpha G323E-mutant tumours.
@@ -2475,7 +2423,7 @@
 
 ## 2026-12-13 - The phospho-gate query is not free, but one peptide reads both escape mechanisms at once
 
-- Finding id: hb-pas-b-prm-assay | verdict: Corrected | line: PAS-B phospho-gate, class-wide HIF-2 inhibitor risk | record: 319930 (2026-12-13T17:31:17.879863-05:00)
+- Finding id: hb-pas-b-prm-assay | verdict: Corrected | line: PAS-B phospho-gate, class-wide HIF-2 inhibitor risk | recorded 2026-12-13T17:31:17.879863-05:00
 
 - We recorded that the first step on the phospho-T324 escape was a free query of existing phospho-proteomes.
 - It was run against the aggregated public proteomics record for EPAS1 (UniProt Q99814) and cannot be answered: there is a peptide coverage hole at residues 319 to 330, so residue 324 has never been observed in any public peptide, and the whole 870-residue protein carries exactly one localised phosphorylation.
@@ -2486,7 +2434,7 @@
 
 ## 2026-12-13 - Every HIF output is stromal and every receptor endothelial, and the basement-membrane sleeve is endothelium-made
 
-- Finding id: hb-ligand-receptor-split | verdict: New finding | line: Remnant lane and the PGF/PlGF candidate | record: 319928 (2026-12-13T17:27:19.065778-05:00)
+- Finding id: hb-ligand-receptor-split | verdict: New finding | line: Remnant lane and the PGF/PlGF candidate | recorded 2026-12-13T17:27:19.065778-05:00
 
 - VEGFA 97.3% stromal versus 8.2% endothelial; PGF 71.4% stromal with NRP1 86.5% endothelial; CA9 20.9% stromal versus 0.0% endothelial; HILPDA 44.0% stromal versus 2.8% endothelial.
 - (Limit, stated beside the finding: in the chr3-loss hemangioblastoma clone of public dataset GSE214906, SLC2A1 (GLUT1) is BELOW the 20 per cent detection floor in the same nuclei, 9.8 per cent at 2,881 UMI and 16.1 at 4,937, against the 82-86 per cent PGF and 84-88 per cent EGLN3 those nuclei carry (detection rates in the 143 chr3-loss nuclei of the 2,176-nucleus QC-filtered object of that dataset, which is the denominator these counts belong to and not the 2,330 nuclei of the deposited filtered matrices, every nucleus binomially downsampled with seed 0 to the stated depth and the 63 chr3-intact nuclei downsampled to the same depth, Fisher exact two-sided).
@@ -2500,7 +2448,7 @@
 
 ## 2026-12-13 - Cyclin D1 is transcribed in the HB stromal cell while nothing is cycling, so the kill criterion must be Ki-67
 
-- Finding id: hb-ccnd1-made-not-cycling | verdict: Caveat | line: Cyclin D1 / CDK4-6 as the HIF-2 cell-autonomous output | record: 319926 (2026-12-13T17:27:19.065778-05:00)
+- Finding id: hb-ccnd1-made-not-cycling | verdict: Caveat | line: Cyclin D1 / CDK4-6 as the HIF-2 cell-autonomous output | recorded 2026-12-13T17:27:19.065778-05:00
 
 - Stromal CCND1 41.2%, CDK6 39.6%, CDK4 9.9%, against MKI67 3.3% and TOP2A 10.4% of 182 stromal nuclei.
 - The HIF-2 cell-autonomous output is present transcriptionally in a cell that does not proliferate.
@@ -2509,7 +2457,7 @@
 
 ## 2026-12-13 - The Ang-2/Tie-2 axis in HB is endothelial-autocrine, which strengthens it as a target
 
-- Finding id: hb-13-endothelial-autocrine | verdict: New finding | line: HB-13 Ang-2 / Tie-2 | record: 319924 (2026-12-13T17:27:01.646402-05:00)
+- Finding id: hb-13-endothelial-autocrine | verdict: New finding | line: HB-13 Ang-2 / Tie-2 | recorded 2026-12-13T17:27:01.646402-05:00
 
 - Compartment-resolved: TEK 64.6% and ANGPT2 52.4% of endothelial nuclei against ANGPT1 1.1%, with stromal TEK only 3.3%.
 - The axis sits in the compartment a TIE2 intervention would have to act on, and the Ang-2 to Ang-1 ratio is extreme there.
@@ -2518,7 +2466,7 @@
 
 ## 2026-12-13 - PAX2 is now a powered null in the HB stromal compartment
 
-- Finding id: hb-pax2-null-powered | verdict: Retired | line: HB cell of origin | record: 319922 (2026-12-13T17:27:01.646402-05:00)
+- Finding id: hb-pax2-null-powered | verdict: Retired | line: HB cell of origin | recorded 2026-12-13T17:27:01.646402-05:00
 
 - PAX2 is detected in 0 of 182 stromal nuclei and 0.4% of endothelial nuclei in the clustered public HB single-nucleus data, which excludes a true rate above about 2%.
 - The haemangioblast retirement stands, but the PAX2-positive basket/stellate replacement model must not be adopted.
@@ -2527,7 +2475,7 @@
 
 ## 2026-12-13 - HB-12 survives with a changed cell of origin: the leukotriene producer is the macrophage, not the stromal cell
 
-- Finding id: hb-12-myeloid-producer | verdict: New finding | line: HB-12 leukotriene blockade | record: 319920 (2026-12-13T17:27:01.646402-05:00)
+- Finding id: hb-12-myeloid-producer | verdict: New finding | line: HB-12 leukotriene blockade | recorded 2026-12-13T17:27:01.646402-05:00
 
 - Per-compartment reads of GSE214906 confirm CysLT1 (CYSLTR1) on lesion endothelium, 15.0% of 466 endothelial nuclei against 4.9% stromal.
 - But the synthetic arm is not where we predicted: ALOX5 is 31.8% in myeloid nuclei against 4.9% stromal and 1.1% endothelial, and ALOX5AP is 4.5% myeloid, 0.2% endothelial.
@@ -2536,7 +2484,7 @@
 
 ## 2026-12-13 - The glucocorticoid receptor is in BOTH HB compartments, so the predicted discriminator fails
 
-- Finding id: hb-gr-both-compartments | verdict: Corrected | line: Dexamethasone / steroid leak-versus-ligand probe | record: 319918 (2026-12-13T17:26:39.172852-05:00)
+- Finding id: hb-gr-both-compartments | verdict: Corrected | line: Dexamethasone / steroid leak-versus-ligand probe | recorded 2026-12-13T17:26:39.172852-05:00
 
 - Compartment-resolved reads of the public HB single-nucleus data (GSE214906, clustered here, thresholds pre-registered) detect NR3C1 in 53.3% of 182 stromal nuclei and 65.0% of 466 endothelial nuclei.
 - Our IHC panel recorded that GR had never been shown in HB and predicted a stromal-negative, endothelium-positive pattern as the strongest support for steroid acting on the junction rather than the ligand.
@@ -2545,7 +2493,7 @@
 
 ## 2026-12-13 - The public HB single-nucleus data answer several of this maps propositions for free, and contradict two of the programme's own earlier positions
 
-- Finding id: hb-gse214906-proposition-reads | verdict: New finding | line: Post-belzutifan remnant propositions | record: 319916 (2026-12-13T17:17:59.375605-05:00)
+- Finding id: hb-gse214906-proposition-reads | verdict: New finding | line: Post-belzutifan remnant propositions | recorded 2026-12-13T17:17:59.375605-05:00
 
 - Reads from GSE214906, per-sample fraction of nuclei, NOT compartment-resolved because the cells are not yet clustered.
 - SUPPORTED: HB tissue is HIF-1-competent, HIF1A 21.6 to 45.3 percent alongside EPAS1 in every sample, which was an inference and is now a measurement; ARNT2 is genuinely present at 4 to 25.5 percent, so the ARNT2 blind-spot idea survives.
@@ -2566,7 +2514,7 @@
 
 ## 2026-12-13 - GSE214906 marker test done: the data ARE hemangioblastoma, the schwannoma label is a metadata error, and the outreach ask is closed
 
-- Finding id: hb-gse214906-is-hemangioblastoma | verdict: Corrected | line: HB single-cell atlas | record: 319914 (2026-12-13T17:17:59.375605-05:00)
+- Finding id: hb-gse214906-is-hemangioblastoma | verdict: Corrected | line: HB single-cell atlas | recorded 2026-12-13T17:17:59.375605-05:00
 
 - Earlier today I logged that no single-cell atlas of hemangioblastoma exists and that the NIH vorinostat single-nucleus data were probably unpublished, making a request to Chittiboina or Lonser the highest-value step in the programme.
 - Another thread found GEO GSE214906, public since 2025-10-01, with a series-level title of Single nucleus RNAseq of VHL hemangioblastomas but all four sample records titled VS1 to VS4 and carrying a vestibular schwannoma cell-type field.
@@ -2581,7 +2529,7 @@
 
 ## 2026-12-13 - Panel B rests on a phospho-LATS1 antibody that does not exist at FFPE grade
 
-- Finding id: hb-hippo-antibody-gap | verdict: Caveat | line: Panel B, the Hippo arm of the archived-HB IHC panel | record: 319912 (2026-12-13T17:12:30.69665-05:00)
+- Finding id: hb-hippo-antibody-gap | verdict: Caveat | line: Panel B, the Hippo arm of the archived-HB IHC panel | recorded 2026-12-13T17:12:30.69665-05:00
 
 - Checked at vendor level today.
 - CST 9159, which our panel spec names for phospho-LATS1 T1079, lists Western blot and immunofluorescence only, and CST 8654 is Western blot only.
@@ -2592,7 +2540,7 @@
 
 ## 2026-12-13 - The DDI gate is not a week and low thousands of dollars
 
-- Finding id: hb-ddi-gate-cost-corrected | verdict: Caveat | line: The CYP2C19 and UGT2B17 gate before any herbal on belzutifan | record: 319910 (2026-12-13T17:12:30.69665-05:00)
+- Finding id: hb-ddi-gate-cost-corrected | verdict: Caveat | line: The CYP2C19 and UGT2B17 gate before any herbal on belzutifan | recorded 2026-12-13T17:12:30.69665-05:00
 
 - Reagents are cheap and now verified: all six boswellic acids at Cayman come to 402 dollars at 1 mg each, and the USP Boswellia serrata Extract Reference Standard 1076250 is 410 dollars a gram, which makes the extract arm compendially defensible. [1076250]
 - The service is the cost.
@@ -2605,7 +2553,7 @@
 
 ## 2026-12-13 - Hemangioblastoma FFPE is purchasable, so the panel pilot needs no counterparty
 
-- Finding id: hb-tissue-purchasable-tma | verdict: New finding | line: Tissue source for the archived-HB IHC panel | record: 319906 (2026-12-13T17:12:07.293054-05:00)
+- Finding id: hb-tissue-purchasable-tma | verdict: New finding | line: Tissue source for the archived-HB IHC panel | recorded 2026-12-13T17:12:07.293054-05:00
 
 - TissueArray.com GL1201a, a 120-case brain tumour array at 364 dollars a slide, carries two cerebellar hemangioblastoma cores, J1 and J2, verified on the live product page.
 - Fresh-cut sectioning, required for phospho antibodies, carries a three-slide minimum, so a real order is 1,092 dollars and yields six HB core-sections, plus 100-plus comparator CNS tumour cores on the same slide.
@@ -2616,7 +2564,7 @@
 
 ## 2026-12-13 - LITESPARK-004 does report dexamethasone exposure, for four patients
 
-- Finding id: hb-litespark004-steroid-data-exists | verdict: Corrected | line: Are our CNS HB response rates auditable on steroid exposure | record: 319904 (2026-12-13T17:12:07.293054-05:00)
+- Finding id: hb-litespark004-steroid-data-exists | verdict: Corrected | line: Are our CNS HB response rates auditable on steroid exposure | recorded 2026-12-13T17:12:07.293054-05:00
 
 - Our record said zero VHL or HB interventional trials treat corticosteroids as inclusion, exclusion, covariate or stratum.
 - That is true of the trial design and of the registry record, and false as a claim that no steroid data exist.
@@ -2626,7 +2574,7 @@
 
 ## 2026-12-13 - A public GEO series holds human VHL hemangioblastoma single-nucleus RNA-seq, and it is real
 
-- Finding id: hb-public-snrnaseq-gse214906 | verdict: Corrected | line: Public data available for HB compartment questions | record: 319902 (2026-12-13T17:11:51.007003-05:00)
+- Finding id: hb-public-snrnaseq-gse214906 | verdict: Corrected | line: Public data available for HB compartment questions | recorded 2026-12-13T17:11:51.007003-05:00
 
 - Our standing note that no HB single-cell or bulk transcriptomic dataset exists, so the compartment questions cannot be closed in silico, is wrong.
 - GEO GSE214906 has been public since 1 Oct 2025, titled Single nucleus RNAseq of VHL hemangioblastomas, four CellRanger matrices, contributors Asuzu and Chittiboina, matching PMID 37018064 whose own data-availability statement says the human data are not public. [37018064]
@@ -2637,7 +2585,7 @@
 
 ## 2026-12-13 - Chromatin-genotype selection for belzutifan has a mechanism but no clinical support; do not propose it
 
-- Finding id: hb-chromatin-genotype-selection-dead | verdict: Retired | line: Biomarker selection for belzutifan | record: 319900 (2026-12-13T17:07:24.414667-05:00)
+- Finding id: hb-chromatin-genotype-selection-dead | verdict: Retired | line: Biomarker selection for belzutifan | recorded 2026-12-13T17:07:24.414667-05:00
 
 - The idea that PBRM1, SETD2, BAP1 or KDM5C status predicts belzutifan response is mechanistically attractive and clinically unsupported.
 - In the largest real-world sporadic ccRCC belzutifan cohort (n=88, ORR 33.0 percent, median PFS 8.8 months), PFS did not differ by somatic VHL status (11.0 versus 3.2 months, HR 0.59, P=0.22) or by other 3p genes, and the authors call it underpowered.
@@ -2647,7 +2595,7 @@
 
 ## 2026-12-13 - FOOTPRINT-REBOUND: the withdrawal experiment has already happened in existing imaging
 
-- Finding id: hb-footprint-rebound | verdict: New probe | line: Post-belzutifan remnant | record: 319898 (2026-12-13T17:07:24.414667-05:00)
+- Finding id: hb-footprint-rebound | verdict: New probe | line: Post-belzutifan remnant | recorded 2026-12-13T17:07:24.414667-05:00
 
 - If the remnant is a retained vascular scaffold, then interrupting or stopping belzutifan should produce regrowth within the pre-existing lesion footprint and faster than de novo growth, because sprouts re-enter empty sleeves within about a day in the canonical model and endothelial proliferation rises with time off drug in human VHL-pathway tumours.
 - The natural experiment is already done and already imaged: treatment interruption occurred in 80 percent of patients and dose reduction in 60 percent in the Vanderbilt real-world series, and 20.3 percent discontinued in the multicentre cohort.
@@ -2656,7 +2604,7 @@
 
 ## 2026-12-13 - LACTYL-PERICYTE: inactive VHL triggers histone lactylation that drives PDGFRB without passing through HIF-2
 
-- Finding id: hb-lactylation-escape | verdict: New finding | line: Metabolic escape from HIF-2 blockade | record: 319896 (2026-12-13T17:07:02.88482-05:00)
+- Finding id: hb-lactylation-escape | verdict: New finding | line: Metabolic escape from HIF-2 blockade | recorded 2026-12-13T17:07:02.88482-05:00
 
 - Inactive VHL, not HIF-2, actively triggers histone lactylation, which transcribes PDGFRB in a self-reinforcing positive-feedback loop, with patient-tissue correlation and in vivo rescue.
 - Because the chain is not drawn from HIF-2alpha, nothing predicts that belzutifan reverses it, and in a pericyte-rich lesion a PDGFRB-reinforcing loop matters more than it does in kidney.
@@ -2665,7 +2613,7 @@
 
 ## 2026-12-13 - HIF-2 sustains its own transcription in kidney cancer through RENAL-lineage enhancers, which HB does not have
 
-- Finding id: hb-epas1-circuit-may-not-apply | verdict: New finding | line: What sustains HIF-2 output in an HB stromal cell | record: 319894 (2026-12-13T17:07:02.88482-05:00)
+- Finding id: hb-epas1-circuit-may-not-apply | verdict: New finding | line: What sustains HIF-2 output in an HB stromal cell | recorded 2026-12-13T17:07:02.88482-05:00
 
 - Two 2026 papers establish that HIF-2alpha in clear cell renal cancer sustains its own transcription.
 - A genome-wide CRISPR screen identified a SOCS3-JAK1-STAT3 circuit acting at distal enhancers upstream of EPAS1 that loop to its promoter, with both CRISPRi of the loop and pharmacological JAK1/STAT3 inhibition cutting HIF-2alpha and tumour growth, validated in patient samples (note the corrigendum, PMID 42741946, before quoting figures). [42741946]
@@ -2675,7 +2623,7 @@
 
 ## 2026-12-13 - PMID 26377554 is a meningioma paper, not an HB mast-cell-versus-edema correlation
 
-- Finding id: hb-mast-cell-citation-corrected | verdict: Corrected | line: Citation hygiene | record: 319892 (2026-12-13T17:07:02.88482-05:00)
+- Finding id: hb-mast-cell-citation-corrected | verdict: Corrected | line: Citation hygiene | recorded 2026-12-13T17:07:02.88482-05:00
 
 - We have been carrying PMID 26377554 as evidence of a mast-cell-density-versus-peritumoral-edema correlation in hemangioblastoma. [26377554]
 - It is Polyzoidis et al., Mast cells in MENINGIOMAS and brain inflammation, J Neuroinflammation 2015.
@@ -2687,7 +2635,7 @@
 
 ## 2026-12-13 - There is no single-cell atlas of hemangioblastoma, and the data may already exist unpublished at NIH
 
-- Finding id: hb-single-cell-atlas-gap | verdict: New finding | line: Research infrastructure | record: 319890 (2026-12-13T17:07:02.88482-05:00)
+- Finding id: hb-single-cell-atlas-gap | verdict: New finding | line: Research infrastructure | recorded 2026-12-13T17:07:02.88482-05:00
 
 - Four of the six lanes searched for HB single-cell or single-nucleus transcriptomics independently and all four returned ZERO records.
 - It is the asset that would answer most of this maps propositions faster and more cheaply than the immunohistochemistry we are proposing, because nearly every claim here is a claim about WHICH COMPARTMENT carries which protein.
@@ -2698,7 +2646,7 @@
 
 ## 2026-12-13 - Anatomical site, not genotype and not cystic-versus-solid, is the stratifier the data supports
 
-- Finding id: hb-site-is-the-stratifier | verdict: New finding | line: How to stratify HB response | record: 319888 (2026-12-13T17:06:28.019105-05:00)
+- Finding id: hb-site-is-the-stratifier | verdict: New finding | line: How to stratify HB response | recorded 2026-12-13T17:06:28.019105-05:00
 
 - Genome-wide DNA methylation profiling of 47 hemangioblastomas from 42 patients found two distinct subgroups that track anatomical site: cluster 1 was 97 percent cerebellar, cluster 2 was 94 percent non-cerebellar, with significantly more copy-number alteration in cluster 1 (mean 262 versus 109 Mb) and loss of chromosome 6 in 30 percent of cluster 1 and 0 percent of cluster 2.
 - Critically, NO relevant methylation differences were found between sporadic and VHL-related tumours, or between cystic and non-cystic tumours.
@@ -2708,7 +2656,7 @@
 
 ## 2026-12-13 - Atorvastatin reclassified from partner bet to mechanism probe, with a possible contraindication to check first
 
-- Finding id: hb-atorvastatin-reclassified | verdict: Caveat | line: Belzutifan partners | record: 319886 (2026-12-13T17:06:28.019105-05:00)
+- Finding id: hb-atorvastatin-reclassified | verdict: Caveat | line: Belzutifan partners | recorded 2026-12-13T17:06:28.019105-05:00
 
 - Atorvastatin was moved to ADVANCE as a belzutifan partner on 12-07.
 - Two lanes independently raised problems that do not kill it but change what it is for.
@@ -2720,7 +2668,7 @@
 
 ## 2026-12-13 - The arrested embryonic haemangioblast framing is retired; stop proposing differentiation agents
 
-- Finding id: hb-haemangioblast-framing-retired | verdict: Retired | line: HB cell of origin and differentiation therapy | record: 319884 (2026-12-13T17:06:28.019105-05:00)
+- Finding id: hb-haemangioblast-framing-retired | verdict: Retired | line: HB cell of origin and differentiation therapy | recorded 2026-12-13T17:06:28.019105-05:00
 
 - The haemangioblast model of the HB stromal cell rests on immunohistochemistry that does not replicate.
 - Brachyury was reported positive in 26 to 55 percent in one series and consistently in the 2006 paper, but in the largest modern cohort of 112 hemangioblastomas brachyury was positive in only 3.8 percent, SATB2 in 2.1 percent, and SOX17 in NONE, against CAIX 100 percent and inhibin-alpha 84.5 percent.
@@ -2730,7 +2678,7 @@
 
 ## 2026-12-13 - Dose escalation above 120 mg is retired as an answer to a non-shrinking lesion
 
-- Finding id: hb-belzutifan-dose-escalation-retired | verdict: Retired | line: Tactics for a non-shrinking responder | record: 319882 (2026-12-13T17:06:03.508915-05:00)
+- Finding id: hb-belzutifan-dose-escalation-retired | verdict: Retired | line: Tactics for a non-shrinking responder | recorded 2026-12-13T17:06:03.508915-05:00
 
 - Belzutifans efficacy exposure-response is generally flat with non-significant positive trends, while grade 3 or worse anaemia has a positive exposure relationship and depends on baseline haemoglobin.
 - The randomised LITESPARK-013 comparison of 120 mg versus 200 mg was negative on every endpoint: ORR 23.7 versus 23.1 percent, PFS hazard ratio 0.94, OS hazard ratio 1.11, grade 3-4 treatment-related adverse events 46 percent in both arms.
@@ -2741,7 +2689,7 @@
 
 ## 2026-12-13 - A phospho-gate at the PAS-B pocket that no sequencing assay would detect, and a class-wide single-pocket risk
 
-- Finding id: hb-pas-b-phospho-gate | verdict: New finding | line: On-target escape from HIF-2 blockade | record: 319880 (2026-12-13T17:06:03.508915-05:00)
+- Finding id: hb-pas-b-phospho-gate | verdict: New finding | line: On-target escape from HIF-2 blockade | recorded 2026-12-13T17:06:03.508915-05:00
 
 - Molecular dynamics of belzutifan bound to HIF-2alpha and ARNT shows two things.
 - First, the G323E natural variant lowers belzutifans apparent affinity and loosens the PAS-B F-alpha helix, so belzutifan does share the PT2385 gatekeeper liability that Courtney 2020 asserted but never demonstrated.
@@ -2753,7 +2701,7 @@
 
 ## 2026-12-13 - HB-13 opened: Ang-2/Tie-2 sustainment, from the cerebral cavernous malformation analogy
 
-- Finding id: hb-13-tie2-ang2 | verdict: Added | line: Non-VEGF leak and remnant candidates | record: 319878 (2026-12-13T17:06:03.508915-05:00)
+- Finding id: hb-13-tie2-ang2 | verdict: Added | line: Non-VEGF leak and remnant candidates | recorded 2026-12-13T17:06:03.508915-05:00
 
 - In cerebral cavernous malformation there is no augmented VEGFR2 signalling in human or mouse lesions, and neither genetic nor pharmacological VEGFR2 blockade reduces lesion formation; instead phospho-TIE2 is markedly raised, MEKK3-KLF2/4 induces TIE2, and TIE2 blockade gives almost complete rescue.
 - That is the clinical shape of our problem, since we have already retired anti-VEGF as a class for HB and HIF-2 blockade still leaves most CNS lesions without an objective response.
@@ -2763,7 +2711,7 @@
 
 ## 2026-12-13 - No post-HIF-2-inhibitor population exists anywhere, by systematic exclusion
 
-- Finding id: hb-no-post-hif2i-population | verdict: New finding | line: Evidence base for the remnant lane | record: 319876 (2026-12-13T17:05:37.451829-05:00)
+- Finding id: hb-no-post-hif2i-population | verdict: New finding | line: Evidence base for the remnant lane | recorded 2026-12-13T17:05:37.451829-05:00
 
 - Every HIF-2 inhibitor trial excludes patients who have had a HIF-2 inhibitor.
 - Verified today by fetching full eligibility text across three sponsors: the Arcus phase 3 of casdatifan plus cabozantinib (NCT07011719, n=720) excludes prior HIF-2alpha inhibitor or cabozantinib; the Vanderbilt casdatifan serial-biopsy pilot (NCT07748988) excludes prior HIF-2alpha inhibitors; and Betta Pharmaceuticals phase 1 of BPI-452080 (NCT05843305) excludes prior treatment with another HIF-2alpha inhibitor. [NCT07011719, NCT07748988, NCT05843305]
@@ -2773,7 +2721,7 @@
 
 ## 2026-12-13 - GHOST-SLEEVE: the remnant as a decellularised vascular scaffold
 
-- Finding id: hb-ghost-sleeve | verdict: New probe | line: Post-belzutifan remnant | record: 319874 (2026-12-13T17:05:37.451829-05:00)
+- Finding id: hb-ghost-sleeve | verdict: New probe | line: Post-belzutifan remnant | recorded 2026-12-13T17:05:37.451829-05:00
 
 - The best structural explanation for responds-but-does-not-shrink is a persistent collagen-IV and laminin basement-membrane sleeve, still invested by surviving PDGFRB-positive pericytes, enclosing a gliotic cyst.
 - Four lines converge.
@@ -2785,7 +2733,7 @@
 
 ## 2026-12-13 - CYST NOT CELL: the free null that gates everything else
 
-- Finding id: hb-cyst-not-cell-gate | verdict: New probe | line: Post-belzutifan remnant | record: 319872 (2026-12-13T17:05:37.451829-05:00)
+- Finding id: hb-cyst-not-cell-gate | verdict: New probe | line: Post-belzutifan remnant | recorded 2026-12-13T17:05:37.451829-05:00
 
 - LITESPARK-004 scored CNS hemangioblastoma two ways: 44 percent response with cystic components included, 76 percent when only lesions with a measurable solid nodule were assessed.
 - So the nodule responds in about three of four lesions and the volume that dominates composite diameter is largely not nodule.
@@ -2795,7 +2743,7 @@
 
 ## 2026-12-13 - Four independent lanes say the remnant is not a tumour cell escaping the drug
 
-- Finding id: hb-remnant-not-an-escaping-cell | verdict: New finding | line: Post-belzutifan remnant (responds, does not shrink) | record: 319870 (2026-12-13T17:05:14.438754-05:00)
+- Finding id: hb-remnant-not-an-escaping-cell | verdict: New finding | line: Post-belzutifan remnant (responds, does not shrink) | recorded 2026-12-13T17:05:14.438754-05:00
 
 - Six parallel literature lanes were run on post-HIF-2-inhibitor escape.
 - Four of them, starting from unrelated literatures, converged on the same conclusion without being told each others answer: the non-shrinking volume is not a cell that has learned to live without HIF-2.
@@ -2805,7 +2753,7 @@
 
 ## 2026-12-13 - Leukotriene blockade (HB-12) added: montelukast, dose-escalated 10, 20, 40 mg; zafirlukast excluded
 
-- Finding id: hb-12-leukotriene-blockade | verdict: Added | line: Non-VEGF leak list | record: 319862 (2026-12-13T12:09:55.934423-05:00)
+- Finding id: hb-12-leukotriene-blockade | verdict: Added | line: Non-VEGF leak list | recorded 2026-12-13T12:09:55.934423-05:00
 
 - The pathway sits downstream of VHL loss, which we had missed: the leukotriene accessory protein FLAP is a direct HIF-1 target shown in human brain endothelium, and in human kidney tumours 5-lipoxygenase was high where the VHL protein was reduced and drove VEGF in VHL-deficient cells.
 - The weak point is that every such result is HIF-1, and hemangioblastoma is HIF-2 driven.
@@ -2814,7 +2762,7 @@
 
 ## 2026-12-13 - Boswellia (HB-8) drops to behind propranolol and leukotriene blockade, with a lab gate before any human dose
 
-- Finding id: hb-8-boswellia | verdict: Demoted | line: Non-VEGF leak list | record: 319860 (2026-12-13T12:09:55.934423-05:00)
+- Finding id: hb-8-boswellia | verdict: Demoted | line: Non-VEGF leak list | recorded 2026-12-13T12:09:55.934423-05:00
 
 - Two of our own earlier claims were wrong.
 - It is not a clean non-VEGF agent (one boswellic acid inhibits VEGFR2 in the lab, though at 50 to 1700 times achievable human levels), and it was not shown to spare steroids (median dexamethasone was zero in both arms of the one randomised trial).
@@ -2824,7 +2772,7 @@
 
 ## 2026-12-13 - Glucocorticoid made belzutifan work better in VHL-deficient kidney cancer models
 
-- Finding id: hb-glucocorticoid-potentiates-belzutifan | verdict: New finding | line: Belzutifan partners | record: 319858 (2026-12-13T12:09:55.934423-05:00)
+- Finding id: hb-glucocorticoid-potentiates-belzutifan | verdict: New finding | line: Belzutifan partners | recorded 2026-12-13T12:09:55.934423-05:00
 
 - Opposite to the intuition.
 - Dexamethasone potentiated belzutifan in orthotopic cell-line and patient-derived kidney tumour models by lowering lactate-driven histone lactylation.
@@ -2833,7 +2781,7 @@
 
 ## 2026-12-13 - Published CNS hemangioblastoma response rates cannot be audited for steroid use
 
-- Finding id: hb-response-rates-not-auditable | verdict: Caveat | line: How response is scored | record: 319856 (2026-12-13T12:09:55.934423-05:00)
+- Finding id: hb-response-rates-not-auditable | verdict: Caveat | line: How response is scored | recorded 2026-12-13T12:09:55.934423-05:00
 
 - Response in these trials is scored on contrast enhancement, and in hemangioblastoma enhancement is permeability: contrast leaks into the cyst.
 - No VHL or hemangioblastoma trial we checked records corticosteroids as an inclusion, exclusion, covariate or stratum.
@@ -2841,7 +2789,7 @@
 
 ## 2026-12-13 - Dexamethasone is the human leak-versus-growth separation experiment, never run in hemangioblastoma
 
-- Finding id: hb-dex-leak-probe | verdict: New probe | line: Leak versus growth | record: 319854 (2026-12-13T12:09:55.934423-05:00)
+- Finding id: hb-dex-leak-probe | verdict: New probe | line: Leak versus growth | recorded 2026-12-13T12:09:55.934423-05:00
 
 - In other brain tumours dexamethasone cuts the contrast transfer constant by about 20 to 35 percent within days while tumour blood flow and blood volume do not change.
 - That is the separation of leak from growth we have been trying to build, done with a drug these patients already receive.
@@ -2849,7 +2797,7 @@
 
 ## 2026-12-13 - Anti-VEGF add-ons retired as a class on a belzutifan backbone
 
-- Finding id: hb-9-anti-vegf-retired | verdict: Retired | line: Leak and edema add-ons | record: 319852 (2026-12-13T12:09:55.934423-05:00)
+- Finding id: hb-9-anti-vegf-retired | verdict: Retired | line: Leak and edema add-ons | recorded 2026-12-13T12:09:55.934423-05:00
 
 - Belzutifan already suppresses the HIF-2 to VEGF axis, so a second VEGF-axis drug is redundant and adds hypertension and bleeding risk.
 - In VHL, pazopanib produced responses in only 2 of 49 CNS hemangioblastomas with one fatal CNS bleed, and labelled bevacizumab reached about a third of lesions.

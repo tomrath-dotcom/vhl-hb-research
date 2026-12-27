@@ -243,6 +243,26 @@
     {
       "ops_id": 320278,
       "why": "cold read 2026-12-23 slug sweep: the slug carries a bare surname and slugs are published. The person is an author of the work cited, which the rule permits in prose that shows the reader who they are; the name appears in no sentence in the corpus, so an identifier is all a reader gets."
+    },
+    {
+      "ops_id": 319946,
+      "why": "census 12-27: publishes the struck wording 'grade not stated in the source' for the 86.4 per cent anaemia figure; the grade is in that paper's Discussion"
+    },
+    {
+      "ops_id": 319964,
+      "why": "census 12-27: same struck wording"
+    },
+    {
+      "ops_id": 319984,
+      "why": "census 12-27: same struck wording, beside a correctly categorised label figure"
+    },
+    {
+      "ops_id": 320598,
+      "why": "census 12-27: same struck wording"
+    },
+    {
+      "ops_id": 320076,
+      "why": "census 12-27: publishes the superseded 12-13 155-nucleus build figure AIFM2 13.2 against 0.9, the figure repaired on b1 on 12-23 and never swept out of the findings half"
     }
   ],
   "release_tissue": [

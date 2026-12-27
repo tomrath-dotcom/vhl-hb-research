@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:05:08.203005-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:09:15.588178-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # Not in this export
 
@@ -19,7 +19,7 @@ A clearance is recorded against the exact text a person read, so editing a recor
 
 The same applies to the source rule. Where a record speaks of this project's own tissue or nuclei without naming a public accession, how the figure was derived and the depth it was derived at, it is withheld; that rule cannot tell a figure from a sentence saying what someone proposes to read, so a person can read one such record and clear it, again against the exact text they read and withdrawn by any later edit. 0 entries are withheld here because such a reading has been withdrawn that way, and this run withdrew 0 of them. No release of either kind is ever granted by a pattern, and neither rule is relaxed for any record that has not been read.
 
-Findings not exported: 95 (superseded by a later correction 11, withheld at review 44, awaiting review 7, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 4, held back for revision 26, unparseable 3).
+Findings not exported: 96 (superseded by a later correction 11, withheld at review 44, awaiting review 8, privacy rule 0, claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at 4, held back for revision 26, unparseable 3).
 
 | Withheld at review, by reason | Findings |
 |---|---|

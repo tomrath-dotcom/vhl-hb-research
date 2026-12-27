@@ -1,4 +1,4 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:05:08.203005-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:09:15.588178-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 # Index
 
 RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for research together with this project's internal assessments of the evidence; a verdict on a row (KEEP, PROMOTE, DEMOTE, GATED, KILL) is a research judgement about that evidence, not advice, and no agent here is recommended for use in any patient. A position in a sequence carries no assessment by itself: only a row's own text does. 76 board positions carry no written assessment at all; each is marked on its own row with the line "NO ASSESSMENT - this position carries no written assessment on the source board and is NOT a recommendation; its place in the sequence says nothing about benefit or safety."
@@ -14,7 +14,7 @@ RESEARCH CANDIDATES, NOT CLINICAL ADVICE. The boards list candidate ideas for re
 - [All claims, one per line (CSV)](boards/claims.csv)
 
 ## Findings
-- [Deep-dive findings, newest first](findings/deep-dives.md) (262 entries)
+- [Deep-dive findings, newest first](findings/deep-dives.md) (263 entries)
 - [Findings table (CSV)](findings/deep-dives.csv)
 
 ## Integrity

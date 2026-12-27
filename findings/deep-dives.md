@@ -1,8 +1,17 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:05:08.203005-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T13:09:15.588178-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-262 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 11 superseded by a later correction, 44 withheld at review, 7 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 26 held back for revision, 3 whose source record could not be parsed.
+263 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 11 superseded by a later correction, 44 withheld at review, 8 awaiting review, 0 withheld by the privacy rule, 4 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 26 held back for revision, 3 whose source record could not be parsed.
+
+## 2026-12-27 - A ban declared in machine-readable configuration publishes the value it bans
+
+- Finding id: a-ban-in-a-config-file-publishes-its-own-value | verdict: New finding | line: Publication and privacy checks before anything ships | recorded 2026-12-27T13:07:55.925138-05:00
+
+- A redaction written to strip one role phrase out of the published corrections log was declared in the export's own configuration, which the repository publishes beside the export code, as the text to match and the text to put in its place.
+- The rule therefore published the exact phrase it existed to remove, in the file a reader would open to check that the redaction is done honestly, and every check run against the corrections log came back clean because the log itself was clean.
+- This is the third time one of our prohibitions has published the value it bans, and the first two were sentences a person wrote, while this one was a machine-readable rule, which is the form we had been treating as the fix for the other two.
+- The match strings now sit in a private file the export reads and does not ship, and the test fixture uses an invented phrase, because a shipped test file is published text as well.
 
 ## 2026-12-22 - Protein and amino-acid supplements carried E4 with no citation anywhere; cut to E2 on heterogeneity and on agent mismatch
 

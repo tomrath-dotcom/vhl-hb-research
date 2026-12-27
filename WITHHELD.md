@@ -1,8 +1,6 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:42:48.6515-05:00 from a source snapshot taken 2026-12-26 07:35:24.121041-05 -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T12:59:48.867536-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 -->
 
 # Not in this export
-
-The newest source snapshot, taken 2026-12-27 07:42:10.770943-05, carried no order for B7 (axis B7, which the same payload's row_counts puts at 92 rows), so the order here is taken from the last snapshot that covered every board in this repository. The row text is current; only the ordering is older.
 
 Some records exist in the source but are not exported: they reference a person, they rest on tissue or nuclei data whose public source the record does not name, or they are held back for revision. This file gives counts only; it never says which records.
 
@@ -11,8 +9,8 @@ Some records exist in the source but are not exported: they reference a person, 
 | B1 | 3 |
 | B2 | 3 |
 | B3 | 5 |
-| B4 | 4 |
-| B5 | 2 |
+| B4 | 3 |
+| B5 | 0 |
 | B7 | 0 |
 
 Of these board entries, 2 are withheld because the row claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at; 6 are held back for revision; 0 had been read and cleared for publication and have re-locked because the record's text was edited after that reading; the rest reference a person.

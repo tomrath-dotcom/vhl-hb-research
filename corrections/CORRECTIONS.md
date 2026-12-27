@@ -1948,3 +1948,27 @@ row text changed. Earlier text is in this repository's history at the previous e
 
 ## 2026-12-27 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
 row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:13:04.356378-05:00)
+
+## 2026-12-27 | B4 | Everolimus, with or without hydroxychloroquine
+sequence 7 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:59:48.867536-05:00)
+
+## 2026-12-27 | B4 | Ruxolitinib
+sequence 8 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:59:48.867536-05:00)
+
+## 2026-12-27 | B4 | JAK1/STAT3 inhibition with belzutifan (EPAS1 enhancer circuit)
+sequence 9 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:59:48.867536-05:00)
+
+## 2026-12-27 | B4 | LEAD (not ranked): ARNT2 as the operative beta-subunit - invisible to every PD marker in use
+sequence 10 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:59:48.867536-05:00)
+
+## 2026-12-27 | B4 | Pirfenidone
+sequence 11 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:59:48.867536-05:00)
+
+## 2026-12-27 | B4 | Dasatinib + quercetin
+sequence 12 -> 13 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:59:48.867536-05:00)
+
+## 2026-12-27 | B5 | Famotidine - RETIRED 2026-12-21: mechanism runs the wrong way
+sequence 14 -> 16 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:59:48.867536-05:00)
+
+## 2026-12-27 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
+sequence 15 -> 17 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T12:59:48.867536-05:00)

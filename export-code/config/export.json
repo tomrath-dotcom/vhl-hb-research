@@ -281,9 +281,9 @@
     {
       "board": "b4",
       "k": "yap/tead inhibition (vt3989 class)",
-      "sha256": "4d5b58037caab11cef07d6c5957aeda744a2f134462b7abcb622db9864f6c324",
-      "why": "read in full 2026-12-27 by the export thread, sentence by sentence. The hold was NOT what either thread thought: not the archived-blocks proposal and not the absence claim, but DERIVATION returning false on one glued blob that the clause splitter never split, where accession and depth both matched. The record's own-data figures (19.6/24.5, 50.3/60.1, 39.2/55.9, 0.61) all sit inside one parenthesis naming GSE214906, clone_table_symmetric_2881_4937.tsv, both arms with their n, both depths, the binomial thinning and the seed - fuller provenance than the house sentence, worded differently. The IHC is a PROPOSED test and 'no Hippo-pathway target has ever been measured in HB tissue' is an absence claim about the literature; read together they deny holding tissue rather than claim it. Released by a reader rather than by widening DERIVATION, because teaching the matcher this wording would also pass a sentence stating only a floor-crossing."
+      "sha256": "0e686f85883e47fc06468893f81587125f6251d0cd36e82424b9fda6a633a104",
+      "why": "re-read in full 2026-12-27 after the citation repair (+460 in `why`, PMID 41343191 and its byline correction 41712223 added, both verified at PubMed; `test` byte-identical) by the export thread, sentence by sentence. The hold was NOT what either thread thought: not the archived-blocks proposal and not the absence claim, but DERIVATION returning false on one glued blob that the clause splitter never split, where accession and depth both matched. The record's own-data figures (19.6/24.5, 50.3/60.1, 39.2/55.9, 0.61) all sit inside one parenthesis naming GSE214906, clone_table_symmetric_2881_4937.tsv, both arms with their n, both depths, the binomial thinning and the seed - fuller provenance than the house sentence, worded differently. The IHC is a PROPOSED test and 'no Hippo-pathway target has ever been measured in HB tissue' is an absence claim about the literature; read together they deny holding tissue rather than claim it. Released by a reader rather than by widening DERIVATION, because teaching the matcher this wording would also pass a sentence stating only a floor-crossing."
     }
   ],
-  "allow_snapshot_axis_gap": true
+  "allow_snapshot_axis_gap": false
 }

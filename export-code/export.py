@@ -901,7 +901,7 @@ def main():
             raise ExportRefused("corrections log would be rewritten, not appended")
         gate(files, abort)
         manifest = {"export_run": run, "source_snapshot": snap, "canary": canary,
-                    "sources": {"boards": "pdo.public.pdo_brief_board_rows (allow-listed columns: "
+                    "sources": {"boards": "this project's board table (allow-listed columns: "
                                 + ", ".join(cfg["row_fields"]) + ") ordered by the latest board ranking snapshot; sequence numbers are not ranks",
                                 "findings": "deep-dive findings, published only where a current review row matches the exact text (sha256), in its reviewed form (allow-listed keys: "
                                 + ", ".join(cfg["finding_fields"]) + ")"},

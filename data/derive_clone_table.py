@@ -23,8 +23,9 @@
 # takes the tables without this file has our numbers and not our method.
 
 # ---- step 1 (download; needs network)
+import os
 import subprocess, os, tarfile, glob
-W=os.environ.get('WORKDIR', os.path.expanduser('~/gse214906')); D=W+'/.cache/geo'; os.makedirs(D+'/raw',exist_ok=True)
+W=os.environ.get('WORKDIR', os.path.expanduser(os.environ.get("GSE214906_DIR", "gse214906"))); D=W+'/.cache/geo'; os.makedirs(D+'/raw',exist_ok=True)
 for url,out in [('https://ftp.ncbi.nlm.nih.gov/geo/series/GSE214nnn/GSE214906/suppl/GSE214906_RAW.tar',D+'/GSE214906_RAW.tar'),
                 ('https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz',D+'/Homo_sapiens.gene_info.gz')]:
     if not os.path.exists(out):
@@ -36,7 +37,7 @@ print(sorted(os.listdir(D+'/raw')))
 # ---- step 2 
 import scanpy as sc, numpy as np, pandas as pd, glob, os
 sc.settings.verbosity=0
-W=os.environ.get('WORKDIR', os.path.expanduser('~/gse214906')); D=W+'/.cache/geo'
+W=os.environ.get('WORKDIR', os.path.expanduser(os.environ.get("GSE214906_DIR", "gse214906"))); D=W+'/.cache/geo'
 ads=[]
 for f in sorted(glob.glob(D+'/raw/*.h5')):
     s=os.path.basename(f).split('_')[1]; a=sc.read_10x_h5(f); a.var_names_make_unique()

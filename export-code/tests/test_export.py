@@ -1,4 +1,5 @@
 """Offline tests: no database. Run: python3 -I tests/test_export.py <path-to-export.py-dir>"""
+import contextlib, io, csv
 import json, os, sys, tempfile
 sys.path.insert(0, sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import export as ex
@@ -376,6 +377,12 @@ assert "Finding id: f1" in f30["findings/deep-dives.md"], "the public slug must 
 for k, v in f30.items():
     assert "record: 9" not in v and "record: 10" not in v, k
 assert "recorded 2026-12-21T00:00:00" in f30["findings/deep-dives.md"]
+# and not as a CSV column either: until 2027-01-01 deep-dives.csv carried source_ops_id, which the prose check
+# above could not see. Check the header AND that no data row carries the fixture ops ids as a field.
+_h30 = f30["findings/deep-dives.csv"].splitlines()
+assert _h30[0] == "date,finding_id,verdict,line,title,ids,export_run", _h30[0]
+for _r30 in csv.reader(_h30[1:]):
+    assert "9" not in _r30[:-1] and "10" not in _r30[:-1], _r30
 
 
 # 31 A REFUSAL THAT HAS OUTLASTED A DAY ESCALATES, CARRYING THE CAUSE AND NOT A REMEDY. The 12-26 and 12-27
@@ -392,11 +399,18 @@ try:
     ex.psql_json = lambda db, sql: ({"hours": 0.4, "last_success": "2026-12-27 12:13:54"} if "json_build_object" in sql else 0)
     assert ex.stale_alarm(cfg, "a reason") is None and logged31 == [], "fresh success must stay silent"
     ex.psql_json = lambda db, sql: ({"hours": 57.2, "last_success": "2026-12-24 03:30:10"} if "json_build_object" in sql else 2)
-    e31 = ex.stale_alarm(cfg, "rank snapshot 324000 carries no axis for B7")
+    with contextlib.redirect_stderr(io.StringIO()):   # 2027-01-01: this print read as a real alarm in the nightly log
+        e31 = ex.stale_alarm(cfg, "rank snapshot 324000 carries no axis for B7")
     assert logged31 and logged31[0][0] == "public_export_stale", logged31
     assert e31["reason"].startswith("rank snapshot 324000"), e31          # the cause, verbatim
     assert e31["hours_since_last_success"] == 57.2 and e31["refusals_since"] == 2, e31
     assert e31["repo_still_on_commit"] == "abc1234", e31                  # what a reader is still being served
+    # 40 THE REFUSAL COUNT INCLUDES UNSIGNED REFUSALS, which are the class that actually ran for four nights
+    _sql40 = []
+    ex.psql_json = lambda db, sql: (_sql40.append(sql) or ({"hours": 30.0, "last_success": "x"} if "json_build_object" in sql else 4))
+    with contextlib.redirect_stderr(io.StringIO()):
+        e40 = ex.stale_alarm(cfg, "build does not match the signed content fingerprint")
+    assert e40 and e40["refusals_since"] == 4 and "public_export_unsigned" in _sql40[-1], _sql40
 finally:
     ex.psql_json, ex.git, ex.ops_log = _o31, _g31, _l31
 # 32 A DECLARED REDACTION APPLIES TO THE PUBLISHED CORRECTIONS LOG, AND TO NOTHING ELSE. The source log is never
@@ -491,4 +505,8 @@ assert '"k": "drug a"' in red2                                             # the
 assert ex.publish_allowed({"content_fingerprint": "a" * 64}, "a" * 64, False)[0]
 assert not ex.publish_allowed({"content_fingerprint": "a" * 64}, "b" * 64, False)[0]
 
-print("ALL 39 TESTS PASSED")
+# 2027-01-01: the count was a hard-coded 39 and went stale when test 40 was added; count the numbered test
+# headers instead (any case after the number: tests 1-24 and 35-39 are written in lower case).
+import re as _re_n
+_n = len(set(_re_n.findall(r"^\s*# (\d+) \S", open(__file__).read(), _re_n.M)))
+print(f"ALL {_n} TESTS PASSED")

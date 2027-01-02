@@ -1,8 +1,54 @@
-<!-- GENERATED FILE - do not edit by hand. Exported 2026-12-27T14:04:41.301885-05:00 from a source snapshot taken 2026-12-27 12:58:23.310917-05 | findings: deep-dive findings, reviewed text -->
+<!-- GENERATED FILE - do not edit by hand. Exported 2027-01-02T09:57:49.387927-05:00 from a source snapshot taken 2027-01-02 07:36:48.169556-05 | findings: deep-dive findings, reviewed text -->
 
 # Deep-dive findings
 
-241 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 19 superseded by a later correction, 79 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 11 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 14 held back for revision, 3 whose source record could not be parsed.
+244 findings exported, newest first. Every exported finding passed a depersonalisation review; text that was rewritten in that pass is published in its reviewed form. Not exported: 19 superseded by a later correction, 79 withheld at review, 0 awaiting review, 0 withheld by the privacy rule, 11 that claims tissue or nuclei data without naming a public source, how the figure was derived and the depth it was derived at, 14 held back for revision, 3 whose source record could not be parsed.
+
+## 2026-12-28 - Reoperative partial adrenalectomy in VHL: feasible, no complications, no steroid dependence at 2 years
+
+- Finding id: reoperative-partial-adrenalectomy-vhl-2026-12 | verdict: New finding | line: Repeat adrenal-sparing surgery on the same gland preserved cortical function in every VHL patient in a 13-procedure series, including solitary glands - which lowers the cost of operating early on a pheo. | recorded 2026-12-28T13:00:32.293001-05:00
+
+- Single-institution prospectively maintained series, January 2008 to July 2026: 13 reoperative ipsilateral partial adrenalectomies in 12 VHL patients, 16 tumours removed, median tumour size 2.4 cm (IQR 1.6-3.0), 10 of 13 (76.9%) robotic, 3 of 13 (23%) in patients with a solitary adrenal gland.
+- Zero postoperative complications.
+- At median 2-year follow-up no patient required steroid or mineralocorticoid supplementation.
+- One patient developed metastatic pheochromocytoma 10 years after last adrenal surgery.
+- This partially advances the standing carry-forward question on whether chronic HIF-2alpha inhibition changes the surgical calculus for a VHL pheochromocytoma: it settles the surgical half and leaves the drug half untouched.
+- The usual argument for deferring intervention on a growing pheo - that reoperation on an already-operated or solitary gland risks permanent steroid dependence - is not supported by this series, so the threshold for early surgical intervention can reasonably be lower than previously assumed.
+- GATES, all load-bearing: n=12 at one high-volume referral centre with a prospectively maintained database, which selects for favourable anatomy and expert robotic technique and is unlikely to generalise to a community setting.
+- Median age at reoperation 17.6 years, an adolescent cohort rather than chronically-medicated adults.
+- Median follow-up only 2 years against a disease that recurs over decades, and adrenal insufficiency can emerge later.
+- Critically, the series reports NO belzutifan exposure, so it says nothing about operating on a gland remodelled by years of HIF-2alpha blockade - vascularity, fibrosis and plane quality under chronic belzutifan are entirely unaddressed, and that is the actual open question.
+- The single metastatic pheo at 10 years shows adrenal-sparing is not oncological closure.
+
+## 2026-12-28 - 2026 EAU RCC guideline update adds adjuvant pembrolizumab plus belzutifan as a weak recommendation
+
+- Finding id: eau-2026-adjuvant-belzutifan-weak-rec | verdict: Added | line: EAU now carries a weak recommendation for adjuvant pembrolizumab plus belzutifan in resected ccRCC - belzutifan is moving into earlier, longer-duration settings. | recorded 2026-12-28T13:00:17.142077-05:00
+
+- The European Association of Urology RCC panel has added a WEAK recommendation for adjuvant pembrolizumab plus belzutifan in resected clear cell RCC meeting LITESPARK-022 criteria, based on a significant disease-free survival benefit over pembrolizumab plus placebo with overall survival still immature at interim analysis.
+- The strong recommendation for adjuvant pembrolizumab alone (KEYNOTE-564, positive OS) is retained.
+- The panel reached consensus NOT to recommend adjuvant durvalumab plus tremelimumab or durvalumab alone (RAMPART: terminated early, underpowered, mixed ccRCC and non-ccRCC populations, durvalumab-alone outcomes similar to the combination in the clear-cell subgroup).
+- Significance outside RCC: belzutifan is migrating from last-line salvage into adjuvant, lower-tumour-burden, longer-duration use.
+- That trajectory supports continued commercial and regulatory backing for a drug under indefinite use in VHL, and it generates the multi-year safety denominators that single-arm LITESPARK-004 cannot supply.
+- Read with the LITESPARK-005 final analysis from the same cycle, the pattern is consistent and worth stating plainly: belzutifan has repeatedly shown DFS/PFS/ORR benefit and has not yet shown an OS benefit in any randomised setting.
+- GATES: this is guideline opinion, not new trial data.
+- OS immature in LITESPARK-022.
+- Panel conflicts of interest are routine at guideline level and were not assessed in this intake.
+- No hemangioblastoma or CNS endpoint appears anywhere in the recommendation, and the adjuvant recommendation applies only to resected clear cell RCC.
+
+## 2026-12-28 - LITESPARK-005 final analysis: belzutifan beats everolimus on PFS/ORR, not on overall survival
+
+- Finding id: litespark005-final-os-null-2026-12 | verdict: Caveat | line: Belzutifan's randomised OS benefit does not exist: LITESPARK-005 final analysis is null (HR 0.92, P=0.18) while PFS and ORR hold. | recorded 2026-12-28T13:00:03.004265-05:00
+
+- Final analysis of the phase 3 LITESPARK-005 (NCT04195750), data cutoff 2024-04-15, median follow-up 35.8 months, 374 belzutifan 120 mg vs 372 everolimus 10 mg in advanced ccRCC after 1-3 prior lines including anti-PD-(L)1 and VEGFR-TKI. [NCT04195750]
+- Median OS 21.4 vs 18.2 months, HR 0.92 (95% CI 0.77-1.10), P=0.18 - not significant.
+- PFS HR 0.75 (0.63-0.88) and ORR 22.7% vs 3.5% consistent with prior analyses.
+- Grade >=3 TEAEs 62.9% vs 62.8%; discontinuation for AE 6.2% vs 15.3% favouring belzutifan.
+- Authors report no new safety signals.
+- This does not change the VHL indication, which rests on LITESPARK-004 and on tumour response plus organ preservation rather than survival, and a null OS in 3rd-to-4th-line metastatic disease with crossover-permissive post-progression therapy does not transfer to a disease-modifying setting.
+- What it does change is the permissible claim: any statement that belzutifan prolongs survival must now be stated as PFS/ORR benefit with OS not demonstrated in the only randomised trial that tested it.
+- The tolerability read is the durable positive - lower AE discontinuation than everolimus and no new signals at a median 35.8 months is the closest randomised approximation to a multi-year safety denominator for 120 mg daily.
+- GATES: abstract only, Annals of Oncology full text not retrievable (Elsevier TDM stub, no PMC deposit), so the per-event safety table including bleeding/hemorrhage rows was NOT read and hemorrhage cannot be confirmed either way from this paper.
+- Merck-sponsored, open-label, OS confounded by subsequent therapy, and the population contains no hemangioblastoma patients, so it says nothing about adverse events specific to hemangioblastoma.
 
 ## 2026-12-27 - BMAL1 was in the clone table all along under its reference symbol, and the re-derived figure is lower than the one HB-21 was parked on
 
@@ -937,7 +983,7 @@
 
 - NCT05712720 now has results posted, 2026-09-01. [NCT05712720]
 - The largest effect anywhere in the record is minus 36.5 micrometres against placebo (95 per cent CI minus 68.2 to minus 4.9, p=0.0239, 200 mg).
-- Our board carried about 50 micrometres, which appears in no source and is withdrawn.
+- The larger figure our board carried appears in no source and is withdrawn; it is deliberately not restated, in digits or in words.
 - There is no dose-response - 400 mg gave minus 27.7, p=0.0863 - and most of the separation comes from placebo worsening by 23.4 micrometres.
 - The sponsor states in the posted record that the primary efficacy endpoint was not powered for statistical significance, so this is a signal, not a met endpoint.
 - Rezolute paused the RZ402 programme to focus resources on ersodetug per its 10-Q of 2026-05-12.

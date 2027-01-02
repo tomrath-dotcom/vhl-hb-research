@@ -2053,3 +2053,72 @@ row text changed; evidence label was: human-other-disease (safety), mechanistic-
 
 ## 2026-12-27 | B1 | Acetazolamide / methazolamide
 row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2026-12-27T13:57:12.473257-05:00)
+
+## 2027-01-02 | B1 | Belzutifan
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B1 | Lanreotide / octreotide
+row text changed. Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B2 | Acetazolamide / methazolamide
+sequence 4 -> 3 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B2 | Bevacizumab
+sequence 5 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B2 | Belzutifan + vorinostat (missense only)
+sequence 6 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B2 | Lanreotide / octreotide LAR
+sequence 7 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B2 | 177Lu-DOTATATE
+sequence 8 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B2 | Belzutifan + lenvatinib
+sequence 9 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Cilostazol
+sequence 2 -> 1 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | RZ402 (oral plasma kallikrein inhibitor) - GATED: metabolic route not public
+sequence 4 -> 2 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Azeliragon (RAGE inhibitor) - watch item, published AD safety data, no CNS efficacy data
+sequence 5 -> 3 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Boswellia serrata (GRAS)
+sequence 6 -> 4 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Celecoxib (COX-2 selective)
+sequence 7 -> 5 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Vorinostat
+sequence 8 -> 6 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Melatonin (dietary)
+sequence 9 -> 7 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Tocilizumab
+sequence 10 -> 8 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Dexamethasone (bridging only)
+sequence 11 -> 9 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Acetazolamide
+sequence 12 -> 10 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Bevacizumab - RETIRED 2026-12-13 as a leak add-on (acute rescue only)
+sequence 13 -> 11 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Ranibizumab / aflibercept - RETIRED 2026-12-13 as a leak add-on
+sequence 14 -> 12 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Pazopanib - RETIRED 2026-12-13 as a leak add-on
+sequence 15 -> 13 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | Famotidine - RETIRED 2026-12-21: mechanism runs the wrong way
+sequence 16 -> 14 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)
+
+## 2027-01-02 | B5 | SAR247799 (G-protein-biased S1P1 agonist)
+sequence 17 -> 15 (sequence, not rank). Earlier text is in this repository's history at the previous export commit. (exported 2027-01-02T09:57:49.387927-05:00)

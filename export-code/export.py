@@ -285,7 +285,7 @@ def stale_alarm(cfg, msg):
     if not stale or (stale.get("hours") or 0) <= 26:
         return None
     nights = psql_json(cfg["db"], """select count(*) from pdo_ops_log
-        where kind = 'public_export_refused' and at > (select max(at) from pdo_ops_log
+        where kind in ('public_export_refused', 'public_export_unsigned') and at > (select max(at) from pdo_ops_log
         where kind = 'public_export_done')""")
     head = git(cfg, "rev-parse", "--short", "HEAD", check=False).stdout.strip()
     entry = {"reason": msg[:300], "hours_since_last_success": stale["hours"],
@@ -587,7 +587,8 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
            f"could not be parsed.\n"]
     fcsv = io.StringIO()
     fw = csv.writer(fcsv, lineterminator="\n")
-    fw.writerow(["date", "finding_id", "verdict", "line", "title", "ids", "source_ops_id", "export_run"])
+    # NO source_ops_id COLUMN (removed 2027-01-01): it published the internal record id of every finding, the class the 12-27 fix removed from deep-dives.md and test 30 checked only in its prose form.
+    fw.writerow(["date", "finding_id", "verdict", "line", "title", "ids", "export_run"])
     for f in sorted(findings, key=lambda x: (x["at"], x["ops_id"]), reverse=True):
         fmd.append(f"## {f.get('date') or f['at'][:10]} - {f.get('title') or f.get('id')}\n")
         fmd.append(f"- Finding id: {f.get('id')} | verdict: {f.get('verdict')} | line: {f.get('line')} "
@@ -600,7 +601,7 @@ def render(cfg, run, snap, boards, withheld, unranked, findings, skipped, prev_c
             fmd.append(f"- {s}" + (f" [{', '.join(found)}]" if found else ""))
         fmd.append("")
         fw.writerow([f.get("date"), f.get("id"), f.get("verdict"), f.get("line"), f.get("title"),
-                     ";".join(ids_in(f.get("text"))), f["ops_id"], run["id"]])
+                     ";".join(ids_in(f.get("text"))), run["id"]])
     files["findings/deep-dives.md"] = "\n".join(fmd) + "\n"
     files["findings/deep-dives.csv"] = fcsv.getvalue()
 
@@ -1107,6 +1108,12 @@ def main():
                              "signed_commit": signed.get("commit"), "signed_at": signed.get("signed_at"),
                              "signed_fingerprint": short, "build_fingerprint": fp[:16],
                              "serving_commit": prev_head, "counts": manifest["counts"]})
+            # 2027-01-01: THE UNSIGNED REFUSAL NEVER REACHED stale_alarm, which ran only in the exception path
+            # below, so four nights of unsigned refusals (12-29 to 01-01) wrote no public_export_stale row at all.
+            try:
+                stale_alarm(cfg, why)
+            except Exception:
+                pass
             print(json.dumps({"run": run, "refused": "unsigned build", "reason": why, "alarm": alarm,
                               "commit": prev_head, "changed": False, "pushed": False,
                               "signed_fingerprint": short, "build_fingerprint": fp[:16]}))
